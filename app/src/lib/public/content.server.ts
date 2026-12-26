@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { base } from '$app/paths';
-import type { Fact, Facts } from '$lib/facts';
+import { factClauses, hooksInLanguage, type Fact, type Facts } from '$lib/facts';
 import {
 	countryNameForLanguage,
 	localizedTargetName,
@@ -20,8 +20,9 @@ import { mapTargetIndex } from '$lib/mapTargetIndex';
 import { isRiverMap, makeRiverMapDefinition, type RiverMapData } from '$lib/riverMaps';
 import { asiaFacts } from './asiaFacts.server';
 import { publicCopy, type MapFamily } from './copy';
-import type { CataloguePageData, MapPageData, PublicMapLink } from './pageData';
+import type { AboutPageData, CataloguePageData, MapPageData, PublicMapLink } from './pageData';
 import {
+	aboutPath,
 	asiaCapitalsId,
 	cataloguePath,
 	continentCatalogues,
@@ -258,6 +259,21 @@ export function cataloguePage(language: Language, continent?: string): Catalogue
 	};
 }
 
+export function aboutPage(language: Language): AboutPageData {
+	const origin = publicOrigin();
+	return {
+		kind: 'about',
+		language,
+		origin,
+		indexable,
+		title: tForLanguage('home.about', language) + ' · Geoclick',
+		description:
+			tForLanguage('about.tagline', language) + ' ' + tForLanguage('about.author', language),
+		canonical: origin + publicHref(aboutPath(language)),
+		alternates: SUPPORTED_LANGUAGES.map((language) => ({ language, path: aboutPath(language) }))
+	};
+}
+
 export function mapPage(route: PublicRoute): MapPageData {
 	const { id, language, path, geography } = route;
 	const copy = publicCopy[language];
@@ -274,19 +290,22 @@ export function mapPage(route: PublicRoute): MapPageData {
 	);
 	const nameFor = (name: string) =>
 		localizedPlaces.get(name) ?? countryNameForLanguage(name, language);
-	const factChoices = id === asiaCapitalsId ? asiaFacts(language) : [];
-	if (id !== asiaCapitalsId) {
-		for (const target of source.targets) {
-			const text = derivedFact(source.facts[target.id], language, nameFor);
-			if (text) factChoices.push({ id: target.id, text });
-			if (factChoices.length === 3) break;
+	const curatedFacts = new Map(
+		(id === asiaCapitalsId ? asiaFacts(language) : []).map(({ id, text }) => [id, text])
+	);
+	const facts = source.targets.flatMap((target) => {
+		const fact = source.facts[target.id];
+		const authored = hooksInLanguage(fact?.hooks, language).slice(0, 3);
+		const core = curatedFacts.get(target.id);
+		const context = factClauses(fact, language);
+		const lines = [
+			...new Set([core, ...authored, ...context].filter((line): line is string => !!line))
+		];
+		if (!lines.length) {
+			const fallback = derivedFact(fact, language, nameFor);
+			if (fallback) lines.push(fallback);
 		}
-	}
-	const names = new Map(targets.map(({ id, name }) => [id, name]));
-	const facts = factChoices.map((fact) => {
-		const name = names.get(fact.id);
-		if (!name) throw new Error('Public fact has no playable target: ' + id + '/' + fact.id);
-		return { ...fact, name };
+		return lines.length ? [{ id: target.id, lines }] : [];
 	});
 	return {
 		kind: 'map',

@@ -1,6 +1,6 @@
 import { SUPPORTED_LANGUAGES } from '$lib/i18n/languages';
 import { indexable, publicOrigin, publicRoutes } from '$lib/public/content.server';
-import { cataloguePath, continentCatalogues } from '$lib/public/registry';
+import { aboutPath, cataloguePath, continentCatalogues } from '$lib/public/registry';
 
 export const prerender = true;
 
@@ -9,6 +9,7 @@ export function GET() {
 	const paths = indexable
 		? [
 				...SUPPORTED_LANGUAGES.map(cataloguePath),
+				...SUPPORTED_LANGUAGES.map(aboutPath),
 				...continentCatalogues.map(({ path }) => path),
 				...publicRoutes.map(({ path }) => path)
 			].sort()

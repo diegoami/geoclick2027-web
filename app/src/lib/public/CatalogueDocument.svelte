@@ -5,7 +5,7 @@
 	import PublicHead from './PublicHead.svelte';
 	import { publicCopy } from './copy';
 	import type { CataloguePageData } from './pageData';
-	import { cataloguePath } from './registry';
+	import { aboutPath, cataloguePath } from './registry';
 
 	let { data }: { data: CataloguePageData } = $props();
 	const copy = $derived(publicCopy[data.language]);
@@ -43,7 +43,10 @@
 
 <main class="catalogue">
 	<header class="catalogue-header">
-		<strong class="wordmark">Geoclick</strong>
+		<div class="catalogue-top">
+			<strong class="wordmark">Geoclick</strong>
+			<a href={publicHref(aboutPath(data.language))}>{tForLanguage('home.about', data.language)}</a>
+		</div>
 		<h1>{data.heading}</h1>
 		<nav class="languages" aria-label={copy.languages}>
 			{#each data.alternates as { language, path } (language)}
@@ -122,6 +125,19 @@
 		border-radius: 0.9rem;
 		background: var(--public-band, #16352f);
 		color: var(--public-band-ink, #fffaf0);
+	}
+
+	.catalogue-top {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.6rem;
+	}
+	.catalogue-top a {
+		color: inherit;
+		font-size: 0.9rem;
+		text-underline-offset: 0.18em;
 	}
 
 	.wordmark {
