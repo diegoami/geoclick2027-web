@@ -1,0 +1,1307 @@
+{
+	"id": "india-regions",
+	"name": "India — States",
+	"country": "India",
+	"attribution": "Natural Earth (public domain), https://www.naturalearthdata.com",
+	"tiles": "tiles.pmtiles",
+	"targets": [
+		{
+			"id": "ladakh",
+			"name": "Ladakh",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				77.4844,
+				33.9209
+			],
+			"bbox": [
+				75.3481,
+				32.3464,
+				79.6207,
+				35.4954
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						76.4942,
+						34.6745
+					],
+					[
+						77.9886,
+						33.9158
+					],
+					[
+						78.9882,
+						32.6789
+					]
+				],
+				"aspect": 1.6
+			}
+		},
+		{
+			"id": "jammu-and-kashmir",
+			"name": "Jammu and Kashmir",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				75.25735,
+				33.53475
+			],
+			"bbox": [
+				73.7749,
+				32.3006,
+				76.7398,
+				34.7689
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						74.3153,
+						33.7977
+					],
+					[
+						75.1657,
+						33.3534
+					],
+					[
+						76.0161,
+						33.3563
+					]
+				],
+				"aspect": 0.72
+			}
+		},
+		{
+			"id": "himachal-pradesh",
+			"name": "Himachal Pradesh",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				77.3081,
+				31.807199999999998
+			],
+			"bbox": [
+				75.6229,
+				30.3829,
+				78.9933,
+				33.2315
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						76.1582,
+						32.2759
+					],
+					[
+						77.3094,
+						31.5827
+					],
+					[
+						78.4606,
+						31.828
+					]
+				],
+				"aspect": 1.01
+			}
+		},
+		{
+			"id": "punjab",
+			"name": "Punjab",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				75.37835,
+				31.039250000000003
+			],
+			"bbox": [
+				73.8518,
+				29.5618,
+				76.9049,
+				32.5167
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						74.4279,
+						30.7747
+					],
+					[
+						75.4312,
+						31.2007
+					],
+					[
+						76.4344,
+						30.8012
+					]
+				],
+				"aspect": 0.86
+			}
+		},
+		{
+			"id": "chandigarh",
+			"name": "Chandigarh",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				76.76554999999999,
+				30.733249999999998
+			],
+			"bbox": [
+				76.7038,
+				30.6774,
+				76.8273,
+				30.7891
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						76.7466,
+						30.7771
+					],
+					[
+						76.7948,
+						30.7453
+					],
+					[
+						76.7972,
+						30.6913
+					]
+				],
+				"aspect": 1.5
+			}
+		},
+		{
+			"id": "uttarakhand",
+			"name": "Uttarakhand",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				79.28055,
+				30.09935
+			],
+			"bbox": [
+				77.5851,
+				28.7373,
+				80.976,
+				31.4614
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						78.0297,
+						30.613
+					],
+					[
+						79.135,
+						30.0627
+					],
+					[
+						80.2404,
+						29.8611
+					]
+				],
+				"aspect": 1.1
+			}
+		},
+		{
+			"id": "haryana",
+			"name": "Haryana",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				76.0258,
+				29.29345
+			],
+			"bbox": [
+				74.4665,
+				27.6793,
+				77.5851,
+				30.9076
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						75.5195,
+						29.0831
+					],
+					[
+						76.4149,
+						29.2258
+					],
+					[
+						77.3102,
+						29.3004
+					]
+				],
+				"aspect": 0.88
+			}
+		},
+		{
+			"id": "delhi",
+			"name": "Delhi",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				77.08215,
+				28.65735
+			],
+			"bbox": [
+				76.8369,
+				28.4326,
+				77.3274,
+				28.8821
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						76.9461,
+						28.6789
+					],
+					[
+						77.113,
+						28.7239
+					],
+					[
+						77.2798,
+						28.6284
+					]
+				],
+				"aspect": 0.87
+			}
+		},
+		{
+			"id": "arunachal-pradesh",
+			"name": "Arunachal Pradesh",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				94.4675,
+				28.0087
+			],
+			"bbox": [
+				91.5799,
+				26.6489,
+				97.3551,
+				29.3685
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						92.3848,
+						27.4152
+					],
+					[
+						94.2657,
+						28.7249
+					],
+					[
+						96.5371,
+						28.2657
+					]
+				],
+				"aspect": 2.81
+			}
+		},
+		{
+			"id": "sikkim",
+			"name": "Sikkim",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				88.4485,
+				27.59545
+			],
+			"bbox": [
+				88.0047,
+				27.0851,
+				88.8923,
+				28.1058
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						88.1193,
+						27.4713
+					],
+					[
+						88.4209,
+						27.6037
+					],
+					[
+						88.7225,
+						27.6382
+					]
+				],
+				"aspect": 0.61
+			}
+		},
+		{
+			"id": "uttar-pradesh",
+			"name": "Uttar Pradesh",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				80.8327,
+				27.154400000000003
+			],
+			"bbox": [
+				77.0647,
+				23.9139,
+				84.6007,
+				30.3949
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						77.9426,
+						28.7391
+					],
+					[
+						79.9039,
+						26.5239
+					],
+					[
+						83.0826,
+						25.9542
+					]
+				],
+				"aspect": 1.98
+			}
+		},
+		{
+			"id": "rajasthan",
+			"name": "Rajasthan",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				73.8441,
+				26.6201
+			],
+			"bbox": [
+				69.4651,
+				23.0361,
+				78.2231,
+				30.2041
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						70.8209,
+						26.4052
+					],
+					[
+						73.5727,
+						27.0336
+					],
+					[
+						76.3245,
+						26.5172
+					]
+				],
+				"aspect": 1.12
+			}
+		},
+		{
+			"id": "nagaland",
+			"name": "Nagaland",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				94.2914,
+				26.119500000000002
+			],
+			"bbox": [
+				93.3359,
+				25.2058,
+				95.2469,
+				27.0332
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						93.5927,
+						25.5075
+					],
+					[
+						94.6365,
+						25.8295
+					],
+					[
+						95.0076,
+						26.7523
+					]
+				],
+				"aspect": 3.35
+			}
+		},
+		{
+			"id": "assam",
+			"name": "Assam",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				92.8325,
+				26.0629
+			],
+			"bbox": [
+				89.6578,
+				24.1325,
+				96.0072,
+				27.9933
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						90.2787,
+						26.2363
+					],
+					[
+						93.2557,
+						25.7266
+					],
+					[
+						95.4494,
+						27.393
+					]
+				],
+				"aspect": 5.36
+			}
+		},
+		{
+			"id": "bihar",
+			"name": "Bihar",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				85.81575000000001,
+				25.908450000000002
+			],
+			"bbox": [
+				83.3343,
+				24.3074,
+				88.2972,
+				27.5095
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						83.9753,
+						25.3882
+					],
+					[
+						85.7385,
+						25.8275
+					],
+					[
+						87.5017,
+						25.6279
+					]
+				],
+				"aspect": 1.68
+			}
+		},
+		{
+			"id": "meghalaya",
+			"name": "Meghalaya",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				91.30705,
+				25.54705
+			],
+			"bbox": [
+				89.8086,
+				25.0048,
+				92.8055,
+				26.0893
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						90.2086,
+						25.5596
+					],
+					[
+						91.3229,
+						25.6323
+					],
+					[
+						92.4243,
+						25.459
+					]
+				],
+				"aspect": 2.52
+			}
+		},
+		{
+			"id": "manipur",
+			"name": "Manipur",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				93.85205,
+				24.7634
+			],
+			"bbox": [
+				92.9955,
+				23.8426,
+				94.7086,
+				25.6842
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						93.1684,
+						24.5118
+					],
+					[
+						93.7986,
+						24.5917
+					],
+					[
+						94.4288,
+						25.0021
+					]
+				],
+				"aspect": 0.89
+			}
+		},
+		{
+			"id": "west-bengal",
+			"name": "West Bengal",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				87.8587,
+				24.402549999999998
+			],
+			"bbox": [
+				85.8289,
+				21.5559,
+				89.8885,
+				27.2492
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						87.5613,
+						22.0602
+					],
+					[
+						87.3169,
+						23.2445
+					],
+					[
+						88.1755,
+						24.1652
+					]
+				],
+				"aspect": 1.22
+			}
+		},
+		{
+			"id": "madhya-pradesh",
+			"name": "Madhya Pradesh",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				78.41329999999999,
+				23.962899999999998
+			],
+			"bbox": [
+				74.0257,
+				21.0748,
+				82.8009,
+				26.851
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						75.1914,
+						22.8725
+					],
+					[
+						78.1702,
+						23.7204
+					],
+					[
+						81.149,
+						23.5378
+					]
+				],
+				"aspect": 1.65
+			}
+		},
+		{
+			"id": "tripura",
+			"name": "Tripura",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				91.73310000000001,
+				23.762050000000002
+			],
+			"bbox": [
+				91.1408,
+				22.9819,
+				92.3254,
+				24.5422
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						91.4276,
+						23.3012
+					],
+					[
+						91.5555,
+						23.8892
+					],
+					[
+						92.1579,
+						24.1759
+					]
+				],
+				"aspect": 1.62
+			}
+		},
+		{
+			"id": "jharkhand",
+			"name": "Jharkhand",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				85.61625000000001,
+				23.66785
+			],
+			"bbox": [
+				83.3371,
+				22.0119,
+				87.8954,
+				25.3238
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						83.8098,
+						23.5064
+					],
+					[
+						85.6165,
+						23.0587
+					],
+					[
+						87.4231,
+						24.201
+					]
+				],
+				"aspect": 2.76
+			}
+		},
+		{
+			"id": "mizoram",
+			"name": "Mizoram",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				92.8426,
+				23.22435
+			],
+			"bbox": [
+				92.2528,
+				21.9776,
+				93.4324,
+				24.4711
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						92.784,
+						24.1486
+					],
+					[
+						92.8703,
+						23.2337
+					],
+					[
+						92.8134,
+						22.3107
+					]
+				],
+				"aspect": 2.56
+			}
+		},
+		{
+			"id": "gujarat",
+			"name": "Gujarat",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				71.3109,
+				22.390500000000003
+			],
+			"bbox": [
+				68.1637,
+				20.0726,
+				74.4581,
+				24.7084
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						69.1731,
+						23.1667
+					],
+					[
+						71.4086,
+						22.6532
+					],
+					[
+						73.6441,
+						22.5099
+					]
+				],
+				"aspect": 1.56
+			}
+		},
+		{
+			"id": "chhattisgarh",
+			"name": "Chhattisgarh",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				82.31129999999999,
+				20.95815
+			],
+			"bbox": [
+				80.2704,
+				17.7761,
+				84.3522,
+				24.1402
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						81.0997,
+						18.7267
+					],
+					[
+						81.4061,
+						21.3078
+					],
+					[
+						83.1801,
+						23.2765
+					]
+				],
+				"aspect": 2.73
+			}
+		},
+		{
+			"id": "dadra-and-nagar-haveli-and-daman-and-diu",
+			"name": "Dadra and Nagar Haveli and Daman and Diu",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				73.0315,
+				20.18505
+			],
+			"bbox": [
+				72.8967,
+				20.0398,
+				73.1663,
+				20.3303
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						72.9948,
+						20.2655
+					],
+					[
+						72.9867,
+						20.1428
+					],
+					[
+						73.0831,
+						20.0605
+					]
+				],
+				"aspect": 1.53
+			}
+		},
+		{
+			"id": "odisha",
+			"name": "Odisha",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				84.4357,
+				20.17685
+			],
+			"bbox": [
+				81.394,
+				17.797,
+				87.4774,
+				22.5567
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						82.6186,
+						19.16
+					],
+					[
+						84.1315,
+						20.898
+					],
+					[
+						86.4576,
+						21.5661
+					]
+				],
+				"aspect": 1.71
+			}
+		},
+		{
+			"id": "maharashtra",
+			"name": "Maharashtra",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				76.77199999999999,
+				18.82775
+			],
+			"bbox": [
+				72.6501,
+				15.6325,
+				80.8939,
+				22.023
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						73.5299,
+						17.9143
+					],
+					[
+						75.9098,
+						20.7094
+					],
+					[
+						79.6952,
+						20.7057
+					]
+				],
+				"aspect": 2
+			}
+		},
+		{
+			"id": "telangana",
+			"name": "Telangana",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				79.51660000000001,
+				17.84815
+			],
+			"bbox": [
+				77.2574,
+				15.833,
+				81.7758,
+				19.8633
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						77.8087,
+						17.492
+					],
+					[
+						79.1669,
+						18.367
+					],
+					[
+						80.5251,
+						18.002
+					]
+				],
+				"aspect": 0.89
+			}
+		},
+		{
+			"id": "andhra-pradesh",
+			"name": "Andhra Pradesh",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				80.74865,
+				15.8966
+			],
+			"bbox": [
+				76.7195,
+				12.6326,
+				84.7778,
+				19.1606
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						77.8353,
+						14.2022
+					],
+					[
+						80.7286,
+						16.1703
+					],
+					[
+						83.3638,
+						18.4271
+					]
+				],
+				"aspect": 5.73
+			}
+		},
+		{
+			"id": "goa",
+			"name": "Goa",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				74.00104999999999,
+				15.32975
+			],
+			"bbox": [
+				73.6979,
+				14.8876,
+				74.3042,
+				15.7719
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						73.8444,
+						15.6806
+					],
+					[
+						74.1717,
+						15.4068
+					],
+					[
+						74.1545,
+						14.9857
+					]
+				],
+				"aspect": 2.17
+			}
+		},
+		{
+			"id": "karnataka",
+			"name": "Karnataka",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				76.3298,
+				14.98855
+			],
+			"bbox": [
+				74.0912,
+				11.6256,
+				78.5684,
+				18.3515
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						75.9998,
+						16.993
+					],
+					[
+						75.1727,
+						14.5594
+					],
+					[
+						76.6952,
+						12.2819
+					]
+				],
+				"aspect": 1.82
+			}
+		},
+		{
+			"id": "puducherry",
+			"name": "Puducherry",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				77.53475,
+				11.455300000000001
+			],
+			"bbox": [
+				75.2222,
+				10.8096,
+				79.8473,
+				12.101
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						79.7407,
+						10.9507
+					],
+					[
+						79.7836,
+						10.9218
+					],
+					[
+						79.8265,
+						10.9004
+					]
+				],
+				"aspect": 0.59
+			}
+		},
+		{
+			"id": "tamil-nadu",
+			"name": "Tamil Nadu",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				78.29429999999999,
+				10.77225
+			],
+			"bbox": [
+				76.2408,
+				8.076,
+				80.3478,
+				13.4685
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						77.7509,
+						8.7939
+					],
+					[
+						77.8138,
+						11.2463
+					],
+					[
+						79.6104,
+						12.8974
+					]
+				],
+				"aspect": 2.03
+			}
+		},
+		{
+			"id": "kerala",
+			"name": "Kerala",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				76.12645,
+				10.52525
+			],
+			"bbox": [
+				74.8543,
+				8.2852,
+				77.3986,
+				12.7653
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						75.6809,
+						11.894
+					],
+					[
+						76.762,
+						10.5173
+					],
+					[
+						76.9884,
+						8.7506
+					]
+				],
+				"aspect": 4.75
+			}
+		},
+		{
+			"id": "andaman-and-nicobar",
+			"name": "Andaman and Nicobar",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				93.148,
+				10.1861
+			],
+			"bbox": [
+				92.3757,
+				6.801,
+				93.9203,
+				13.5712
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						92.6859,
+						11.6621
+					],
+					[
+						92.6477,
+						11.8694
+					],
+					[
+						92.7002,
+						12.0604
+					]
+				],
+				"aspect": 2.34
+			}
+		},
+		{
+			"id": "lakshadweep",
+			"name": "Lakshadweep",
+			"type": "state",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				73.05665,
+				8.282399999999999
+			],
+			"bbox": [
+				73.0293,
+				8.2495,
+				73.084,
+				8.3153
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						73.0349,
+						8.255
+					],
+					[
+						73.0695,
+						8.2698
+					],
+					[
+						73.0796,
+						8.3059
+					]
+				],
+				"aspect": 8.7
+			}
+		}
+	],
+	"tourOrder": [
+		"ladakh",
+		"jammu-and-kashmir",
+		"himachal-pradesh",
+		"punjab",
+		"chandigarh",
+		"uttarakhand",
+		"haryana",
+		"delhi",
+		"arunachal-pradesh",
+		"sikkim",
+		"uttar-pradesh",
+		"rajasthan",
+		"nagaland",
+		"assam",
+		"bihar",
+		"meghalaya",
+		"manipur",
+		"west-bengal",
+		"madhya-pradesh",
+		"tripura",
+		"jharkhand",
+		"mizoram",
+		"gujarat",
+		"chhattisgarh",
+		"dadra-and-nagar-haveli-and-daman-and-diu",
+		"odisha",
+		"maharashtra",
+		"telangana",
+		"andhra-pradesh",
+		"goa",
+		"karnataka",
+		"puducherry",
+		"tamil-nadu",
+		"kerala",
+		"andaman-and-nicobar",
+		"lakshadweep"
+	]
+}

@@ -1,0 +1,52 @@
+{
+	"_note": [
+		"Name-facts for Yemen (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"sanaa": {
+		"city": {
+			"en": [
+				"By tradition it was founded by Shem, a son of Noah.",
+				"At about 2,250 m, it is one of the highest capitals in the world.",
+				"Its Great Mosque is one of the oldest in the Islamic world."
+			],
+			"it": [
+				"Per tradizione fu fondata da Sem, uno dei figli di Noè.",
+				"A circa 2.250 m è una delle capitali più alte del mondo.",
+				"La sua Grande moschea è una delle più antiche del mondo islamico."
+			],
+			"de": [
+				"Der Überlieferung nach wurde sie von Sem gegründet, einem Sohn Noahs.",
+				"Auf etwa 2.250 m Höhe ist Sanaa eine der höchstgelegenen Hauptstädte der Welt.",
+				"Ihre Große Moschee ist eine der ältesten der islamischen Welt."
+			]
+		}
+	},
+	"aden": {
+		"city": {
+			"en": [
+				"Ancient Greek traders knew it as Eudaemon, meaning prosperous or fortunate.",
+				"It was under British rule from 1839 to 1967.",
+				"Its ancient Tawila cisterns collected rainwater for the city."
+			],
+			"it": [
+				"Gli antichi mercanti greci la conoscevano come Eudaemon, cioè prospera o fortunata.",
+				"Fu sotto il dominio britannico dal 1839 al 1967.",
+				"Le sue antiche cisterne di Tawila raccoglievano l’acqua piovana per la città."
+			],
+			"de": [
+				"Antike griechische Händler kannten sie als Eudaemon, also wohlhabend oder glücklich.",
+				"Sie stand von 1839 bis 1967 unter britischer Herrschaft.",
+				"Ihre alten Zisternen von Tawila sammelten Regenwasser für die Stadt."
+			]
+		}
+	},
+	"_sources": {
+		"aden": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Aden"
+			]
+		}
+	}
+}

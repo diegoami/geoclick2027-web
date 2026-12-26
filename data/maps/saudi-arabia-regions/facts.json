@@ -1,0 +1,462 @@
+{
+	"al-jawf": {
+		"kind": "region",
+		"borders": [
+			"Ha'il",
+			"Northern Borders",
+			"Tabuk"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Sakaka",
+			"nameDe": "Sakaka",
+			"nameIt": "Skaka",
+			"population": 128332
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Arabic for \"the hollow\", for the low basin at its heart.",
+				"Dumat al-Jandal, its old oasis town, appears in Assyrian records as Adummatu, a capital of Arab queens.",
+				"Its farms grow millions of olive trees, among the largest olive plantations in the world."
+			],
+			"it": [
+				"In arabo \"la cavità\", per la depressione al suo centro.",
+				"Dumat al-Jandal, la sua antica città oasi, compare nei documenti assiri come Adummatu, una capitale di regine arabe.",
+				"Le sue aziende agricole coltivano milioni di olivi, tra le più grandi piantagioni di olivi del mondo."
+			],
+			"de": [
+				"Arabisch für „die Senke“, nach dem tiefen Becken in ihrer Mitte.",
+				"Dumat al-Jandal, ihre alte Oasenstadt, erscheint in assyrischen Aufzeichnungen als Adummatu, eine Hauptstadt arabischer Königinnen.",
+				"Auf ihren Farmen wachsen Millionen Olivenbäume; sie gehören zu den größten Olivenplantagen der Welt."
+			]
+		}
+	},
+	"northern-borders": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Al-Jawf",
+			"Eastern Province",
+			"Ha'il",
+			"Riyadh"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Arar",
+			"nameDe": "Arar",
+			"nameIt": "'Ar'ar",
+			"population": 222016
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"The province’s Arabic name, al-Hudud al-Shamaliyah, means the northern borders.",
+				"The historic Darb Zubaydah pilgrimage route through Northern Borders preserves wells, reservoirs and former caravan stations.",
+				"King Abdulaziz’s palace at Linah in Northern Borders was built in 1935."
+			],
+			"it": [
+				"Il nome arabo della provincia, al-Hudud al-Shamaliyah, significa i confini settentrionali.",
+				"Lo storico itinerario di pellegrinaggio Darb Zubaydah attraverso Northern Borders conserva pozzi, cisterne e antiche stazioni carovaniere.",
+				"Il palazzo di re Abdulaziz a Linah, nella provincia di Northern Borders, fu costruito nel 1935."
+			],
+			"de": [
+				"Der arabische Provinzname al-Hudud al-Shamaliyah bedeutet die nördlichen Grenzen.",
+				"Die historische Pilgerroute Darb Zubaydah durch Northern Borders bewahrt Brunnen, Wasserbecken und ehemalige Karawanenstationen.",
+				"König Abdulaziz’ Palast in Linah in der Provinz Northern Borders wurde 1935 erbaut."
+			]
+		}
+	},
+	"ha-il": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Al-Jawf",
+			"Medina",
+			"Northern Borders",
+			"Qassim",
+			"Riyadh",
+			"Tabuk"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ha'il",
+			"nameDe": "Ha'il",
+			"nameIt": "Ha'il",
+			"population": 385257
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"It was the seat of the Rashidi emirs, the great rivals of the House of Saud, until 1921.",
+				"The rock art of Jubbah and Shuwaymis, thousands of years old, is a UNESCO site."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Fu la sede degli emiri Rashidi, i grandi rivali della casa di Saud, fino al 1921.",
+				"Le incisioni rupestri di Jubbah e Shuwaymis, vecchie di migliaia di anni, sono un sito UNESCO."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Sie war bis 1921 der Sitz der Raschidi-Emire, der großen Rivalen des Hauses Saud.",
+				"Die Felskunst von Dschubba und Schuwaymis, Tausende Jahre alt, ist ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"tabuk": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Al-Jawf",
+			"Ha'il",
+			"Medina"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tabuk",
+			"nameDe": "Tabuk",
+			"nameIt": "Tabuk",
+			"population": 547957
+		},
+		"peak": {
+			"name": "Jabal al Lawz",
+			"elevation": 2580
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"NEOM, a new city and region planned from 2017, is being built on its coast.",
+				"Tombs cut into the rocks at al-Bad are traditionally linked to Madyan, the land of the prophet Shu’ayb."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"NEOM, una nuova città e regione progettata dal 2017, è in costruzione sulla sua costa.",
+				"Le tombe scavate nella roccia ad al-Bad sono tradizionalmente legate a Madian, la terra del profeta Shu’ayb."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"NEOM, eine neue Stadt und Region, geplant ab 2017, wird an ihrer Küste gebaut.",
+				"In den Fels gehauene Gräber bei al-Bad werden der Überlieferung nach mit Madyan verbunden, dem Land des Propheten Schuaib."
+			]
+		}
+	},
+	"qassim": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Ha'il",
+			"Medina",
+			"Riyadh"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Buraydah",
+			"nameDe": "Buraida",
+			"nameIt": "Burayda",
+			"population": 398581
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Qassim’s present provincial administration dates from 1992.",
+				"King Abdulaziz maintained a private palace at Qibah in Qassim.",
+				"Qassim celebrates kleija, its traditional pastry, at a festival in Buraydah."
+			],
+			"it": [
+				"L’attuale amministrazione provinciale del Qassim risale al 1992.",
+				"Re Abdulaziz aveva una residenza privata a Qibah, nel Qassim.",
+				"Il Qassim celebra la kleija, il suo dolce tradizionale, con un festival a Buraydah."
+			],
+			"de": [
+				"Die heutige Provinzverwaltung von Qassim geht auf 1992 zurück.",
+				"König Abdulaziz unterhielt einen privaten Palast in Qibah in Qassim.",
+				"Qassim feiert sein traditionelles Gebäck Kleija mit einem Festival in Buraydah."
+			]
+		}
+	},
+	"medina": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Ha'il",
+			"Mecca",
+			"Qassim",
+			"Riyadh",
+			"Tabuk"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Medina",
+			"nameDe": "Medina",
+			"nameIt": "Medina",
+			"population": 1010000
+		},
+		"peak": {
+			"name": "Jebel Jar",
+			"elevation": 2300
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Medina Province is named after its capital, which was known as Yathrib before Islam.",
+				"Hegra in Medina Province preserves 111 monumental tombs from the Nabataean civilisation.",
+				"Hegra in Medina Province entered the UNESCO World Heritage List in 2008."
+			],
+			"it": [
+				"La provincia di Medina prende il nome dal capoluogo, conosciuto come Yathrib prima dell’Islam.",
+				"Hegra, nella provincia di Medina, conserva 111 tombe monumentali della civiltà nabatea.",
+				"Hegra, nella provincia di Medina, entrò nella Lista del patrimonio mondiale dell’UNESCO nel 2008."
+			],
+			"de": [
+				"Die Provinz Medina ist nach ihrer Hauptstadt benannt, die vor dem Islam Yathrib hieß.",
+				"Hegra in der Provinz Medina bewahrt 111 monumentale Gräber der nabatäischen Zivilisation.",
+				"Hegra in der Provinz Medina wurde 2008 in die UNESCO-Welterbeliste aufgenommen."
+			]
+		}
+	},
+	"riyadh": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Asir",
+			"Eastern Province",
+			"Ha'il",
+			"Mecca",
+			"Medina",
+			"Najran",
+			"Northern Borders",
+			"Qassim"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Riyadh",
+			"nameDe": "Riad",
+			"nameIt": "Riad",
+			"population": 4465000
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for its city, \"the gardens\".",
+				"At-Turaif, in Diriyah, the mud-brick capital of the first Saudi state, is a UNESCO site.",
+				"The cliffs of the Tuwaiq escarpment drop so sharply that a viewpoint on them is called the Edge of the World."
+			],
+			"it": [
+				"Prende il nome dalla sua città, \"i giardini\".",
+				"At-Turaif, a Diriyah, la capitale in mattoni crudi del primo stato saudita, è un sito UNESCO.",
+				"Le pareti della scarpata del Tuwaiq precipitano così a picco che un belvedere su di esse è chiamato la Fine del mondo."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, „die Gärten“.",
+				"At-Turaif in Diriyya, die Lehmziegelhauptstadt des ersten saudischen Staates, ist ein UNESCO-Welterbe.",
+				"Die Klippen der Tuwaiq-Steilstufe fallen so jäh ab, dass ein Aussichtspunkt auf ihnen „Rand der Welt“ genannt wird."
+			]
+		}
+	},
+	"eastern-province": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Najran",
+			"Northern Borders",
+			"Riyadh"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Dammam",
+			"nameDe": "Dammam",
+			"nameIt": "Dammam",
+			"population": 2054710
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for its place in the east of the kingdom.",
+				"Ghawar, the largest oil field in the world, lies under it.",
+				"The Al-Ahsa oasis, with more than two million date palms, is a UNESCO site."
+			],
+			"it": [
+				"Prende il nome dalla sua posizione nell’est del regno.",
+				"Nel suo sottosuolo si trova Ghawar, il più grande giacimento di petrolio del mondo.",
+				"L’oasi di Al-Ahsa, con più di due milioni di palme da dattero, è un sito UNESCO."
+			],
+			"de": [
+				"Nach ihrer Lage im Osten des Königreichs benannt.",
+				"Ghawar, das größte Ölfeld der Welt, liegt unter ihr.",
+				"Die Oase Al-Ahsa mit mehr als zwei Millionen Dattelpalmen ist ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"mecca": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Al-Bahah",
+			"Asir",
+			"Jazan",
+			"Medina",
+			"Riyadh"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Jeddah",
+			"nameDe": "Dschidda",
+			"nameIt": "Gedda",
+			"population": 3012000
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Named for its holy city.",
+				"Each year the Hajj brings well over a million pilgrims to Mecca and the holy sites around it.",
+				"Near Taif was the fair of Ukaz, where Arab poets competed before Islam."
+			],
+			"it": [
+				"Prende il nome dalla sua città santa.",
+				"Ogni anno l’Hajj porta ben più di un milione di pellegrini alla Mecca e ai luoghi santi che la circondano.",
+				"Vicino a Taif si teneva la fiera di Ukaz, dove i poeti arabi gareggiavano prima dell’islam."
+			],
+			"de": [
+				"Nach ihrer heiligen Stadt benannt.",
+				"Jedes Jahr bringt der Hadsch weit über eine Million Pilger nach Mekka und zu den heiligen Stätten um die Stadt.",
+				"In der Nähe von Taif lag der Markt von Ukaz, wo arabische Dichter vor dem Islam miteinander wetteiferten."
+			]
+		}
+	},
+	"al-bahah": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Asir",
+			"Mecca"
+		],
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"Dhi Ain, a village of stone houses on a white marble outcrop, is one of the kingdom’s best-known old villages.",
+				"Its highlands are covered in juniper forests."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Dhi Ain, un villaggio di case di pietra su uno sperone di marmo bianco, è uno dei villaggi antichi più noti del regno.",
+				"I suoi altipiani sono coperti da foreste di ginepro."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Dhi Ain, ein Dorf aus Steinhäusern auf einer weißen Marmorkuppe, ist eines der bekanntesten alten Dörfer des Königreichs.",
+				"Ihr Hochland ist mit Wacholderwäldern bedeckt."
+			]
+		}
+	},
+	"asir": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Al-Bahah",
+			"Jazan",
+			"Mecca",
+			"Najran",
+			"Riyadh"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Abha",
+			"nameDe": "Abha",
+			"nameIt": "Abha",
+			"population": 210886
+		},
+		"peak": {
+			"name": "Jabal Sawdā",
+			"elevation": 3000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"The name is often read as \"difficult\", for its mountains; the derivation is uncertain.",
+				"Al-Qatt al-Asiri, the painting of house interiors by women, is on UNESCO’s list of intangible heritage.",
+				"Rijal Almaa is a village of stone tower houses, with white-painted windows, on a mountain trade route."
+			],
+			"it": [
+				"Il nome è spesso interpretato come \"difficile\", per i suoi monti; l’etimologia è incerta.",
+				"L’al-Qatt al-Asiri, la pittura degli interni delle case fatta dalle donne, è nella lista UNESCO del patrimonio immateriale.",
+				"Rijal Almaa è un villaggio di case torre in pietra, con finestre dipinte di bianco, su un’antica via commerciale di montagna."
+			],
+			"de": [
+				"Der Name wird oft als „schwierig“ gedeutet, wegen ihrer Berge; die Herleitung ist ungewiss.",
+				"Al-Qatt al-Asiri, die Bemalung von Hausinnenräumen durch Frauen, steht auf der UNESCO-Liste des immateriellen Kulturerbes.",
+				"Rijal Almaa ist ein Dorf aus Steinturmhäusern mit weiß gestrichenen Fenstern, an einer Handelsroute durch die Berge."
+			]
+		}
+	},
+	"najran": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Asir",
+			"Eastern Province",
+			"Riyadh"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Najran",
+			"nameDe": "Nadschran",
+			"nameIt": "Najran",
+			"population": 369609
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for its oasis town, a name of uncertain origin.",
+				"Its Christians were massacred around 523 by the king Dhu Nuwas, an event linked to the \"people of the ditch\" of the Quran.",
+				"The ruins of Al-Ukhdood, the ancient town, lie beside the modern one."
+			],
+			"it": [
+				"Prende il nome dalla sua città oasi, un nome di origine incerta.",
+				"I suoi cristiani furono massacrati intorno al 523 dal re Dhu Nuwas, un evento collegato al \"popolo del fossato\" del Corano.",
+				"Le rovine di Al-Ukhdood, la città antica, si trovano accanto a quella moderna."
+			],
+			"de": [
+				"Nach ihrer Oasenstadt benannt, ein Name ungewissen Ursprungs.",
+				"Ihre Christen wurden um 523 von König Dhu Nuwas massakriert, ein Ereignis, das mit den „Leuten des Grabens“ im Koran verbunden wird.",
+				"Die Ruinen von Al-Ukhdood, der antiken Stadt, liegen neben der modernen."
+			]
+		}
+	},
+	"jazan": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Asir",
+			"Mecca"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Jazan",
+			"nameDe": "Dschāzān",
+			"nameIt": "Jizan",
+			"population": 105198
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for its port, a name of uncertain origin.",
+				"The Farasan Islands are a reserve for a rare gazelle found only there.",
+				"The growing of Khawlani coffee in its mountains is on UNESCO’s list of intangible heritage."
+			],
+			"it": [
+				"Prende il nome dal suo porto, un nome di origine incerta.",
+				"Le isole Farasan sono una riserva per una rara gazzella che vive solo lì.",
+				"La coltivazione del caffè khawlani sui suoi monti è nella lista UNESCO del patrimonio immateriale."
+			],
+			"de": [
+				"Nach ihrem Hafen benannt, ein Name ungewissen Ursprungs.",
+				"Die Farasan-Inseln sind ein Schutzgebiet für eine seltene Gazelle, die nur dort vorkommt.",
+				"Der Anbau von Khawlani-Kaffee in ihren Bergen steht auf der UNESCO-Liste des immateriellen Kulturerbes."
+			]
+		}
+	}
+}

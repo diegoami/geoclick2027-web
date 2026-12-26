@@ -1,0 +1,54 @@
+{
+	"_note": [
+		"Name-facts for Palau (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"ngerulmud": {
+		"city": {
+			"en": [
+				"The capital since 2006, and one of the least populous capitals in the world.",
+				"It is on Babeldaob, the largest island of Palau.",
+				"Its capitol building was modelled on the Capitol in Washington."
+			],
+			"it": [
+				"La capitale dal 2006, e una delle capitali meno popolose del mondo.",
+				"Si trova su Babeldaob, l’isola più grande di Palau.",
+				"Il suo palazzo del governo fu modellato sul Campidoglio di Washington."
+			],
+			"de": [
+				"Die Hauptstadt seit 2006 und eine der einwohnerärmsten Hauptstädte der Welt.",
+				"Sie liegt auf Babeldaob, der größten Insel Palaus.",
+				"Ihr Kapitolgebäude wurde dem Kapitol in Washington nachempfunden."
+			]
+		}
+	},
+	"koror": {
+		"city": {
+			"en": [
+				"Oreor, the island's Palauan name, is also used for Koror.",
+				"It was Palau's capital until government moved to Ngerulmud in 2006.",
+				"Its Belau National Museum was established in 1955."
+			],
+			"it": [
+				"Oreor, il nome palauano dell’isola, viene usato anche per Koror.",
+				"Fu capitale di Palau fino al trasferimento del governo a Ngerulmud nel 2006.",
+				"Il suo Belau National Museum fu fondato nel 1955."
+			],
+			"de": [
+				"Oreor, der palauische Name der Insel, wird auch für Koror verwendet.",
+				"Sie war Palaus Hauptstadt, bis die Regierung 2006 nach Ngerulmud umzog.",
+				"Ihr Belau National Museum wurde 1955 gegründet."
+			]
+		}
+	},
+	"_sources": {
+		"koror": {
+			"city": [
+				"https://ministryofhrctd.pw/wp-content/uploads/2020/07/Place-Names-from-Ridge-to-Reef.pdf",
+				"https://archives.guamlegislature.gov/32nd_Guam_Legislature/COR_Res_32nd/Adopted/R472-32%20%28LS%29.pdf",
+				"https://palaunationalmuseum.pw/"
+			]
+		}
+	}
+}

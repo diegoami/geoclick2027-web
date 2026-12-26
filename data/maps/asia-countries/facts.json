@@ -1,0 +1,1714 @@
+{
+	"kazakhstan": {
+		"kind": "region",
+		"borders": [
+			"China",
+			"Kyrgyzstan",
+			"Turkmenistan",
+			"Uzbekistan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Almaty",
+			"nameDe": "Almaty",
+			"nameIt": "Almaty",
+			"population": 1209000
+		},
+		"peak": {
+			"name": "Pik Talghar",
+			"elevation": 4979
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Land of the Kazakhs\", a name often said to mean \"free\" or \"wanderer\".",
+				"The largest landlocked country in the world.",
+				"Baikonur, from which Yuri Gagarin flew in 1961, is still leased to Russia."
+			],
+			"it": [
+				"\"Terra dei kazaki\", un nome che si dice spesso significhi \"libero\" o \"vagabondo\".",
+				"Il paese senza sbocco sul mare più grande del mondo.",
+				"Baikonur, da cui partì Jurij Gagarin nel 1961, è ancora in affitto alla Russia."
+			],
+			"de": [
+				"„Land der Kasachen“, ein Name, der oft „frei“ oder „Wanderer“ bedeuten soll.",
+				"Das größte Binnenland der Welt.",
+				"Baikonur, von wo Juri Gagarin 1961 startete, ist noch immer an Russland verpachtet."
+			]
+		}
+	},
+	"mongolia": {
+		"kind": "region",
+		"borders": [
+			"China"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ulaanbaatar",
+			"nameDe": "Ulaanbaatar",
+			"nameIt": "Ulan Bator",
+			"population": 885000
+		},
+		"peak": {
+			"name": "Munkh Khairkhan",
+			"elevation": 4231
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Land of the Mongols\".",
+				"Genghis Khan set out from here to build the largest empire of joined-up land in history.",
+				"The most thinly populated country in the world."
+			],
+			"it": [
+				"\"Terra dei mongoli\".",
+				"Da qui partì Gengis Khan per costruire il più grande impero territoriale continuo della storia.",
+				"Il paese meno densamente popolato del mondo."
+			],
+			"de": [
+				"„Land der Mongolen“.",
+				"Dschingis Khan brach von hier auf, um das größte zusammenhängende Landreich der Geschichte aufzubauen.",
+				"Das am dünnsten besiedelte Land der Welt."
+			]
+		}
+	},
+	"georgia": {
+		"kind": "region",
+		"borders": [
+			"Armenia",
+			"Azerbaijan",
+			"Turkey"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tbilisi",
+			"nameDe": "Tiflis",
+			"nameIt": "Tbilisi",
+			"population": 1100000
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"The English name perhaps comes from the Persian gurj; Georgians call their country Sakartvelo.",
+				"Wine has been made here for about eight thousand years, the oldest evidence found anywhere.",
+				"It writes its language in an alphabet of its own, unlike any other."
+			],
+			"it": [
+				"Il nome inglese viene forse dal persiano gurj; i georgiani chiamano il loro paese Sakartvelo.",
+				"Qui si fa il vino da circa ottomila anni: le tracce più antiche trovate al mondo.",
+				"Scrive la sua lingua con un alfabeto tutto suo, diverso da ogni altro."
+			],
+			"de": [
+				"Der englische Name kommt vielleicht vom persischen gurj; die Georgier nennen ihr Land Sakartwelo.",
+				"Wein wird hier seit etwa achttausend Jahren gemacht, der älteste Beleg, der irgendwo gefunden wurde.",
+				"Es schreibt seine Sprache in einem eigenen Alphabet, anders als jedes andere."
+			]
+		}
+	},
+	"uzbekistan": {
+		"kind": "region",
+		"borders": [
+			"Afghanistan",
+			"Kazakhstan",
+			"Kyrgyzstan",
+			"Tajikistan",
+			"Turkmenistan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Tashkent",
+			"nameDe": "Taschkent",
+			"nameIt": "Tashkent",
+			"population": 2184000
+		},
+		"peak": {
+			"name": "Ayrybaba",
+			"elevation": 3137
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"Land of the Uzbeks\", perhaps named for Özbeg, a khan of the Golden Horde.",
+				"One of only two countries in the world surrounded entirely by other landlocked countries.",
+				"Samarkand, on the Silk Road, was the capital of Timur, Tamerlane."
+			],
+			"it": [
+				"\"Terra degli uzbeki\", forse dal nome di Özbeg, un khan dell’Orda d’oro.",
+				"Uno dei due soli paesi al mondo circondati interamente da altri paesi senza sbocco sul mare.",
+				"Samarcanda, sulla Via della seta, fu la capitale di Timur, Tamerlano."
+			],
+			"de": [
+				"„Land der Usbeken“, vielleicht nach Özbeg benannt, einem Khan der Goldenen Horde.",
+				"Eines von nur zwei Ländern der Welt, die vollständig von anderen Binnenländern umgeben sind.",
+				"Samarkand an der Seidenstraße war die Hauptstadt von Timur, Tamerlan."
+			]
+		}
+	},
+	"kyrgyzstan": {
+		"kind": "region",
+		"borders": [
+			"China",
+			"Kazakhstan",
+			"Tajikistan",
+			"Uzbekistan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Bishkek",
+			"nameDe": "Bischkek",
+			"nameIt": "Biškek",
+			"population": 837000
+		},
+		"peak": {
+			"name": "Pik Pobeda",
+			"elevation": 7439
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Land of the Kyrgyz\", a name often read as \"forty tribes\", though that is disputed.",
+				"The Epic of Manas, recited from memory by bards, is one of the longest poems in the world.",
+				"Issyk-Kul, a lake high in the Tian Shan, is salty enough never to freeze."
+			],
+			"it": [
+				"\"Terra dei kirghisi\", un nome spesso letto come \"quaranta tribù\", ma è discusso.",
+				"L’Epopea di Manas, recitata a memoria dai cantori, è uno dei poemi più lunghi del mondo.",
+				"L’Issyk-Kul, un lago in alto nel Tian Shan, è abbastanza salato da non gelare mai."
+			],
+			"de": [
+				"„Land der Kirgisen“, ein Name, der oft als „vierzig Stämme“ gedeutet wird, obwohl das umstritten ist.",
+				"Das Manas-Epos, von Barden aus dem Gedächtnis vorgetragen, ist eines der längsten Gedichte der Welt.",
+				"Der Yssykköl, ein See hoch im Tian Shan, ist salzig genug, um nie zuzufrieren."
+			]
+		}
+	},
+	"north-korea": {
+		"kind": "region",
+		"borders": [
+			"China",
+			"South Korea"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Pyongyang",
+			"nameDe": "Pjöngjang",
+			"nameIt": "Pyongyang",
+			"population": 3300000
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Korea comes from Goryeo, a kingdom of 918 to 1392; the North calls the country Chosŏn.",
+				"The war of 1950 to 1953 with the South ended in an armistice, never in a peace treaty.",
+				"The Ryugyong Hotel in Pyongyang, a 105-storey pyramid begun in 1987, has never opened."
+			],
+			"it": [
+				"Corea viene da Goryeo, un regno del 918-1392; il Nord chiama il paese Chosŏn.",
+				"La guerra del 1950-1953 con il Sud finì con un armistizio, mai con un trattato di pace.",
+				"Il Ryugyong Hotel di Pyongyang, una piramide di 105 piani iniziata nel 1987, non ha mai aperto."
+			],
+			"de": [
+				"Korea kommt von Goryeo, einem Königreich von 918 bis 1392; der Norden nennt das Land Chosŏn.",
+				"Der Krieg von 1950 bis 1953 mit dem Süden endete mit einem Waffenstillstand, nie mit einem Friedensvertrag.",
+				"Das Ryugyong-Hotel in Pjöngjang, eine 105-stöckige Pyramide, 1987 begonnen, wurde nie eröffnet."
+			]
+		}
+	},
+	"azerbaijan": {
+		"kind": "region",
+		"borders": [
+			"Armenia",
+			"Georgia",
+			"Iran",
+			"Turkey"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Baku",
+			"nameDe": "Baku",
+			"nameIt": "Baku",
+			"population": 2122300
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from Atropates, a Persian governor at the time of Alexander the Great, whose land was called Atropatene.",
+				"Around 1900 the oil fields of Baku produced about half of the world’s oil.",
+				"It has hundreds of mud volcanoes, more than any other country."
+			],
+			"it": [
+				"Probabilmente da Atropate, un governatore persiano ai tempi di Alessandro Magno, la cui terra si chiamava Atropatene.",
+				"Intorno al 1900 i pozzi di Baku producevano circa metà del petrolio del mondo.",
+				"Ha centinaia di vulcani di fango, più di qualunque altro paese."
+			],
+			"de": [
+				"Wahrscheinlich von Atropates, einem persischen Statthalter zur Zeit Alexanders des Großen, dessen Land Atropatene hieß.",
+				"Um 1900 erzeugten die Ölfelder von Baku etwa die Hälfte des Erdöls der Welt.",
+				"Es hat Hunderte von Schlammvulkanen, mehr als jedes andere Land."
+			]
+		}
+	},
+	"armenia": {
+		"kind": "region",
+		"borders": [
+			"Azerbaijan",
+			"Georgia",
+			"Iran",
+			"Turkey"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Yerevan",
+			"nameDe": "Jerewan",
+			"nameIt": "Erevan",
+			"population": 1102000
+		},
+		"peak": {
+			"name": "Aragats Lerr",
+			"elevation": 4090
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Armenians call it Hayastan, after Hayk, their legendary forefather.",
+				"By tradition it became the first state to make Christianity its religion, in 301.",
+				"Mount Ararat, its national symbol, stands across the border in Turkey."
+			],
+			"it": [
+				"Gli armeni la chiamano Hayastan, da Hayk, il loro capostipite leggendario.",
+				"Per tradizione fu il primo Stato a fare del cristianesimo la propria religione, nel 301.",
+				"Il monte Ararat, il suo simbolo nazionale, si trova oltre il confine, in Turchia."
+			],
+			"de": [
+				"Die Armenier nennen es Hayastan, nach Hayk, ihrem legendären Urvater.",
+				"Der Überlieferung nach wurde es 301 der erste Staat, der das Christentum zu seiner Religion machte.",
+				"Der Berg Ararat, sein Nationalsymbol, steht jenseits der Grenze in der Türkei."
+			]
+		}
+	},
+	"turkmenistan": {
+		"kind": "region",
+		"borders": [
+			"Afghanistan",
+			"Iran",
+			"Kazakhstan",
+			"Uzbekistan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Ashgabat",
+			"nameDe": "Aşgabat",
+			"nameIt": "Aşgabat",
+			"population": 727700
+		},
+		"peak": {
+			"name": "Kuh-e Ruzeh",
+			"elevation": 2941
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"Land of the Turkmen\".",
+				"The Darvaza gas crater, the \"Gates of Hell\", has been burning since it was set alight, by most accounts in 1971.",
+				"Its capital, Ashgabat, holds the record for the most buildings clad in white marble."
+			],
+			"it": [
+				"\"Terra dei turkmeni\".",
+				"Il cratere di gas di Darvaza, le \"porte dell’inferno\", brucia da quando vi fu appiccato il fuoco, secondo i più nel 1971.",
+				"La sua capitale, Aşgabat, detiene il record degli edifici rivestiti di marmo bianco."
+			],
+			"de": [
+				"„Land der Turkmenen“.",
+				"Der Gaskrater von Darvaza, das „Tor zur Hölle“, brennt, seit er angezündet wurde, den meisten Berichten zufolge 1971.",
+				"Seine Hauptstadt Aschgabat hält den Rekord für die meisten mit weißem Marmor verkleideten Gebäude."
+			]
+		}
+	},
+	"turkey": {
+		"kind": "region",
+		"borders": [
+			"Armenia",
+			"Azerbaijan",
+			"Georgia",
+			"Iran",
+			"Iraq",
+			"Syria"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Istanbul",
+			"nameDe": "Istanbul",
+			"nameIt": "Istanbul",
+			"population": 10061000
+		},
+		"peak": {
+			"name": "Mount Ararat",
+			"elevation": 5137
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"Land of the Turks\"; since 2022 it asks to be called Türkiye.",
+				"Istanbul lies on two continents, on both shores of the Bosphorus.",
+				"Göbekli Tepe, built around 9500 BC, is some six thousand years older than Stonehenge."
+			],
+			"it": [
+				"\"Terra dei turchi\"; dal 2022 chiede di essere chiamata Türkiye.",
+				"Istanbul sta su due continenti, sulle due rive del Bosforo.",
+				"Göbekli Tepe, costruito intorno al 9500 a.C., è più antico di Stonehenge di circa seimila anni."
+			],
+			"de": [
+				"„Land der Türken“; seit 2022 bittet es, Türkiye genannt zu werden.",
+				"Istanbul liegt auf zwei Kontinenten, an beiden Ufern des Bosporus.",
+				"Göbekli Tepe, um 9500 v. Chr. erbaut, ist etwa sechstausend Jahre älter als Stonehenge."
+			]
+		}
+	},
+	"tajikistan": {
+		"kind": "region",
+		"borders": [
+			"Afghanistan",
+			"China",
+			"Kyrgyzstan",
+			"Uzbekistan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Dushanbe",
+			"nameDe": "Duschanbe",
+			"nameIt": "Dušanbe",
+			"population": 1086244
+		},
+		"peak": {
+			"name": "Pik Imeni Ismail Samani",
+			"elevation": 7495
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Land of the Tajiks\", who speak a form of Persian.",
+				"More than nine tenths of it is mountains.",
+				"The Pamirs, in its east, have been called the roof of the world."
+			],
+			"it": [
+				"\"Terra dei tagichi\", che parlano una forma di persiano.",
+				"Più di nove decimi del suo territorio sono montagne.",
+				"Il Pamir, a est, è stato chiamato il tetto del mondo."
+			],
+			"de": [
+				"„Land der Tadschiken“, die eine Form des Persischen sprechen.",
+				"Mehr als neun Zehntel des Landes sind Gebirge.",
+				"Der Pamir im Osten wurde das Dach der Welt genannt."
+			]
+		}
+	},
+	"south-korea": {
+		"kind": "region",
+		"borders": [
+			"North Korea"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Seoul",
+			"nameDe": "Seoul",
+			"nameIt": "Seul",
+			"population": 9796000
+		},
+		"peak": {
+			"name": "Halla-san",
+			"elevation": 1950
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Korea comes from Goryeo, a kingdom of 918 to 1392; the South calls the country Hanguk.",
+				"Its alphabet, Hangul, was created in 1443 under King Sejong so that everyone could learn to read.",
+				"It went from one of the poorest countries in the world in the 1950s to one of the richest."
+			],
+			"it": [
+				"Corea viene da Goryeo, un regno del 918-1392; il Sud chiama il paese Hanguk.",
+				"Il suo alfabeto, l’hangul, fu creato nel 1443 sotto il re Sejong perché tutti potessero imparare a leggere.",
+				"Negli anni Cinquanta era uno dei paesi più poveri del mondo, oggi è tra i più ricchi."
+			],
+			"de": [
+				"Korea kommt von Goryeo, einem Königreich von 918 bis 1392; der Süden nennt das Land Hanguk.",
+				"Sein Alphabet, Hangul, wurde 1443 unter König Sejong geschaffen, damit jeder lesen lernen konnte.",
+				"Es wurde von einem der ärmsten Länder der Welt in den 1950er-Jahren zu einem der reichsten."
+			]
+		}
+	},
+	"china": {
+		"kind": "region",
+		"borders": [
+			"Afghanistan",
+			"Bhutan",
+			"India",
+			"Kazakhstan",
+			"Kyrgyzstan",
+			"Laos",
+			"Mongolia",
+			"Myanmar",
+			"Nepal",
+			"North Korea",
+			"Pakistan",
+			"Tajikistan",
+			"Vietnam"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Shanghai",
+			"nameDe": "Shanghai",
+			"nameIt": "Shanghai",
+			"population": 14987000
+		},
+		"peak": {
+			"name": "Mount Everest",
+			"elevation": 8848
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"The name probably comes from the Qin dynasty, which united the country in 221 BC; the Chinese call it Zhongguo, the \"middle kingdom\".",
+				"It keeps one time zone across a country about as wide as the continental United States.",
+				"Paper, printing, gunpowder and the compass were all first made here."
+			],
+			"it": [
+				"Il nome viene probabilmente dalla dinastia Qin, che unificò il paese nel 221 a.C.; i cinesi la chiamano Zhongguo, il \"regno di mezzo\".",
+				"Ha un solo fuso orario per un paese largo più o meno quanto gli Stati Uniti continentali.",
+				"La carta, la stampa, la polvere da sparo e la bussola furono inventate qui."
+			],
+			"de": [
+				"Der Name stammt wahrscheinlich von der Qin-Dynastie, die das Land 221 v. Chr. einte; die Chinesen nennen es Zhongguo, das „Reich der Mitte“.",
+				"Es hat eine einzige Zeitzone, in einem Land, das etwa so breit ist wie die zusammenhängenden Vereinigten Staaten.",
+				"Papier, Buchdruck, Schießpulver und Kompass wurden alle zuerst hier hergestellt."
+			]
+		}
+	},
+	"northern-cyprus": {
+		"kind": "region",
+		"borders": [
+			"Cyprus"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Famagusta",
+			"nameDe": "Famagusta",
+			"nameIt": "Famagosta",
+			"population": 42526
+		},
+		"peak": {
+			"name": "Selvili Tepe",
+			"elevation": 1023
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"The northern part of the island, which declared itself a republic in 1983; only Turkey recognises it.",
+				"Varosha, once a resort of Famagusta, has been fenced off and empty since 1974.",
+				"A merchant ship that sank off Kyrenia around 300 BC is one of the oldest ever raised from the sea."
+			],
+			"it": [
+				"La parte settentrionale dell’isola, che si dichiarò repubblica nel 1983; la riconosce solo la Turchia.",
+				"Varosha, un tempo località balneare di Famagosta, è recintata e vuota dal 1974.",
+				"Una nave mercantile affondata al largo di Kyrenia intorno al 300 a.C. è una delle più antiche mai recuperate dal mare."
+			],
+			"de": [
+				"Der nördliche Teil der Insel, der sich 1983 zur Republik erklärte; nur die Türkei erkennt ihn an.",
+				"Varosha, einst ein Badeort von Famagusta, ist seit 1974 abgesperrt und menschenleer.",
+				"Ein Handelsschiff, das um 300 v. Chr. vor Kyrenia sank, ist eines der ältesten, die je aus dem Meer gehoben wurden."
+			]
+		}
+	},
+	"cyprus": {
+		"kind": "region",
+		"borders": [
+			"Northern Cyprus"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Nicosia",
+			"nameDe": "Nikosia",
+			"nameIt": "Nicosia",
+			"population": 224300
+		},
+		"peak": {
+			"name": "Olympus",
+			"elevation": 1951
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Copper takes its Latin name, cuprum, from the island, where it was mined in antiquity.",
+				"In Greek myth Aphrodite was born from the sea off its coast.",
+				"Since 1974 the island has been divided, and a UN buffer zone runs through the middle of Nicosia."
+			],
+			"it": [
+				"Il rame prende il nome latino, cuprum, dall’isola, dove lo si estraeva già nell’antichità.",
+				"Nel mito greco Afrodite nacque dal mare davanti alle sue coste.",
+				"Dal 1974 l’isola è divisa, e una zona cuscinetto dell’ONU attraversa il centro di Nicosia."
+			],
+			"de": [
+				"Kupfer verdankt seinen lateinischen Namen, cuprum, der Insel, auf der es in der Antike abgebaut wurde.",
+				"In der griechischen Sage wurde Aphrodite im Meer vor ihrer Küste geboren.",
+				"Seit 1974 ist die Insel geteilt, und eine Pufferzone der Vereinten Nationen verläuft mitten durch Nikosia."
+			]
+		}
+	},
+	"japan": {
+		"kind": "region",
+		"coastal": true,
+		"largestCity": {
+			"name": "Tokyo",
+			"nameDe": "Tokio",
+			"nameIt": "Tokyo",
+			"population": 35676000
+		},
+		"peak": {
+			"name": "Fuji",
+			"elevation": 3776
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Nihon or Nippon, \"origin of the sun\"; Japan comes to English through Chinese and Malay forms of the same name.",
+				"A count made in 2023 found more than 14,000 islands.",
+				"Its imperial family is the oldest continuous hereditary monarchy in the world."
+			],
+			"it": [
+				"Nihon o Nippon, \"origine del sole\"; Giappone arriva a noi attraverso forme cinesi e malesi dello stesso nome.",
+				"Un conteggio del 2023 ha trovato più di 14.000 isole.",
+				"La sua famiglia imperiale è la più antica monarchia ereditaria ininterrotta del mondo."
+			],
+			"de": [
+				"Nihon oder Nippon, „Ursprung der Sonne“; Japan kommt über chinesische und malaiische Formen desselben Namens ins Deutsche.",
+				"Eine Zählung von 2023 ergab mehr als 14.000 Inseln.",
+				"Seine Kaiserfamilie ist die älteste ununterbrochene erbliche Monarchie der Welt."
+			]
+		}
+	},
+	"syria": {
+		"kind": "region",
+		"borders": [
+			"Iraq",
+			"Israel",
+			"Jordan",
+			"Lebanon",
+			"Turkey"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Aleppo",
+			"nameDe": "Aleppo",
+			"nameIt": "Aleppo",
+			"population": 2738000
+		},
+		"peak": {
+			"name": "Jabal ash Shaykh",
+			"elevation": 2814
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from Assyria, through Greek.",
+				"Damascus and Aleppo are among the oldest continuously inhabited cities in the world.",
+				"Palmyra, a caravan city of the desert, ruled much of the Roman east under Queen Zenobia in the 3rd century."
+			],
+			"it": [
+				"Probabilmente dall’Assiria, attraverso il greco.",
+				"Damasco e Aleppo sono tra le città abitate ininterrottamente più antiche del mondo.",
+				"Palmira, città carovaniera del deserto, governò gran parte dell’oriente romano con la regina Zenobia nel III secolo."
+			],
+			"de": [
+				"Wahrscheinlich von Assyrien, über das Griechische.",
+				"Damaskus und Aleppo gehören zu den ältesten ununterbrochen bewohnten Städten der Welt.",
+				"Palmyra, eine Karawanenstadt der Wüste, beherrschte im 3. Jahrhundert unter Königin Zenobia einen großen Teil des römischen Ostens."
+			]
+		}
+	},
+	"afghanistan": {
+		"kind": "region",
+		"borders": [
+			"China",
+			"Iran",
+			"Pakistan",
+			"Tajikistan",
+			"Turkmenistan",
+			"Uzbekistan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Kabul",
+			"nameDe": "Kabul",
+			"nameIt": "Kabul",
+			"population": 3277000
+		},
+		"peak": {
+			"name": "Nowshak",
+			"elevation": 7492
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Land of the Afghans\", with the Persian ending -stan, \"place of\".",
+				"The Wakhan Corridor, a strip of mountains in its far north-east, reaches all the way to China.",
+				"The Buddhas of Bamiyan, carved into a cliff in the 6th century, were blown up in 2001."
+			],
+			"it": [
+				"\"Terra degli afghani\", con il suffisso persiano -stan, \"luogo di\".",
+				"Il corridoio del Wakhan, una striscia di montagne all’estremo nord-est, arriva fino alla Cina.",
+				"I Buddha di Bamiyan, scolpiti in una parete di roccia nel VI secolo, furono fatti saltare nel 2001."
+			],
+			"de": [
+				"„Land der Afghanen“, mit der persischen Endung -stan, „Ort des“.",
+				"Der Wakhan-Korridor, ein Gebirgsstreifen im äußersten Nordosten, reicht bis nach China.",
+				"Die Buddhas von Bamiyan, im 6. Jahrhundert in eine Felswand gemeißelt, wurden 2001 gesprengt."
+			]
+		}
+	},
+	"lebanon": {
+		"kind": "region",
+		"borders": [
+			"Israel",
+			"Syria"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Beirut",
+			"nameDe": "Beirut",
+			"nameIt": "Beirut",
+			"population": 1846000
+		},
+		"peak": {
+			"name": "Qurnat as Sawdā",
+			"elevation": 3088
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From a Semitic root for \"white\", for the snow on its mountains.",
+				"Byblos, on its coast, gave the Greeks their word for book, and through it the Bible got its name.",
+				"The Phoenicians of its coast spread the alphabet from which the Greek and Latin ones came."
+			],
+			"it": [
+				"Da una radice semitica che significa \"bianco\", per la neve sui suoi monti.",
+				"Biblo, sulla sua costa, diede ai Greci la loro parola per libro, e da essa la Bibbia prese il nome.",
+				"I Fenici della sua costa diffusero l’alfabeto da cui nacquero quello greco e quello latino."
+			],
+			"de": [
+				"Von einer semitischen Wurzel für „weiß“, nach dem Schnee auf seinen Bergen.",
+				"Byblos an seiner Küste gab den Griechen ihr Wort für Buch, und darüber bekam die Bibel ihren Namen.",
+				"Die Phönizier seiner Küste verbreiteten das Alphabet, aus dem das griechische und das lateinische hervorgingen."
+			]
+		}
+	},
+	"iraq": {
+		"kind": "region",
+		"borders": [
+			"Iran",
+			"Jordan",
+			"Kuwait",
+			"Saudi Arabia",
+			"Syria",
+			"Turkey"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Baghdad",
+			"nameDe": "Bagdad",
+			"nameIt": "Baghdad",
+			"population": 5054000
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Where the name comes from is disputed: perhaps from the ancient city of Uruk, perhaps from an Arabic word for a river bank.",
+				"Mesopotamia, the land \"between the rivers\" Tigris and Euphrates, is where writing was invented, around 3200 BC.",
+				"The ruins of Babylon stand south of Baghdad, on the Euphrates."
+			],
+			"it": [
+				"Da dove venga il nome è discusso: forse dall’antica città di Uruk, forse da una parola araba per la riva di un fiume.",
+				"La Mesopotamia, la terra \"tra i fiumi\" Tigri ed Eufrate, è il luogo dove fu inventata la scrittura, intorno al 3200 a.C.",
+				"Le rovine di Babilonia sono a sud di Baghdad, sull’Eufrate."
+			],
+			"de": [
+				"Woher der Name kommt, ist umstritten: vielleicht von der antiken Stadt Uruk, vielleicht von einem arabischen Wort für ein Flussufer.",
+				"Mesopotamien, das Land „zwischen den Flüssen“ Tigris und Euphrat, ist der Ort, an dem um 3200 v. Chr. die Schrift erfunden wurde.",
+				"Die Ruinen von Babylon liegen südlich von Bagdad am Euphrat."
+			]
+		}
+	},
+	"iran": {
+		"kind": "region",
+		"borders": [
+			"Afghanistan",
+			"Armenia",
+			"Azerbaijan",
+			"Iraq",
+			"Pakistan",
+			"Turkey",
+			"Turkmenistan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tehran",
+			"nameDe": "Teheran",
+			"nameIt": "Teheran",
+			"population": 7873000
+		},
+		"peak": {
+			"name": "Mount Damavand",
+			"elevation": 5610
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Land of the Aryans\", the name it asked the world to use instead of Persia in 1935.",
+				"Its year begins at the spring equinox, with Nowruz.",
+				"Persepolis, the ceremonial capital of Darius and Xerxes, was burned by Alexander the Great in 330 BC."
+			],
+			"it": [
+				"\"Terra degli ariani\", il nome che nel 1935 chiese al mondo di usare al posto di Persia.",
+				"Il suo anno comincia all’equinozio di primavera, con il Nowruz.",
+				"Persepoli, la capitale cerimoniale di Dario e Serse, fu incendiata da Alessandro Magno nel 330 a.C."
+			],
+			"de": [
+				"„Land der Arier“, der Name, den die Welt nach seiner Bitte von 1935 anstelle von Persien verwenden sollte.",
+				"Sein Jahr beginnt mit Nowruz zur Frühlings-Tagundnachtgleiche.",
+				"Persepolis, die Zeremonialhauptstadt von Darius und Xerxes, wurde 330 v. Chr. von Alexander dem Großen niedergebrannt."
+			]
+		}
+	},
+	"palestine": {
+		"kind": "region",
+		"borders": [
+			"Israel",
+			"Jordan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tel Aviv",
+			"nameDe": "Tel Aviv-Jaffa",
+			"nameIt": "Tel Aviv",
+			"population": 3112000
+		},
+		"peak": {
+			"name": "Har Meron",
+			"elevation": 1208
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From Philistia, the land of the Philistines, through Greek and Latin.",
+				"Jericho is often called the oldest city in the world, lived in for more than ten thousand years.",
+				"It is made of two pieces of land, the West Bank and the Gaza Strip, with Israel between them."
+			],
+			"it": [
+				"Dalla Filistea, la terra dei Filistei, attraverso il greco e il latino.",
+				"Gerico è spesso considerata la città più antica del mondo, abitata da più di diecimila anni.",
+				"È formata da due territori, la Cisgiordania e la Striscia di Gaza, con Israele in mezzo."
+			],
+			"de": [
+				"Von Philistäa, dem Land der Philister, über das Griechische und Lateinische.",
+				"Jericho wird oft die älteste Stadt der Welt genannt, seit mehr als zehntausend Jahren bewohnt.",
+				"Es besteht aus zwei Landstücken, dem Westjordanland und dem Gazastreifen, mit Israel dazwischen."
+			]
+		}
+	},
+	"israel": {
+		"kind": "region",
+		"borders": [
+			"Jordan",
+			"Lebanon",
+			"Palestine",
+			"Syria"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tel Aviv",
+			"nameDe": "Tel Aviv-Jaffa",
+			"nameIt": "Tel Aviv",
+			"population": 3112000
+		},
+		"peak": {
+			"name": "Har Meron",
+			"elevation": 1208
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From the name the Bible gives Jacob, Israel, usually read as \"he who strives with God\".",
+				"The shore of the Dead Sea, on its eastern edge, is the lowest place on land on earth.",
+				"Hebrew, not an everyday language for nearly two thousand years, was revived as a spoken tongue from the late 19th century."
+			],
+			"it": [
+				"Dal nome che la Bibbia dà a Giacobbe, Israele, letto di solito come \"colui che lotta con Dio\".",
+				"La riva del Mar Morto, sul suo lato orientale, è il punto più basso delle terre emerse.",
+				"L’ebraico, che non era una lingua quotidiana da quasi duemila anni, tornò a essere parlato dalla fine dell’Ottocento."
+			],
+			"de": [
+				"Von dem Namen, den die Bibel Jakob gibt, Israel, meist als „der mit Gott streitet“ gedeutet.",
+				"Das Ufer des Toten Meeres am Ostrand ist die tiefste Landstelle der Erde.",
+				"Hebräisch, fast zweitausend Jahre keine Alltagssprache, wurde ab dem späten 19. Jahrhundert als gesprochene Sprache wiederbelebt."
+			]
+		}
+	},
+	"jordan": {
+		"kind": "region",
+		"borders": [
+			"Iraq",
+			"Israel",
+			"Palestine",
+			"Saudi Arabia",
+			"Syria"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Amman",
+			"nameDe": "Amman",
+			"nameIt": "Amman",
+			"population": 1060000
+		},
+		"peak": {
+			"name": "Jabal Ramm",
+			"elevation": 1754
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for the Jordan river.",
+				"Petra, carved into rose-red rock by the Nabataeans, was almost unknown outside the region until a Swiss traveller reached it in 1812.",
+				"Its king belongs to the Hashemite family, which traces its line to the Prophet Muhammad."
+			],
+			"it": [
+				"Prende il nome dal fiume Giordano.",
+				"Petra, scolpita nella roccia rosa dai Nabatei, era quasi sconosciuta fuori dalla regione finché un viaggiatore svizzero non la raggiunse nel 1812.",
+				"Il suo re appartiene alla famiglia hascemita, che fa risalire la sua discendenza al profeta Maometto."
+			],
+			"de": [
+				"Nach dem Fluss Jordan benannt.",
+				"Petra, von den Nabatäern in rosenroten Fels gehauen, war außerhalb der Region fast unbekannt, bis ein Schweizer Reisender es 1812 erreichte.",
+				"Sein König gehört zur Familie der Haschemiten, die ihre Abstammung auf den Propheten Mohammed zurückführt."
+			]
+		}
+	},
+	"pakistan": {
+		"kind": "region",
+		"borders": [
+			"Afghanistan",
+			"China",
+			"India",
+			"Iran"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Karachi",
+			"nameDe": "Karatschi",
+			"nameIt": "Karachi",
+			"population": 12130000
+		},
+		"peak": {
+			"name": "K2",
+			"elevation": 8611
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Coined in 1933 from the names of its lands, Punjab, Afghania, Kashmir, Sindh and Balochistan, and read too as \"land of the pure\".",
+				"Mohenjo-daro, one of the first cities in the world, was built here around 2500 BC.",
+				"It was created in 1947, when British India was partitioned."
+			],
+			"it": [
+				"Coniato nel 1933 dai nomi delle sue terre, Punjab, Afghania, Kashmir, Sindh e Belucistan, e letto anche come \"terra dei puri\".",
+				"Mohenjo-daro, una delle prime città del mondo, fu costruita qui intorno al 2500 a.C.",
+				"Nacque nel 1947, con la spartizione dell’India britannica."
+			],
+			"de": [
+				"1933 aus den Namen seiner Landesteile gebildet – Pandschab, Afghania, Kaschmir, Sindh und Belutschistan – und auch als „Land der Reinen“ gedeutet.",
+				"Mohenjo-Daro, eine der ersten Städte der Welt, wurde hier um 2500 v. Chr. gebaut.",
+				"Es wurde 1947 geschaffen, als Britisch-Indien geteilt wurde."
+			]
+		}
+	},
+	"kuwait": {
+		"kind": "region",
+		"borders": [
+			"Iraq",
+			"Saudi Arabia"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Kuwait City",
+			"nameDe": "Kuwait",
+			"nameIt": "Al Kuwait",
+			"population": 2063000
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"A diminutive of Arabic kut, \"fortress\": \"the little fortress\".",
+				"Its dinar is the most valuable currency unit in the world.",
+				"Iraq invaded it in 1990, and it was freed in the Gulf War of 1991."
+			],
+			"it": [
+				"Un diminutivo dell’arabo kut, \"fortezza\": \"la piccola fortezza\".",
+				"Il suo dinaro è l’unità monetaria di maggior valore al mondo.",
+				"L’Iraq lo invase nel 1990, e fu liberato nella guerra del Golfo del 1991."
+			],
+			"de": [
+				"Eine Verkleinerungsform des arabischen kut, „Festung“: „die kleine Festung“.",
+				"Sein Dinar ist die wertvollste Währungseinheit der Welt.",
+				"Der Irak überfiel es 1990, und es wurde im Golfkrieg 1991 befreit."
+			]
+		}
+	},
+	"nepal": {
+		"kind": "region",
+		"borders": [
+			"China",
+			"India"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Kathmandu",
+			"nameDe": "Kathmandu",
+			"nameIt": "Katmandu",
+			"population": 895000
+		},
+		"peak": {
+			"name": "Dhaulagiri",
+			"elevation": 8172
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Where its name comes from is uncertain; its flag is the only national flag that is not a rectangle.",
+				"Eight of the fourteen mountains in the world higher than 8,000 m are on its soil or its borders.",
+				"Lumbini, in its south, is by tradition where the Buddha was born."
+			],
+			"it": [
+				"Da dove venga il nome è incerto; la sua bandiera è l’unica bandiera nazionale che non sia un rettangolo.",
+				"Otto dei quattordici monti del mondo più alti di 8.000 m sono sul suo territorio o sui suoi confini.",
+				"Lumbini, nel sud, è per tradizione il luogo di nascita del Buddha."
+			],
+			"de": [
+				"Woher sein Name kommt, ist ungewiss; seine Flagge ist die einzige Nationalflagge, die kein Rechteck ist.",
+				"Acht der vierzehn Berge der Welt über 8.000 m liegen auf seinem Boden oder an seinen Grenzen.",
+				"Lumbini im Süden ist der Überlieferung nach der Geburtsort des Buddha."
+			]
+		}
+	},
+	"bhutan": {
+		"kind": "region",
+		"borders": [
+			"China",
+			"India"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Thimphu",
+			"nameDe": "Thimphu",
+			"nameIt": "Thimphu",
+			"population": 98676
+		},
+		"peak": {
+			"name": "Gangkar Punsum",
+			"elevation": 7570
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Its people call it Druk Yul, \"land of the thunder dragon\".",
+				"It measures its progress by Gross National Happiness as well as by wealth.",
+				"Its forests take in more carbon than the country gives off."
+			],
+			"it": [
+				"I suoi abitanti lo chiamano Druk Yul, \"terra del drago del tuono\".",
+				"Misura il proprio progresso con la Felicità interna lorda, oltre che con la ricchezza.",
+				"Le sue foreste assorbono più carbonio di quanto il paese ne emetta."
+			],
+			"de": [
+				"Seine Bewohner nennen es Druk Yul, „Land des Donnerdrachens“.",
+				"Es misst seinen Fortschritt am Bruttonationalglück ebenso wie am Reichtum.",
+				"Seine Wälder nehmen mehr Kohlenstoff auf, als das Land ausstößt."
+			]
+		}
+	},
+	"qatar": {
+		"kind": "region",
+		"borders": [
+			"Saudi Arabia"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Doha",
+			"nameDe": "Doha",
+			"nameIt": "Doha",
+			"population": 1450000
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Where the name comes from is uncertain; it may go back to a town the Roman writer Pliny mentioned on this coast.",
+				"It has some of the largest natural gas reserves in the world.",
+				"It hosted the football World Cup in 2022, the first in the Arab world."
+			],
+			"it": [
+				"Da dove venga il nome è incerto; potrebbe risalire a una città che lo scrittore romano Plinio citò su questa costa.",
+				"Ha alcune delle più grandi riserve di gas naturale del mondo.",
+				"Nel 2022 ha ospitato i Mondiali di calcio, i primi nel mondo arabo."
+			],
+			"de": [
+				"Woher der Name kommt, ist ungewiss; er geht vielleicht auf eine Stadt zurück, die der römische Schriftsteller Plinius an dieser Küste erwähnte.",
+				"Es hat einige der größten Erdgasreserven der Welt.",
+				"Es war 2022 Gastgeber der Fußballweltmeisterschaft, der ersten in der arabischen Welt."
+			]
+		}
+	},
+	"united-arab-emirates": {
+		"kind": "region",
+		"borders": [
+			"Oman",
+			"Saudi Arabia"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Dubai",
+			"nameDe": "Dubai",
+			"nameIt": "Dubai",
+			"population": 1379000
+		},
+		"peak": {
+			"name": "Jabal Yibir",
+			"elevation": 1527
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Seven emirates, which joined together in 1971 and 1972.",
+				"The Burj Khalifa in Dubai is the tallest building in the world.",
+				"In 2020 it sent a probe to Mars, the first Arab mission to another planet."
+			],
+			"it": [
+				"Sette emirati, che si unirono tra il 1971 e il 1972.",
+				"Il Burj Khalifa di Dubai è l’edificio più alto del mondo.",
+				"Nel 2020 ha mandato una sonda su Marte, la prima missione araba verso un altro pianeta."
+			],
+			"de": [
+				"Sieben Emirate, die sich 1971 und 1972 zusammenschlossen.",
+				"Der Burj Khalifa in Dubai ist das höchste Gebäude der Welt.",
+				"2020 schickte es eine Sonde zum Mars, die erste arabische Mission zu einem anderen Planeten."
+			]
+		}
+	},
+	"saudi-arabia": {
+		"kind": "region",
+		"borders": [
+			"Iraq",
+			"Jordan",
+			"Kuwait",
+			"Oman",
+			"Qatar",
+			"United Arab Emirates",
+			"Yemen"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Riyadh",
+			"nameDe": "Riad",
+			"nameIt": "Riad",
+			"population": 4465000
+		},
+		"peak": {
+			"name": "Jabal Sawdā",
+			"elevation": 3000
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named in 1932 for the House of Saud, the dynasty that united it.",
+				"Mecca and Medina, the two holiest cities of Islam, are here.",
+				"It has no river that flows all year round."
+			],
+			"it": [
+				"Prende il nome, dal 1932, dalla casa di Saud, la dinastia che la unificò.",
+				"Qui si trovano La Mecca e Medina, le due città più sacre dell’islam.",
+				"Non ha nessun fiume che scorra tutto l’anno."
+			],
+			"de": [
+				"1932 nach dem Haus Saud benannt, der Dynastie, die es einte.",
+				"Mekka und Medina, die beiden heiligsten Städte des Islam, liegen hier.",
+				"Es hat keinen Fluss, der das ganze Jahr über fließt."
+			]
+		}
+	},
+	"bangladesh": {
+		"kind": "region",
+		"borders": [
+			"India",
+			"Myanmar"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Dhaka",
+			"nameDe": "Dhaka",
+			"nameIt": "Dacca",
+			"population": 12797394
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"Country of the Bengalis\".",
+				"Its independence in 1971 grew out of a movement for the Bengali language; 21 February, its Language Martyrs’ Day, is now International Mother Language Day.",
+				"The Sundarbans, the largest mangrove forest in the world, are home to the Bengal tiger."
+			],
+			"it": [
+				"\"Paese dei bengalesi\".",
+				"La sua indipendenza, nel 1971, nacque da un movimento per la lingua bengalese; il 21 febbraio, giorno dei martiri della lingua, è oggi la Giornata internazionale della lingua madre.",
+				"Le Sundarbans, la più grande foresta di mangrovie del mondo, ospitano la tigre del Bengala."
+			],
+			"de": [
+				"„Land der Bengalen“.",
+				"Seine Unabhängigkeit 1971 ging aus einer Bewegung für die bengalische Sprache hervor; der 21. Februar, der Tag der Sprachmärtyrer, ist heute der Internationale Tag der Muttersprache.",
+				"Die Sundarbans, der größte Mangrovenwald der Welt, sind die Heimat des Bengalischen Tigers."
+			]
+		}
+	},
+	"taiwan": {
+		"kind": "region",
+		"coastal": true,
+		"largestCity": {
+			"name": "Taipei",
+			"nameDe": "Taipeh",
+			"nameIt": "Taipei",
+			"population": 6900273
+		},
+		"peak": {
+			"name": "Yu Shan",
+			"elevation": 3952
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"The Portuguese called the island Formosa, \"beautiful\"; Taiwan may come from the name of a people of its south-west coast.",
+				"Taipei 101 was the tallest building in the world from 2004 to 2010.",
+				"It makes most of the world’s most advanced computer chips."
+			],
+			"it": [
+				"I portoghesi chiamarono l’isola Formosa, \"bella\"; Taiwan potrebbe venire dal nome di un popolo della sua costa sud-occidentale.",
+				"Il Taipei 101 fu l’edificio più alto del mondo dal 2004 al 2010.",
+				"Produce la maggior parte dei chip per computer più avanzati del mondo."
+			],
+			"de": [
+				"Die Portugiesen nannten die Insel Formosa, „die Schöne“; Taiwan stammt möglicherweise vom Namen eines Volkes an der Südwestküste.",
+				"Taipei 101 war von 2004 bis 2010 das höchste Gebäude der Welt.",
+				"Es stellt die meisten der fortschrittlichsten Computerchips der Welt her."
+			]
+		}
+	},
+	"oman": {
+		"kind": "region",
+		"borders": [
+			"Saudi Arabia",
+			"United Arab Emirates",
+			"Yemen"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Muscat",
+			"nameDe": "Maskat",
+			"nameIt": "Mascate",
+			"population": 734697
+		},
+		"peak": {
+			"name": "Jabal Shams",
+			"elevation": 3035
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Where the name comes from is uncertain; one old explanation is a founder called Oman.",
+				"Frankincense, burned in the temples of the ancient world, still comes from the trees of its Dhofar region.",
+				"In the 19th century its sultans ruled Zanzibar and for a time made it their capital."
+			],
+			"it": [
+				"Da dove venga il nome è incerto; un’antica spiegazione è un fondatore chiamato Oman.",
+				"L’incenso, bruciato nei templi del mondo antico, viene ancora dagli alberi della sua regione del Dhofar.",
+				"Nell’Ottocento i suoi sultani governavano Zanzibar e per un periodo ne fecero la loro capitale."
+			],
+			"de": [
+				"Woher der Name kommt, ist ungewiss; eine alte Erklärung führt ihn auf einen Gründer namens Oman zurück.",
+				"Weihrauch, der in den Tempeln der antiken Welt verbrannt wurde, stammt noch immer von den Bäumen seiner Region Dhofar.",
+				"Im 19. Jahrhundert herrschten seine Sultane über Sansibar und machten es zeitweise zu ihrer Hauptstadt."
+			]
+		}
+	},
+	"india": {
+		"kind": "region",
+		"borders": [
+			"Bangladesh",
+			"Bhutan",
+			"China",
+			"Myanmar",
+			"Nepal",
+			"Pakistan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Mumbai",
+			"nameDe": "Mumbai",
+			"nameIt": "Mumbai",
+			"population": 18978000
+		},
+		"peak": {
+			"name": "Kanchenjunga",
+			"elevation": 8586
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From the Indus river, through Persian and Greek; its constitution also calls it Bharat.",
+				"Since 2023 it has had more people than any other country.",
+				"The numerals the West calls Arabic, zero among them, came from India."
+			],
+			"it": [
+				"Dal fiume Indo, attraverso il persiano e il greco; la sua costituzione la chiama anche Bharat.",
+				"Dal 2023 è il paese più popoloso del mondo.",
+				"Le cifre che l’Occidente chiama arabe, zero compreso, vengono dall’India."
+			],
+			"de": [
+				"Vom Fluss Indus, über das Persische und das Griechische; seine Verfassung nennt es auch Bharat.",
+				"Seit 2023 hat es mehr Einwohner als jedes andere Land.",
+				"Die Ziffern, die der Westen arabisch nennt, darunter die Null, kamen aus Indien."
+			]
+		}
+	},
+	"myanmar": {
+		"kind": "region",
+		"borders": [
+			"Bangladesh",
+			"China",
+			"India",
+			"Laos",
+			"Thailand"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Yangon",
+			"nameDe": "Rangun",
+			"nameIt": "Yangon",
+			"population": 4088000
+		},
+		"peak": {
+			"name": "Hkakabo Razi",
+			"elevation": 5881
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Burma and Myanmar are two forms of the name of the Bamar people, the spoken one and the written one.",
+				"The Shwedagon Pagoda in Yangon is covered in gold and, by tradition, holds relics of four Buddhas.",
+				"Bagan has more than two thousand Buddhist temples and pagodas on one plain."
+			],
+			"it": [
+				"Birmania e Myanmar sono due forme del nome del popolo bamar, quella parlata e quella scritta.",
+				"La pagoda Shwedagon di Yangon è rivestita d’oro e, per tradizione, custodisce reliquie di quattro Buddha.",
+				"Bagan ha più di duemila templi e pagode buddisti su un’unica pianura."
+			],
+			"de": [
+				"Birma und Myanmar sind zwei Formen des Namens des Volkes der Bamar, die gesprochene und die geschriebene.",
+				"Die Shwedagon-Pagode in Yangon ist mit Gold bedeckt und birgt der Überlieferung nach Reliquien von vier Buddhas.",
+				"Bagan hat mehr als zweitausend buddhistische Tempel und Pagoden auf einer einzigen Ebene."
+			]
+		}
+	},
+	"laos": {
+		"kind": "region",
+		"borders": [
+			"Cambodia",
+			"China",
+			"Myanmar",
+			"Thailand",
+			"Vietnam"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Vientiane",
+			"nameDe": "Vientiane",
+			"nameIt": "Vientiane",
+			"population": 754000
+		},
+		"peak": {
+			"name": "Phou Bia",
+			"elevation": 2830
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Its old kingdom was Lan Xang, the land of \"a million elephants\".",
+				"Counted per person, it is the most heavily bombed country in history, by the United States from 1964 to 1973.",
+				"Nobody is sure what the thousands of stone jars on the Plain of Jars were for."
+			],
+			"it": [
+				"Il suo antico regno era Lan Xang, la terra del \"milione di elefanti\".",
+				"In rapporto agli abitanti è il paese più bombardato della storia, dagli Stati Uniti tra il 1964 e il 1973.",
+				"Nessuno sa con certezza a cosa servissero le migliaia di giare di pietra della Piana delle Giare."
+			],
+			"de": [
+				"Sein altes Königreich war Lan Xang, das Land der „Million Elefanten“.",
+				"Pro Kopf gerechnet ist es das am stärksten bombardierte Land der Geschichte, von den Vereinigten Staaten von 1964 bis 1973.",
+				"Niemand weiß sicher, wofür die Tausende Steinkrüge auf der Ebene der Tonkrüge gedacht waren."
+			]
+		}
+	},
+	"vietnam": {
+		"kind": "region",
+		"borders": [
+			"Cambodia",
+			"China",
+			"Laos"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Ho Chi Minh City",
+			"nameDe": "Ho-Chi-Minh-Stadt",
+			"nameIt": "Ho Chi Minh",
+			"population": 5314000
+		},
+		"peak": {
+			"name": "Fan Si Pan",
+			"elevation": 3142
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Việt Nam, \"the Viet of the south\", a name the Chinese emperor accepted in 1804.",
+				"Ha Long Bay holds some 1,600 limestone islands and islets.",
+				"It is the second largest exporter of coffee in the world."
+			],
+			"it": [
+				"Việt Nam, \"i Viet del sud\", un nome che l’imperatore cinese accettò nel 1804.",
+				"La baia di Ha Long conta circa 1.600 isole e isolotti di calcare.",
+				"È il secondo esportatore di caffè del mondo."
+			],
+			"de": [
+				"Việt Nam, „die Viet des Südens“, ein Name, den der chinesische Kaiser 1804 anerkannte.",
+				"Die Ha-Long-Bucht birgt etwa 1.600 Kalksteininseln und Inselchen.",
+				"Es ist der zweitgrößte Kaffeeexporteur der Welt."
+			]
+		}
+	},
+	"yemen": {
+		"kind": "region",
+		"borders": [
+			"Oman",
+			"Saudi Arabia"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Sanaa",
+			"nameDe": "Sanaa",
+			"nameIt": "Sana'a",
+			"population": 2008000
+		},
+		"peak": {
+			"name": "Jabal an-Nabi Shu’aib",
+			"elevation": 3666
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Perhaps from yamin, \"the right hand\", which is the south for someone facing the rising sun.",
+				"The old city of Sana’a is built of tower houses of mud brick, some of them many storeys high.",
+				"Its island of Socotra has the dragon’s blood tree, found nowhere else."
+			],
+			"it": [
+				"Forse da yamin, \"la mano destra\", che è il sud per chi guarda il sole che sorge.",
+				"La città vecchia di Sana’a è fatta di case-torri di mattoni di fango, alcune alte molti piani.",
+				"La sua isola di Socotra ha l’albero del sangue di drago, che non cresce in nessun altro luogo."
+			],
+			"de": [
+				"Vielleicht von yamin, „die rechte Hand“, was für jemanden, der zur aufgehenden Sonne blickt, der Süden ist.",
+				"Die Altstadt von Sanaa besteht aus Turmhäusern aus Lehmziegeln, einige davon viele Stockwerke hoch.",
+				"Auf seiner Insel Sokotra wächst der Drachenblutbaum, der nirgendwo sonst vorkommt."
+			]
+		}
+	},
+	"thailand": {
+		"kind": "region",
+		"borders": [
+			"Cambodia",
+			"Laos",
+			"Malaysia",
+			"Myanmar"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Bangkok",
+			"nameDe": "Bangkok",
+			"nameIt": "Bangkok",
+			"population": 6704000
+		},
+		"peak": {
+			"name": "Doi Inthanon",
+			"elevation": 2580
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"Land of the Thai\", a word often read as \"free\"; it was called Siam until 1939.",
+				"The only country in Southeast Asia never ruled by a European power.",
+				"Bangkok’s full ceremonial name is one of the longest place names in the world."
+			],
+			"it": [
+				"\"Terra dei thai\", una parola spesso letta come \"liberi\"; fino al 1939 si chiamava Siam.",
+				"L’unico paese del Sud-est asiatico mai governato da una potenza europea.",
+				"Il nome cerimoniale completo di Bangkok è uno dei nomi di luogo più lunghi del mondo."
+			],
+			"de": [
+				"„Land der Thai“, ein Wort, das oft als „frei“ gedeutet wird; bis 1939 hieß es Siam.",
+				"Das einzige Land Südostasiens, das nie von einer europäischen Macht beherrscht wurde.",
+				"Der volle zeremonielle Name Bangkoks ist einer der längsten Ortsnamen der Welt."
+			]
+		}
+	},
+	"cambodia": {
+		"kind": "region",
+		"borders": [
+			"Laos",
+			"Thailand",
+			"Vietnam"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Phnom Penh",
+			"nameDe": "Phnom Penh",
+			"nameIt": "Phnom Penh",
+			"population": 1466000
+		},
+		"peak": {
+			"name": "Phnom Aural",
+			"elevation": 1813
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Kambuja, \"the sons of Kambu\", a legendary sage the Khmer took as their ancestor.",
+				"Angkor Wat, built in the 12th century, is the largest religious monument in the world, and it is on the flag.",
+				"The Khmer Rouge killed between one and a half and two million people, about a quarter of the population, from 1975 to 1979."
+			],
+			"it": [
+				"Da Kambuja, \"i figli di Kambu\", un saggio leggendario che i khmer consideravano il loro antenato.",
+				"Angkor Wat, costruito nel XII secolo, è il più grande monumento religioso del mondo, ed è sulla bandiera.",
+				"Tra il 1975 e il 1979 i Khmer rossi uccisero da un milione e mezzo a due milioni di persone, circa un quarto della popolazione."
+			],
+			"de": [
+				"Von Kambuja, „die Söhne des Kambu“, eines legendären Weisen, den die Khmer als Ahnherrn annahmen.",
+				"Angkor Wat, im 12. Jahrhundert erbaut, ist das größte religiöse Bauwerk der Welt und auf der Flagge abgebildet.",
+				"Die Roten Khmer töteten von 1975 bis 1979 zwischen anderthalb und zwei Millionen Menschen, etwa ein Viertel der Bevölkerung."
+			]
+		}
+	},
+	"philippines": {
+		"kind": "region",
+		"coastal": true,
+		"largestCity": {
+			"name": "Manila",
+			"nameDe": "Manila",
+			"nameIt": "Manila",
+			"population": 11100000
+		},
+		"peak": {
+			"name": "Mount Apo",
+			"elevation": 2954
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for Philip II of Spain, by the explorer Ruy López de Villalobos in 1543.",
+				"It is made of more than seven thousand islands.",
+				"Ferdinand Magellan was killed here, on Mactan, in 1521."
+			],
+			"it": [
+				"Prendono il nome da Filippo II di Spagna, dall’esploratore Ruy López de Villalobos nel 1543.",
+				"Sono formate da più di settemila isole.",
+				"Ferdinando Magellano fu ucciso qui, a Mactan, nel 1521."
+			],
+			"de": [
+				"Nach Philipp II. von Spanien benannt, vom Entdecker Ruy López de Villalobos 1543.",
+				"Die Philippinen bestehen aus mehr als siebentausend Inseln.",
+				"Ferdinand Magellan wurde hier, auf Mactan, 1521 getötet."
+			]
+		}
+	},
+	"sri-lanka": {
+		"kind": "region",
+		"coastal": true,
+		"largestCity": {
+			"name": "Jaffna",
+			"nameDe": "Jaffna",
+			"nameIt": "Jaffna",
+			"population": 250000
+		},
+		"peak": {
+			"name": "Pidurutalagala",
+			"elevation": 2524
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Sanskrit, \"the resplendent island\"; it was Ceylon until 1972.",
+				"Sirimavo Bandaranaike became the world’s first woman prime minister here, in 1960.",
+				"Its tea is still sold as Ceylon tea."
+			],
+			"it": [
+				"Dal sanscrito, \"l’isola splendente\"; fino al 1972 era Ceylon.",
+				"Sirimavo Bandaranaike divenne qui, nel 1960, la prima donna primo ministro del mondo.",
+				"Il suo tè si vende ancora come tè di Ceylon."
+			],
+			"de": [
+				"Aus dem Sanskrit, „die strahlende Insel“; bis 1972 hieß es Ceylon.",
+				"Sirimavo Bandaranaike wurde hier 1960 die erste Premierministerin der Welt.",
+				"Sein Tee wird noch immer als Ceylon-Tee verkauft."
+			]
+		}
+	},
+	"brunei": {
+		"kind": "region",
+		"borders": [
+			"Malaysia"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Bandar Seri Begawan",
+			"nameDe": "Bandar Seri Begawan",
+			"nameIt": "Bandar Seri Begawan",
+			"population": 296500
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Its full name, Brunei Darussalam, adds an Arabic phrase meaning \"abode of peace\".",
+				"Its sultans have ruled for more than six centuries.",
+				"Kampong Ayer, a town of houses on stilts over the Brunei river, is said to have been lived in for a thousand years."
+			],
+			"it": [
+				"Il nome completo, Brunei Darussalam, aggiunge un’espressione araba che significa \"dimora della pace\".",
+				"I suoi sultani regnano da più di sei secoli.",
+				"Kampong Ayer, una città di case su palafitte sul fiume Brunei, sarebbe abitata da mille anni."
+			],
+			"de": [
+				"Sein voller Name, Brunei Darussalam, fügt eine arabische Wendung mit der Bedeutung „Haus des Friedens“ hinzu.",
+				"Seine Sultane herrschen seit mehr als sechs Jahrhunderten.",
+				"Kampong Ayer, eine Stadt aus Pfahlhäusern über dem Brunei-Fluss, soll seit tausend Jahren bewohnt sein."
+			]
+		}
+	},
+	"malaysia": {
+		"kind": "region",
+		"borders": [
+			"Brunei",
+			"Indonesia",
+			"Thailand"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "George Town",
+			"nameDe": "George Town",
+			"nameIt": "George Town",
+			"population": 2500000
+		},
+		"peak": {
+			"name": "Gunung Kinabalu",
+			"elevation": 4101
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Land of the Malays\".",
+				"Its king is chosen in turn from nine hereditary rulers, for five years at a time.",
+				"The Petronas Towers in Kuala Lumpur were the tallest buildings in the world from 1998 to 2004."
+			],
+			"it": [
+				"\"Terra dei malesi\".",
+				"Il suo re viene scelto a turno fra nove sovrani ereditari, per cinque anni alla volta.",
+				"Le Torri Petronas di Kuala Lumpur furono gli edifici più alti del mondo dal 1998 al 2004."
+			],
+			"de": [
+				"„Land der Malaien“.",
+				"Sein König wird der Reihe nach aus neun erblichen Herrschern gewählt, jeweils für fünf Jahre.",
+				"Die Petronas-Türme in Kuala Lumpur waren von 1998 bis 2004 die höchsten Gebäude der Welt."
+			]
+		}
+	},
+	"indonesia": {
+		"kind": "region",
+		"borders": [
+			"Malaysia",
+			"Timor-Leste"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Jakarta",
+			"nameDe": "Jakarta",
+			"nameIt": "Giacarta",
+			"population": 9125000
+		},
+		"peak": {
+			"name": "Puncak Jaya",
+			"elevation": 4884
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"The Indian islands\", from Greek Indos and nesos, a name coined in the 19th century.",
+				"It is made of more than 17,000 islands.",
+				"It has the largest Muslim population of any country."
+			],
+			"it": [
+				"\"Le isole indiane\", dal greco Indos e nesos, un nome coniato nell’Ottocento.",
+				"È formata da più di 17.000 isole.",
+				"Ha la popolazione musulmana più numerosa di qualunque paese."
+			],
+			"de": [
+				"„Die indischen Inseln“, aus dem griechischen Indos und nesos, ein im 19. Jahrhundert geprägter Name.",
+				"Es besteht aus mehr als 17.000 Inseln.",
+				"Es hat die größte muslimische Bevölkerung aller Länder."
+			]
+		}
+	},
+	"timor-leste": {
+		"kind": "region",
+		"borders": [
+			"Indonesia"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Dili",
+			"nameDe": "Dili",
+			"nameIt": "Dili",
+			"population": 234331
+		},
+		"peak": {
+			"name": "Tata Mailau",
+			"elevation": 2986
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Malay timur, \"east\", and Portuguese leste, \"east\": the east east.",
+				"Independent since 2002, the first new state of the 21st century.",
+				"A Portuguese colony for about four centuries, it keeps Portuguese as an official language."
+			],
+			"it": [
+				"Dal malese timur, \"est\", e dal portoghese leste, \"est\": l’est dell’est.",
+				"Indipendente dal 2002, il primo nuovo Stato del XXI secolo.",
+				"Colonia portoghese per circa quattro secoli, ha ancora il portoghese come lingua ufficiale."
+			],
+			"de": [
+				"Vom malaiischen timur, „Osten“, und dem portugiesischen leste, „Osten“: der „Ost-Osten“.",
+				"Seit 2002 unabhängig, der erste neue Staat des 21. Jahrhunderts.",
+				"Etwa vier Jahrhunderte lang eine portugiesische Kolonie, behält es Portugiesisch als Amtssprache."
+			]
+		}
+	}
+}

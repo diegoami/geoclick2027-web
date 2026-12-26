@@ -1,0 +1,53 @@
+{
+	"_note": [
+		"Name-facts for Libya (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"tripoli": {
+		"city": {
+			"en": [
+				"From Greek Tripolis, \"three cities\": Oea, which it grew from, and Sabratha and Leptis Magna.",
+				"Its Red Castle has watched over the harbour since the Middle Ages.",
+				"The Arch of Marcus Aurelius, built in AD 165, still stands in its old city."
+			],
+			"it": [
+				"Dal greco Tripolis, \"tre città\": Oea, da cui è nata, e Sabratha e Leptis Magna.",
+				"Il suo Castello rosso domina il porto dal Medioevo.",
+				"L’arco di Marco Aurelio, costruito nel 165 d.C., è ancora in piedi nella sua città vecchia."
+			],
+			"de": [
+				"Vom griechischen Tripolis, „drei Städte“: Oea, aus dem sie hervorging, und Sabratha und Leptis Magna.",
+				"Ihre Rote Burg wacht seit dem Mittelalter über den Hafen.",
+				"Der Bogen des Marc Aurel, im Jahr 165 n. Chr. erbaut, steht noch in ihrer Altstadt."
+			]
+		}
+	},
+	"banghazi": {
+		"city": {
+			"en": [
+				"Its older name Berenice honoured Queen Berenice II.",
+				"The earlier Greek settlement was called Euesperides, recalling the mythical Hesperides.",
+				"The settlement moved to a new site during the Ptolemaic period."
+			],
+			"it": [
+				"Il suo antico nome Berenice onorava la regina Berenice II.",
+				"Il precedente insediamento greco si chiamava Euesperide, richiamando le mitiche Esperidi.",
+				"L’insediamento fu trasferito in un nuovo sito durante l’epoca tolemaica."
+			],
+			"de": [
+				"Ihr älterer Name Berenike ehrte Königin Berenike II.",
+				"Die frühere griechische Siedlung hieß Euesperides und erinnerte an die mythischen Hesperiden.",
+				"Die Siedlung wurde während der ptolemäischen Zeit an einen neuen Standort verlegt."
+			]
+		}
+	},
+	"_sources": {
+		"banghazi": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Benghazi",
+				"https://etheses.durham.ac.uk/id/eprint/1709/1/1709.pdf"
+			]
+		}
+	}
+}

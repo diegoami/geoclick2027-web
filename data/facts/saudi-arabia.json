@@ -1,0 +1,743 @@
+{
+	"_note": [
+		"Name-facts for Saudi Arabia (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"FT-73 added the thirteen regions (\"region\") and the towns of saudi-arabia-towns-100k (\"city\"); where a region and its town share an id, each has its own sentences. The Italian uses the Italian forms Gedda, La Mecca, Riad.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"abha": {
+		"city": {
+			"en": [
+				"Abha’s Shada Palace was built in 1927 as a seat of the Aseer administration.",
+				"Abha’s four-storey Abu Malha Palace displays the traditional architecture and decorative plasterwork of Aseer.",
+				"Abha was chosen as the Arab Tourism Capital for 2017."
+			],
+			"it": [
+				"Il palazzo Shada di Abha fu costruito nel 1927 come sede dell’amministrazione dell’Aseer.",
+				"Il palazzo Abu Malha di Abha, a quattro piani, mostra l’architettura tradizionale e le decorazioni in gesso dell’Aseer.",
+				"Abha fu scelta come Capitale del turismo arabo per il 2017."
+			],
+			"de": [
+				"Abhas Shada-Palast wurde 1927 als Sitz der Verwaltung von Asir erbaut.",
+				"Abhas vierstöckiger Abu-Malha-Palast zeigt traditionelle Architektur und dekorative Stuckarbeiten aus Asir.",
+				"Abha wurde für 2017 zur Hauptstadt des arabischen Tourismus gewählt."
+			]
+		}
+	},
+	"al-bahah": {
+		"region": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"Dhi Ain, a village of stone houses on a white marble outcrop, is one of the kingdom’s best-known old villages.",
+				"Its highlands are covered in juniper forests."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Dhi Ain, un villaggio di case di pietra su uno sperone di marmo bianco, è uno dei villaggi antichi più noti del regno.",
+				"I suoi altipiani sono coperti da foreste di ginepro."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Dhi Ain, ein Dorf aus Steinhäusern auf einer weißen Marmorkuppe, ist eines der bekanntesten alten Dörfer des Königreichs.",
+				"Ihr Hochland ist mit Wacholderwäldern bedeckt."
+			]
+		}
+	},
+	"al-hillah": {
+		"city": {
+			"en": [
+				"Al-Hillah was the original urban nucleus of the modern town of Hawtat Bani Tamim.",
+				"Nearby al-Hulweh preserves a fort associated with Imam Turki bin Abdullah, founder of the Second Saudi State.",
+				"An ardah poem by Saad bin Haryoul celebrated King Saud’s visit to Hawtat Bani Tamim."
+			],
+			"it": [
+				"Al-Hillah fu il nucleo urbano originario della moderna città di Hawtat Bani Tamim.",
+				"La vicina al-Hulweh conserva un forte associato all’imam Turki bin Abdullah, fondatore del Secondo Stato Saudita.",
+				"Una poesia ardah di Saad bin Haryoul celebrò la visita di re Saud a Hawtat Bani Tamim."
+			],
+			"de": [
+				"Al-Hillah war der ursprüngliche Siedlungskern der heutigen Stadt Hawtat Bani Tamim.",
+				"Das nahe al-Hulweh bewahrt ein Fort, das mit Imam Turki bin Abdullah, dem Gründer des zweiten saudischen Staates, verbunden ist.",
+				"Ein Ardah-Gedicht von Saad bin Haryoul feierte König Sauds Besuch in Hawtat Bani Tamim."
+			]
+		}
+	},
+	"al-jawf": {
+		"region": {
+			"en": [
+				"Arabic for \"the hollow\", for the low basin at its heart.",
+				"Dumat al-Jandal, its old oasis town, appears in Assyrian records as Adummatu, a capital of Arab queens.",
+				"Its farms grow millions of olive trees, among the largest olive plantations in the world."
+			],
+			"it": [
+				"In arabo \"la cavità\", per la depressione al suo centro.",
+				"Dumat al-Jandal, la sua antica città oasi, compare nei documenti assiri come Adummatu, una capitale di regine arabe.",
+				"Le sue aziende agricole coltivano milioni di olivi, tra le più grandi piantagioni di olivi del mondo."
+			],
+			"de": [
+				"Arabisch für „die Senke“, nach dem tiefen Becken in ihrer Mitte.",
+				"Dumat al-Jandal, ihre alte Oasenstadt, erscheint in assyrischen Aufzeichnungen als Adummatu, eine Hauptstadt arabischer Königinnen.",
+				"Auf ihren Farmen wachsen Millionen Olivenbäume; sie gehören zu den größten Olivenplantagen der Welt."
+			]
+		}
+	},
+	"al-kharj": {
+		"city": {
+			"en": [
+				"Al-Kharj’s main urban centre is also known as al-Saih.",
+				"King Abdulaziz ordered the construction of his palace in al-Saih, Al-Kharj, in 1940.",
+				"Al-Kharj’s royal palace had separate reception and residential sections joined by a passage about 160 metres long."
+			],
+			"it": [
+				"Il principale centro urbano di Al-Kharj è conosciuto anche come al-Saih.",
+				"Re Abdulaziz ordinò la costruzione del suo palazzo ad al-Saih, Al-Kharj, nel 1940.",
+				"Il palazzo reale di Al-Kharj aveva sezioni separate per i ricevimenti e la residenza, unite da un passaggio lungo circa 160 metri."
+			],
+			"de": [
+				"Al-Kharjs wichtigstes städtisches Zentrum ist auch als al-Saih bekannt.",
+				"König Abdulaziz ordnete 1940 den Bau seines Palastes in al-Saih in Al-Kharj an.",
+				"Al-Kharjs Königspalast hatte getrennte Empfangs- und Wohnbereiche, verbunden durch einen etwa 160 Meter langen Gang."
+			]
+		}
+	},
+	"al-mubarraz": {
+		"city": {
+			"en": [
+				"Al-Mubarraz was a seat of the Bani Khaled rulers in the eighteenth century.",
+				"Al-Mubarraz’s Qasr Sahood takes its name from a large cannon once kept in the fort.",
+				"Qasr Sahood in Al-Mubarraz has six round defensive towers and a square entrance tower."
+			],
+			"it": [
+				"Al-Mubarraz fu una sede dei governanti Bani Khaled nel XVIII secolo.",
+				"Il Qasr Sahood di Al-Mubarraz prende il nome da un grande cannone un tempo custodito nel forte.",
+				"Il Qasr Sahood ad Al-Mubarraz ha sei torri difensive circolari e una torre d’ingresso quadrata."
+			],
+			"de": [
+				"Al-Mubarraz war im achtzehnten Jahrhundert ein Herrschaftssitz der Bani Khaled.",
+				"Al-Mubarraz’ Qasr Sahood ist nach einer großen Kanone benannt, die einst im Fort stand.",
+				"Qasr Sahood in Al-Mubarraz besitzt sechs runde Wehrtürme und einen quadratischen Torturm."
+			]
+		}
+	},
+	"arar": {
+		"city": {
+			"en": [
+				"Arar is also the Arabic word for juniper.",
+				"Modern Arar was founded in 1951 around a station on the Tapline oil pipeline.",
+				"Northern Border University, based in Arar, was founded in 2007."
+			],
+			"it": [
+				"Arar è anche la parola araba per ginepro.",
+				"La moderna Arar fu fondata nel 1951 attorno a una stazione dell’oleodotto Tapline.",
+				"La Northern Border University, con sede ad Arar, fu fondata nel 2007."
+			],
+			"de": [
+				"Arar ist auch das arabische Wort für Wacholder.",
+				"Das moderne Arar entstand 1951 um eine Station der Tapline-Erdölleitung.",
+				"Die Northern Border University mit Sitz in Arar wurde 2007 gegründet."
+			]
+		}
+	},
+	"asir": {
+		"region": {
+			"en": [
+				"The name is often read as \"difficult\", for its mountains; the derivation is uncertain.",
+				"Al-Qatt al-Asiri, the painting of house interiors by women, is on UNESCO’s list of intangible heritage.",
+				"Rijal Almaa is a village of stone tower houses, with white-painted windows, on a mountain trade route."
+			],
+			"it": [
+				"Il nome è spesso interpretato come \"difficile\", per i suoi monti; l’etimologia è incerta.",
+				"L’al-Qatt al-Asiri, la pittura degli interni delle case fatta dalle donne, è nella lista UNESCO del patrimonio immateriale.",
+				"Rijal Almaa è un villaggio di case torre in pietra, con finestre dipinte di bianco, su un’antica via commerciale di montagna."
+			],
+			"de": [
+				"Der Name wird oft als „schwierig“ gedeutet, wegen ihrer Berge; die Herleitung ist ungewiss.",
+				"Al-Qatt al-Asiri, die Bemalung von Hausinnenräumen durch Frauen, steht auf der UNESCO-Liste des immateriellen Kulturerbes.",
+				"Rijal Almaa ist ein Dorf aus Steinturmhäusern mit weiß gestrichenen Fenstern, an einer Handelsroute durch die Berge."
+			]
+		}
+	},
+	"buraydah": {
+		"city": {
+			"en": [
+				"Buraydah developed as a trading settlement from the sixteenth century.",
+				"Buraydah joined UNESCO’s Creative Cities Network for gastronomy in 2021.",
+				"Buraydah’s Al-Oqilat Museum documents the Najdi merchants who traded camels and other goods across the region."
+			],
+			"it": [
+				"Buraydah si sviluppò come insediamento commerciale a partire dal XVI secolo.",
+				"Buraydah entrò nella Rete delle città creative dell’UNESCO per la gastronomia nel 2021.",
+				"Il Museo Al-Oqilat di Buraydah documenta i mercanti del Najd che commerciavano cammelli e altre merci nella regione."
+			],
+			"de": [
+				"Buraydah entwickelte sich seit dem sechzehnten Jahrhundert als Handelssiedlung.",
+				"Buraydah trat 2021 dem UNESCO-Netzwerk der kreativen Städte im Bereich Gastronomie bei.",
+				"Buraydahs Al-Oqilat-Museum dokumentiert die Händler aus Nadschd, die in der Region mit Kamelen und anderen Waren handelten."
+			]
+		}
+	},
+	"dammam": {
+		"city": {
+			"en": [
+				"Dammam’s Al-Ettifaq football club was formed in 1945 by merging three local teams.",
+				"Dammam’s Regional Museum opened in 1985 with archaeological and heritage collections.",
+				"Dammam’s port received the name King Abdulaziz Port after an expansion inaugurated in 1961."
+			],
+			"it": [
+				"Il club calcistico Al-Ettifaq di Dammam nacque nel 1945 dalla fusione di tre squadre locali.",
+				"Il Museo regionale di Dammam aprì nel 1985 con collezioni archeologiche e del patrimonio locale.",
+				"Il porto di Dammam prese il nome di Porto Re Abdulaziz dopo un ampliamento inaugurato nel 1961."
+			],
+			"de": [
+				"Dammams Fußballverein Al-Ettifaq entstand 1945 durch den Zusammenschluss dreier örtlicher Mannschaften.",
+				"Dammams Regionalmuseum eröffnete 1985 mit archäologischen und heimatkundlichen Sammlungen.",
+				"Dammams Hafen erhielt nach einer 1961 eingeweihten Erweiterung den Namen König-Abdulaziz-Hafen."
+			]
+		}
+	},
+	"eastern-province": {
+		"region": {
+			"en": [
+				"Named for its place in the east of the kingdom.",
+				"Ghawar, the largest oil field in the world, lies under it.",
+				"The Al-Ahsa oasis, with more than two million date palms, is a UNESCO site."
+			],
+			"it": [
+				"Prende il nome dalla sua posizione nell’est del regno.",
+				"Nel suo sottosuolo si trova Ghawar, il più grande giacimento di petrolio del mondo.",
+				"L’oasi di Al-Ahsa, con più di due milioni di palme da dattero, è un sito UNESCO."
+			],
+			"de": [
+				"Nach ihrer Lage im Osten des Königreichs benannt.",
+				"Ghawar, das größte Ölfeld der Welt, liegt unter ihr.",
+				"Die Oase Al-Ahsa mit mehr als zwei Millionen Dattelpalmen ist ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"ha-il": {
+		"region": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"It was the seat of the Rashidi emirs, the great rivals of the House of Saud, until 1921.",
+				"The rock art of Jubbah and Shuwaymis, thousands of years old, is a UNESCO site."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Fu la sede degli emiri Rashidi, i grandi rivali della casa di Saud, fino al 1921.",
+				"Le incisioni rupestri di Jubbah e Shuwaymis, vecchie di migliaia di anni, sono un sito UNESCO."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Sie war bis 1921 der Sitz der Raschidi-Emire, der großen Rivalen des Hauses Saud.",
+				"Die Felskunst von Dschubba und Schuwaymis, Tausende Jahre alt, ist ein UNESCO-Welterbe."
+			]
+		},
+		"city": {
+			"en": [
+				"Ha’il’s name is commonly explained as a barrier, referring to seasonal water flowing through its valley.",
+				"Ha’il’s Qishlah Palace was built in 1941 as a military fort and security headquarters.",
+				"Two towers survive from Ha’il’s historic Barzan Palace."
+			],
+			"it": [
+				"Il nome di Ha’il è comunemente interpretato come barriera, in riferimento all’acqua stagionale che scorre nella valle.",
+				"Il palazzo Qishlah di Ha’il fu costruito nel 1941 come forte militare e sede della sicurezza.",
+				"Del palazzo storico Barzan a Ha’il sopravvivono due torri."
+			],
+			"de": [
+				"Ha’ils Name wird häufig als Barriere gedeutet und auf das zeitweise durch sein Tal fließende Wasser bezogen.",
+				"Der Qishlah-Palast in Ha’il wurde 1941 als Militärfestung und Sicherheitszentrale erbaut.",
+				"Vom historischen Barzan-Palast in Ha’il sind zwei Türme erhalten."
+			]
+		}
+	},
+	"hafar-al-batin": {
+		"city": {
+			"en": [
+				"Hafar al-Batin’s name refers to wells dug in Wadi al-Batin.",
+				"Historical accounts credit Abu Musa al-Ashari with digging wells for pilgrims here during Caliph Uthman’s reign.",
+				"The University of Hafr Al Batin was established by royal decree in 2014."
+			],
+			"it": [
+				"Il nome di Hafar al-Batin si riferisce ai pozzi scavati nel Wadi al-Batin.",
+				"Le fonti storiche attribuiscono ad Abu Musa al-Ashari lo scavo di pozzi per i pellegrini durante il regno del califfo Uthman.",
+				"L’Università di Hafr Al Batin fu istituita con decreto reale nel 2014."
+			],
+			"de": [
+				"Der Name Hafar al-Batin bezieht sich auf Brunnen im Wadi al-Batin.",
+				"Historische Berichte schreiben Abu Musa al-Aschari den Bau von Pilgerbrunnen während der Herrschaft des Kalifen Uthman zu.",
+				"Die Universität Hafr Al Batin wurde 2014 durch königlichen Erlass gegründet."
+			]
+		}
+	},
+	"hofuf": {
+		"city": {
+			"en": [
+				"Hofuf developed as an Ottoman administrative centre for the Al-Ahsa oasis.",
+				"Hofuf’s Ibrahim Palace combines a domed mosque, military buildings and a Turkish bath inside a fortified compound.",
+				"Hofuf’s traditional souq has long traded handmade coffee pots, woven textiles and silver jewellery."
+			],
+			"it": [
+				"Hofuf si sviluppò come centro amministrativo ottomano dell’oasi di Al-Ahsa.",
+				"Il palazzo Ibrahim di Hofuf riunisce una moschea con cupola, edifici militari e un bagno turco all’interno di un complesso fortificato.",
+				"Il suq tradizionale di Hofuf commercia da lungo tempo caffettiere artigianali, tessuti e gioielli d’argento."
+			],
+			"de": [
+				"Hofuf entwickelte sich zu einem osmanischen Verwaltungszentrum der Oase Al-Ahsa.",
+				"Hofufs Ibrahim-Palast vereint eine Kuppelmoschee, Militärbauten und ein türkisches Bad in einer befestigten Anlage.",
+				"Hofufs traditioneller Souk handelt seit Langem mit handgefertigten Kaffeekannen, Webwaren und Silberschmuck."
+			]
+		}
+	},
+	"jazan": {
+		"region": {
+			"en": [
+				"Named for its port, a name of uncertain origin.",
+				"The Farasan Islands are a reserve for a rare gazelle found only there.",
+				"The growing of Khawlani coffee in its mountains is on UNESCO’s list of intangible heritage."
+			],
+			"it": [
+				"Prende il nome dal suo porto, un nome di origine incerta.",
+				"Le isole Farasan sono una riserva per una rara gazzella che vive solo lì.",
+				"La coltivazione del caffè khawlani sui suoi monti è nella lista UNESCO del patrimonio immateriale."
+			],
+			"de": [
+				"Nach ihrem Hafen benannt, ein Name ungewissen Ursprungs.",
+				"Die Farasan-Inseln sind ein Schutzgebiet für eine seltene Gazelle, die nur dort vorkommt.",
+				"Der Anbau von Khawlani-Kaffee in ihren Bergen steht auf der UNESCO-Liste des immateriellen Kulturerbes."
+			]
+		},
+		"city": {
+			"en": [
+				"Jazan’s name is also written Jizan in English.",
+				"Jazan’s Al-Dosariyah Castle is a square fort with four cylindrical corner towers.",
+				"Jazan’s maghash is a meat-and-vegetable dish cooked in a stone pot that shares its name."
+			],
+			"it": [
+				"Il nome di Jazan è scritto anche Jizan in inglese.",
+				"Il castello Al-Dosariyah di Jazan è un forte quadrato con quattro torri angolari cilindriche.",
+				"Il maghash di Jazan è un piatto di carne e verdure cotto in una pentola di pietra che porta lo stesso nome."
+			],
+			"de": [
+				"Jazans Name wird im Englischen auch Jizan geschrieben.",
+				"Jazans Burg Al-Dosariyah ist ein quadratisches Fort mit vier zylindrischen Ecktürmen.",
+				"Jazans Maghash ist ein Fleisch-Gemüse-Gericht, das in einem gleichnamigen Steintopf gegart wird."
+			]
+		}
+	},
+	"jeddah": {
+		"city": {
+			"en": [
+				"The name is often read as \"grandmother\", for a tomb said to be Eve’s, or as \"seashore\"; the derivation is disputed.",
+				"Its old town, Al-Balad, with houses of coral stone, is a UNESCO site.",
+				"For centuries it has been the gateway for pilgrims arriving by sea for Mecca."
+			],
+			"it": [
+				"Il nome è spesso interpretato come \"nonna\", per una tomba che si dice sia di Eva, oppure come \"riva del mare\"; l’etimologia è discussa.",
+				"La sua città vecchia, Al-Balad, con case di pietra corallina, è un sito UNESCO.",
+				"Da secoli è la porta d’ingresso dei pellegrini che arrivano via mare per la Mecca."
+			],
+			"de": [
+				"Der Name wird oft als „Großmutter“ gedeutet, nach einem Grab, das Evas sein soll, oder als „Meeresufer“; die Herleitung ist umstritten.",
+				"Ihre Altstadt Al-Balad mit Häusern aus Korallenstein ist ein UNESCO-Welterbe.",
+				"Seit Jahrhunderten ist sie das Tor für Pilger, die auf dem Seeweg nach Mekka kommen."
+			]
+		}
+	},
+	"jubail": {
+		"city": {
+			"en": [
+				"The area around Jubail was known as Aynayn in pre-Islamic and early Islamic times.",
+				"Jubail came under Saudi rule during the conquest of Al-Ahsa in 1913.",
+				"The Royal Commission created in 1975 was tasked with developing Jubail and Yanbu as industrial cities."
+			],
+			"it": [
+				"L’area attorno a Jubail era conosciuta come Aynayn in epoca preislamica e nei primi secoli dell’Islam.",
+				"Jubail passò sotto il dominio saudita durante la conquista di Al-Ahsa nel 1913.",
+				"La Commissione reale creata nel 1975 ebbe il compito di sviluppare Jubail e Yanbu come città industriali."
+			],
+			"de": [
+				"Das Gebiet um Jubail war in vorislamischer und frühislamischer Zeit als Aynayn bekannt.",
+				"Jubail kam während der Eroberung von Al-Ahsa im Jahr 1913 unter saudische Herrschaft.",
+				"Die 1975 gegründete Königliche Kommission erhielt den Auftrag, Jubail und Yanbu als Industriestädte zu entwickeln."
+			]
+		}
+	},
+	"mecca": {
+		"region": {
+			"en": [
+				"Named for its holy city.",
+				"Each year the Hajj brings well over a million pilgrims to Mecca and the holy sites around it.",
+				"Near Taif was the fair of Ukaz, where Arab poets competed before Islam."
+			],
+			"it": [
+				"Prende il nome dalla sua città santa.",
+				"Ogni anno l’Hajj porta ben più di un milione di pellegrini alla Mecca e ai luoghi santi che la circondano.",
+				"Vicino a Taif si teneva la fiera di Ukaz, dove i poeti arabi gareggiavano prima dell’islam."
+			],
+			"de": [
+				"Nach ihrer heiligen Stadt benannt.",
+				"Jedes Jahr bringt der Hadsch weit über eine Million Pilger nach Mekka und zu den heiligen Stätten um die Stadt.",
+				"In der Nähe von Taif lag der Markt von Ukaz, wo arabische Dichter vor dem Islam miteinander wetteiferten."
+			]
+		},
+		"city": {
+			"en": [
+				"The Prophet Muhammad was born here, around 570.",
+				"The Kaaba, at the centre of its Great Mosque, is the direction Muslims face in prayer.",
+				"Only Muslims may enter the city."
+			],
+			"it": [
+				"Qui nacque il profeta Maometto, intorno al 570.",
+				"La Kaaba, al centro della sua Grande Moschea, è la direzione verso cui i musulmani si rivolgono nella preghiera.",
+				"Solo i musulmani possono entrare in città."
+			],
+			"de": [
+				"Der Prophet Mohammed wurde hier um 570 geboren.",
+				"Die Kaaba im Zentrum ihrer Großen Moschee ist die Richtung, in die sich Muslime beim Gebet wenden.",
+				"Nur Muslime dürfen die Stadt betreten."
+			]
+		}
+	},
+	"medina": {
+		"region": {
+			"en": [
+				"Medina Province is named after its capital, which was known as Yathrib before Islam.",
+				"Hegra in Medina Province preserves 111 monumental tombs from the Nabataean civilisation.",
+				"Hegra in Medina Province entered the UNESCO World Heritage List in 2008."
+			],
+			"it": [
+				"La provincia di Medina prende il nome dal capoluogo, conosciuto come Yathrib prima dell’Islam.",
+				"Hegra, nella provincia di Medina, conserva 111 tombe monumentali della civiltà nabatea.",
+				"Hegra, nella provincia di Medina, entrò nella Lista del patrimonio mondiale dell’UNESCO nel 2008."
+			],
+			"de": [
+				"Die Provinz Medina ist nach ihrer Hauptstadt benannt, die vor dem Islam Yathrib hieß.",
+				"Hegra in der Provinz Medina bewahrt 111 monumentale Gräber der nabatäischen Zivilisation.",
+				"Hegra in der Provinz Medina wurde 2008 in die UNESCO-Welterbeliste aufgenommen."
+			]
+		},
+		"city": {
+			"en": [
+				"Al-Madina means \"the city\"; before Islam it was called Yathrib.",
+				"The Prophet Muhammad moved here from Mecca in 622, the year from which the Islamic calendar is counted.",
+				"The Prophet’s Mosque holds his tomb."
+			],
+			"it": [
+				"Al-Madina significa \"la città\"; prima dell’islam si chiamava Yathrib.",
+				"Il profeta Maometto vi si trasferì dalla Mecca nel 622, l’anno da cui si contano gli anni del calendario islamico.",
+				"La Moschea del Profeta custodisce la sua tomba."
+			],
+			"de": [
+				"Al-Madina bedeutet „die Stadt“; vor dem Islam hieß sie Yathrib.",
+				"Der Prophet Mohammed zog 622 von Mekka hierher; von diesem Jahr an wird der islamische Kalender gezählt.",
+				"Die Moschee des Propheten birgt sein Grab."
+			]
+		}
+	},
+	"najran": {
+		"region": {
+			"en": [
+				"Named for its oasis town, a name of uncertain origin.",
+				"Its Christians were massacred around 523 by the king Dhu Nuwas, an event linked to the \"people of the ditch\" of the Quran.",
+				"The ruins of Al-Ukhdood, the ancient town, lie beside the modern one."
+			],
+			"it": [
+				"Prende il nome dalla sua città oasi, un nome di origine incerta.",
+				"I suoi cristiani furono massacrati intorno al 523 dal re Dhu Nuwas, un evento collegato al \"popolo del fossato\" del Corano.",
+				"Le rovine di Al-Ukhdood, la città antica, si trovano accanto a quella moderna."
+			],
+			"de": [
+				"Nach ihrer Oasenstadt benannt, ein Name ungewissen Ursprungs.",
+				"Ihre Christen wurden um 523 von König Dhu Nuwas massakriert, ein Ereignis, das mit den „Leuten des Grabens“ im Koran verbunden wird.",
+				"Die Ruinen von Al-Ukhdood, der antiken Stadt, liegen neben der modernen."
+			]
+		},
+		"city": {
+			"en": [
+				"Ancient inscriptions at Najran’s Al-Ukhdud site record the name Najrn.",
+				"Najran’s historic Emirate Palace was built with mud walls and four round corner watchtowers.",
+				"Najran’s traditional markets specialise in making, selling and repairing curved jambiya daggers."
+			],
+			"it": [
+				"Le antiche iscrizioni del sito di Al-Ukhdud a Najran riportano il nome Najrn.",
+				"Lo storico palazzo dell’Emirato di Najran fu costruito con mura di fango e quattro torri circolari agli angoli.",
+				"I mercati tradizionali di Najran sono specializzati nella fabbricazione, vendita e riparazione dei pugnali ricurvi jambiya."
+			],
+			"de": [
+				"Antike Inschriften von Najrans Fundstätte Al-Ukhdud überliefern den Namen Najrn.",
+				"Najrans historischer Emiratspalast wurde mit Lehmmauern und vier runden Ecktürmen erbaut.",
+				"Najrans traditionelle Märkte sind auf Herstellung, Verkauf und Reparatur der gekrümmten Jambiya-Dolche spezialisiert."
+			]
+		}
+	},
+	"northern-borders": {
+		"region": {
+			"en": [
+				"The province’s Arabic name, al-Hudud al-Shamaliyah, means the northern borders.",
+				"The historic Darb Zubaydah pilgrimage route through Northern Borders preserves wells, reservoirs and former caravan stations.",
+				"King Abdulaziz’s palace at Linah in Northern Borders was built in 1935."
+			],
+			"it": [
+				"Il nome arabo della provincia, al-Hudud al-Shamaliyah, significa i confini settentrionali.",
+				"Lo storico itinerario di pellegrinaggio Darb Zubaydah attraverso Northern Borders conserva pozzi, cisterne e antiche stazioni carovaniere.",
+				"Il palazzo di re Abdulaziz a Linah, nella provincia di Northern Borders, fu costruito nel 1935."
+			],
+			"de": [
+				"Der arabische Provinzname al-Hudud al-Shamaliyah bedeutet die nördlichen Grenzen.",
+				"Die historische Pilgerroute Darb Zubaydah durch Northern Borders bewahrt Brunnen, Wasserbecken und ehemalige Karawanenstationen.",
+				"König Abdulaziz’ Palast in Linah in der Provinz Northern Borders wurde 1935 erbaut."
+			]
+		}
+	},
+	"qassim": {
+		"region": {
+			"en": [
+				"Qassim’s present provincial administration dates from 1992.",
+				"King Abdulaziz maintained a private palace at Qibah in Qassim.",
+				"Qassim celebrates kleija, its traditional pastry, at a festival in Buraydah."
+			],
+			"it": [
+				"L’attuale amministrazione provinciale del Qassim risale al 1992.",
+				"Re Abdulaziz aveva una residenza privata a Qibah, nel Qassim.",
+				"Il Qassim celebra la kleija, il suo dolce tradizionale, con un festival a Buraydah."
+			],
+			"de": [
+				"Die heutige Provinzverwaltung von Qassim geht auf 1992 zurück.",
+				"König Abdulaziz unterhielt einen privaten Palast in Qibah in Qassim.",
+				"Qassim feiert sein traditionelles Gebäck Kleija mit einem Festival in Buraydah."
+			]
+		}
+	},
+	"qatif": {
+		"city": {
+			"en": [
+				"Qatif’s name is commonly linked to the Arabic word qatf, the picking of fruit.",
+				"Qatif’s municipality was established in 1927.",
+				"Nearby Tarout Island was a trading centre of the ancient Dilmun civilisation."
+			],
+			"it": [
+				"Il nome di Qatif è comunemente collegato alla parola araba qatf, la raccolta della frutta.",
+				"Il municipio di Qatif fu istituito nel 1927.",
+				"La vicina isola di Tarout era un centro commerciale dell’antica civiltà di Dilmun."
+			],
+			"de": [
+				"Qatifs Name wird häufig mit dem arabischen Wort qatf für das Pflücken von Früchten verbunden.",
+				"Qatifs Gemeindeverwaltung wurde 1927 gegründet.",
+				"Die nahe Insel Tarout war ein Handelszentrum der antiken Dilmun-Zivilisation."
+			]
+		}
+	},
+	"riyadh": {
+		"region": {
+			"en": [
+				"Named for its city, \"the gardens\".",
+				"At-Turaif, in Diriyah, the mud-brick capital of the first Saudi state, is a UNESCO site.",
+				"The cliffs of the Tuwaiq escarpment drop so sharply that a viewpoint on them is called the Edge of the World."
+			],
+			"it": [
+				"Prende il nome dalla sua città, \"i giardini\".",
+				"At-Turaif, a Diriyah, la capitale in mattoni crudi del primo stato saudita, è un sito UNESCO.",
+				"Le pareti della scarpata del Tuwaiq precipitano così a picco che un belvedere su di esse è chiamato la Fine del mondo."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, „die Gärten“.",
+				"At-Turaif in Diriyya, die Lehmziegelhauptstadt des ersten saudischen Staates, ist ein UNESCO-Welterbe.",
+				"Die Klippen der Tuwaiq-Steilstufe fallen so jäh ab, dass ein Aussichtspunkt auf ihnen „Rand der Welt“ genannt wird."
+			]
+		},
+		"city": {
+			"en": [
+				"\"The gardens\", for the oases where it grew.",
+				"The Masmak fortress, taken by Ibn Saud in 1902, marks the start of the modern kingdom.",
+				"The Kingdom Centre tower has a sky bridge near its top."
+			],
+			"it": [
+				"\"I giardini\", per le oasi dove nacque.",
+				"La fortezza di Masmak, presa da Ibn Saud nel 1902, segna l’inizio del regno moderno.",
+				"La torre del Kingdom Centre ha una passerella sospesa vicino alla cima."
+			],
+			"de": [
+				"„Die Gärten“, nach den Oasen, aus denen sie wuchs.",
+				"Die Festung Masmak, 1902 von Ibn Saud eingenommen, markiert den Beginn des modernen Königreichs.",
+				"Der Turm Kingdom Centre hat nahe seiner Spitze eine Aussichtsbrücke."
+			]
+		}
+	},
+	"sakaka": {
+		"city": {
+			"en": [
+				"Sakaka’s Rajajil stone pillars date to the fourth millennium BC.",
+				"Sakaka’s Sisra Well has a staircase and water channels cut into the rock.",
+				"Zaabal Castle at Sakaka has four watchtowers and walls built from stone and mud."
+			],
+			"it": [
+				"I pilastri di pietra di Rajajil a Sakaka risalgono al IV millennio a.C.",
+				"Il pozzo di Sisra a Sakaka ha una scalinata e canali per l’acqua scavati nella roccia.",
+				"Il castello di Zaabal a Sakaka ha quattro torri di avvistamento e mura di pietra e fango."
+			],
+			"de": [
+				"Die Rajajil-Steinpfeiler bei Sakaka stammen aus dem vierten Jahrtausend v. Chr.",
+				"Der Sisra-Brunnen in Sakaka besitzt eine in den Fels gehauene Treppe und Wasserkanäle.",
+				"Die Burg Zaabal bei Sakaka hat vier Wachtürme und Mauern aus Stein und Lehm."
+			]
+		}
+	},
+	"tabuk": {
+		"region": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"NEOM, a new city and region planned from 2017, is being built on its coast.",
+				"Tombs cut into the rocks at al-Bad are traditionally linked to Madyan, the land of the prophet Shu’ayb."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"NEOM, una nuova città e regione progettata dal 2017, è in costruzione sulla sua costa.",
+				"Le tombe scavate nella roccia ad al-Bad sono tradizionalmente legate a Madian, la terra del profeta Shu’ayb."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"NEOM, eine neue Stadt und Region, geplant ab 2017, wird an ihrer Küste gebaut.",
+				"In den Fels gehauene Gräber bei al-Bad werden der Überlieferung nach mit Madyan verbunden, dem Land des Propheten Schuaib."
+			]
+		},
+		"city": {
+			"en": [
+				"Tabuk’s name appears in early Islamic accounts of the expedition led there by Muhammad.",
+				"Tabuk Castle served pilgrims travelling on the historic route from the Levant to Medina.",
+				"The first train reached Tabuk’s Hejaz Railway station in 1906."
+			],
+			"it": [
+				"Il nome di Tabuk compare nelle prime fonti islamiche sulla spedizione guidata da Maometto.",
+				"Il castello di Tabuk accoglieva i pellegrini lungo lo storico itinerario dal Levante a Medina.",
+				"Il primo treno raggiunse la stazione della ferrovia dell’Hegiaz a Tabuk nel 1906."
+			],
+			"de": [
+				"Tabuks Name erscheint in frühen islamischen Berichten über Mohammeds Expedition dorthin.",
+				"Die Burg von Tabuk versorgte Pilger auf der historischen Route von der Levante nach Medina.",
+				"Der erste Zug erreichte Tabuks Bahnhof der Hedschasbahn im Jahr 1906."
+			]
+		}
+	},
+	"taif": {
+		"city": {
+			"en": [
+				"Its roses are distilled into rose water and oil each spring.",
+				"High and cool, it has long been the summer seat of the government.",
+				"The Taif Agreement, agreed here in 1989, laid the ground for ending the Lebanese civil war."
+			],
+			"it": [
+				"Le sue rose vengono distillate ogni primavera in acqua e olio di rose.",
+				"Alta e fresca, è da tempo la sede estiva del governo.",
+				"L’accordo di Taif, concluso qui nel 1989, aprì la strada alla fine della guerra civile libanese."
+			],
+			"de": [
+				"Ihre Rosen werden jedes Frühjahr zu Rosenwasser und Rosenöl destilliert.",
+				"Hoch gelegen und kühl, ist sie seit Langem der Sommersitz der Regierung.",
+				"Das hier 1989 geschlossene Abkommen von Taif legte den Grundstein für das Ende des libanesischen Bürgerkriegs."
+			]
+		}
+	},
+	"yanbu": {
+		"city": {
+			"en": [
+				"Yanbu was an important stop on historic spice-trade routes.",
+				"Yanbu’s coral-stone house associated with T. E. Lawrence has been restored as a museum.",
+				"Groundbreaking for the planned Yanbu Industrial City took place in 1979."
+			],
+			"it": [
+				"Yanbu fu una tappa importante degli storici itinerari commerciali delle spezie.",
+				"La casa in pietra corallina di Yanbu associata a T. E. Lawrence è stata restaurata come museo.",
+				"La posa della prima pietra della città industriale pianificata di Yanbu avvenne nel 1979."
+			],
+			"de": [
+				"Yanbu war eine wichtige Station auf historischen Gewürzhandelsrouten.",
+				"Yanbus mit T. E. Lawrence verbundenes Haus aus Korallenstein wurde als Museum restauriert.",
+				"Der erste Spatenstich für die geplante Industriestadt Yanbu erfolgte 1979."
+			]
+		}
+	},
+	"_sources": {
+		"northern-borders:region": [
+			"https://saudipedia.com/en/provinces-of-saudi-arabia",
+			"https://saudipedia.com/en/antiquities-in-northern-borders-province",
+			"https://saudipedia.com/en/king-abdulaziz-palace-in-linah"
+		],
+		"qassim:region": [
+			"https://saudipedia.com/en/qassim-province",
+			"https://www.spa.gov.sa/N2483123"
+		],
+		"medina:region": [
+			"https://saudipedia.com/en/provinces-of-saudi-arabia",
+			"https://era.ed.ac.uk/bitstream/1842/6989/1/235406.pdf",
+			"https://whc.unesco.org/en/list/1293/",
+			"https://snc-ecs.moc.gov.sa/the-kingdoms-achievements-in-international-organizations/hegra/"
+		],
+		"arar:city": [
+			"https://unhabitat.org/sites/default/files/2020/04/cpi_profile_for_arar_2019.pdf",
+			"https://www.nbu.edu.sa/en/pagetabs"
+		],
+		"sakaka:city": [
+			"https://saudipedia.com/en/sakaka-city",
+			"https://saudipedia.com/en/antiquities-in-al-jawf-province",
+			"https://saudipedia.com/en/where-is-zabal-castle-located"
+		],
+		"hafar-al-batin:city": [
+			"https://en.wikipedia.org/wiki/Hafar_al-Batin",
+			"https://www.uhb.edu.sa/ar/node/1414"
+		],
+		"tabuk:city": [
+			"https://saudipedia.com/en/tabuk-city",
+			"https://saudipedia.com/en/tabuk-archaeological-castle"
+		],
+		"ha-il:city": [
+			"https://saudipedia.com/en/hail-city"
+		],
+		"jubail:city": [
+			"https://saudipedia.com/en/why-was-al-jubayl-given-this-name",
+			"https://my.gov.sa/en/agencies/17411",
+			"https://www.rcjy.gov.sa/en/50-years-history"
+		],
+		"qatif:city": [
+			"https://saudipedia.com/en/al-qatif-governorate",
+			"https://saudipedia.com/en/tarout-island"
+		],
+		"dammam:city": [
+			"https://saudipedia.com/en/dammam-city"
+		],
+		"buraydah:city": [
+			"https://saudipedia.com/en/buraydah-city"
+		],
+		"al-mubarraz:city": [
+			"https://whc.unesco.org/document/160478"
+		],
+		"hofuf:city": [
+			"https://static.grupojoly.com/joly/public/content/file/original/2018/0515/10/el-informe-de-las-evaluaciones-de-las-candidaturas-pdf.pdf",
+			"https://www.iau.edu.sa/sites/default/files/resources/facultyhandbook-finalforprinting.compressed.pdf"
+		],
+		"al-kharj:city": [
+			"https://saudipedia.com/en/king-abdulaziz-historical-palace-in-al-kharj",
+			"https://www.spa.gov.sa/en/N2406034"
+		],
+		"yanbu:city": [
+			"https://www.visitsaudi.com/content/dam/saudi-tourism/media/guides/saudi-series-culture-english.pdf",
+			"https://www.rcjy.gov.sa/en/50-years-history"
+		],
+		"al-hillah:city": [
+			"https://saudiency.kapl.org.sa/Loader.aspx?BookID=46&PID=85&TOCID=39&pageid=20",
+			"https://saudipedia.com/en/hawtat-bani-tamim-governorate",
+			"https://kingsaud.org/en/archives/poetry/ardah-poem-hawtat-bani-tamim-triumphed-saad-bin-haryoul/"
+		],
+		"abha:city": [
+			"https://saudipedia.com/en/abha-city"
+		],
+		"najran:city": [
+			"https://saudipedia.com/en/najran-city"
+		],
+		"jazan:city": [
+			"https://www.spa.gov.sa/en/N2514266",
+			"https://saudipedia.com/en/al-dosariyah-castle",
+			"https://www.visitsaudi.com/en/jazan/stories/jazan-taste"
+		]
+	}
+}

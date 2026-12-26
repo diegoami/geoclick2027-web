@@ -1,0 +1,52 @@
+{
+	"_note": [
+		"Name-facts for Benin (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"porto-novo": {
+		"city": {
+			"en": [
+				"\"New port\", a name the Portuguese gave it; it is the official capital, though the government sits mostly in Cotonou.",
+				"Its Great Mosque, of the 1920s, copies the style of Brazilian churches, brought by freed slaves who came back from Brazil.",
+				"It was the seat of a kingdom, Hogbonou, before the French came."
+			],
+			"it": [
+				"\"Porto nuovo\", un nome dato dai portoghesi; è la capitale ufficiale, anche se il governo siede per lo più a Cotonou.",
+				"La sua Grande moschea, degli anni Venti, imita lo stile delle chiese brasiliane, portato dagli schiavi liberati tornati dal Brasile.",
+				"Prima dei francesi era la sede di un regno, Hogbonou."
+			],
+			"de": [
+				"„Neuer Hafen“, ein Name, den die Portugiesen ihr gaben; sie ist die offizielle Hauptstadt, doch die Regierung sitzt meist in Cotonou.",
+				"Ihre Große Moschee aus den 1920er-Jahren ahmt den Stil brasilianischer Kirchen nach, mitgebracht von befreiten Sklaven, die aus Brasilien zurückkehrten.",
+				"Sie war der Sitz eines Königreichs, Hogbonou, bevor die Franzosen kamen."
+			]
+		}
+	},
+	"cotonou": {
+		"city": {
+			"en": [
+				"Its Fon name is usually translated as by the river of death.",
+				"It grew from a fishing village into a nineteenth-century trading town.",
+				"The Missèbo market is known for trading colourful printed fabrics."
+			],
+			"it": [
+				"Il suo nome fon viene solitamente tradotto come presso il fiume della morte.",
+				"Da villaggio di pescatori divenne una città commerciale nell’Ottocento.",
+				"Il mercato di Missèbo è noto per il commercio di tessuti stampati colorati."
+			],
+			"de": [
+				"Sein Fon-Name wird meist als am Fluss des Todes übersetzt.",
+				"Aus einem Fischerdorf wurde im neunzehnten Jahrhundert eine Handelsstadt.",
+				"Der Markt von Missèbo ist für den Handel mit bunt bedruckten Stoffen bekannt."
+			]
+		}
+	},
+	"_sources": {
+		"cotonou": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Cotonou"
+			]
+		}
+	}
+}

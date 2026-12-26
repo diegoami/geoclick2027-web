@@ -1,0 +1,53 @@
+{
+	"_note": [
+		"Name-facts for Vanuatu (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"port-vila": {
+		"city": {
+			"en": [
+				"Until 1980 it was the capital of a colony ruled jointly by Britain and France.",
+				"It lies on a harbour on the island of Efate.",
+				"Cyclone Pam badly damaged it in 2015."
+			],
+			"it": [
+				"Fino al 1980 fu la capitale di una colonia governata insieme da Gran Bretagna e Francia.",
+				"Si trova su un porto dell’isola di Efate.",
+				"Il ciclone Pam la danneggiò gravemente nel 2015."
+			],
+			"de": [
+				"Bis 1980 war sie die Hauptstadt einer gemeinsam von Großbritannien und Frankreich beherrschten Kolonie.",
+				"Sie liegt an einem Hafen auf der Insel Efate.",
+				"Der Zyklon Pam beschädigte sie 2015 schwer."
+			]
+		}
+	},
+	"luganville": {
+		"city": {
+			"en": [
+				"Its local nickname Kanal comes from the former French name Canal du Segond.",
+				"It grew into a major American base during the Second World War.",
+				"The President Coolidge sank nearby in 1942 and became a well-known shipwreck."
+			],
+			"it": [
+				"Il soprannome locale Kanal deriva dal precedente nome francese Canal du Segond.",
+				"Divenne un’importante base americana durante la seconda guerra mondiale.",
+				"Il President Coolidge affondò nelle vicinanze nel 1942, diventando un celebre relitto."
+			],
+			"de": [
+				"Ihr lokaler Beiname Kanal stammt vom früheren französischen Namen Canal du Segond.",
+				"Sie entwickelte sich im Zweiten Weltkrieg zu einem bedeutenden amerikanischen Stützpunkt.",
+				"Die President Coolidge sank 1942 in der Nähe und wurde zu einem bekannten Wrack."
+			]
+		}
+	},
+	"_sources": {
+		"luganville": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Luganville",
+				"https://en.wikipedia.org/wiki/SS_President_Coolidge"
+			]
+		}
+	}
+}

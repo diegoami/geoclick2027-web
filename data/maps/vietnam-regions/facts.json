@@ -1,0 +1,2183 @@
+{
+	"ha-giang": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Kạn",
+			"Cao Bằng",
+			"Lào Cai",
+			"Tuyên Quang",
+			"Yên Bái"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ha Giang",
+			"nameDe": "Hà Giang",
+			"nameIt": "Ha Giang",
+			"population": 38362
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"River Giang\" — ha and giang are both river words, one Sino-Vietnamese, one older.",
+				"The Dong Van karst plateau here is a UNESCO geopark of limestone spires, and the Ma Pi Leng pass is the most spectacular road in the country.",
+				"It is Vietnam's northernmost province and one of its most ethnically diverse, with Hmong, Tay, Dao and Lo Lo communities."
+			],
+			"it": [
+				"\"Fiume Giang\": ha e giang significano entrambi fiume, una parola sino-vietnamita, l’altra più antica.",
+				"L’altopiano carsico di Dong Van è un geoparco UNESCO di guglie calcaree, e il passo di Ma Pi Leng è la strada più spettacolare del paese.",
+				"È la provincia più settentrionale del Vietnam e una delle più varie per etnie, con comunità hmong, tay, dao e lo lo."
+			],
+			"de": [
+				"„Fluss Giang“ – ha und giang sind beides Wörter für Fluss, das eine sinovietnamesisch, das andere älter.",
+				"Das Karstplateau Dong Van hier ist ein UNESCO-Geopark aus Kalksteinspitzen, und der Pass Ma Pi Leng ist die spektakulärste Straße des Landes.",
+				"Es ist Vietnams nördlichste Provinz und eine der ethnisch vielfältigsten, mit Hmong-, Tay-, Dao- und Lo-Lo-Gemeinschaften."
+			]
+		}
+	},
+	"cao-bang": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Kạn",
+			"Hà Giang",
+			"Lạng Sơn",
+			"Tuyên Quang"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Cao Bằng",
+			"nameDe": "Cao Bằng",
+			"nameIt": "Cao Bằng",
+			"population": 41112
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"High plain\" — cao high, bang flat.",
+				"Ho Chi Minh returned from thirty years abroad to the Pac Bo cave here in 1941, and the revolution was organised from it.",
+				"Ban Gioc on its Chinese border is the largest waterfall in south-east Asia that sits on an international boundary."
+			],
+			"it": [
+				"\"Pianura alta\": cao alto, bang piatto.",
+				"Qui, nella grotta di Pac Bo, Ho Chi Minh tornò nel 1941 dopo trent’anni all’estero, e da lì fu organizzata la rivoluzione.",
+				"Ban Gioc, sul confine cinese, è la cascata più grande del Sud-est asiatico tra quelle che si trovano su un confine internazionale."
+			],
+			"de": [
+				"„Hohe Ebene“ – cao hoch, bang flach.",
+				"Ho Chi Minh kehrte 1941 nach dreißig Jahren im Ausland in die Höhle Pac Bo hier zurück, und von ihr aus wurde die Revolution organisiert.",
+				"Ban Gioc an der chinesischen Grenze ist der größte Wasserfall Südostasiens, der auf einer internationalen Grenze liegt."
+			]
+		}
+	},
+	"lai-chau": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Điện Biên",
+			"Lào Cai",
+			"Sơn La"
+		],
+		"coastal": false,
+		"peak": {
+			"name": "Fan Si Pan",
+			"elevation": 3142
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From a Tai name; chau was an administrative district in the old highland system.",
+				"One of the poorest and least populated provinces, almost entirely mountain.",
+				"Its Fansipan foothills and the Tam Duong valley grow tea, and the White Thai and Hmong are the largest groups."
+			],
+			"it": [
+				"Da un nome tai; chau era un distretto amministrativo nel vecchio ordinamento degli altopiani.",
+				"Una delle province più povere e meno popolate, quasi tutta montagna.",
+				"Sulle pendici del Fansipan e nella valle di Tam Duong si coltiva il tè, e i Thai bianchi e gli Hmong sono i gruppi più numerosi."
+			],
+			"de": [
+				"Von einem Tai-Namen; chau war ein Verwaltungsbezirk im alten Hochlandsystem.",
+				"Eine der ärmsten und einwohnerschwächsten Provinzen, fast ausschließlich Gebirge.",
+				"In den Ausläufern des Fansipan und im Tam-Duong-Tal wird Tee angebaut, und die Weißen Thai und die Hmong sind die größten Gruppen."
+			]
+		}
+	},
+	"lao-cai": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Giang",
+			"Lai Châu",
+			"Sơn La",
+			"Yên Bái"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Lao Chi",
+			"nameDe": "Lào Cai",
+			"nameIt": "Lào Cai",
+			"population": 67206
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Chinese lao jie, \"old market\" — the border trading post the town grew from.",
+				"Sapa here was built as a French hill station and is now the most visited highland town in Vietnam.",
+				"Fansipan, at 3,147 m the highest mountain in Indochina, is in this province and now has a cable car to the summit."
+			],
+			"it": [
+				"Dal cinese lao jie, \"vecchio mercato\": la stazione commerciale di frontiera da cui è nata la città.",
+				"Sapa, qui, fu costruita dai francesi come stazione climatica d’altura ed è oggi la località di montagna più visitata del Vietnam.",
+				"Il Fansipan, che con i suoi 3.147 m è la vetta più alta dell’Indocina, si trova in questa provincia e oggi ha una funivia che arriva in cima."
+			],
+			"de": [
+				"Vom Chinesischen lao jie, „alter Markt“ – der Grenzhandelsplatz, aus dem die Stadt entstand.",
+				"Sapa wurde hier als französische Bergstation gebaut und ist heute die meistbesuchte Hochlandstadt Vietnams.",
+				"Der Fansipan, mit 3.147 m der höchste Berg Indochinas, liegt in dieser Provinz und hat jetzt eine Seilbahn zum Gipfel."
+			]
+		}
+	},
+	"bac-kan": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Cao Bằng",
+			"Hà Giang",
+			"Lạng Sơn",
+			"Thái Nguyên",
+			"Tuyên Quang"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Bắc Kạn",
+			"nameDe": "Bắc Kạn",
+			"nameIt": "Bắc Kạn",
+			"population": 29227
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Northern Kan\" — bac is north, a prefix on a dozen Vietnamese names.",
+				"Ba Be lake in it is the largest natural lake in Vietnam, held in limestone and surrounded by forest.",
+				"The least populated province in the country."
+			],
+			"it": [
+				"\"Kan del nord\": bac significa nord, un prefisso presente in una dozzina di nomi vietnamiti.",
+				"Il lago Ba Be, che si trova qui, è il più grande lago naturale del Vietnam, racchiuso tra rocce calcaree e circondato dalla foresta.",
+				"La provincia meno popolata del paese."
+			],
+			"de": [
+				"„Nördliches Kan“ – bac bedeutet Norden, eine Vorsilbe in einem Dutzend vietnamesischer Namen.",
+				"Der See Ba Be ist der größte natürliche See Vietnams, in Kalkstein gebettet und von Wald umgeben.",
+				"Die bevölkerungsärmste Provinz des Landes."
+			]
+		}
+	},
+	"tuyen-quang": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Kạn",
+			"Cao Bằng",
+			"Hà Giang",
+			"Phú Thọ",
+			"Thái Nguyên",
+			"Vĩnh Phúc",
+			"Yên Bái"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Tuyên Quang",
+			"nameDe": "Tuyen Quang",
+			"nameIt": "Tuyen Quang",
+			"population": 36430
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Proclaimed brightness\" — quang is broad or bright, and tuyen to declare.",
+				"The Viet Minh's wartime capital was here at Tan Trao, where the August Revolution was launched in 1945.",
+				"Its Na Hang reserve holds one of the last populations of the Tonkin snub-nosed monkey, found only in Vietnam."
+			],
+			"it": [
+				"\"Splendore proclamato\": quang significa ampio o luminoso, e tuyen dichiarare.",
+				"La capitale del Viet Minh in tempo di guerra era qui, a Tan Trao, da dove nel 1945 partì la Rivoluzione d’agosto.",
+				"La sua riserva di Na Hang ospita una delle ultime popolazioni di rinopiteco del Tonchino, che vive solo in Vietnam."
+			],
+			"de": [
+				"„Verkündete Helligkeit“ – quang bedeutet weit oder hell, tuyen verkünden.",
+				"Die Kriegshauptstadt der Viet Minh lag hier in Tan Trao, wo 1945 die Augustrevolution ausgerufen wurde.",
+				"Sein Schutzgebiet Na Hang beherbergt eine der letzten Populationen des Tonkin-Stumpfnasenaffen, der nur in Vietnam vorkommt."
+			]
+		}
+	},
+	"lang-son": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Giang",
+			"Bắc Kạn",
+			"Cao Bằng",
+			"Quảng Ninh",
+			"Thái Nguyên"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Lạng Sơn",
+			"nameDe": "Lạng Sơn",
+			"nameIt": "Lạng Sơn",
+			"population": 148000
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Mountain pass\" — lang a village or pass, son mountain.",
+				"The Friendship Pass here has been the main land gate to China for two thousand years, and armies have used it in both directions.",
+				"The 1979 Chinese invasion destroyed the town almost completely; it was rebuilt from nothing."
+			],
+			"it": [
+				"\"Passo di montagna\": lang villaggio o passo, son montagna.",
+				"Il Passo dell’Amicizia, qui, è da duemila anni la principale porta terrestre verso la Cina, e gli eserciti l’hanno varcato in entrambe le direzioni.",
+				"L’invasione cinese del 1979 distrusse la città quasi completamente; fu ricostruita dal nulla."
+			],
+			"de": [
+				"„Bergpass“ – lang ein Dorf oder Pass, son Berg.",
+				"Der Freundschaftspass hier ist seit zweitausend Jahren das wichtigste Landtor nach China, und Armeen haben ihn in beiden Richtungen genutzt.",
+				"Die chinesische Invasion von 1979 zerstörte die Stadt fast vollständig; sie wurde aus dem Nichts wieder aufgebaut."
+			]
+		}
+	},
+	"yen-bai": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Giang",
+			"Lào Cai",
+			"Phú Thọ",
+			"Sơn La",
+			"Tuyên Quang"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Yên Bái",
+			"nameDe": "Yên Bái",
+			"nameIt": "Yên Bái",
+			"population": 96540
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"Peaceful Bai\" — yen means peaceful or safe, one of the commonest elements in Vietnamese names.",
+				"The Mu Cang Chai rice terraces here are a national monument, cut by Hmong farmers into slopes too steep for machines.",
+				"The 1930 Yen Bai mutiny against the French was crushed and its leaders guillotined, which pushed the independence movement towards communism."
+			],
+			"it": [
+				"\"Bai pacifica\": yen significa pacifico o sicuro, uno degli elementi più comuni nei nomi vietnamiti.",
+				"Le risaie a terrazza di Mu Cang Chai sono un monumento nazionale, scavate dai contadini hmong in pendii troppo ripidi per le macchine.",
+				"L’ammutinamento di Yen Bai contro i francesi, nel 1930, fu soffocato e i suoi capi ghigliottinati, cosa che spinse il movimento indipendentista verso il comunismo."
+			],
+			"de": [
+				"„Friedliches Bai“ – yen bedeutet friedlich oder sicher, eines der häufigsten Elemente in vietnamesischen Namen.",
+				"Die Reisterrassen von Mu Cang Chai hier sind ein Nationaldenkmal, von Hmong-Bauern in Hänge gehauen, die für Maschinen zu steil sind.",
+				"Die Meuterei von Yen Bai 1930 gegen die Franzosen wurde niedergeschlagen, und ihre Anführer wurden mit der Guillotine hingerichtet, was die Unabhängigkeitsbewegung zum Kommunismus drängte."
+			]
+		}
+	},
+	"ien-bien": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Lai Châu",
+			"Sơn La"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Luan Chau",
+			"nameDe": "Luan Chau",
+			"nameIt": "Luan Chau",
+			"population": 7335
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"Border administration\" — the name of a garrison town on the Lao frontier.",
+				"Dien Bien Phu here is where the Viet Minh beat the French in 1954, ending colonial rule in Indochina.",
+				"The Vietnamese dragged artillery over mountains by hand to positions the French thought impossible, which decided the battle."
+			],
+			"it": [
+				"\"Amministrazione di frontiera\": il nome di una città di guarnigione sul confine con il Laos.",
+				"È qui, a Dien Bien Phu, che nel 1954 il Viet Minh sconfisse i francesi, ponendo fine al dominio coloniale in Indocina.",
+				"I vietnamiti trascinarono a mano l’artiglieria oltre le montagne fino a posizioni che i francesi ritenevano impossibili, e questo decise la battaglia."
+			],
+			"de": [
+				"„Grenzverwaltung“ – der Name einer Garnisonsstadt an der laotischen Grenze.",
+				"Dien Bien Phu ist der Ort, an dem die Viet Minh 1954 die Franzosen schlugen und die Kolonialherrschaft in Indochina beendeten.",
+				"Die Vietnamesen schleppten Artillerie von Hand über Berge zu Stellungen, die die Franzosen für unmöglich hielten, was die Schlacht entschied."
+			]
+		}
+	},
+	"thai-nguyen": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Giang",
+			"Bắc Kạn",
+			"Hà Nội",
+			"Lạng Sơn",
+			"Tuyên Quang",
+			"Vĩnh Phúc"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Thái Nguyên",
+			"nameDe": "Thái Nguyên",
+			"nameIt": "Thái Nguyên",
+			"population": 500000
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Clear source\" or \"peaceful plain\" — thai meaning great or peaceful, nguyen a source or plain.",
+				"Its tan cuong tea is the most prized green tea in Vietnam.",
+				"It was the site of the country's first integrated steelworks, built with Chinese help in the 1960s."
+			],
+			"it": [
+				"\"Sorgente limpida\" o \"pianura pacifica\": thai significa grande o pacifico, nguyen sorgente o pianura.",
+				"Il suo tè tan cuong è il tè verde più pregiato del Vietnam.",
+				"Qui sorse il primo stabilimento siderurgico a ciclo integrale del paese, costruito con l’aiuto cinese negli anni Sessanta."
+			],
+			"de": [
+				"„Klare Quelle“ oder „friedliche Ebene“ – thai bedeutet groß oder friedlich, nguyen eine Quelle oder Ebene.",
+				"Sein Tan-Cuong-Tee ist der begehrteste Grüntee Vietnams.",
+				"Hier stand das erste integrierte Stahlwerk des Landes, in den 1960er-Jahren mit chinesischer Hilfe gebaut."
+			]
+		}
+	},
+	"bac-giang": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Ninh",
+			"Hà Nội",
+			"Hải Dương",
+			"Lạng Sơn",
+			"Quảng Ninh",
+			"Thái Nguyên"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Bắc Giang",
+			"nameDe": "Bắc Giang",
+			"nameIt": "Bắc Giang",
+			"population": 53728
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Northern river\" — north of the Cau river.",
+				"It grows more lychees than any other province, and the Luc Ngan harvest is a national event.",
+				"The Yen Tu range on its border holds the Truc Lam Buddhist sect's mountain monasteries, founded by a king who abdicated to become a monk."
+			],
+			"it": [
+				"\"Fiume del nord\": a nord del fiume Cau.",
+				"Produce più litchi di qualsiasi altra provincia, e il raccolto di Luc Ngan è un evento nazionale.",
+				"La catena di Yen Tu, al suo confine, ospita i monasteri di montagna della setta buddhista Truc Lam, fondata da un re che abdicò per farsi monaco."
+			],
+			"de": [
+				"„Nördlicher Fluss“ – nördlich des Flusses Cau.",
+				"Hier werden mehr Litschis angebaut als in jeder anderen Provinz, und die Ernte von Luc Ngan ist ein nationales Ereignis.",
+				"Das Yen-Tu-Gebirge an der Grenze birgt die Bergklöster der buddhistischen Truc-Lam-Schule, gegründet von einem König, der abdankte, um Mönch zu werden."
+			]
+		}
+	},
+	"vinh-phuc": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Nội",
+			"Phú Thọ",
+			"Thái Nguyên",
+			"Tuyên Quang"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Eternal happiness\" — vinh eternal, phuc happiness or blessing.",
+				"Tam Dao in it was another French hill station, at 900 m with a cool climate an hour from Hanoi.",
+				"It is one of the most industrialised northern provinces, with Honda and Toyota plants."
+			],
+			"it": [
+				"\"Felicità eterna\": vinh eterno, phuc felicità o benedizione.",
+				"Tam Dao era un’altra stazione climatica francese, a 900 m, con un clima fresco a un’ora da Hanoi.",
+				"È una delle province più industrializzate del nord, con stabilimenti Honda e Toyota."
+			],
+			"de": [
+				"„Ewiges Glück“ – vinh ewig, phuc Glück oder Segen.",
+				"Tam Dao war eine weitere französische Bergstation, auf 900 m mit kühlem Klima, eine Stunde von Hanoi entfernt.",
+				"Sie gehört zu den am stärksten industrialisierten Provinzen des Nordens, mit Werken von Honda und Toyota."
+			]
+		}
+	},
+	"phu-tho": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Nội",
+			"Hòa Bình",
+			"Sơn La",
+			"Tuyên Quang",
+			"Vĩnh Phúc",
+			"Yên Bái"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Việt Trì",
+			"nameDe": "Việt Trì",
+			"nameIt": "Việt Trì",
+			"population": 350000
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Rich and long-lived\" — phu rich, tho longevity.",
+				"The Hung kings, the legendary founders of Vietnam, are said to have ruled from here, and their temple hosts the national ancestral festival.",
+				"Xoan singing from this province is on the UNESCO intangible heritage list."
+			],
+			"it": [
+				"\"Ricco e longevo\": phu ricco, tho longevità.",
+				"Si dice che i re Hung, leggendari fondatori del Vietnam, regnassero da qui, e il loro tempio ospita la festa nazionale degli antenati.",
+				"Il canto xoan di questa provincia è nella lista UNESCO del patrimonio immateriale."
+			],
+			"de": [
+				"„Reich und langlebig“ – phu reich, tho Langlebigkeit.",
+				"Die Hung-Könige, die legendären Gründer Vietnams, sollen von hier aus geherrscht haben, und ihr Tempel ist Schauplatz des nationalen Ahnenfestes.",
+				"Der Xoan-Gesang dieser Provinz steht auf der UNESCO-Liste des immateriellen Kulturerbes."
+			]
+		}
+	},
+	"son-la": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Điện Biên",
+			"Hòa Bình",
+			"Lai Châu",
+			"Lào Cai",
+			"Phú Thọ",
+			"Thanh Hóa",
+			"Yên Bái"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sơn La",
+			"nameDe": "Sơn La",
+			"nameIt": "Sơn La",
+			"population": 19054
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"Mountain La\" — son mountain, La the river.",
+				"The Son La dam is the largest hydroelectric plant in south-east Asia.",
+				"The French prison here held Vietnamese political prisoners including several future leaders, and is now a museum."
+			],
+			"it": [
+				"\"Montagna La\": son montagna, La il fiume.",
+				"La diga di Son La è la più grande centrale idroelettrica del Sud-est asiatico.",
+				"Il carcere francese di qui rinchiuse prigionieri politici vietnamiti, tra cui diversi futuri dirigenti, ed è oggi un museo."
+			],
+			"de": [
+				"„Berg La“ – son Berg, La der Fluss.",
+				"Der Son-La-Damm ist das größte Wasserkraftwerk Südostasiens.",
+				"Im französischen Gefängnis hier saßen vietnamesische politische Gefangene, darunter mehrere spätere Führungspersönlichkeiten; heute ist es ein Museum."
+			]
+		}
+	},
+	"quang-ninh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Giang",
+			"Hải Dương",
+			"Hải Phòng",
+			"Lạng Sơn"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Hong Gai",
+			"nameDe": "Hạ Long",
+			"nameIt": "Hạ Long",
+			"population": 172915
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Broad tranquillity\" — quang broad, ninh peaceful.",
+				"Ha Long Bay is here — \"descending dragon\", from a legend of dragons spitting jewels that became the 1,600 limestone islands.",
+				"It holds most of Vietnam's coal, mined since the French period, and the province borders China."
+			],
+			"it": [
+				"\"Ampia tranquillità\": quang ampio, ninh pacifico.",
+				"Qui si trova la baia di Ha Long, \"drago che scende\": secondo la leggenda, i gioielli sputati dai draghi divennero le sue 1.600 isole calcaree.",
+				"Custodisce la maggior parte del carbone del Vietnam, estratto fin dall’epoca francese, e la provincia confina con la Cina."
+			],
+			"de": [
+				"„Weite Ruhe“ – quang weit, ninh friedlich.",
+				"Die Ha-Long-Bucht liegt hier – „herabsteigender Drache“, nach einer Legende, in der Drachen Juwelen spuckten, die zu den 1.600 Kalksteininseln wurden.",
+				"Hier liegt der größte Teil von Vietnams Kohle, seit der französischen Zeit abgebaut, und die Provinz grenzt an China."
+			]
+		}
+	},
+	"bac-ninh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Giang",
+			"Hà Nội",
+			"Hải Dương",
+			"Hưng Yên"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Northern tranquillity\".",
+				"The smallest province in Vietnam by area, and the most densely populated after the cities.",
+				"Quan ho, its call-and-response love duets sung between villages, is a UNESCO heritage item, and Samsung's largest phone factories are here."
+			],
+			"it": [
+				"\"Tranquillità del nord\".",
+				"La provincia più piccola del Vietnam per superficie, e la più densamente popolata dopo le città.",
+				"Il quan ho, i suoi duetti d’amore a botta e risposta cantati tra villaggi, è patrimonio UNESCO, e qui ci sono le più grandi fabbriche di telefoni di Samsung."
+			],
+			"de": [
+				"„Nördliche Ruhe“.",
+				"Die flächenmäßig kleinste Provinz Vietnams und nach den Städten die am dichtesten besiedelte.",
+				"Quan ho, ihre zwischen Dörfern gesungenen Liebesduette im Wechselgesang, ist ein UNESCO-Kulturerbe, und die größten Handyfabriken von Samsung stehen hier."
+			]
+		}
+	},
+	"ha-noi": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Giang",
+			"Bắc Ninh",
+			"Hà Nam",
+			"Hòa Bình",
+			"Hưng Yên",
+			"Phú Thọ",
+			"Thái Nguyên",
+			"Vĩnh Phúc"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Hanoi",
+			"nameDe": "Hanoi",
+			"nameIt": "Hanoi",
+			"population": 4378000
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Inside the rivers\" — ha river, noi inside: the city sits in the bend of the Red River.",
+				"It has been a capital on and off since 1010, when a king saw a dragon rise and named it Thang Long, ascending dragon.",
+				"Its Temple of Literature, founded in 1070, was Vietnam's first university, and the names of its doctoral graduates are carved on stone tortoises."
+			],
+			"it": [
+				"\"Dentro i fiumi\" (ha fiume, noi dentro): la città sorge nell’ansa del fiume Rosso.",
+				"È stata capitale a fasi alterne dal 1010, quando un re vide levarsi un drago e la chiamò Thang Long, \"drago che si innalza\".",
+				"Il suo Tempio della Letteratura, fondato nel 1070, fu la prima università del Vietnam, e i nomi dei suoi dottori sono incisi su tartarughe di pietra."
+			],
+			"de": [
+				"„Innerhalb der Flüsse“ – ha Fluss, noi innerhalb: Die Stadt liegt in der Biegung des Roten Flusses.",
+				"Seit 1010 ist sie mit Unterbrechungen Hauptstadt; damals sah ein König einen Drachen aufsteigen und nannte sie Thang Long, aufsteigender Drache.",
+				"Ihr 1070 gegründeter Literaturtempel war Vietnams erste Universität, und die Namen seiner Doktorabsolventen sind in steinerne Schildkröten gemeißelt."
+			]
+		}
+	},
+	"hai-duong": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bắc Giang",
+			"Bắc Ninh",
+			"Hải Phòng",
+			"Hưng Yên",
+			"Quảng Ninh",
+			"Thái Bình"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Hai Duong",
+			"nameDe": "Hải Dương",
+			"nameIt": "Hải Dương",
+			"population": 58030
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Sea ocean\" or \"eastern sea\" — hai sea, duong ocean.",
+				"Its green bean cake, banh dau xanh, is the standard gift brought back from the province.",
+				"Chu Dau pottery from here was exported across Asia in the 1400s, and a wreck off central Vietnam yielded 240,000 pieces."
+			],
+			"it": [
+				"\"Mare oceano\" o \"mare orientale\": hai mare, duong oceano.",
+				"Il suo dolcetto di fagioli verdi, banh dau xanh, è il regalo d’obbligo per chi torna dalla provincia.",
+				"Le ceramiche di Chu Dau prodotte qui erano esportate in tutta l’Asia nel Quattrocento, e da un relitto al largo del Vietnam centrale ne sono stati recuperati 240.000 pezzi."
+			],
+			"de": [
+				"„Meer-Ozean“ oder „Ostmeer“ – hai Meer, duong Ozean.",
+				"Sein grüner Bohnenkuchen, banh dau xanh, ist das übliche Mitbringsel aus der Provinz.",
+				"Chu-Dau-Keramik von hier wurde im 15. Jahrhundert in ganz Asien exportiert, und ein Wrack vor Zentralvietnam brachte 240.000 Stücke zutage."
+			]
+		}
+	},
+	"hung-yen": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Bắc Ninh",
+			"Hà Nam",
+			"Hà Nội",
+			"Hải Dương",
+			"Thái Bình"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Flourishing peace\" — hung to flourish, yen peaceful.",
+				"Pho Hien here was a major international port in the 1600s, with Dutch, Japanese and Chinese quarters — the saying ran \"first Kinh Ky, second Pho Hien\".",
+				"The river silted up and the port died, which is why an inland farming province was once Vietnam's second city."
+			],
+			"it": [
+				"\"Pace fiorente\": hung fiorire, yen pacifico.",
+				"Pho Hien, qui, era un grande porto internazionale nel Seicento, con quartieri olandese, giapponese e cinese: il detto era \"primo Kinh Ky, secondo Pho Hien\".",
+				"Il fiume si insabbiò e il porto morì: ecco perché una provincia agricola dell’interno fu un tempo la seconda città del Vietnam."
+			],
+			"de": [
+				"„Blühender Frieden“ – hung gedeihen, yen friedlich.",
+				"Pho Hien war hier im 17. Jahrhundert ein bedeutender internationaler Hafen mit niederländischen, japanischen und chinesischen Vierteln – das Sprichwort lautete „erstens Kinh Ky, zweitens Pho Hien“.",
+				"Der Fluss versandete und der Hafen verfiel, weshalb eine Agrarprovinz im Landesinneren einst Vietnams zweitwichtigste Stadt besaß."
+			]
+		}
+	},
+	"hai-phong": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hải Dương",
+			"Quảng Ninh",
+			"Thái Bình"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Haiphong",
+			"nameDe": "Hải Phòng",
+			"nameIt": "Haiphong",
+			"population": 1969000
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Coastal defence\" — hai sea, phong to guard.",
+				"The third largest city and the main port of the north.",
+				"Cat Ba island off it holds the golden-headed langur, of which about 70 remain — one of the rarest primates in the world."
+			],
+			"it": [
+				"\"Difesa costiera\": hai mare, phong custodire.",
+				"La terza città del paese e il principale porto del nord.",
+				"L’isola di Cat Ba, al largo, ospita il langur dalla testa dorata, di cui restano circa 70 esemplari: uno dei primati più rari al mondo."
+			],
+			"de": [
+				"„Küstenverteidigung“ – hai Meer, phong bewachen.",
+				"Die drittgrößte Stadt und der wichtigste Hafen des Nordens.",
+				"Auf der Insel Cat Ba vor ihr lebt der Goldkopf-Langur, von dem noch etwa 70 übrig sind – einer der seltensten Primaten der Welt."
+			]
+		}
+	},
+	"hoa-binh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Nam",
+			"Hà Nội",
+			"Ninh Bình",
+			"Phú Thọ",
+			"Sơn La",
+			"Thanh Hóa"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Hoa Binh",
+			"nameDe": "Hòa Bình",
+			"nameIt": "Hòa Bình",
+			"population": 105260
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Peace\" — hoa harmony, binh peace.",
+				"The Hoabinhian culture is named after this province: stone tools found here defined a whole prehistoric period across south-east Asia.",
+				"It is the heartland of the Muong people, whose language is the closest living relative of Vietnamese."
+			],
+			"it": [
+				"\"Pace\": hoa armonia, binh pace.",
+				"La cultura hoabinhiana prende il nome da questa provincia: gli utensili di pietra trovati qui hanno definito un intero periodo preistorico in tutto il Sud-est asiatico.",
+				"È la terra d’origine dei Muong, la cui lingua è la parente vivente più stretta del vietnamita."
+			],
+			"de": [
+				"„Frieden“ – hoa Harmonie, binh Frieden.",
+				"Die Hoabinh-Kultur ist nach dieser Provinz benannt: Steinwerkzeuge, die hier gefunden wurden, bestimmten eine ganze vorgeschichtliche Epoche in Südostasien.",
+				"Sie ist das Kernland des Volkes der Muong, dessen Sprache die engste lebende Verwandte des Vietnamesischen ist."
+			]
+		}
+	},
+	"ha-nam": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Nội",
+			"Hòa Bình",
+			"Hưng Yên",
+			"Nam Định",
+			"Ninh Bình",
+			"Thái Bình"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"South of the river\" — ha river, nam south.",
+				"Tam Chuc in it is one of the largest Buddhist complexes in the world by area.",
+				"It is a small delta province, almost entirely rice, an hour south of Hanoi."
+			],
+			"it": [
+				"\"A sud del fiume\": ha fiume, nam sud.",
+				"Tam Chuc è uno dei complessi buddhisti più grandi del mondo per superficie.",
+				"È una piccola provincia del delta, quasi tutta risaie, un’ora a sud di Hanoi."
+			],
+			"de": [
+				"„Südlich des Flusses“ – ha Fluss, nam Süden.",
+				"Tam Chuc in der Provinz ist eine der flächenmäßig größten buddhistischen Anlagen der Welt.",
+				"Sie ist eine kleine Deltaprovinz, fast ausschließlich Reis, eine Stunde südlich von Hanoi."
+			]
+		}
+	},
+	"thai-binh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Nam",
+			"Hải Dương",
+			"Hải Phòng",
+			"Hưng Yên",
+			"Nam Định"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Thái Bình",
+			"nameDe": "Thái Bình",
+			"nameIt": "Thái Bình",
+			"population": 210000
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Great peace\" — a name that has been used for the region since the eleventh century.",
+				"Entirely flat delta with no mountains and no forest, and among the most intensively farmed land in Asia.",
+				"It has the highest rice yield per hectare in Vietnam and sends migrant workers all over the country."
+			],
+			"it": [
+				"\"Grande pace\": un nome usato per la regione fin dall’XI secolo.",
+				"Un delta tutto pianeggiante, senza montagne né foreste, e tra le terre coltivate più intensamente dell’Asia.",
+				"Ha la resa di riso per ettaro più alta del Vietnam e manda lavoratori migranti in tutto il paese."
+			],
+			"de": [
+				"„Großer Frieden“ – ein Name, der seit dem elften Jahrhundert für die Region verwendet wird.",
+				"Ein völlig flaches Delta ohne Berge und ohne Wald, und eines der am intensivsten bewirtschafteten Gebiete Asiens.",
+				"Sie hat den höchsten Reisertrag pro Hektar in Vietnam und schickt Wanderarbeiter in das ganze Land."
+			]
+		}
+	},
+	"nam-inh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Nam",
+			"Ninh Bình",
+			"Thái Bình"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Nam Định",
+			"nameDe": "Nam Định",
+			"nameIt": "Nam Dinh",
+			"population": 243186
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Southern settlement\" — nam south, dinh a settled place.",
+				"It was the home and second capital of the Tran dynasty, which beat three Mongol invasions in the 1200s, once by planting iron-tipped stakes in a riverbed.",
+				"Phat Diem cathedral nearby is built in Vietnamese temple style with curved roofs, and the province has the country's largest Catholic population."
+			],
+			"it": [
+				"\"Insediamento del sud\": nam sud, dinh luogo di insediamento.",
+				"Fu la terra d’origine e la seconda capitale della dinastia Tran, che respinse tre invasioni mongole nel Duecento, una volta piantando pali dalla punta di ferro nel letto di un fiume.",
+				"La cattedrale di Phat Diem, poco lontano, è costruita nello stile dei templi vietnamiti con tetti ricurvi, e la provincia ha la più numerosa popolazione cattolica del paese."
+			],
+			"de": [
+				"„Südliche Siedlung“ – nam Süden, dinh ein besiedelter Ort.",
+				"Sie war die Heimat und zweite Hauptstadt der Tran-Dynastie, die im 13. Jahrhundert drei mongolische Invasionen abwehrte, einmal durch eisenbeschlagene Pfähle im Flussbett.",
+				"Die Kathedrale Phat Diem in der Nähe ist im vietnamesischen Tempelstil mit geschwungenen Dächern gebaut, und die Provinz hat die größte katholische Bevölkerung des Landes."
+			]
+		}
+	},
+	"ninh-binh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Nam",
+			"Hòa Bình",
+			"Nam Định",
+			"Thanh Hóa"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Ninh Bình",
+			"nameDe": "Ninh Bình",
+			"nameIt": "Ninh Bình",
+			"population": 130517
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Tranquil peace\".",
+				"Trang An here is a UNESCO site of limestone towers and river caves, and Hoa Lu was Vietnam's capital in the tenth century.",
+				"It is called Ha Long Bay on land, and the caves are rowed through by boatwomen using their feet on the oars."
+			],
+			"it": [
+				"\"Pace tranquilla\".",
+				"Trang An è un sito UNESCO di torri calcaree e grotte fluviali, e Hoa Lu fu la capitale del Vietnam nel X secolo.",
+				"La chiamano la baia di Ha Long sulla terraferma, e le grotte si attraversano in barca, spinti da rematrici che manovrano i remi con i piedi."
+			],
+			"de": [
+				"„Ruhiger Frieden“.",
+				"Trang An hier ist ein UNESCO-Welterbe aus Kalksteintürmen und Flusshöhlen, und Hoa Lu war im zehnten Jahrhundert Vietnams Hauptstadt.",
+				"Man nennt sie die Ha-Long-Bucht an Land, und durch die Höhlen rudern Bootsfrauen, die die Ruder mit den Füßen bedienen."
+			]
+		}
+	},
+	"thanh-hoa": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hòa Bình",
+			"Nghệ An",
+			"Ninh Bình",
+			"Sơn La"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Thanh Hóa",
+			"nameDe": "Thanh Hóa",
+			"nameIt": "Thanh Hóa",
+			"population": 197551
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Pure harmony\" — thanh clear or pure, hoa harmony.",
+				"The Dong Son culture, which made Vietnam's great bronze drums from about 600 BC, is named after a village in this province.",
+				"The Ho dynasty citadel here, built in 1397 from enormous stone blocks, is a UNESCO site."
+			],
+			"it": [
+				"\"Pura armonia\": thanh limpido o puro, hoa armonia.",
+				"La cultura di Dong Son, che dal 600 a.C. circa produsse i grandi tamburi di bronzo del Vietnam, prende il nome da un villaggio di questa provincia.",
+				"La cittadella della dinastia Ho, costruita nel 1397 con enormi blocchi di pietra, è un sito UNESCO."
+			],
+			"de": [
+				"„Reine Harmonie“ – thanh klar oder rein, hoa Harmonie.",
+				"Die Dong-Son-Kultur, die ab etwa 600 v. Chr. Vietnams große Bronzetrommeln herstellte, ist nach einem Dorf in dieser Provinz benannt.",
+				"Die Zitadelle der Ho-Dynastie hier, 1397 aus riesigen Steinblöcken gebaut, ist ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"nghe-an": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Tĩnh",
+			"Thanh Hóa"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Vinh",
+			"nameDe": "Vinh",
+			"nameIt": "Vinh",
+			"population": 593645
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Peaceful Nghe\" — an, peace, on an older regional name.",
+				"Ho Chi Minh was born here in 1890, in a village of thatched houses now preserved.",
+				"The largest province in Vietnam by area, running from the sea to the Lao border."
+			],
+			"it": [
+				"\"Nghe pacifica\": an, pace, aggiunto a un antico nome regionale.",
+				"Ho Chi Minh nacque qui nel 1890, in un villaggio di case col tetto di paglia oggi conservato.",
+				"La provincia più grande del Vietnam per superficie, dal mare fino al confine con il Laos."
+			],
+			"de": [
+				"„Friedliches Nghe“ – an, Frieden, an einen älteren Regionsnamen angehängt.",
+				"Ho Chi Minh wurde hier 1890 in einem Dorf mit strohgedeckten Häusern geboren, das heute erhalten ist.",
+				"Die flächenmäßig größte Provinz Vietnams, die vom Meer bis zur laotischen Grenze reicht."
+			]
+		}
+	},
+	"ha-tinh": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Nghệ An",
+			"Quảng Bình"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Hà Tĩnh",
+			"nameDe": "Hà Tĩnh",
+			"nameIt": "Hà Tĩnh",
+			"population": 165396
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"Quiet river\" — ha river, tinh quiet.",
+				"Nguyen Du, who wrote the Tale of Kieu — the poem every Vietnamese can quote — was from here.",
+				"The Ke Go reserve holds several bird species found nowhere else, and the province was the site of a major 2016 industrial marine pollution disaster."
+			],
+			"it": [
+				"\"Fiume quieto\": ha fiume, tinh quieto.",
+				"Era di qui Nguyen Du, autore del Racconto di Kieu, il poema che ogni vietnamita sa citare.",
+				"La riserva di Ke Go ospita diverse specie di uccelli che non vivono altrove, e nel 2016 la provincia fu teatro di un grave disastro di inquinamento marino industriale."
+			],
+			"de": [
+				"„Stiller Fluss“ – ha Fluss, tinh still.",
+				"Nguyen Du, der das „Kieu-Epos“ schrieb – das Gedicht, das jeder Vietnamese zitieren kann –, stammte von hier.",
+				"Das Schutzgebiet Ke Go beherbergt mehrere Vogelarten, die nirgendwo sonst vorkommen, und die Provinz war 2016 Schauplatz einer schweren industriellen Meeresverschmutzung."
+			]
+		}
+	},
+	"quang-binh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hà Tĩnh",
+			"Quảng Trị"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Đồng Hới",
+			"nameDe": "Đồng Hới",
+			"nameIt": "Dong Hoi",
+			"population": 189265
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"Broad peace\".",
+				"Son Doong in it is the largest cave passage in the world, big enough to hold a New York block, with its own jungle and clouds inside.",
+				"The province is only 50 km wide at Vietnam's narrowest point, and the Ho Chi Minh trail ran through its mountains."
+			],
+			"it": [
+				"\"Ampia pace\".",
+				"Son Doong è la più grande galleria di grotta del mondo, abbastanza vasta da contenere un isolato di New York, con una giungla e nuvole proprie al suo interno.",
+				"La provincia è larga solo 50 km nel punto più stretto del Vietnam, e la pista di Ho Chi Minh attraversava le sue montagne."
+			],
+			"de": [
+				"„Weiter Frieden“.",
+				"Son Doong in der Provinz ist der größte Höhlengang der Welt, groß genug für einen New Yorker Straßenblock, mit eigenem Dschungel und eigenen Wolken im Inneren.",
+				"Die Provinz ist an Vietnams schmalster Stelle nur 50 km breit, und der Ho-Chi-Minh-Pfad verlief durch ihre Berge."
+			]
+		}
+	},
+	"quang-tri": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Quảng Bình",
+			"Thừa Thiên Huế"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Quảng Trị",
+			"nameDe": "Quảng Trị",
+			"nameIt": "Quảng Trị",
+			"population": 72722
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"Broad governance\".",
+				"The seventeenth parallel ran through it, so this province was the Demilitarised Zone dividing Vietnam from 1954 to 1975.",
+				"The Vinh Moc tunnels here sheltered a whole village underground for six years, with a maternity room where seventeen children were born."
+			],
+			"it": [
+				"\"Ampio governo\".",
+				"Il diciassettesimo parallelo la attraversava, e così dal 1954 al 1975 questa provincia fu la zona smilitarizzata che divideva il Vietnam.",
+				"I tunnel di Vinh Moc ospitarono sottoterra un intero villaggio per sei anni, con una sala parto dove nacquero diciassette bambini."
+			],
+			"de": [
+				"„Weite Verwaltung“.",
+				"Der siebzehnte Breitengrad verlief durch sie, sodass diese Provinz von 1954 bis 1975 die entmilitarisierte Zone war, die Vietnam teilte.",
+				"Die Tunnel von Vinh Moc boten hier einem ganzen Dorf sechs Jahre lang unterirdisch Schutz, mit einem Entbindungsraum, in dem siebzehn Kinder geboren wurden."
+			]
+		}
+	},
+	"thua-thien-hue": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Đà Nẵng",
+			"Quảng Nam",
+			"Quảng Trị"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Hue",
+			"nameDe": "Huế",
+			"nameIt": "Huế",
+			"population": 950000
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Hue is probably a worn-down form of Thuan Hoa, the old regional name; thua thien means \"receiving heaven\".",
+				"Hue was the imperial capital from 1802 to 1945, and its citadel and tombs are a UNESCO site.",
+				"Its court music, nha nhac, is another UNESCO heritage item, and the city's cuisine is the most refined in Vietnam."
+			],
+			"it": [
+				"Hue è probabilmente una forma consumata dal tempo di Thuan Hoa, l’antico nome della regione; thua thien significa \"che riceve il cielo\".",
+				"Hue fu la capitale imperiale dal 1802 al 1945, e la sua cittadella e le sue tombe sono un sito UNESCO.",
+				"Anche la sua musica di corte, nha nhac, è patrimonio UNESCO, e la cucina della città è la più raffinata del Vietnam."
+			],
+			"de": [
+				"Hue ist wahrscheinlich eine abgeschliffene Form von Thuan Hoa, dem alten Regionsnamen; thua thien bedeutet „den Himmel empfangend“.",
+				"Hue war von 1802 bis 1945 die Kaiserstadt, und seine Zitadelle und die Kaisergräber sind ein UNESCO-Welterbe.",
+				"Seine Hofmusik, nha nhac, ist ein weiteres UNESCO-Kulturerbe, und die Küche der Stadt ist die raffinierteste Vietnams."
+			]
+		}
+	},
+	"a-nang": {
+		"kind": "region",
+		"type": "City|Municipality|Thanh Pho",
+		"borders": [
+			"Quảng Nam",
+			"Thừa Thiên Huế"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Da Nang",
+			"nameDe": "Đà Nẵng",
+			"nameIt": "Da Nang",
+			"population": 1000000
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Probably from Cham daknan, \"big river mouth\" — one of the Cham names that survive along this coast.",
+				"The Marble Mountains here are five limestone hills named for the five elements, honeycombed with caves and shrines.",
+				"The first American combat troops in Vietnam landed on its beach in 1965, and the city is now the country's most liveable by common consent."
+			],
+			"it": [
+				"Probabilmente dal cham daknan, \"grande foce\": uno dei nomi cham che sopravvivono lungo questa costa.",
+				"Le Montagne di Marmo sono cinque colline calcaree intitolate ai cinque elementi, traforate di grotte e santuari.",
+				"Le prime truppe combattenti americane in Vietnam sbarcarono sulla sua spiaggia nel 1965, e oggi la città è per comune consenso la più vivibile del paese."
+			],
+			"de": [
+				"Wahrscheinlich vom Cham daknan, „große Flussmündung“ – einer der Cham-Namen, die an dieser Küste überdauert haben.",
+				"Die Marmorberge hier sind fünf Kalksteinhügel, nach den fünf Elementen benannt und von Höhlen und Schreinen durchzogen.",
+				"Die ersten amerikanischen Kampftruppen in Vietnam landeten 1965 an seinem Strand, und die Stadt gilt heute allgemein als die lebenswerteste des Landes."
+			]
+		}
+	},
+	"quang-nam": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Đà Nẵng",
+			"Kon Tum",
+			"Quảng Ngãi",
+			"Thừa Thiên Huế"
+		],
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"\"Broad south\" — the southern expansion of the Vietnamese state into Cham territory.",
+				"Hoi An in it was an international port from the 1500s and is preserved almost intact as a UNESCO site.",
+				"My Son nearby is a complex of Cham Hindu temples built between the 4th and 14th centuries, also UNESCO-listed."
+			],
+			"it": [
+				"\"Ampio sud\": l’espansione verso sud dello Stato vietnamita in territorio cham.",
+				"Hoi An fu un porto internazionale dal Cinquecento ed è conservata quasi intatta come sito UNESCO.",
+				"My Son, poco lontano, è un complesso di templi indù cham costruiti tra il IV e il XIV secolo, anch’esso patrimonio UNESCO."
+			],
+			"de": [
+				"„Weiter Süden“ – die Ausdehnung des vietnamesischen Staates nach Süden in das Gebiet der Cham.",
+				"Hoi An war ab dem 16. Jahrhundert ein internationaler Hafen und ist fast unversehrt als UNESCO-Welterbe erhalten.",
+				"My Son in der Nähe ist eine Anlage hinduistischer Cham-Tempel aus dem 4. bis 14. Jahrhundert, ebenfalls auf der UNESCO-Liste."
+			]
+		}
+	},
+	"quang-ngai": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bình Định",
+			"Gia Lai",
+			"Kon Tum",
+			"Quảng Nam"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Quảng Ngãi",
+			"nameDe": "Quảng Ngãi",
+			"nameIt": "Quảng Ngãi",
+			"population": 250000
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"\"Broad Ngai\" — quang broad again.",
+				"The My Lai massacre took place here in 1968, and the site is a memorial.",
+				"Ly Son island off its coast grows garlic in sand carried up from the beach, and was a base for the Hoang Sa flotilla that claimed the Paracels."
+			],
+			"it": [
+				"\"Ampio Ngai\": di nuovo quang, ampio.",
+				"Qui avvenne nel 1968 il massacro di My Lai, e il luogo è oggi un memoriale.",
+				"L’isola di Ly Son, al largo della sua costa, coltiva l’aglio nella sabbia portata su dalla spiaggia, e fu la base della flottiglia di Hoang Sa che rivendicò le isole Paracelso."
+			],
+			"de": [
+				"„Weites Ngai“ – wieder quang, weit.",
+				"Das Massaker von My Lai fand hier 1968 statt, und der Ort ist eine Gedenkstätte.",
+				"Auf der Insel Ly Son vor ihrer Küste wird Knoblauch in Sand angebaut, der vom Strand hinaufgetragen wird, und sie war Stützpunkt der Flottille Hoang Sa, die die Paracel-Inseln beanspruchte."
+			]
+		}
+	},
+	"kon-tum": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Gia Lai",
+			"Quảng Nam",
+			"Quảng Ngãi"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Kon Tum",
+			"nameDe": "Kon Tum",
+			"nameIt": "Kon Tum",
+			"population": 105489
+		},
+		"peak": {
+			"name": "Ngoc Linh",
+			"elevation": 2598
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Bahnar: kon means village and tum a lake — \"the village by the lake\".",
+				"One of the most ethnically diverse provinces, with Bahnar, Sedang, Gia Rai and Gie Trieng communities.",
+				"Its wooden cathedral, built by the French in 1913 in local stilt-house style, is one of the most unusual churches in Asia."
+			],
+			"it": [
+				"Dal bahnar: kon significa villaggio e tum lago, \"il villaggio sul lago\".",
+				"Una delle province più varie per etnie, con comunità bahnar, sedang, gia rai e gie trieng.",
+				"La sua cattedrale di legno, costruita dai francesi nel 1913 nello stile locale delle case su palafitte, è una delle chiese più insolite dell’Asia."
+			],
+			"de": [
+				"Vom Bahnar: kon bedeutet Dorf und tum See – „das Dorf am See“.",
+				"Eine der ethnisch vielfältigsten Provinzen, mit Bahnar-, Sedang-, Gia-Rai- und Gie-Trieng-Gemeinschaften.",
+				"Seine hölzerne Kathedrale, 1913 von den Franzosen im örtlichen Stil der Pfahlhäuser gebaut, ist eine der ungewöhnlichsten Kirchen Asiens."
+			]
+		}
+	},
+	"binh-inh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Gia Lai",
+			"Phú Yên",
+			"Quảng Ngãi"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Qui Nhon",
+			"nameDe": "Quy Nhơn",
+			"nameIt": "Qui Nhon",
+			"population": 805290
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"\"Pacified and settled\" — binh peace, dinh settled: a name given after the region was taken from Champa.",
+				"The Tay Son brothers, who overthrew both ruling houses and briefly united Vietnam in the 1780s, came from here.",
+				"Its Cham towers at Banh It and Duong Long are among the best preserved anywhere."
+			],
+			"it": [
+				"\"Pacificato e stabilito\" (binh pace, dinh stabilito): un nome dato dopo che la regione fu strappata al Champa.",
+				"Venivano da qui i fratelli Tay Son, che rovesciarono entrambe le casate regnanti e negli anni Ottanta del Settecento unificarono per breve tempo il Vietnam.",
+				"Le sue torri cham di Banh It e Duong Long sono tra le meglio conservate in assoluto."
+			],
+			"de": [
+				"„Befriedet und besiedelt“ – binh Frieden, dinh besiedelt: ein Name, der gegeben wurde, nachdem die Region Champa abgenommen worden war.",
+				"Die Tay-Son-Brüder, die beide herrschenden Häuser stürzten und Vietnam in den 1780er-Jahren kurz einten, stammten von hier.",
+				"Seine Cham-Türme in Banh It und Duong Long gehören zu den am besten erhaltenen überhaupt."
+			]
+		}
+	},
+	"gia-lai": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Bình Định",
+			"Đắk Lắk",
+			"Kon Tum",
+			"Phú Yên",
+			"Quảng Ngãi"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Play Ku",
+			"nameDe": "Plei Cu",
+			"nameIt": "Pleiku",
+			"population": 142900
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From the Jarai people, whose name the Vietnamese wrote as Gia Rai.",
+				"Pleiku in it was a key base in the central highlands war, and the 1975 retreat from it began the collapse of South Vietnam.",
+				"Bien Ho, a crater lake, supplies the city's water, and the province grows coffee, pepper and rubber."
+			],
+			"it": [
+				"Dal popolo jarai, il cui nome i vietnamiti scrivevano Gia Rai.",
+				"Pleiku fu una base chiave nella guerra degli altopiani centrali, e la ritirata del 1975 da lì diede inizio al crollo del Vietnam del Sud.",
+				"Bien Ho, un lago di cratere, rifornisce d’acqua la città, e la provincia coltiva caffè, pepe e caucciù."
+			],
+			"de": [
+				"Vom Volk der Jarai, dessen Namen die Vietnamesen als Gia Rai schrieben.",
+				"Pleiku war ein wichtiger Stützpunkt im Krieg im zentralen Hochland, und der Rückzug von dort 1975 leitete den Zusammenbruch Südvietnams ein.",
+				"Bien Ho, ein Kratersee, versorgt die Stadt mit Wasser, und die Provinz baut Kaffee, Pfeffer und Kautschuk an."
+			]
+		}
+	},
+	"phu-yen": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bình Định",
+			"Đắk Lắk",
+			"Gia Lai",
+			"Khánh Hòa"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tuy Hòa",
+			"nameDe": "Tuy Hòa",
+			"nameIt": "Tuy Hoa",
+			"population": 69596
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Rich and peaceful\" — phu rich, yen peaceful.",
+				"Its Ganh Da Dia is a field of interlocking basalt columns on the shore, like the Giant's Causeway.",
+				"Its Mui Dien cape is famed as the place where mainland Vietnam sees the sunrise first."
+			],
+			"it": [
+				"\"Ricco e pacifico\": phu ricco, yen pacifico.",
+				"Il suo Ganh Da Dia è un campo di colonne di basalto incastrate l’una nell’altra sulla riva, come il Selciato del Gigante.",
+				"Il suo capo Mui Dien è famoso come il luogo dove il Vietnam continentale vede sorgere il sole per primo."
+			],
+			"de": [
+				"„Reich und friedlich“ – phu reich, yen friedlich.",
+				"Sein Ganh Da Dia ist ein Feld verzahnter Basaltsäulen am Ufer, ähnlich dem Giant’s Causeway.",
+				"Sein Kap Mui Dien gilt als der Ort, an dem das vietnamesische Festland als Erstes die Sonne aufgehen sieht."
+			]
+		}
+	},
+	"ak-lak": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Đắk Nông",
+			"Gia Lai",
+			"Khánh Hòa",
+			"Lâm Đồng",
+			"Phú Yên"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Buon Me Thuot",
+			"nameDe": "Buôn Ma Thuột",
+			"nameIt": "Buôn Ma Thuột",
+			"population": 349945
+		},
+		"peak": {
+			"name": "Chuo Yang Sin",
+			"elevation": 2420
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Rade: dak means water and lak is a lake — \"the water of Lak\".",
+				"Buon Ma Thuot here is the coffee capital of Vietnam, and Vietnam is the world's largest producer of robusta.",
+				"The gong culture of the central highlands, centred on this province, is a UNESCO heritage item."
+			],
+			"it": [
+				"Dal rade: dak significa acqua e lak è un lago, \"l’acqua di Lak\".",
+				"Buon Ma Thuot è la capitale del caffè del Vietnam, e il Vietnam è il primo produttore mondiale di robusta.",
+				"La cultura dei gong degli altopiani centrali, che ha il suo centro in questa provincia, è patrimonio UNESCO."
+			],
+			"de": [
+				"Vom Rade: dak bedeutet Wasser und lak ist ein See – „das Wasser von Lak“.",
+				"Buon Ma Thuot hier ist die Kaffeehauptstadt Vietnams, und Vietnam ist der größte Robusta-Erzeuger der Welt.",
+				"Die Gongkultur des zentralen Hochlands, deren Mittelpunkt diese Provinz ist, ist ein UNESCO-Kulturerbe."
+			]
+		}
+	},
+	"khanh-hoa": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Đắk Lắk",
+			"Lâm Đồng",
+			"Ninh Thuận",
+			"Phú Yên"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Nha Trang",
+			"nameDe": "Nha Trang",
+			"nameIt": "Nha Trang",
+			"population": 411556
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Celebration and harmony\" — khanh to celebrate.",
+				"Nha Trang in it has the best-known beach in Vietnam and a Cham tower complex, Po Nagar, still used for worship.",
+				"Its swiftlet nests, harvested from sea caves for bird's nest soup, were a royal monopoly and are still among the most expensive foods in the world."
+			],
+			"it": [
+				"\"Celebrazione e armonia\": khanh celebrare.",
+				"Nha Trang ha la spiaggia più famosa del Vietnam e un complesso di torri cham, Po Nagar, ancora usato per il culto.",
+				"I suoi nidi di salangana, raccolti nelle grotte marine per la zuppa di nidi di rondine, erano un monopolio reale e sono ancora tra i cibi più cari del mondo."
+			],
+			"de": [
+				"„Feier und Harmonie“ – khanh feiern.",
+				"Nha Trang hat den bekanntesten Strand Vietnams und eine Cham-Turmanlage, Po Nagar, die noch zur Verehrung genutzt wird.",
+				"Seine Salangannester, die für Schwalbennestsuppe aus Meereshöhlen geerntet werden, waren ein königliches Monopol und gehören noch heute zu den teuersten Lebensmitteln der Welt."
+			]
+		}
+	},
+	"ak-nong": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Bình Phước",
+			"Đắk Lắk",
+			"Lâm Đồng"
+		],
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Mnong: dak water again, plus the M'Nong people's name.",
+				"Its volcanic cave system at Krong No is the longest lava tube system in south-east Asia, found only in 2007.",
+				"Split from Dak Lak in 2004, and it grows coffee, pepper and cashews on basalt soil."
+			],
+			"it": [
+				"Dal mnong: di nuovo dak, acqua, più il nome del popolo M’Nong.",
+				"Il suo sistema di grotte vulcaniche a Krong No è il più lungo sistema di tunnel di lava del Sud-est asiatico, scoperto solo nel 2007.",
+				"Separata dal Dak Lak nel 2004, coltiva caffè, pepe e anacardi su suolo basaltico."
+			],
+			"de": [
+				"Vom Mnong: wieder dak, Wasser, plus der Name des Volkes der M’Nong.",
+				"Sein vulkanisches Höhlensystem bei Krong No ist das längste Lavaröhrensystem Südostasiens und wurde erst 2007 entdeckt.",
+				"2004 von Dak Lak abgetrennt; auf Basaltboden werden Kaffee, Pfeffer und Cashewnüsse angebaut."
+			]
+		}
+	},
+	"binh-phuoc": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bình Dương",
+			"Đắk Nông",
+			"Đồng Nai",
+			"Lâm Đồng",
+			"Tây Ninh"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Hon Quan",
+			"nameDe": "Hon Quan",
+			"nameIt": "Hớn Quản",
+			"population": 40279
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Peaceful blessing\" — binh peace, phuoc blessing.",
+				"Its Bu Gia Map park is one of the last lowland forests in southern Vietnam.",
+				"It produces most of Vietnam's cashews, and Vietnam is the world's largest cashew exporter."
+			],
+			"it": [
+				"\"Benedizione pacifica\": binh pace, phuoc benedizione.",
+				"Il suo parco di Bu Gia Map è una delle ultime foreste di pianura del Vietnam meridionale.",
+				"Produce la maggior parte degli anacardi del Vietnam, e il Vietnam è il primo esportatore mondiale di anacardi."
+			],
+			"de": [
+				"„Friedlicher Segen“ – binh Frieden, phuoc Segen.",
+				"Sein Park Bu Gia Map ist einer der letzten Tieflandwälder Südvietnams.",
+				"Hier werden die meisten Cashewnüsse Vietnams erzeugt, und Vietnam ist der größte Cashew-Exporteur der Welt."
+			]
+		}
+	},
+	"lam-ong": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bình Phước",
+			"Bình Thuận",
+			"Đắk Lắk",
+			"Đắk Nông",
+			"Đồng Nai",
+			"Khánh Hòa",
+			"Ninh Thuận"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Da Lat",
+			"nameDe": "Đà Lạt",
+			"nameIt": "Da Lat",
+			"population": 256019
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Forest of the Dong\" — lam forest, plus the Da Dong river.",
+				"Da Lat in it was built by the French as a hill station at 1,500 m and still grows Europe's vegetables and flowers for the whole country.",
+				"Its cool climate makes it Vietnam's honeymoon city, and the province produces almost all the country's artichokes and strawberries."
+			],
+			"it": [
+				"\"Foresta del Dong\": lam foresta, più il fiume Da Dong.",
+				"Da Lat fu costruita dai francesi come stazione climatica a 1.500 m e coltiva ancora ortaggi e fiori europei per tutto il paese.",
+				"Il clima fresco ne fa la città delle lune di miele del Vietnam, e la provincia produce quasi tutti i carciofi e le fragole del paese."
+			],
+			"de": [
+				"„Wald des Dong“ – lam Wald, plus der Fluss Da Dong.",
+				"Da Lat wurde hier von den Franzosen als Bergstation auf 1.500 m angelegt und liefert noch immer europäisches Gemüse und Blumen für das ganze Land.",
+				"Sein kühles Klima macht es zu Vietnams Hochzeitsreisestadt, und die Provinz erzeugt fast alle Artischocken und Erdbeeren des Landes."
+			]
+		}
+	},
+	"ninh-thuan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bình Thuận",
+			"Khánh Hòa",
+			"Lâm Đồng"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Phan Rang",
+			"nameDe": "Phan Rang–Tháp Chàm",
+			"nameIt": "Phan Rang–Tháp Chàm",
+			"population": 179773
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Tranquil and compliant\".",
+				"The driest province in Vietnam, with cactus, salt pans and vineyards — the only place in the country that grows table grapes commercially.",
+				"It has the largest remaining Cham population, who still keep their own Hindu and Bani Muslim traditions and their own new year, Kate."
+			],
+			"it": [
+				"\"Tranquillo e docile\".",
+				"La provincia più arida del Vietnam, con cactus, saline e vigneti: l’unico luogo del paese dove si coltiva uva da tavola a fini commerciali.",
+				"Ha la più numerosa popolazione cham rimasta, che conserva le proprie tradizioni indù e musulmane bani e il proprio capodanno, il Kate."
+			],
+			"de": [
+				"„Ruhig und fügsam“.",
+				"Die trockenste Provinz Vietnams, mit Kakteen, Salinen und Weinbergen – der einzige Ort des Landes, an dem Tafeltrauben kommerziell angebaut werden.",
+				"Sie hat die größte verbliebene Cham-Bevölkerung, die noch ihre eigenen hinduistischen und Bani-muslimischen Traditionen und ihr eigenes Neujahr, Kate, pflegt."
+			]
+		}
+	},
+	"tay-ninh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bình Dương",
+			"Bình Phước",
+			"Long An",
+			"Thành phố Hồ Chí Minh"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Tây Ninh",
+			"nameDe": "Tây Ninh",
+			"nameIt": "Tay Ninh",
+			"population": 126370
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Western tranquillity\" — tay west.",
+				"The Cao Dai religion was founded here in 1926 and its Great Temple canonises Victor Hugo, Sun Yat-sen and Joan of Arc among its saints.",
+				"Ba Den mountain rises 986 m straight out of the plain, the only relief for a hundred kilometres."
+			],
+			"it": [
+				"\"Tranquillità dell’ovest\": tay ovest.",
+				"Il caodaismo fu fondato qui nel 1926, e il suo Grande Tempio annovera tra i santi Victor Hugo, Sun Yat-sen e Giovanna d’Arco.",
+				"Il monte Ba Den si alza per 986 m dritto dalla pianura, l’unico rilievo per cento chilometri."
+			],
+			"de": [
+				"„Westliche Ruhe“ – tay Westen.",
+				"Die Cao-Dai-Religion wurde hier 1926 gegründet, und ihr Großer Tempel zählt Victor Hugo, Sun Yat-sen und Jeanne d’Arc zu seinen Heiligen.",
+				"Der Berg Ba Den erhebt sich 986 m unmittelbar aus der Ebene, die einzige Erhebung auf hundert Kilometer."
+			]
+		}
+	},
+	"binh-duong": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bình Phước",
+			"Đồng Nai",
+			"Tây Ninh",
+			"Thành phố Hồ Chí Minh"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Thu Dau Mot",
+			"nameDe": "Thủ Dầu Một",
+			"nameIt": "Thủ Dầu Một",
+			"population": 244277
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Peaceful ocean\" — binh peace, duong ocean.",
+				"The most industrialised province in Vietnam, with the highest income per head of any province.",
+				"Its lacquerware and pottery villages supplied Saigon for two centuries before the factories arrived."
+			],
+			"it": [
+				"\"Oceano pacifico\": binh pace, duong oceano.",
+				"La provincia più industrializzata del Vietnam, con il reddito pro capite più alto fra tutte le province.",
+				"I suoi villaggi di lacche e ceramiche rifornirono Saigon per due secoli prima dell’arrivo delle fabbriche."
+			],
+			"de": [
+				"„Friedlicher Ozean“ – binh Frieden, duong Ozean.",
+				"Die am stärksten industrialisierte Provinz Vietnams, mit dem höchsten Pro-Kopf-Einkommen aller Provinzen.",
+				"Ihre Lack- und Töpferdörfer belieferten Saigon zwei Jahrhunderte lang, bevor die Fabriken kamen."
+			]
+		}
+	},
+	"binh-thuan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bà Rịa - Vũng Tàu",
+			"Đồng Nai",
+			"Lâm Đồng",
+			"Ninh Thuận"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Phan Thiet",
+			"nameDe": "Phan Thiết",
+			"nameIt": "Phan Thiết",
+			"population": 336846
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Peaceful and compliant\".",
+				"Mui Ne here has red and white sand dunes, and the steady wind makes it a kitesurfing centre.",
+				"It grows nearly all of Vietnam's dragon fruit, grown on posts under lights that are switched on at night to force flowering."
+			],
+			"it": [
+				"\"Pacifico e docile\".",
+				"Mui Ne ha dune di sabbia rossa e bianca, e il vento costante ne fa un centro del kitesurf.",
+				"Produce quasi tutto il frutto del drago del Vietnam, coltivato su pali sotto lampade che di notte si accendono per forzare la fioritura."
+			],
+			"de": [
+				"„Friedlich und fügsam“.",
+				"Mui Ne hier hat rote und weiße Sanddünen, und der stetige Wind macht es zu einem Zentrum des Kitesurfens.",
+				"Hier wächst fast die gesamte Drachenfrucht Vietnams, an Pfählen unter Lampen, die nachts eingeschaltet werden, um die Blüte zu erzwingen."
+			]
+		}
+	},
+	"ong-nai": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Bà Rịa - Vũng Tàu",
+			"Bình Dương",
+			"Bình Phước",
+			"Bình Thuận",
+			"Lâm Đồng",
+			"Thành phố Hồ Chí Minh"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Biên Hòa",
+			"nameDe": "Biên Hòa",
+			"nameIt": "Biên Hòa",
+			"population": 652646
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Deer river\" — nai is a deer, and the Dong Nai is southern Vietnam's longest internal river.",
+				"Cat Tien park in it holds one of the last lowland tropical forests and was where Vietnam's last Javan rhino was killed in 2010.",
+				"It is one of the country's industrial heartlands, and its Bien Hoa was a major American airbase."
+			],
+			"it": [
+				"\"Fiume del cervo\": nai è il cervo, e il Dong Nai è il più lungo fiume interno del Vietnam meridionale.",
+				"Il parco di Cat Tien custodisce una delle ultime foreste tropicali di pianura, e lì nel 2010 fu ucciso l’ultimo rinoceronte di Giava del Vietnam.",
+				"È uno dei cuori industriali del paese, e la sua Bien Hoa ospitava una grande base aerea americana."
+			],
+			"de": [
+				"„Hirschfluss“ – nai bedeutet Hirsch, und der Dong Nai ist Südvietnams längster Binnenfluss.",
+				"Der Park Cat Tien birgt einen der letzten tropischen Tieflandwälder und war der Ort, an dem 2010 Vietnams letztes Java-Nashorn getötet wurde.",
+				"Sie ist eines der industriellen Kerngebiete des Landes, und in ihrer Stadt Bien Hoa lag ein bedeutender amerikanischer Luftwaffenstützpunkt."
+			]
+		}
+	},
+	"thanh-pho-ho-chi-minh": {
+		"kind": "region",
+		"type": "City|Municipality|Thanh Pho",
+		"borders": [
+			"Bình Dương",
+			"Đồng Nai",
+			"Long An",
+			"Tây Ninh"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Ho Chi Minh City",
+			"nameDe": "Ho-Chi-Minh-Stadt",
+			"nameIt": "Ho Chi Minh",
+			"population": 5314000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Ho Chi Minh City\" — renamed in 1976; the older name Saigon may be from Khmer prey nokor, \"forest city\", and is still what people say.",
+				"The largest city in Vietnam and its economic engine, producing about a fifth of national GDP.",
+				"The Cu Chi tunnels outside it run 250 km, with kitchens, hospitals and workshops, dug by hand and fought over for years."
+			],
+			"it": [
+				"\"Città di Ho Chi Minh\": ribattezzata nel 1976; il vecchio nome Saigon potrebbe venire dal khmer prey nokor, \"città della foresta\", ed è ancora quello che usa la gente.",
+				"La città più grande del Vietnam e il suo motore economico, con circa un quinto del PIL nazionale.",
+				"I tunnel di Cu Chi, appena fuori città, si estendono per 250 km, con cucine, ospedali e officine, scavati a mano e contesi per anni."
+			],
+			"de": [
+				"„Ho-Chi-Minh-Stadt“ – 1976 umbenannt; der ältere Name Saigon stammt möglicherweise vom Khmer prey nokor, „Waldstadt“, und ist im Alltag noch immer gebräuchlich.",
+				"Die größte Stadt Vietnams und sein Wirtschaftsmotor, der etwa ein Fünftel des nationalen Bruttoinlandsprodukts erzeugt.",
+				"Die Tunnel von Cu Chi vor der Stadt sind 250 km lang, mit Küchen, Krankenhäusern und Werkstätten, von Hand gegraben und jahrelang umkämpft."
+			]
+		}
+	},
+	"long-an": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Đồng Tháp",
+			"Tây Ninh",
+			"Thành phố Hồ Chí Minh",
+			"Tiền Giang"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tan An",
+			"nameDe": "Tân An",
+			"nameIt": "Tân An",
+			"population": 137498
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Dragon peace\" — long dragon, an peace.",
+				"The gateway from Ho Chi Minh City into the Mekong delta.",
+				"Its Dong Thap Muoi, the Plain of Reeds, is acid sulphate wetland that took decades of engineering to farm."
+			],
+			"it": [
+				"\"Pace del drago\": long drago, an pace.",
+				"La porta d’accesso dalla città di Ho Chi Minh al delta del Mekong.",
+				"Il suo Dong Thap Muoi, la Piana dei Giunchi, è una zona umida su suoli acido-solfati che ha richiesto decenni di opere per essere coltivata."
+			],
+			"de": [
+				"„Drachenfrieden“ – long Drache, an Frieden.",
+				"Das Tor von Ho-Chi-Minh-Stadt in das Mekongdelta.",
+				"Seine Dong Thap Muoi, die Ebene der Schilfrohre, ist ein Feuchtgebiet auf sauren Sulfatböden, das erst nach Jahrzehnten wasserbaulicher Arbeit bewirtschaftet werden konnte."
+			]
+		}
+	},
+	"ong-thap": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"An Giang",
+			"Cần Thơ",
+			"Long An",
+			"Tiền Giang",
+			"Vĩnh Long"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Cao Lãnh",
+			"nameDe": "Cao Lãnh",
+			"nameIt": "Cao Lãnh",
+			"population": 149837
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Eastern tower\" or \"Thap's field\" — dong can be field or east, thap a tower.",
+				"Tram Chim park here protects the sarus crane, the tallest flying bird in the world, which winters on its wetlands.",
+				"Its Sa Dec flower village supplies the delta, and Marguerite Duras set The Lover in the town."
+			],
+			"it": [
+				"\"Torre orientale\" o \"campo di Thap\": dong può voler dire campo o est, thap torre.",
+				"Il parco di Tram Chim protegge la gru antigone, il più alto uccello volatore al mondo, che sverna nelle sue zone umide.",
+				"Il suo villaggio dei fiori di Sa Dec rifornisce il delta, e Marguerite Duras ambientò L’amante in questa città."
+			],
+			"de": [
+				"„Östlicher Turm“ oder „Thaps Feld“ – dong kann Feld oder Osten bedeuten, thap einen Turm.",
+				"Der Park Tram Chim hier schützt den Saruskranich, den größten flugfähigen Vogel der Welt, der in den Feuchtgebieten des Parks überwintert.",
+				"Sein Blumendorf Sa Dec versorgt das Delta, und Marguerite Duras siedelte „Der Liebhaber“ in der Stadt an."
+			]
+		}
+	},
+	"ba-ria-vung-tau": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bình Thuận",
+			"Đồng Nai"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Vung Tau",
+			"nameDe": "Vũng Tàu",
+			"nameIt": "Vũng Tàu",
+			"population": 248767
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Vung Tau is \"anchorage bay\"; Ba Ria is said to be named for a woman who cleared the land in the 1700s.",
+				"Vietnam's offshore oil and gas comes ashore here, and the province has long had the highest GDP per head outside the cities.",
+				"The French called Vung Tau Cap Saint-Jacques, and it was Saigon's seaside resort."
+			],
+			"it": [
+				"Vung Tau è \"baia d’ancoraggio\"; si dice che Ba Ria prenda il nome da una donna che dissodò queste terre nel Settecento.",
+				"Il petrolio e il gas estratti al largo del Vietnam arrivano a terra qui, e la provincia ha da tempo il PIL pro capite più alto fuori dalle città.",
+				"I francesi chiamavano Vung Tau Cap Saint-Jacques, ed era la località balneare di Saigon."
+			],
+			"de": [
+				"Vung Tau bedeutet „Ankerbucht“; Ba Ria soll nach einer Frau benannt sein, die im 18. Jahrhundert das Land rodete.",
+				"Vietnams Offshore-Öl und -Gas kommt hier an Land, und die Provinz hat seit Langem das höchste Bruttoinlandsprodukt pro Kopf außerhalb der Städte.",
+				"Die Franzosen nannten Vung Tau Cap Saint-Jacques, und es war das Seebad von Saigon."
+			]
+		}
+	},
+	"an-giang": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Cần Thơ",
+			"Đồng Tháp",
+			"Kiên Giang"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Long Xuyen",
+			"nameDe": "Long Xuyên",
+			"nameIt": "Long Xuyen",
+			"population": 350000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Peaceful river\" — an peace, giang river.",
+				"Oc Eo in it was the port of Funan, a kingdom of the first centuries AD, and Roman coins have been dug up there.",
+				"It has the largest Cham Muslim and Khmer populations in the delta, and the Sam mountain pilgrimage draws millions."
+			],
+			"it": [
+				"\"Fiume pacifico\": an pace, giang fiume.",
+				"Oc Eo era il porto del Funan, un regno dei primi secoli d.C., e lì sono state dissotterrate monete romane.",
+				"Ha le più numerose popolazioni cham musulmane e khmer del delta, e il pellegrinaggio al monte Sam richiama milioni di persone."
+			],
+			"de": [
+				"„Friedlicher Fluss“ – an Frieden, giang Fluss.",
+				"Oc Eo war der Hafen von Funan, einem Königreich der ersten Jahrhunderte n. Chr., und dort wurden römische Münzen ausgegraben.",
+				"Sie hat die größte muslimische Cham- und die größte Khmer-Bevölkerung des Deltas, und die Wallfahrt zum Berg Sam zieht Millionen an."
+			]
+		}
+	},
+	"tien-giang": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bến Tre",
+			"Cần Thơ",
+			"Đồng Tháp",
+			"Long An",
+			"Vĩnh Long"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Mỹ Tho",
+			"nameDe": "Mỹ Tho",
+			"nameIt": "Mỹ Tho",
+			"population": 124143
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Front river\" — the northern branch of the Mekong, as opposed to the Hau, the rear river.",
+				"My Tho, its capital, was founded by Chinese refugees in the 1680s and is the oldest city in the delta.",
+				"Its floating markets and fruit orchards are the delta's standard day trip from Ho Chi Minh City."
+			],
+			"it": [
+				"\"Fiume anteriore\": il ramo settentrionale del Mekong, in contrapposizione allo Hau, il fiume posteriore.",
+				"My Tho, il capoluogo, fu fondata da profughi cinesi negli anni Ottanta del Seicento ed è la città più antica del delta.",
+				"I suoi mercati galleggianti e i suoi frutteti sono la classica gita di un giorno nel delta partendo dalla città di Ho Chi Minh."
+			],
+			"de": [
+				"„Vorderer Fluss“ – der nördliche Arm des Mekong, im Gegensatz zum Hau, dem hinteren Fluss.",
+				"My Tho, die Hauptstadt, wurde in den 1680er-Jahren von chinesischen Flüchtlingen gegründet und ist die älteste Stadt des Deltas.",
+				"Seine schwimmenden Märkte und Obstgärten sind das klassische Ziel eines Tagesausflugs von Ho-Chi-Minh-Stadt ins Delta."
+			]
+		}
+	},
+	"can-tho": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"An Giang",
+			"Đồng Tháp",
+			"Hậu Giang",
+			"Kiên Giang",
+			"Tiền Giang",
+			"Vĩnh Long"
+		],
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Possibly from cam thi giang, \"river of poems\", or from a Khmer word — the derivation is contested.",
+				"The largest city in the Mekong delta and its administrative centre.",
+				"Cai Rang floating market here is the biggest in the region; boats advertise what they sell by hanging a sample from a pole."
+			],
+			"it": [
+				"Forse da cam thi giang, \"fiume delle poesie\", o da una parola khmer: l’etimologia è discussa.",
+				"La città più grande del delta del Mekong e il suo centro amministrativo.",
+				"Il mercato galleggiante di Cai Rang è il più grande della regione; le barche annunciano cosa vendono appendendone un campione a una pertica."
+			],
+			"de": [
+				"Möglicherweise von cam thi giang, „Fluss der Gedichte“, oder von einem Khmer-Wort – die Herkunft ist umstritten.",
+				"Die größte Stadt des Mekongdeltas und sein Verwaltungszentrum.",
+				"Der schwimmende Markt Cai Rang hier ist der größte der Region; die Boote zeigen ihr Angebot, indem sie eine Probe an einer Stange aufhängen."
+			]
+		}
+	},
+	"vinh-long": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bến Tre",
+			"Cần Thơ",
+			"Đồng Tháp",
+			"Hậu Giang",
+			"Tiền Giang",
+			"Trà Vinh"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Vĩnh Long",
+			"nameDe": "Vĩnh Long",
+			"nameIt": "Vĩnh Long",
+			"population": 103314
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Eternal dragon\" — vinh eternal, long dragon.",
+				"It sits between the two main Mekong branches, so it is almost entirely orchard and rice.",
+				"Its brick kilns along the Co Chien river form a landscape of beehive chimneys, now disappearing."
+			],
+			"it": [
+				"\"Drago eterno\": vinh eterno, long drago.",
+				"Sta tra i due rami principali del Mekong, perciò è quasi tutta frutteti e risaie.",
+				"Le sue fornaci di mattoni lungo il fiume Co Chien formano un paesaggio di ciminiere ad alveare, oggi in via di scomparsa."
+			],
+			"de": [
+				"„Ewiger Drache“ – vinh ewig, long Drache.",
+				"Sie liegt zwischen den beiden Hauptarmen des Mekong und besteht deshalb fast ausschließlich aus Obstgärten und Reis.",
+				"Ihre Ziegelöfen am Fluss Co Chien bilden eine Landschaft aus bienenkorbförmigen Schornsteinen, die jetzt verschwindet."
+			]
+		}
+	},
+	"ben-tre": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Tiền Giang",
+			"Vĩnh Long"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Truc Giang",
+			"nameDe": "Bến Tre",
+			"nameIt": "Ben Tre",
+			"population": 59442
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From a Khmer name, possibly srok treay, \"fish region\", reinterpreted in Vietnamese as \"bamboo wharf\".",
+				"The coconut province: it has more coconut palms than anywhere in Vietnam, and makes candy, oil and fibre from them.",
+				"The 1960 Ben Tre uprising was the start of the armed insurgency in the south."
+			],
+			"it": [
+				"Da un nome khmer, forse srok treay, \"regione dei pesci\", reinterpretato in vietnamita come \"approdo dei bambù\".",
+				"La provincia del cocco: ha più palme da cocco di qualsiasi altro luogo del Vietnam, e ne ricava dolciumi, olio e fibra.",
+				"La rivolta di Ben Tre del 1960 segnò l’inizio dell’insurrezione armata nel sud."
+			],
+			"de": [
+				"Von einem Khmer-Namen, möglicherweise srok treay, „Fischregion“, im Vietnamesischen als „Bambusanlegestelle“ umgedeutet.",
+				"Die Kokosprovinz: Sie hat mehr Kokospalmen als jede andere Gegend Vietnams und stellt aus ihnen Süßigkeiten, Öl und Fasern her.",
+				"Mit dem Aufstand von Ben Tre 1960 begann die bewaffnete Erhebung im Süden."
+			]
+		}
+	},
+	"kien-giang": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"An Giang",
+			"Bạc Liêu",
+			"Cà Mau",
+			"Cần Thơ",
+			"Hậu Giang"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Rạch Giá",
+			"nameDe": "Rach Gia",
+			"nameIt": "Rach Gia",
+			"population": 300000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Establishing river\" — kien to build or establish.",
+				"Phu Quoc island belongs to it — Vietnam's largest island, closer to Cambodia than to the mainland, and the source of the country's best fish sauce.",
+				"Ha Tien on its coast was an autonomous Chinese-run port state in the 1700s."
+			],
+			"it": [
+				"\"Fiume della fondazione\": kien costruire o fondare.",
+				"Le appartiene l’isola di Phu Quoc, la più grande del Vietnam, più vicina alla Cambogia che alla terraferma e patria della migliore salsa di pesce del paese.",
+				"Ha Tien, sulla sua costa, fu nel Settecento uno Stato portuale autonomo governato da cinesi."
+			],
+			"de": [
+				"„Gründender Fluss“ – kien bauen oder gründen.",
+				"Die Insel Phu Quoc gehört dazu – Vietnams größte Insel, näher an Kambodscha als am Festland und Quelle der besten Fischsauce des Landes.",
+				"Ha Tien an ihrer Küste war im 18. Jahrhundert ein autonomer, von Chinesen geführter Hafenstaat."
+			]
+		}
+	},
+	"hau-giang": {
+		"kind": "region",
+		"type": "Region",
+		"borders": [
+			"Bạc Liêu",
+			"Cần Thơ",
+			"Kiên Giang",
+			"Sóc Trăng",
+			"Vĩnh Long"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Can Tho",
+			"nameDe": "Cần Thơ",
+			"nameIt": "Cần Thơ",
+			"population": 1121000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Rear river\" — the southern branch of the Mekong, paired with Tien Giang.",
+				"Split from Can Tho in 2004, and almost entirely rice and fruit.",
+				"Its Lung Ngoc Hoang reserve is one of the last pieces of undrained delta swamp forest."
+			],
+			"it": [
+				"\"Fiume posteriore\": il ramo meridionale del Mekong, in coppia con il Tien Giang.",
+				"Separata da Can Tho nel 2004, è quasi tutta riso e frutta.",
+				"La sua riserva di Lung Ngoc Hoang è uno degli ultimi lembi di foresta palustre del delta non ancora prosciugata."
+			],
+			"de": [
+				"„Hinterer Fluss“ – der südliche Arm des Mekong, gepaart mit Tien Giang.",
+				"2004 von Can Tho abgetrennt und fast ausschließlich Reis und Obst.",
+				"Ihr Schutzgebiet Lung Ngoc Hoang ist eines der letzten Stücke nicht entwässerten Sumpfwalds im Delta."
+			]
+		}
+	},
+	"tra-vinh": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Vĩnh Long"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tra Vinh",
+			"nameDe": "Trà Vinh",
+			"nameIt": "Trà Vinh",
+			"population": 131360
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Khmer prha trapeang, \"sacred pond\" — one of the clearest Khmer survivals in the delta.",
+				"It has one of the largest Khmer Krom populations in Vietnam, and about 140 Khmer Theravada pagodas.",
+				"Its Ba Om pond and the ancient trees around it are a national monument."
+			],
+			"it": [
+				"Dal khmer prha trapeang, \"stagno sacro\": una delle sopravvivenze khmer più evidenti del delta.",
+				"Ha una delle maggiori popolazioni khmer krom del Vietnam e circa 140 pagode khmer theravada.",
+				"Il suo stagno di Ba Om e gli alberi secolari che lo circondano sono un monumento nazionale."
+			],
+			"de": [
+				"Vom Khmer prha trapeang, „heiliger Teich“ – eines der deutlichsten Khmer-Überbleibsel im Delta.",
+				"Sie hat eine der größten Khmer-Krom-Bevölkerungen Vietnams und etwa 140 Theravada-Pagoden der Khmer.",
+				"Der Teich Ba Om und die uralten Bäume um ihn sind ein Nationaldenkmal."
+			]
+		}
+	},
+	"soc-trang": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bạc Liêu",
+			"Hậu Giang"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Sóc Trăng",
+			"nameDe": "Sóc Trăng",
+			"nameIt": "Sóc Trăng",
+			"population": 300000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Khmer srok kh'leang, \"the region of the storehouse\".",
+				"The Doi pagoda here is home to thousands of flying foxes that roost in its trees and are protected by the monks.",
+				"Its Khmer ngo boat races draw crews of fifty paddlers and tens of thousands of spectators."
+			],
+			"it": [
+				"Dal khmer srok kh’leang, \"la regione del magazzino\".",
+				"La pagoda Doi ospita migliaia di volpi volanti che si appendono ai suoi alberi e sono protette dai monaci.",
+				"Le sue regate khmer di barche ngo schierano equipaggi di cinquanta rematori e richiamano decine di migliaia di spettatori."
+			],
+			"de": [
+				"Vom Khmer srok kh’leang, „die Region des Speichers“.",
+				"Die Doi-Pagode hier ist die Heimat Tausender Flughunde, die in ihren Bäumen schlafen und von den Mönchen geschützt werden.",
+				"Ihre Ngo-Bootsrennen der Khmer ziehen Mannschaften von fünfzig Paddlern und Zehntausende Zuschauer an."
+			]
+		}
+	},
+	"bac-lieu": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Cà Mau",
+			"Hậu Giang",
+			"Kiên Giang",
+			"Sóc Trăng"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Bạc Liêu",
+			"nameDe": "Bạc Liêu",
+			"nameIt": "Bạc Liêu",
+			"population": 225000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Probably from a Khmer or Chinese name for a place of salt flats.",
+				"The Bac Lieu prince, who famously burned banknotes to boil an egg for a bet, is the delta's standard story about colonial-era excess.",
+				"It has the largest wind farm in Vietnam, built out into the tidal flats."
+			],
+			"it": [
+				"Probabilmente da un nome khmer o cinese che indicava un luogo di saline.",
+				"Il principe di Bac Lieu, che per scommessa bruciò banconote per cuocere un uovo, è la storia classica del delta sugli eccessi dell’epoca coloniale.",
+				"Ha il più grande parco eolico del Vietnam, costruito sulle piane di marea."
+			],
+			"de": [
+				"Wahrscheinlich von einem Khmer- oder chinesischen Namen für einen Ort mit Salzflächen.",
+				"Der Prinz von Bac Lieu, der bekanntlich für eine Wette Banknoten verbrannte, um ein Ei zu kochen, ist die klassische Geschichte des Deltas über die Exzesse der Kolonialzeit.",
+				"Sie hat den größten Windpark Vietnams, in die Wattflächen hinausgebaut."
+			]
+		}
+	},
+	"ca-mau": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bạc Liêu",
+			"Kiên Giang"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Cà Mau",
+			"nameDe": "Cà Mau",
+			"nameIt": "Ca Mau",
+			"population": 356636
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Khmer tuk khmau, \"black water\" — the tannin-stained water of its mangrove swamps.",
+				"The southernmost province: Vietnam's mainland ends at its cape, which is still growing seaward as the Mekong deposits silt.",
+				"Its U Minh Ha forest is one of the last peat swamp forests in south-east Asia."
+			],
+			"it": [
+				"Dal khmer tuk khmau, \"acqua nera\": l’acqua tinta di tannino delle sue paludi di mangrovie.",
+				"La provincia più meridionale: il Vietnam continentale finisce al suo capo, che continua ad avanzare verso il mare con il limo depositato dal Mekong.",
+				"La sua foresta di U Minh Ha è una delle ultime foreste palustri su torba del Sud-est asiatico."
+			],
+			"de": [
+				"Vom Khmer tuk khmau, „schwarzes Wasser“ – das von Gerbstoffen gefärbte Wasser ihrer Mangrovensümpfe.",
+				"Die südlichste Provinz: Vietnams Festland endet an ihrem Kap, das noch immer seewärts wächst, weil der Mekong Schlick ablagert.",
+				"Ihr Wald U Minh Ha ist einer der letzten Torfsumpfwälder Südostasiens."
+			]
+		}
+	}
+}

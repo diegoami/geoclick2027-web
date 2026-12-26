@@ -1,0 +1,632 @@
+{
+	"chiang-rai": {
+		"kind": "city",
+		"population": 117127,
+		"populationRank": 23,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Chiang Rai takes its name from King Mangrai, who founded the city in 1262.",
+				"According to temple tradition, lightning exposed the Emerald Buddha inside Wat Phra Kaew’s stupa in 1434.",
+				"Chiang Rai’s ornate golden clock tower was designed by the artist Chalermchai Kositpipat."
+			],
+			"it": [
+				"Chiang Rai prende il nome da Mangrai, il re che fondò la città nel 1262.",
+				"Secondo la tradizione del tempio, nel 1434 un fulmine rivelò il Buddha di smeraldo nello stupa del Wat Phra Kaew.",
+				"L’elaborata torre dorata dell’orologio di Chiang Rai fu progettata dall’artista Chalermchai Kositpipat."
+			],
+			"de": [
+				"Chiang Rai ist nach König Mangrai benannt, der die Stadt 1262 gründete.",
+				"Der Tempelüberlieferung zufolge legte ein Blitz 1434 den Smaragd-Buddha im Stupa des Wat Phra Kaew frei.",
+				"Chiang Rais kunstvoller goldener Uhrturm wurde vom Künstler Chalermchai Kositpipat entworfen."
+			]
+		}
+	},
+	"chiang-mai": {
+		"kind": "city",
+		"population": 397211,
+		"populationRank": 2,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"The new city\", founded in 1296 by King Mengrai.",
+				"Its old city is still a square ringed by a moat.",
+				"The temple of Doi Suthep looks down on it from its mountain."
+			],
+			"it": [
+				"\"La città nuova\", fondata nel 1296 dal re Mengrai.",
+				"La sua città vecchia è ancora un quadrato cinto da un fossato.",
+				"Il tempio del Doi Suthep la guarda dall’alto della sua montagna."
+			],
+			"de": [
+				"„Die neue Stadt“, 1296 von König Mengrai gegründet.",
+				"Ihre Altstadt ist noch immer ein Quadrat, von einem Graben umgeben.",
+				"Der Tempel auf dem Doi Suthep blickt von seinem Berg auf sie herab."
+			]
+		}
+	},
+	"lampang": {
+		"kind": "city",
+		"population": 204081,
+		"populationRank": 12,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Lampang was historically known as Khelang Nakhon, a name preserved in inscriptions and chronicles.",
+				"Horse-drawn carriages remain a distinctive way to travel around Lampang.",
+				"The conservation of Wat Pong Sanuk received a UNESCO Asia-Pacific heritage Award of Merit in 2008."
+			],
+			"it": [
+				"Lampang era storicamente conosciuta come Khelang Nakhon, un nome conservato in iscrizioni e cronache.",
+				"Le carrozze trainate da cavalli restano un caratteristico mezzo per visitare Lampang.",
+				"Il restauro del Wat Pong Sanuk ricevette nel 2008 un Premio al merito del programma UNESCO per il patrimonio dell’Asia e del Pacifico."
+			],
+			"de": [
+				"Lampang war historisch als Khelang Nakhon bekannt, ein in Inschriften und Chroniken überlieferter Name.",
+				"Pferdekutschen sind weiterhin ein charakteristisches Verkehrsmittel für Besichtigungen in Lampang.",
+				"Die Erhaltung des Wat Pong Sanuk erhielt 2008 einen Award of Merit des UNESCO-Programms für das Kulturerbe im Asien-Pazifik-Raum."
+			]
+		}
+	},
+	"nong-khai": {
+		"kind": "city",
+		"population": 104505,
+		"populationRank": 26,
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Nong Khai took its name from a large pond near the town established in 1827.",
+				"The first Thai-Lao Friendship Bridge near Nong Khai opened across the Mekong in 1994.",
+				"Sala Keoku near Nong Khai contains giant concrete sculptures combining Buddhist and Hindu imagery."
+			],
+			"it": [
+				"Nong Khai prese il nome da un grande stagno presso la città fondata nel 1827.",
+				"Il primo Ponte dell’amicizia tra Thailandia e Laos, presso Nong Khai, aprì sul Mekong nel 1994.",
+				"Sala Keoku, presso Nong Khai, ospita gigantesche sculture in cemento che combinano immagini buddhiste e induiste."
+			],
+			"de": [
+				"Nong Khai erhielt seinen Namen von einem großen Teich nahe der 1827 gegründeten Stadt.",
+				"Die erste Thailändisch-Laotische Freundschaftsbrücke bei Nong Khai wurde 1994 über den Mekong eröffnet.",
+				"Sala Keoku bei Nong Khai enthält riesige Betonskulpturen, die buddhistische und hinduistische Bildwelten verbinden."
+			]
+		}
+	},
+	"udon-thani": {
+		"kind": "city",
+		"population": 247231,
+		"populationRank": 9,
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Prince Prachaksinlapakhom founded Udon Thani in 1893.",
+				"During the Vietnam War, American aircraft operated from the air base at Udon Thani.",
+				"Nong Prachak park centres on a pond once called Nong Na Klue, or salt pond, renamed in honour of the city’s founder."
+			],
+			"it": [
+				"Il principe Prachaksinlapakhom fondò Udon Thani nel 1893.",
+				"Durante la guerra del Vietnam, aerei statunitensi operarono dalla base aerea di Udon Thani.",
+				"Il parco Nong Prachak si sviluppa intorno a uno stagno un tempo chiamato Nong Na Klue, o stagno del sale, ribattezzato in onore del fondatore della città."
+			],
+			"de": [
+				"Prinz Prachaksinlapakhom gründete Udon Thani 1893.",
+				"Während des Vietnamkriegs operierten amerikanische Flugzeuge vom Luftwaffenstützpunkt Udon Thani aus.",
+				"Der Nong-Prachak-Park umgibt einen früher Nong Na Klue, also Salzteich, genannten Teich, der nach dem Stadtgründer umbenannt wurde."
+			]
+		}
+	},
+	"phitsanulok": {
+		"kind": "city",
+		"population": 164017,
+		"populationRank": 14,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Phitsanulok’s name means Vishnu’s world, combining Sanskrit-derived words for the god and the world.",
+				"King Naresuan was born at Chan Palace in Phitsanulok in 1555.",
+				"The bronze Phra Phuttha Chinnarat Buddha image at Wat Phra Si Rattana Mahathat has a distinctive flame-shaped halo."
+			],
+			"it": [
+				"Il nome Phitsanulok significa mondo di Vishnu e unisce parole di origine sanscrita per il dio e il mondo.",
+				"Naresuan nacque nel palazzo Chan di Phitsanulok nel 1555.",
+				"L’immagine bronzea del Buddha Phra Phuttha Chinnarat, nel Wat Phra Si Rattana Mahathat, presenta una caratteristica aureola a forma di fiamma."
+			],
+			"de": [
+				"Phitsanulok bedeutet Vishnus Welt und verbindet aus dem Sanskrit stammende Wörter für den Gott und die Welt.",
+				"König Naresuan wurde 1555 im Chan-Palast in Phitsanulok geboren.",
+				"Das bronzene Buddha-Bildnis Phra Phuttha Chinnarat im Wat Phra Si Rattana Mahathat besitzt einen charakteristischen flammenförmigen Strahlenkranz."
+			]
+		}
+	},
+	"khon-kaen": {
+		"kind": "city",
+		"population": 251056,
+		"populationRank": 8,
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Khon Kaen developed from Ban Bueng Bon, which became an officially recognised town under King Rama I in 1797.",
+				"Khon Kaen University was founded in 1964 to expand higher education in northeastern Thailand.",
+				"Phra Mahathat Kaen Nakhon is the nine-storey stupa at Wat Nong Waeng beside the city’s Kaen Nakhon lake."
+			],
+			"it": [
+				"Khon Kaen si sviluppò da Ban Bueng Bon, riconosciuta ufficialmente come città sotto Rama I nel 1797.",
+				"L’Università di Khon Kaen fu fondata nel 1964 per ampliare l’istruzione superiore nella Thailandia nordorientale.",
+				"Phra Mahathat Kaen Nakhon è lo stupa di nove piani del Wat Nong Waeng, accanto al lago cittadino Kaen Nakhon."
+			],
+			"de": [
+				"Khon Kaen entstand aus Ban Bueng Bon, das 1797 unter König Rama I. offiziell als Stadt anerkannt wurde.",
+				"Die Universität Khon Kaen wurde 1964 gegründet, um die Hochschulbildung im Nordosten Thailands auszubauen.",
+				"Phra Mahathat Kaen Nakhon ist der neunstöckige Stupa des Wat Nong Waeng am städtischen Kaen-Nakhon-See."
+			]
+		}
+	},
+	"nakhon-sawan": {
+		"kind": "city",
+		"population": 111915,
+		"populationRank": 24,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Nakhon Sawan is also traditionally known as Pak Nam Pho.",
+				"Nakhon Sawan’s Chinese New Year processions feature dragon performances and the carrying of revered deity images.",
+				"At Nakhon Sawan, the Ping and Nan rivers meet to form the Chao Phraya."
+			],
+			"it": [
+				"Nakhon Sawan è tradizionalmente conosciuta anche come Pak Nam Pho.",
+				"Le processioni del Capodanno cinese di Nakhon Sawan comprendono danze del drago e il trasporto di venerate immagini divine.",
+				"A Nakhon Sawan i fiumi Ping e Nan si uniscono formando il Chao Phraya."
+			],
+			"de": [
+				"Nakhon Sawan ist traditionell auch als Pak Nam Pho bekannt.",
+				"Zu Nakhon Sawans chinesischen Neujahrsprozessionen gehören Drachenvorführungen und das Tragen verehrter Gottheitenbilder.",
+				"Bei Nakhon Sawan vereinigen sich Ping und Nan zum Chao Phraya."
+			]
+		}
+	},
+	"ubon-ratchathani": {
+		"kind": "city",
+		"population": 273893,
+		"populationRank": 6,
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Ubon Ratchathani’s name refers to lotuses, a flower celebrated in the city’s identity.",
+				"At the start of Buddhist Lent, Ubon Ratchathani’s Candle Procession parades giant carved candles.",
+				"Wat Thung Si Mueang’s wooden scripture library stands above a pond to help protect manuscripts from ants and termites."
+			],
+			"it": [
+				"Il nome Ubon Ratchathani richiama i loti, fiori celebrati nell’identità cittadina.",
+				"All’inizio della quaresima buddhista, la Processione delle candele di Ubon Ratchathani porta in sfilata gigantesche candele scolpite.",
+				"La biblioteca lignea delle scritture del Wat Thung Si Mueang sorge sopra uno stagno per proteggere i manoscritti da formiche e termiti."
+			],
+			"de": [
+				"Ubon Ratchathanis Name verweist auf Lotusblumen, die zur Identität der Stadt gehören.",
+				"Zu Beginn der buddhistischen Regenzeitklausur werden bei Ubon Ratchathanis Kerzenprozession riesige geschnitzte Kerzen durch die Stadt geführt.",
+				"Die hölzerne Schriftenbibliothek des Wat Thung Si Mueang steht über einem Teich, um Manuskripte vor Ameisen und Termiten zu schützen."
+			]
+		}
+	},
+	"nakhon-ratchasima": {
+		"kind": "city",
+		"population": 334984,
+		"populationRank": 4,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Nakhon Ratchasima is widely known by its older name Korat.",
+				"The Thao Suranari monument honours the woman traditionally credited with leading resistance to a Lao army in 1826.",
+				"Chumphon Gate is the surviving original gate of the old walled city; the other three gates were reconstructed."
+			],
+			"it": [
+				"Nakhon Ratchasima è comunemente conosciuta con il suo antico nome Korat.",
+				"Il monumento a Thao Suranari onora la donna cui la tradizione attribuisce la guida della resistenza a un esercito laotiano nel 1826.",
+				"La porta Chumphon è l’unica porta originale superstite dell’antica città murata; le altre tre furono ricostruite."
+			],
+			"de": [
+				"Nakhon Ratchasima ist weithin unter seinem älteren Namen Korat bekannt.",
+				"Das Thao-Suranari-Denkmal ehrt die Frau, der traditionell die Führung des Widerstands gegen eine laotische Armee 1826 zugeschrieben wird.",
+				"Das Chumphon-Tor ist das erhaltene Originaltor der alten befestigten Stadt; die drei anderen Tore wurden rekonstruiert."
+			]
+		}
+	},
+	"ayutthaya": {
+		"kind": "city",
+		"population": 145615,
+		"populationRank": 20,
+		"region": "Phra Nakhon Si Ayutthaya",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Ayutthaya’s name echoes Ayodhya, the city associated with Rama in the Ramayana.",
+				"Ayutthaya’s historic ruins are a UNESCO World Heritage Site, preserving remains of the Siamese capital destroyed in 1767.",
+				"At Wat Mahathat, tree roots surround the head of a damaged Buddha statue."
+			],
+			"it": [
+				"Il nome Ayutthaya richiama Ayodhya, la città associata a Rama nel Ramayana.",
+				"Le rovine storiche di Ayutthaya sono patrimonio mondiale UNESCO e conservano resti della capitale siamese distrutta nel 1767.",
+				"Al Wat Mahathat, le radici di un albero circondano la testa di una statua del Buddha danneggiata."
+			],
+			"de": [
+				"Ayutthayas Name erinnert an Ayodhya, die mit Rama verbundene Stadt im Ramayana.",
+				"Ayutthayas historische Ruinen sind UNESCO-Welterbe und bewahren Überreste der 1767 zerstörten siamesischen Hauptstadt.",
+				"Im Wat Mahathat umschließen Baumwurzeln den Kopf einer beschädigten Buddha-Statue."
+			]
+		}
+	},
+	"pathum-thani": {
+		"kind": "city",
+		"population": 154412,
+		"populationRank": 16,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Pathum Thani’s name, meaning lotus city, was bestowed by King Rama II in 1815.",
+				"Wat Hong Pathummawat, on the riverbank in Pathum Thani town, was established by Mon immigrants.",
+				"Pathum Thani’s former provincial hall was built in 1917 and now houses exhibitions about local history."
+			],
+			"it": [
+				"Il nome Pathum Thani, che significa città del loto, fu conferito da Rama II nel 1815.",
+				"Wat Hong Pathummawat, sulla riva del fiume nella città di Pathum Thani, fu fondato da immigrati mon.",
+				"L’ex sede provinciale di Pathum Thani fu costruita nel 1917 e oggi ospita mostre sulla storia locale."
+			],
+			"de": [
+				"Pathum Thani erhielt seinen Namen, der Lotusstadt bedeutet, 1815 von König Rama II.",
+				"Wat Hong Pathummawat am Flussufer in der Stadt Pathum Thani wurde von Mon-Einwanderern gegründet.",
+				"Pathum Thanis ehemaliges Provinzverwaltungsgebäude wurde 1917 errichtet und beherbergt heute Ausstellungen zur Ortsgeschichte."
+			]
+		}
+	},
+	"nonthaburi": {
+		"kind": "city",
+		"population": 258550,
+		"populationRank": 7,
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Nonthaburi developed from Ban Talat Khwan, which King Maha Chakkraphat elevated to a town in 1549.",
+				"Nonthaburi’s museum occupies the former provincial hall, a building erected by the Ministry of Justice in 1910.",
+				"Bang Kwang prison received its first prisoners in 1931 after years of planning and construction."
+			],
+			"it": [
+				"Nonthaburi si sviluppò da Ban Talat Khwan, che il re Maha Chakkraphat elevò al rango di città nel 1549.",
+				"Il museo di Nonthaburi occupa l’ex sede provinciale, costruita dal Ministero della giustizia nel 1910.",
+				"Il carcere di Bang Kwang accolse i primi detenuti nel 1931, dopo anni di progettazione e costruzione."
+			],
+			"de": [
+				"Nonthaburi entstand aus Ban Talat Khwan, das König Maha Chakkraphat 1549 zur Stadt erhob.",
+				"Nonthaburis Museum befindet sich im ehemaligen Provinzverwaltungsgebäude, das 1910 vom Justizministerium errichtet wurde.",
+				"Das Gefängnis Bang Kwang nahm 1931 nach jahrelanger Planung und Bauzeit seine ersten Gefangenen auf."
+			]
+		}
+	},
+	"nakhon-pathom": {
+		"kind": "city",
+		"population": 117927,
+		"populationRank": 22,
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Nakhon Pathom means first city, reflecting its long historical importance.",
+				"Phra Pathom Chedi’s nineteenth-century rebuilding under King Mongkut enclosed an older stupa.",
+				"Sanam Chandra Palace began in 1907 as a residence for the future King Rama VI."
+			],
+			"it": [
+				"Nakhon Pathom significa prima città, un richiamo alla sua lunga importanza storica.",
+				"La ricostruzione ottocentesca del Phra Pathom Chedi sotto Mongkut inglobò uno stupa più antico.",
+				"Il palazzo Sanam Chandra nacque nel 1907 come residenza del futuro Rama VI."
+			],
+			"de": [
+				"Nakhon Pathom bedeutet erste Stadt und verweist auf seine lange historische Bedeutung.",
+				"Beim Wiederaufbau des Phra Pathom Chedi unter König Mongkut im 19. Jahrhundert wurde ein älterer Stupa umschlossen.",
+				"Der Bau des Sanam-Chandra-Palasts begann 1907 als Residenz für den späteren König Rama VI."
+			]
+		}
+	},
+	"bangkok": {
+		"kind": "city",
+		"population": 6704000,
+		"populationRank": 1,
+		"population1950": 1360000,
+		"region": "Bangkok Metropolis",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Thais call it Krung Thep, \"city of angels\".",
+				"The reclining Buddha of Wat Pho is 46 m long.",
+				"Its canals once led foreigners to call it the Venice of the East."
+			],
+			"it": [
+				"I thailandesi la chiamano Krung Thep, \"città degli angeli\".",
+				"Il Buddha sdraiato del Wat Pho è lungo 46 m.",
+				"I suoi canali portarono un tempo gli stranieri a chiamarla la Venezia d’Oriente."
+			],
+			"de": [
+				"Die Thai nennen es Krung Thep, „Stadt der Engel“.",
+				"Der liegende Buddha von Wat Pho ist 46 m lang.",
+				"Seine Kanäle brachten Ausländer einst dazu, es das Venedig des Ostens zu nennen."
+			]
+		}
+	},
+	"samut-prakan": {
+		"kind": "city",
+		"population": 388920,
+		"populationRank": 3,
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Samut Prakan was also known as Pak Nam, a name recorded on nineteenth-century European maps.",
+				"In the Paknam Incident of July 1893, French warships forced their way past the forts defending the approach to Bangkok.",
+				"The nearby Erawan Museum is topped by a gigantic three-headed elephant clad in copper sheets."
+			],
+			"it": [
+				"Samut Prakan era conosciuta anche come Pak Nam, nome riportato su carte europee ottocentesche.",
+				"Nell’incidente di Paknam del luglio 1893, navi da guerra francesi forzarono il passaggio davanti ai forti che difendevano l’accesso a Bangkok.",
+				"Il vicino Museo Erawan è sormontato da un gigantesco elefante a tre teste rivestito di lastre di rame."
+			],
+			"de": [
+				"Samut Prakan war auch als Pak Nam bekannt, ein auf europäischen Karten des 19. Jahrhunderts verzeichneter Name.",
+				"Beim Paknam-Zwischenfall im Juli 1893 erzwangen französische Kriegsschiffe die Durchfahrt an den Forts zur Verteidigung Bangkoks.",
+				"Das nahe Erawan-Museum wird von einem riesigen dreiköpfigen Elefanten mit einer Verkleidung aus Kupferblechen gekrönt."
+			]
+		}
+	},
+	"ratchaburi": {
+		"kind": "city",
+		"population": 106996,
+		"populationRank": 25,
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Ratchaburi’s name means city of the king or royal town.",
+				"Ratchaburi is known for its glazed earthenware jars decorated with dragons.",
+				"Ratchaburi National Museum occupies the former city hall, built in 1922."
+			],
+			"it": [
+				"Il nome Ratchaburi significa città del re o città reale.",
+				"Ratchaburi è conosciuta per le giare di terracotta smaltata decorate con draghi.",
+				"Il Museo nazionale di Ratchaburi occupa l’ex palazzo amministrativo cittadino, costruito nel 1922."
+			],
+			"de": [
+				"Ratchaburi bedeutet Stadt des Königs oder königliche Stadt.",
+				"Ratchaburi ist für glasierte, mit Drachen verzierte Tonkrüge bekannt.",
+				"Das Nationalmuseum Ratchaburi befindet sich im ehemaligen Verwaltungsgebäude der Stadt von 1922."
+			]
+		}
+	},
+	"chon-buri": {
+		"kind": "city",
+		"population": 226618,
+		"populationRank": 11,
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Chon Buri means water city, combining Sanskrit-derived words for water and city.",
+				"Chon Buri’s buffalo-racing festival traditionally takes place around the end of Buddhist Lent.",
+				"Wat Yai Intharam preserves mural paintings depicting Buddhist stories."
+			],
+			"it": [
+				"Chon Buri significa città dell’acqua e unisce parole di origine sanscrita per acqua e città.",
+				"La festa delle corse dei bufali di Chon Buri si tiene tradizionalmente verso la fine della quaresima buddhista.",
+				"Wat Yai Intharam conserva pitture murali che raffigurano storie buddhiste."
+			],
+			"de": [
+				"Chon Buri bedeutet Wasserstadt und verbindet aus dem Sanskrit stammende Wörter für Wasser und Stadt.",
+				"Chon Buris Büffelrennen findet traditionell gegen Ende der buddhistischen Regenzeitklausur statt.",
+				"Wat Yai Intharam bewahrt Wandmalereien mit buddhistischen Erzählungen."
+			]
+		}
+	},
+	"si-racha": {
+		"kind": "city",
+		"population": 178916,
+		"populationRank": 13,
+		"region": "Chon Buri",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Si Racha developed as a timber port in the late nineteenth century, with a sawmill and railway founded by Chaophraya Surasak Montri.",
+				"Sriracha chilli sauce takes its name from Si Racha; the Sriraja Panich recipe was developed there by Thanom Chakkapak.",
+				"Wat Ko Loi stands on an island linked to Si Racha by a causeway and combines Thai Buddhist and Chinese devotional imagery."
+			],
+			"it": [
+				"Si Racha si sviluppò come porto del legname alla fine dell’Ottocento, con una segheria e una ferrovia fondate da Chaophraya Surasak Montri.",
+				"La salsa piccante sriracha prende il nome da Si Racha; qui Thanom Chakkapak sviluppò la ricetta Sriraja Panich.",
+				"Wat Ko Loi sorge su un’isola collegata a Si Racha da una strada rialzata e combina immagini devozionali buddhiste thailandesi e cinesi."
+			],
+			"de": [
+				"Si Racha entwickelte sich im späten 19. Jahrhundert als Holzhafen mit einem von Chaophraya Surasak Montri gegründeten Sägewerk und einer Bahnstrecke.",
+				"Die Sriracha-Chilisauce ist nach Si Racha benannt; Thanom Chakkapak entwickelte dort das Rezept von Sriraja Panich.",
+				"Wat Ko Loi liegt auf einer durch einen Damm mit Si Racha verbundenen Insel und vereint thailändisch-buddhistische und chinesische Andachtsbilder."
+			]
+		}
+	},
+	"surat-thani": {
+		"kind": "city",
+		"population": 157627,
+		"populationRank": 15,
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"King Rama VI gave Surat Thani its name, meaning city of good people, in 1915.",
+				"The Tapi River at Surat Thani was named by King Rama VI after the river at Surat in India.",
+				"Surat Thani’s Chak Phra festival marks the end of Buddhist Lent with decorated floats carrying Buddha images by river and road."
+			],
+			"it": [
+				"Rama VI diede a Surat Thani il nome attuale, che significa città della brava gente, nel 1915.",
+				"Il fiume Tapi di Surat Thani fu chiamato così da Rama VI in riferimento al fiume della città indiana di Surat.",
+				"La festa Chak Phra di Surat Thani segna la fine della quaresima buddhista con carri decorati che trasportano immagini del Buddha sul fiume e sulle strade."
+			],
+			"de": [
+				"König Rama VI. gab Surat Thani 1915 seinen Namen, der Stadt der guten Menschen bedeutet.",
+				"Der Tapi bei Surat Thani wurde von König Rama VI. nach dem Fluss im indischen Surat benannt.",
+				"Surat Thanis Chak-Phra-Fest markiert das Ende der buddhistischen Regenzeitklausur mit geschmückten Festwagen und Booten, die Buddha-Bildnisse tragen."
+			]
+		}
+	},
+	"nakhon-si-thammarat": {
+		"kind": "city",
+		"population": 232335,
+		"populationRank": 10,
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Nakhon Si Thammarat means majestic city of the virtuous king, invoking a Buddhist ideal of kingship.",
+				"Wat Phra Mahathat Woramahawihan became a UNESCO World Heritage Site in 2026.",
+				"At Wat Phra Mahathat, the annual cloth-wrapping ceremony honours the monastery’s Great Reliquary."
+			],
+			"it": [
+				"Nakhon Si Thammarat significa maestosa città del re virtuoso e richiama un ideale buddhista della regalità.",
+				"Wat Phra Mahathat Woramahawihan divenne patrimonio mondiale UNESCO nel 2026.",
+				"Al Wat Phra Mahathat, la cerimonia annuale di avvolgimento con teli rende omaggio al grande reliquiario del monastero."
+			],
+			"de": [
+				"Nakhon Si Thammarat bedeutet majestätische Stadt des tugendhaften Königs und verweist auf ein buddhistisches Herrscherideal.",
+				"Wat Phra Mahathat Woramahawihan wurde 2026 UNESCO-Welterbe.",
+				"Im Wat Phra Mahathat ehrt die jährliche Zeremonie des Einhüllens mit Tüchern das große Reliquiar des Klosters."
+			]
+		}
+	},
+	"phuket": {
+		"kind": "city",
+		"population": 141618,
+		"populationRank": 21,
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Phuket’s historic town developed from the mining settlement of Tongkah around 1850.",
+				"The tin boom and Chinese migration left Phuket old town with rows of Sino-Portuguese shophouses.",
+				"Phuket’s Chinese shrines host Vegetarian Festival processions that include ritual piercing by some spirit mediums."
+			],
+			"it": [
+				"Il centro storico di Phuket si sviluppò dall’insediamento minerario di Tongkah intorno al 1850.",
+				"Il boom dello stagno e l’immigrazione cinese lasciarono nella città vecchia di Phuket file di case-bottega sino-portoghesi.",
+				"I santuari cinesi di Phuket ospitano le processioni della Festa vegetariana, che comprendono perforazioni rituali praticate da alcuni medium."
+			],
+			"de": [
+				"Phukets historischer Stadtkern entwickelte sich um 1850 aus der Bergbausiedlung Tongkah.",
+				"Der Zinnboom und chinesische Einwanderung hinterließen in Phukets Altstadt Reihen sinoportugiesischer Geschäftshäuser.",
+				"Phukets chinesische Schreine veranstalten Prozessionen des Vegetarierfests, bei denen einige spirituelle Medien rituelle Piercings ausführen."
+			]
+		}
+	},
+	"trang": {
+		"kind": "city",
+		"population": 147820,
+		"populationRank": 19,
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Trang’s present town was formerly called Thap Thiang and became the provincial capital in 1915, replacing Kantang.",
+				"Trang’s breakfast tradition combines roast pork, dim sum and Chinese tea.",
+				"Trang’s distinctive frog-headed tuk-tuks developed from Japanese mini-trucks."
+			],
+			"it": [
+				"L’attuale città di Trang si chiamava Thap Thiang e divenne capoluogo provinciale nel 1915, sostituendo Kantang.",
+				"La tradizione della colazione di Trang combina maiale arrosto, dim sum e tè cinese.",
+				"I caratteristici tuk-tuk di Trang dalla forma di testa di rana derivarono da piccoli autocarri giapponesi."
+			],
+			"de": [
+				"Die heutige Stadt Trang hieß früher Thap Thiang und löste Kantang 1915 als Provinzhauptstadt ab.",
+				"Trangs Frühstückstradition verbindet Schweinebraten, Dim Sum und chinesischen Tee.",
+				"Trangs charakteristische Tuk-Tuks mit Froschkopf-Form wurden aus japanischen Kleinlastwagen entwickelt."
+			]
+		}
+	},
+	"hat-yai": {
+		"kind": "city",
+		"population": 317954,
+		"populationRank": 5,
+		"region": "Songkhla",
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Hat Yai grew from the villages of Khok Samet Chun and Ban Hat Yai, whose names appear in the municipality’s history.",
+				"The relocation of a flood-prone railway junction to Hat Yai drew settlers and helped the town expand.",
+				"Kim Yong Market is known for both imported goods and local food."
+			],
+			"it": [
+				"Hat Yai si sviluppò dai villaggi di Khok Samet Chun e Ban Hat Yai, i cui nomi compaiono nella storia comunale.",
+				"Il trasferimento a Hat Yai di un nodo ferroviario soggetto ad allagamenti attirò nuovi abitanti e favorì l’espansione cittadina.",
+				"Il mercato Kim Yong è conosciuto sia per le merci importate sia per i cibi locali."
+			],
+			"de": [
+				"Hat Yai entstand aus den Dörfern Khok Samet Chun und Ban Hat Yai, deren Namen in der Stadtgeschichte überliefert sind.",
+				"Die Verlegung eines überschwemmungsgefährdeten Bahnknotens nach Hat Yai zog Siedler an und förderte das Stadtwachstum.",
+				"Der Kim-Yong-Markt ist für Importwaren und örtliche Speisen bekannt."
+			]
+		}
+	},
+	"pattani": {
+		"kind": "city",
+		"population": 150000,
+		"populationRank": 17,
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Pattani preserves the name of the Malay sultanate of Patani, conquered by Siam in 1786.",
+				"Pattani Central Mosque opened in 1963 after nine years of construction.",
+				"Near Pattani, the unfinished Krue Se Mosque is associated with a local legend about Lim Ko Niao’s curse."
+			],
+			"it": [
+				"Pattani conserva il nome del sultanato malese di Patani, conquistato dal Siam nel 1786.",
+				"La Moschea centrale di Pattani aprì nel 1963 dopo nove anni di lavori.",
+				"Presso Pattani, la moschea incompiuta di Krue Se è legata a una leggenda locale sulla maledizione di Lim Ko Niao."
+			],
+			"de": [
+				"Pattani bewahrt den Namen des malaiischen Sultanats Patani, das Siam 1786 eroberte.",
+				"Die Zentralmoschee von Pattani wurde 1963 nach neun Jahren Bauzeit eröffnet.",
+				"Nahe Pattani ist die unvollendete Krue-Se-Moschee mit einer örtlichen Legende über den Fluch Lim Ko Niaos verbunden."
+			]
+		}
+	},
+	"yala": {
+		"kind": "city",
+		"population": 148140,
+		"populationRank": 18,
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Yala’s name comes from the Malay word jala, meaning net.",
+				"Yala’s twentieth-century plan arranged concentric roads around the City Pillar Shrine.",
+				"At Khwan Mueang Park, Yala holds a regional competition that judges the singing of zebra doves."
+			],
+			"it": [
+				"Il nome Yala deriva dalla parola malese jala, che significa rete.",
+				"Il piano novecentesco di Yala dispose strade concentriche intorno al Santuario del pilastro cittadino.",
+				"Nel parco Khwan Mueang, Yala ospita una gara regionale che valuta il canto delle tortore zebrate."
+			],
+			"de": [
+				"Yalas Name stammt vom malaiischen Wort jala für Netz.",
+				"Yalas Stadtplanung des 20. Jahrhunderts ordnete konzentrische Straßen um den Stadtpfeilerschrein an.",
+				"Im Khwan-Mueang-Park veranstaltet Yala einen regionalen Wettbewerb, bei dem der Gesang von Sperbertäubchen bewertet wird."
+			]
+		}
+	}
+}

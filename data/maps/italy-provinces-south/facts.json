@@ -1,0 +1,1116 @@
+{
+	"benevento": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Avellino",
+			"Caserta",
+			"Napoli"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Benevento",
+			"nameDe": "Benevento",
+			"nameIt": "Benevento",
+			"population": 61791
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"It was Maleventum, \"bad wind\" or \"bad event\", and the Romans changed it to Beneventum after winning a battle there — a superstitious rebranding.",
+				"Trajan’s Arch of 114 AD is the best-preserved Roman arch anywhere and is a UNESCO site.",
+				"The province is famous in folklore for witches, and the Strega liqueur made here is named for them."
+			],
+			"it": [
+				"Era Maleventum, \"cattivo vento\" o \"cattivo evento\", e i Romani la ribattezzarono Beneventum dopo avervi vinto una battaglia: un cambio di nome dettato dalla superstizione.",
+				"L’arco di Traiano, del 114 d.C., è l’arco romano meglio conservato al mondo ed è patrimonio UNESCO.",
+				"Nel folklore la provincia è famosa per le streghe, e il liquore Strega che vi si produce si chiama così per loro."
+			],
+			"de": [
+				"Sie hieß Maleventum, „böser Wind“ oder „böses Ereignis“, und die Römer änderten es nach einem dort gewonnenen Sieg in Beneventum – eine abergläubische Umbenennung.",
+				"Trajans Bogen von 114 n. Chr. ist der besterhaltene römische Bogen überhaupt und eine UNESCO-Stätte.",
+				"Die Provinz ist in der Volkskunde für Hexen berühmt, und der hier hergestellte Likör Strega ist nach ihnen benannt."
+			]
+		}
+	},
+	"caserta": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Benevento",
+			"Napoli"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Caserta",
+			"nameDe": "Caserta",
+			"nameIt": "Caserta",
+			"population": 250000
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From casa irta, \"the house on the height\", the old hilltop village.",
+				"Its royal palace has 1,200 rooms and is the largest by volume in the world, built to rival Versailles; it is a UNESCO site.",
+				"Its aqueduct, also UNESCO-listed, carries water 38 km including across a three-tier bridge."
+			],
+			"it": [
+				"Da casa irta, la casa arroccata sull’altura: l’antico borgo in collina.",
+				"La sua Reggia ha 1.200 stanze ed è la più grande al mondo per volume, costruita per rivaleggiare con Versailles; è patrimonio UNESCO.",
+				"Il suo acquedotto, anch’esso patrimonio UNESCO, porta l’acqua per 38 km, passando anche su un ponte a tre ordini di arcate."
+			],
+			"de": [
+				"Von casa irta, „das Haus auf der Anhöhe“, dem alten Dorf auf dem Hügel.",
+				"Ihr Königspalast hat 1.200 Räume und ist dem Volumen nach der größte der Welt, gebaut, um mit Versailles zu rivalisieren; er ist eine UNESCO-Stätte.",
+				"Ihr ebenfalls zum UNESCO-Erbe zählendes Aquädukt führt Wasser über 38 km, auch über eine dreigeschossige Brücke."
+			]
+		}
+	},
+	"barletta-andria-trani": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bari",
+			"Potenza"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Barletta",
+			"nameDe": "Barletta",
+			"nameIt": "Barletta",
+			"population": 107830
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Three towns sharing one province, created in 2004 — the only Italian province with three capitals.",
+				"Castel del Monte here is Frederick II’s octagonal castle, built on eight-sided geometry throughout, and a UNESCO site.",
+				"Castel del Monte is on Italy’s one-cent euro coin."
+			],
+			"it": [
+				"Tre città per una sola provincia, istituita nel 2004: l’unica provincia italiana con tre capoluoghi.",
+				"Qui sorge Castel del Monte, il castello ottagonale di Federico II, costruito interamente sulla geometria dell’ottagono e patrimonio UNESCO.",
+				"Castel del Monte compare sulla moneta italiana da un centesimo di euro."
+			],
+			"de": [
+				"Drei Städte, die sich eine 2004 geschaffene Provinz teilen – die einzige italienische Provinz mit drei Hauptstädten.",
+				"Castel del Monte ist hier Friedrichs II. achteckige Burg, durchgehend nach achtseitiger Geometrie gebaut, und eine UNESCO-Stätte.",
+				"Castel del Monte ist auf Italiens Ein-Cent-Euromünze abgebildet."
+			]
+		}
+	},
+	"avellino": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Benevento",
+			"Napoli",
+			"Potenza",
+			"Salerno"
+		],
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From Abellinum, probably from a pre-Roman word — the hazelnut, avellana in Latin, is named after the town.",
+				"So the nut is named for the place, not the other way round, and the province still grows them.",
+				"Taurasi from here was the first red wine in southern Italy to get DOCG status."
+			],
+			"it": [
+				"Da Abellinum, probabilmente da una parola preromana: la nocciola, in latino avellana, prende il nome dalla città.",
+				"È dunque la nocciola a prendere il nome dal luogo, non il contrario, e la provincia la coltiva ancora.",
+				"Il Taurasi, vino di queste terre, fu il primo rosso del Sud Italia a ottenere la DOCG."
+			],
+			"de": [
+				"Von Abellinum, wahrscheinlich von einem vorrömischen Wort – die Haselnuss, lateinisch avellana, ist nach der Stadt benannt.",
+				"Die Nuss ist also nach dem Ort benannt, nicht umgekehrt, und die Provinz baut sie noch immer an.",
+				"Der Taurasi von hier war der erste Rotwein Süditaliens, der den DOCG-Status erhielt."
+			]
+		}
+	},
+	"bari": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Barletta-Andria Trani",
+			"Brindisi",
+			"Matera",
+			"Potenza",
+			"Taranto"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Bari",
+			"nameDe": "Bari",
+			"nameIt": "Bari",
+			"population": 500577
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From Barium, of pre-Roman origin.",
+				"The relics of St Nicholas were stolen from Myra by Bari sailors in 1087 and brought here, making it a pilgrimage site for Orthodox Christians too.",
+				"Its old town women make orecchiette pasta by hand in the street, and the province is a major olive oil producer."
+			],
+			"it": [
+				"Da Barium, di origine preromana.",
+				"Le reliquie di san Nicola furono trafugate da Mira da marinai baresi nel 1087 e portate qui, facendone meta di pellegrinaggio anche per i cristiani ortodossi.",
+				"Nella città vecchia le donne fanno le orecchiette a mano per strada, e la provincia è una grande produttrice di olio d’oliva."
+			],
+			"de": [
+				"Von Barium, vorrömischen Ursprungs.",
+				"Die Gebeine des heiligen Nikolaus wurden 1087 von Seeleuten aus Bari aus Myra gestohlen und hierher gebracht, was die Stadt auch für orthodoxe Christen zum Wallfahrtsort macht.",
+				"In ihrer Altstadt formen Frauen Orecchiette-Nudeln von Hand auf der Straße, und die Provinz ist ein bedeutender Olivenölerzeuger."
+			]
+		}
+	},
+	"olbia-tempio": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Nuoro",
+			"Sassari"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Olbia",
+			"nameDe": "Olbia",
+			"nameIt": "Olbia",
+			"population": 45366
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Olbia is Greek for \"happy\" or \"prosperous\"; Tempio is from templum.",
+				"The Costa Smeralda here was developed from empty coast by the Aga Khan from 1962.",
+				"The province was abolished in 2016 and folded into Sassari, but the map keeps it."
+			],
+			"it": [
+				"Olbia in greco significa \"felice\" o \"prospera\"; Tempio viene da templum.",
+				"La Costa Smeralda nacque qui dal 1962 per iniziativa dell’Aga Khan, su una costa deserta.",
+				"La provincia fu soppressa nel 2016 e accorpata a Sassari, ma la mappa la mantiene."
+			],
+			"de": [
+				"Olbia ist griechisch für „glücklich“ oder „wohlhabend“; Tempio kommt von templum.",
+				"Die Costa Smeralda hier wurde ab 1962 vom Aga Khan aus leerer Küste entwickelt.",
+				"Die Provinz wurde 2016 aufgelöst und in Sassari eingegliedert, doch die Karte behält sie bei."
+			]
+		}
+	},
+	"napoli": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Avellino",
+			"Benevento",
+			"Caserta",
+			"Salerno"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Naples",
+			"nameDe": "Neapel",
+			"nameIt": "Napoli",
+			"population": 2250000
+		},
+		"peak": {
+			"name": "Vesuvio",
+			"elevation": 1281
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Greek Neapolis, \"new city\" — founded by Greeks around 600 BC, so the \"new\" city is 2,600 years old.",
+				"Vesuvius above it buried Pompeii and Herculaneum in 79 AD, and both are UNESCO sites.",
+				"Pizza was invented here, and Neapolitan pizza-making is on the UNESCO intangible heritage list."
+			],
+			"it": [
+				"Dal greco Neapolis, \"città nuova\": fondata dai Greci intorno al 600 a.C., la città \"nuova\" ha 2.600 anni.",
+				"Il Vesuvio, che la sovrasta, seppellì Pompei ed Ercolano nel 79 d.C., ed entrambe sono patrimonio UNESCO.",
+				"Qui è nata la pizza, e l’arte del pizzaiuolo napoletano è nella lista UNESCO del patrimonio immateriale."
+			],
+			"de": [
+				"Vom griechischen Neapolis, „Neustadt“ – um 600 v. Chr. von Griechen gegründet, sodass die „neue“ Stadt 2.600 Jahre alt ist.",
+				"Der Vesuv über ihr begrub 79 n. Chr. Pompeji und Herculaneum, und beide sind UNESCO-Stätten.",
+				"Die Pizza wurde hier erfunden, und die neapolitanische Pizzabäckerkunst steht auf der UNESCO-Liste des immateriellen Erbes."
+			]
+		}
+	},
+	"brindisi": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bari",
+			"Lecce",
+			"Taranto"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Brindisi",
+			"nameDe": "Brindisi",
+			"nameIt": "Brindisi",
+			"population": 104437
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From Messapic brention, \"deer’s head\", for the shape of its harbour.",
+				"The Appian Way ended here, and its terminal column still stands on the waterfront.",
+				"Virgil died in the town in 19 BC on his way back from Greece."
+			],
+			"it": [
+				"Dal messapico brention, \"testa di cervo\", per la forma del suo porto.",
+				"Qui finiva la via Appia, e la sua colonna terminale è ancora in piedi sul lungomare.",
+				"Virgilio morì in città nel 19 a.C., di ritorno dalla Grecia."
+			],
+			"de": [
+				"Vom messapischen brention, „Hirschkopf“, nach der Form ihres Hafens.",
+				"Die Via Appia endete hier, und ihre Endsäule steht noch an der Hafenpromenade.",
+				"Vergil starb 19 v. Chr. in der Stadt auf der Rückreise aus Griechenland."
+			]
+		}
+	},
+	"sassari": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Nuoro",
+			"Olbia-Tempio",
+			"Oristano"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Sassari",
+			"nameDe": "Sassari",
+			"nameIt": "Sassari",
+			"population": 120729
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Of uncertain origin, possibly from a Latin or Sardinian word for a stony place.",
+				"Its Cavalcata Sarda brings costumes from across Sardinia, and the Candelieri festival carries wooden columns through the streets.",
+				"The province holds many of the island’s nuraghi, Bronze Age stone towers found nowhere else in the world."
+			],
+			"it": [
+				"Di origine incerta, forse da una parola latina o sarda per un luogo pietroso.",
+				"La sua Cavalcata Sarda raduna costumi da tutta la Sardegna, e la festa dei Candelieri porta per le strade colonne di legno.",
+				"La provincia custodisce molti dei nuraghi dell’isola, torri di pietra dell’età del bronzo che non esistono in nessun’altra parte del mondo."
+			],
+			"de": [
+				"Von ungewisser Herkunft, möglicherweise von einem lateinischen oder sardischen Wort für einen steinigen Ort.",
+				"Ihre Cavalcata Sarda bringt Trachten aus ganz Sardinien zusammen, und beim Candelieri-Fest werden hölzerne Säulen durch die Straßen getragen.",
+				"Die Provinz birgt viele der Nuraghen der Insel, bronzezeitliche Steintürme, die es nirgends sonst auf der Welt gibt."
+			]
+		}
+	},
+	"taranto": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bari",
+			"Brindisi",
+			"Lecce",
+			"Matera"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Taranto",
+			"nameDe": "Tarent",
+			"nameIt": "Taranto",
+			"population": 202033
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From Greek Taras, named for a son of Poseidon; it was the most powerful Greek colony in Italy.",
+				"It has two seas: a closed lagoon and the open gulf, joined by a channel with a swing bridge.",
+				"Its Ilva steelworks is the largest in Europe and has been the subject of a long fight over pollution and employment."
+			],
+			"it": [
+				"Dal greco Taras, dal nome di un figlio di Poseidone; fu la più potente colonia greca d’Italia.",
+				"Ha due mari: una laguna chiusa e il golfo aperto, uniti da un canale con un ponte girevole.",
+				"La sua acciaieria, l’Ilva, è la più grande d’Europa ed è da anni al centro di un lungo scontro tra inquinamento e occupazione."
+			],
+			"de": [
+				"Vom griechischen Taras, benannt nach einem Sohn Poseidons; es war die mächtigste griechische Kolonie in Italien.",
+				"Es hat zwei Meere: eine geschlossene Lagune und den offenen Golf, verbunden durch einen Kanal mit einer Drehbrücke.",
+				"Sein Stahlwerk Ilva ist das größte Europas und seit Langem Gegenstand eines Streits um Umweltverschmutzung und Arbeitsplätze."
+			]
+		}
+	},
+	"potenza": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Avellino",
+			"Bari",
+			"Barletta-Andria Trani",
+			"Cosenza",
+			"Matera",
+			"Salerno"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Potenza",
+			"nameDe": "Potenza",
+			"nameIt": "Potenza",
+			"population": 69060
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From Potentia, \"power\" — a Roman foundation.",
+				"The highest regional capital in Italy at 819 m, and the most earthquake-damaged; the 1980 Irpinia quake hit it hard.",
+				"It has a system of public escalators climbing the hillside, among the longest in Europe."
+			],
+			"it": [
+				"Da Potentia, la \"potenza\" in latino: una fondazione romana.",
+				"Con i suoi 819 m è il capoluogo di regione più alto d’Italia, e il più colpito dai terremoti; quello dell’Irpinia del 1980 la colpì duramente.",
+				"Ha un sistema di scale mobili pubbliche che risalgono la collina, tra le più lunghe d’Europa."
+			],
+			"de": [
+				"Von Potentia, „Macht“ – eine römische Gründung.",
+				"Mit 819 m die höchstgelegene Regionalhauptstadt Italiens und die am stärksten von Erdbeben betroffene; das Irpinia-Beben von 1980 traf sie hart.",
+				"Sie hat ein System öffentlicher Rolltreppen, die den Hang hinaufführen, unter den längsten Europas."
+			]
+		}
+	},
+	"matera": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bari",
+			"Cosenza",
+			"Potenza",
+			"Taranto"
+		],
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Possibly from Greek meteoron, or from a pre-Roman root — the derivation is unsettled.",
+				"Its Sassi, cave dwellings cut into the ravine, have been inhabited for about 9,000 years, making it one of the oldest continuously lived-in places anywhere.",
+				"Declared a national shame in 1952 and emptied by law, it is now a UNESCO site and was European Capital of Culture in 2019."
+			],
+			"it": [
+				"Forse dal greco meteoron, o da una radice preromana: l’etimologia non è certa.",
+				"I suoi Sassi, abitazioni scavate nella gravina, sono abitati da circa 9.000 anni, e questo ne fa uno dei luoghi abitati senza interruzione più antichi del mondo.",
+				"Dichiarata \"vergogna nazionale\" nel 1952 e svuotata per legge, oggi è patrimonio UNESCO ed è stata Capitale europea della cultura nel 2019."
+			],
+			"de": [
+				"Möglicherweise vom griechischen meteoron oder von einer vorrömischen Wurzel – die Herleitung ist ungeklärt.",
+				"Ihre Sassi, in die Schlucht gehauene Höhlenwohnungen, sind seit etwa 9.000 Jahren bewohnt, was sie zu einem der am längsten ununterbrochen bewohnten Orte überhaupt macht.",
+				"1952 zur nationalen Schande erklärt und per Gesetz geräumt, ist sie heute eine UNESCO-Stätte und war 2019 Europäische Kulturhauptstadt."
+			]
+		}
+	},
+	"salerno": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Avellino",
+			"Napoli",
+			"Potenza"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Salerno",
+			"nameDe": "Salerno",
+			"nameIt": "Salerno",
+			"population": 954265
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Probably from a pre-Roman root sal, salt or a river name.",
+				"Its medical school was the first in the Western world, active from the 800s, and admitted women.",
+				"The Amalfi Coast is in this province, a UNESCO site, and the Greek temples at Paestum are better preserved than most in Greece."
+			],
+			"it": [
+				"Probabilmente da una radice preromana sal, \"sale\", o da un nome di fiume.",
+				"La sua Scuola Medica fu la prima del mondo occidentale, attiva dal IX secolo, e ammetteva le donne.",
+				"La Costiera Amalfitana, patrimonio UNESCO, è in questa provincia, e i templi greci di Paestum sono meglio conservati di quasi tutti quelli in Grecia."
+			],
+			"de": [
+				"Wahrscheinlich von einer vorrömischen Wurzel sal, Salz oder ein Flussname.",
+				"Ihre medizinische Schule war die erste der westlichen Welt, seit dem 9. Jahrhundert tätig, und nahm auch Frauen auf.",
+				"Die Amalfiküste liegt in dieser Provinz, eine UNESCO-Stätte, und die griechischen Tempel von Paestum sind besser erhalten als die meisten in Griechenland."
+			]
+		}
+	},
+	"nuoro": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Cagliari",
+			"Ogliastra",
+			"Olbia-Tempio",
+			"Oristano",
+			"Sassari"
+		],
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Of uncertain Sardinian origin.",
+				"Grazia Deledda, from here, won the Nobel Prize in Literature in 1926 — the only Italian woman to do so.",
+				"The Barbagia around it kept its language and customs most intact, and the Mamuthones masks of Mamoiada are among Europe’s oldest carnival figures."
+			],
+			"it": [
+				"Di origine sarda incerta.",
+				"Grazia Deledda, nata qui, vinse il Nobel per la letteratura nel 1926: l’unica donna italiana a riuscirci.",
+				"La Barbagia che la circonda ha conservato più intatte di tutte lingua e tradizioni, e i Mamuthones di Mamoiada sono tra le più antiche maschere di carnevale d’Europa."
+			],
+			"de": [
+				"Von ungewisser sardischer Herkunft.",
+				"Grazia Deledda, die von hier stammte, erhielt 1926 den Nobelpreis für Literatur – als einzige Italienerin.",
+				"Die Barbagia darum herum hat Sprache und Bräuche am besten bewahrt, und die Mamuthones-Masken von Mamoiada gehören zu den ältesten Karnevalsfiguren Europas."
+			]
+		}
+	},
+	"lecce": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Brindisi",
+			"Taranto"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Lecce",
+			"nameDe": "Lecce",
+			"nameIt": "Lecce",
+			"population": 162582
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From Lupiae, a Messapic town.",
+				"Called the Florence of the south for its baroque, carved from a local limestone soft enough to work like wood.",
+				"The Salento around it is where pizzica, the tarantella danced to cure a spider bite, comes from."
+			],
+			"it": [
+				"Da Lupiae, città messapica.",
+				"È detta la Firenze del Sud per il suo barocco, scolpito in una pietra calcarea locale così tenera da lavorarsi come il legno.",
+				"Dal Salento che la circonda viene la pizzica, la tarantella danzata per guarire dal morso di un ragno."
+			],
+			"de": [
+				"Von Lupiae, einer messapischen Stadt.",
+				"Wegen ihres Barocks „Florenz des Südens“ genannt, aus einem lokalen Kalkstein gehauen, der weich genug ist, um wie Holz bearbeitet zu werden.",
+				"Das Salento darum herum ist die Heimat der Pizzica, der Tarantella, die man tanzte, um einen Spinnenbiss zu heilen."
+			]
+		}
+	},
+	"oristano": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Cagliari",
+			"Medio Campidano",
+			"Nuoro",
+			"Sassari"
+		],
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from Aristanis, \"between the marshes\" in a mix of Greek and Sardinian.",
+				"Eleonora d’Arborea ruled from here and issued the Carta de Logu in 1392, a law code that stayed in force for over four centuries.",
+				"Its Sartiglia is a masked equestrian tournament in which riders spear a star at the gallop."
+			],
+			"it": [
+				"Probabilmente da Aristanis, \"tra gli stagni\", in un misto di greco e sardo.",
+				"Eleonora d’Arborea governò da qui e promulgò nel 1392 la Carta de Logu, un codice di leggi rimasto in vigore per oltre quattro secoli.",
+				"La sua Sartiglia è una giostra equestre in maschera in cui i cavalieri infilzano una stella al galoppo."
+			],
+			"de": [
+				"Wahrscheinlich von Aristanis, „zwischen den Sümpfen“, in einer Mischung aus Griechisch und Sardisch.",
+				"Eleonora von Arborea herrschte von hier aus und erließ 1392 die Carta de Logu, ein Gesetzbuch, das über vier Jahrhunderte in Kraft blieb.",
+				"Ihre Sartiglia ist ein maskiertes Reiterturnier, bei dem die Reiter im Galopp einen Stern aufspießen."
+			]
+		}
+	},
+	"ogliastra": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Cagliari",
+			"Nuoro"
+		],
+		"coastal": true,
+		"peak": {
+			"name": "Punta la Marmora",
+			"elevation": 1834
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From the wild olive, olivastro, which grows across the region.",
+				"One of the world’s five blue zones, where an unusual number of people live past 100.",
+				"Created in 2005 and abolished in 2016, though the map keeps it; it is the least populated province in Italy."
+			],
+			"it": [
+				"Dall’olivastro, che cresce in tutta la zona.",
+				"È una delle cinque zone blu del mondo, dove un numero insolito di persone supera i 100 anni.",
+				"Istituita nel 2005 e soppressa nel 2016, anche se la mappa la mantiene; è la provincia meno popolosa d’Italia."
+			],
+			"de": [
+				"Von der wilden Olive, olivastro, die in der ganzen Region wächst.",
+				"Eine der fünf „Blauen Zonen“ der Welt, in denen ungewöhnlich viele Menschen über 100 werden.",
+				"2005 geschaffen und 2016 aufgelöst, doch die Karte behält sie bei; sie ist die am dünnsten besiedelte Provinz Italiens."
+			]
+		}
+	},
+	"cosenza": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Catanzaro",
+			"Crotone",
+			"Matera",
+			"Potenza"
+		],
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Consentia, the Bruttian capital.",
+				"Alaric the Visigoth, who sacked Rome in 410, died here and is said to be buried under the Busento river with his treasure.",
+				"The Sila plateau above it is a national park with some of the oldest trees in Italy."
+			],
+			"it": [
+				"Da Consentia, la capitale dei Bruzi.",
+				"Alarico, re dei Visigoti, che saccheggiò Roma nel 410, morì qui e si dice sia sepolto sotto il Busento con il suo tesoro.",
+				"L’altopiano della Sila, sopra la città, è un parco nazionale con alcuni degli alberi più antichi d’Italia."
+			],
+			"de": [
+				"Von Consentia, der Hauptstadt der Bruttier.",
+				"Alarich der Westgote, der 410 Rom plünderte, starb hier und soll mit seinem Schatz unter dem Fluss Busento begraben sein.",
+				"Die Sila-Hochebene darüber ist ein Nationalpark mit einigen der ältesten Bäume Italiens."
+			]
+		}
+	},
+	"medio-campidano": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Cagliari",
+			"Carbonia-Iglesias",
+			"Oristano"
+		],
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Middle Campidano\" — the Campidano is Sardinia’s great central plain.",
+				"The Giara plateau here holds wild horses found nowhere else, small and descended from ancient stock.",
+				"Montevecchio and Ingurtosu in it were among the largest lead and zinc mines in Europe, now abandoned and open to visitors."
+			],
+			"it": [
+				"Il Campidano di mezzo: il Campidano è la grande pianura centrale della Sardegna.",
+				"Sull’altopiano della Giara vivono cavallini selvaggi che non si trovano altrove, discendenti da un ceppo antico.",
+				"Montevecchio e Ingurtosu, nel suo territorio, erano tra le più grandi miniere di piombo e zinco d’Europa, oggi abbandonate e aperte ai visitatori."
+			],
+			"de": [
+				"„Mittleres Campidano“ – das Campidano ist die große zentrale Ebene Sardiniens.",
+				"Die Giara-Hochebene hier beherbergt Wildpferde, die es sonst nirgends gibt, klein und von alten Linien abstammend.",
+				"Montevecchio und Ingurtosu darin gehörten zu den größten Blei- und Zinkminen Europas, heute verlassen und für Besucher geöffnet."
+			]
+		}
+	},
+	"cagliari": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Carbonia-Iglesias",
+			"Medio Campidano",
+			"Nuoro",
+			"Ogliastra",
+			"Oristano"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Cagliari",
+			"nameDe": "Cagliari",
+			"nameIt": "Cagliari",
+			"population": 291511
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From Karalis, probably Phoenician, meaning something like \"rocky place\".",
+				"Its Roman amphitheatre is cut directly into the rock of the hillside.",
+				"Flamingos breed in the salt pans inside the city limits, thousands of them, within sight of the apartment blocks."
+			],
+			"it": [
+				"Da Karalis, probabilmente fenicio, con un significato simile a \"luogo roccioso\".",
+				"Il suo anfiteatro romano è scavato direttamente nella roccia della collina.",
+				"I fenicotteri nidificano a migliaia nelle saline dentro i confini comunali, in vista dei condomini."
+			],
+			"de": [
+				"Von Karalis, wahrscheinlich phönizisch, mit der ungefähren Bedeutung „felsiger Ort“.",
+				"Ihr römisches Amphitheater ist direkt in den Fels des Hügels geschlagen.",
+				"In den Salzpfannen innerhalb der Stadtgrenzen brüten Flamingos, Tausende von ihnen, in Sichtweite der Wohnblocks."
+			]
+		}
+	},
+	"carbonia-iglesias": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Cagliari",
+			"Medio Campidano"
+		],
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Carbonia is from carbone, coal — a town built in 1938 for coal miners; Iglesias is Spanish for churches, from Aragonese rule.",
+				"The Sulcis mines here were worked from Phoenician times to the 1970s and are now a UNESCO geopark.",
+				"Sant’Antioco in the province is one of the last places where byssus, sea silk spun from mollusc threads, is still made."
+			],
+			"it": [
+				"Carbonia viene da carbone: una città costruita nel 1938 per i minatori; Iglesias in spagnolo significa \"chiese\", un’eredità del dominio aragonese.",
+				"Le miniere del Sulcis furono sfruttate dall’epoca fenicia fino agli anni Settanta e oggi sono un geoparco UNESCO.",
+				"Sant’Antioco, in provincia, è uno degli ultimi luoghi dove si lavora ancora il bisso, la seta del mare filata dai filamenti di un mollusco."
+			],
+			"de": [
+				"Carbonia kommt von carbone, Kohle – eine 1938 für Bergleute gebaute Stadt; Iglesias ist spanisch für Kirchen, aus der aragonesischen Herrschaft.",
+				"Die Sulcis-Minen hier wurden von phönizischer Zeit bis in die 1970er-Jahre betrieben und sind heute ein UNESCO-Geopark.",
+				"Sant’Antioco in der Provinz ist einer der letzten Orte, an denen noch Muschelseide hergestellt wird, aus Fäden von Weichtieren gesponnen."
+			]
+		}
+	},
+	"crotone": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Catanzaro",
+			"Cosenza"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Crotone",
+			"nameDe": "Crotone",
+			"nameIt": "Crotone",
+			"population": 60010
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Greek Kroton, a colony founded about 710 BC.",
+				"Pythagoras moved here and founded his school in the city, and its athletes dominated the early Olympics.",
+				"The temple of Hera Lacinia nearby had 48 columns; one still stands on the cape."
+			],
+			"it": [
+				"Dal greco Kroton, colonia fondata intorno al 710 a.C.",
+				"Pitagora si trasferì qui e vi fondò la sua scuola, e i suoi atleti dominarono le prime Olimpiadi.",
+				"Il tempio di Hera Lacinia, poco lontano, aveva 48 colonne; una è ancora in piedi sul capo."
+			],
+			"de": [
+				"Vom griechischen Kroton, einer um 710 v. Chr. gegründeten Kolonie.",
+				"Pythagoras zog hierher und gründete seine Schule in der Stadt, und ihre Athleten beherrschten die frühen Olympischen Spiele.",
+				"Der Tempel der Hera Lacinia in der Nähe hatte 48 Säulen; eine steht noch auf dem Kap."
+			]
+		}
+	},
+	"catanzaro": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Cosenza",
+			"Crotone",
+			"Reggio Calabria",
+			"Vibo Valentia"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Catanzaro",
+			"nameDe": "Catanzaro",
+			"nameIt": "Catanzaro",
+			"population": 95251
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Probably from Greek katartarioi, silk spinners, and a Byzantine name element.",
+				"It was Europe’s silk capital in the Middle Ages, supplying the Vatican and the French court.",
+				"It stands on a ridge between two ravines and is crossed by one of the highest bridges in Europe."
+			],
+			"it": [
+				"Probabilmente dal greco katartarioi, \"filatori di seta\", con un elemento bizantino nel nome.",
+				"Nel Medioevo fu la capitale europea della seta, e riforniva il Vaticano e la corte di Francia.",
+				"Sorge su un crinale tra due valloni ed è attraversata da uno dei ponti più alti d’Europa."
+			],
+			"de": [
+				"Wahrscheinlich vom griechischen katartarioi, Seidenspinner, und einem byzantinischen Namenselement.",
+				"Sie war im Mittelalter die Seidenhauptstadt Europas und belieferte den Vatikan und den französischen Hof.",
+				"Sie liegt auf einem Grat zwischen zwei Schluchten und wird von einer der höchsten Brücken Europas überquert."
+			]
+		}
+	},
+	"vibo-valentia": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Catanzaro",
+			"Reggio Calabria"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Vibo Valentia",
+			"nameDe": "Vibo Valentia",
+			"nameIt": "Vibo Valentia",
+			"population": 33957
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Greek Hipponion, then Roman Valentia, \"strength\" — both names survive in the modern one.",
+				"Its Norman castle stands on the Greek acropolis, and the museum holds gold votive tablets from the sanctuary of Persephone.",
+				"Tropea in the province grows a sweet red onion with protected status."
+			],
+			"it": [
+				"Dal greco Hipponion, poi dalla romana Valentia, \"forza\": entrambi i nomi sopravvivono in quello di oggi.",
+				"Il suo castello normanno sorge sull’acropoli greca, e il museo custodisce laminette votive d’oro dal santuario di Persefone.",
+				"A Tropea, in provincia, si coltiva una cipolla rossa dolce a denominazione protetta."
+			],
+			"de": [
+				"Vom griechischen Hipponion, dann dem römischen Valentia, „Stärke“ – beide Namen leben im heutigen fort.",
+				"Ihre normannische Burg steht auf der griechischen Akropolis, und das Museum besitzt goldene Votivtafeln aus dem Heiligtum der Persephone.",
+				"Tropea in der Provinz baut eine süße rote Zwiebel mit geschütztem Status an."
+			]
+		}
+	},
+	"reggio-calabria": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Catanzaro",
+			"Vibo Valentia"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Reggio di Calabria",
+			"nameDe": "Reggio Calabria",
+			"nameIt": "Reggio Calabria",
+			"population": 180353
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Greek Rhegion, probably from rhegnumi, \"to break\" — the point where Sicily broke away from the mainland.",
+				"The Riace bronzes, two Greek warrior statues from about 450 BC, were found offshore in 1972 and are in its museum.",
+				"Its seafront was called the most beautiful kilometre in Italy by d’Annunzio, looking across to Etna."
+			],
+			"it": [
+				"Dal greco Rhegion, probabilmente da rhegnumi, \"spezzare\": il punto in cui la Sicilia si staccò dalla terraferma.",
+				"I Bronzi di Riace, due statue greche di guerrieri del 450 a.C. circa, furono ritrovati in mare nel 1972 e sono nel suo museo.",
+				"D’Annunzio definì il suo lungomare, affacciato sull’Etna, il più bel chilometro d’Italia."
+			],
+			"de": [
+				"Vom griechischen Rhegion, wahrscheinlich von rhegnumi, „brechen“ – der Punkt, an dem Sizilien sich vom Festland löste.",
+				"Die Bronzen von Riace, zwei griechische Kriegerstatuen von etwa 450 v. Chr., wurden 1972 vor der Küste gefunden und stehen in ihrem Museum.",
+				"D’Annunzio nannte ihre Uferpromenade den schönsten Kilometer Italiens, mit Blick hinüber zum Ätna."
+			]
+		}
+	},
+	"messina": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Catania",
+			"Enna",
+			"Palermo"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Messina",
+			"nameDe": "Messina",
+			"nameIt": "Messina",
+			"population": 252026
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Greek Messene, renamed after the city in the Peloponnese.",
+				"The 1908 earthquake and tsunami killed about 80,000 people and destroyed almost the entire city.",
+				"Its strait is where Scylla and Charybdis were placed in the Odyssey, and the currents there really are dangerous."
+			],
+			"it": [
+				"Dal greco Messene: fu ribattezzata così dalla città omonima del Peloponneso.",
+				"Il terremoto e il maremoto del 1908 uccisero circa 80.000 persone e distrussero quasi tutta la città.",
+				"Nel suo stretto l’Odissea colloca Scilla e Cariddi, e le correnti lì sono davvero pericolose."
+			],
+			"de": [
+				"Vom griechischen Messene, umbenannt nach der Stadt auf der Peloponnes.",
+				"Das Erdbeben und der Tsunami von 1908 töteten etwa 80.000 Menschen und zerstörten fast die ganze Stadt.",
+				"In ihrer Meerenge wurden in der Odyssee Skylla und Charybdis angesiedelt, und die Strömungen dort sind tatsächlich gefährlich."
+			]
+		}
+	},
+	"palermo": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Agrigento",
+			"Caltanissetta",
+			"Enna",
+			"Messina",
+			"Trapani"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Palermo",
+			"nameDe": "Palermo",
+			"nameIt": "Palermo",
+			"population": 863000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Greek Panormos, \"all harbour\" — the whole bay is one.",
+				"It has been Phoenician, Greek, Roman, Byzantine, Arab, Norman, Swabian and Spanish, and its Arab-Norman buildings are a UNESCO site.",
+				"Its street markets still use Arabic-derived cries, and the Capuchin catacombs hold 8,000 mummified bodies."
+			],
+			"it": [
+				"Dal greco Panormos, \"tutto porto\": l’intera baia è un unico porto.",
+				"È stata fenicia, greca, romana, bizantina, araba, normanna, sveva e spagnola, e i suoi edifici arabo-normanni sono patrimonio UNESCO.",
+				"Nei suoi mercati di strada si sentono ancora grida di origine araba, e le catacombe dei Cappuccini custodiscono 8.000 corpi mummificati."
+			],
+			"de": [
+				"Vom griechischen Panormos, „ganz Hafen“ – die ganze Bucht ist einer.",
+				"Es war phönizisch, griechisch, römisch, byzantinisch, arabisch, normannisch, staufisch und spanisch, und seine arabisch-normannischen Bauten sind eine UNESCO-Stätte.",
+				"Auf ihren Straßenmärkten werden noch immer Rufe mit arabischen Wurzeln verwendet, und die Kapuzinerkatakomben bergen 8.000 mumifizierte Leichen."
+			]
+		}
+	},
+	"trapani": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Agrigento",
+			"Palermo"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Marsala",
+			"nameDe": "Marsala",
+			"nameIt": "Marsala",
+			"population": 77784
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Greek Drepanon, \"sickle\", for the curve of its harbour.",
+				"Its salt pans, worked since Phoenician times with windmills to move the brine, still produce sea salt.",
+				"Erice above it is a medieval town at 750 m, and the Egadi islands offshore hold the site of the battle that ended the First Punic War."
+			],
+			"it": [
+				"Dal greco Drepanon, \"falce\", per la curva del suo porto.",
+				"Le sue saline, lavorate fin dall’epoca fenicia con i mulini a vento per muovere l’acqua salata, producono ancora sale marino.",
+				"Erice, sopra la città, è un borgo medievale a 750 m, e al largo le Egadi custodiscono il luogo della battaglia che chiuse la prima guerra punica."
+			],
+			"de": [
+				"Vom griechischen Drepanon, „Sichel“, nach der Krümmung ihres Hafens.",
+				"Ihre Salinen, seit phönizischer Zeit betrieben und mit Windmühlen zur Bewegung der Sole, liefern noch immer Meersalz.",
+				"Erice darüber ist eine mittelalterliche Stadt auf 750 m, und die Ägadischen Inseln vor der Küste bergen den Schauplatz der Schlacht, die den Ersten Punischen Krieg beendete."
+			]
+		}
+	},
+	"enna": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Caltanissetta",
+			"Catania",
+			"Messina",
+			"Palermo"
+		],
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Henna, a Sicel town; the Greeks made it the place where Persephone was carried off to the underworld.",
+				"The highest provincial capital in Italy at 931 m, called the navel of Sicily.",
+				"It is the only Sicilian province with no coastline."
+			],
+			"it": [
+				"Da Henna, città sicula; i Greci ne fecero il luogo in cui Persefone fu rapita e portata negli inferi.",
+				"Con i suoi 931 m è il capoluogo di provincia più alto d’Italia, detto l’ombelico della Sicilia.",
+				"È l’unica provincia siciliana senza sbocco sul mare."
+			],
+			"de": [
+				"Von Henna, einer sikulischen Stadt; die Griechen machten sie zu dem Ort, an dem Persephone in die Unterwelt entführt wurde.",
+				"Mit 931 m die höchstgelegene Provinzhauptstadt Italiens, der „Nabel Siziliens“ genannt.",
+				"Sie ist die einzige sizilianische Provinz ohne Küste."
+			]
+		}
+	},
+	"catania": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Caltanissetta",
+			"Enna",
+			"Messina",
+			"Ragusa",
+			"Siracusa"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Catania",
+			"nameDe": "Catania",
+			"nameIt": "Catania",
+			"population": 674542
+		},
+		"peak": {
+			"name": "Monte Etna",
+			"elevation": 3322
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Possibly from Sicel katane, a grater or rough stone, for the lava field it is built on.",
+				"Etna has destroyed it repeatedly; after 1693 it was rebuilt in black-and-white baroque that is a UNESCO site.",
+				"Bellini was born here, and the city’s emblem is a Roman elephant carved in lava."
+			],
+			"it": [
+				"Forse dal siculo katane, \"grattugia\" o \"pietra ruvida\", per il campo di lava su cui è costruita.",
+				"L’Etna l’ha distrutta più volte; dopo il 1693 fu ricostruita in un barocco bianco e nero che è patrimonio UNESCO.",
+				"Qui nacque Bellini, e il simbolo della città è un elefante romano scolpito nella lava."
+			],
+			"de": [
+				"Möglicherweise vom sikulischen katane, einem Reibeisen oder rauem Stein, nach dem Lavafeld, auf dem sie gebaut ist.",
+				"Der Ätna hat sie wiederholt zerstört; nach 1693 wurde sie in schwarz-weißem Barock wieder aufgebaut, der eine UNESCO-Stätte ist.",
+				"Bellini wurde hier geboren, und das Wahrzeichen der Stadt ist ein römischer Elefant aus Lava."
+			]
+		}
+	},
+	"agrigento": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Caltanissetta",
+			"Palermo",
+			"Trapani"
+		],
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Greek Akragas, the name of a river.",
+				"Its Valley of the Temples holds the best-preserved Greek temples outside Greece and is a UNESCO site.",
+				"Pirandello was born here, and the Scala dei Turchi nearby is a white marl cliff stepped like a staircase."
+			],
+			"it": [
+				"Dal greco Akragas, il nome di un fiume.",
+				"La sua Valle dei Templi custodisce i templi greci meglio conservati fuori dalla Grecia ed è patrimonio UNESCO.",
+				"Qui nacque Pirandello, e la vicina Scala dei Turchi è una scogliera di marna bianca a gradoni, come una scalinata."
+			],
+			"de": [
+				"Vom griechischen Akragas, dem Namen eines Flusses.",
+				"Ihr Tal der Tempel birgt die besterhaltenen griechischen Tempel außerhalb Griechenlands und ist eine UNESCO-Stätte.",
+				"Pirandello wurde hier geboren, und die nahe Scala dei Turchi ist eine weiße Mergelklippe, die wie eine Treppe gestuft ist."
+			]
+		}
+	},
+	"caltanissetta": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Agrigento",
+			"Catania",
+			"Enna",
+			"Palermo",
+			"Ragusa"
+		],
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Arabic qal‘at, a castle, plus a second element that may be a personal name — \"the castle of Nissa\".",
+				"It produced most of the world’s sulphur in the 1800s, mined in conditions that scandalised Europe and employed children.",
+				"The Vara procession on Maundy Thursday carries sixteen life-size scenes through the streets."
+			],
+			"it": [
+				"Dall’arabo qal‘at, \"castello\", più un secondo elemento che potrebbe essere un nome di persona: \"il castello di Nissa\".",
+				"Nell’Ottocento produceva la maggior parte dello zolfo mondiale, estratto in condizioni che scandalizzarono l’Europa e con il lavoro dei bambini.",
+				"La processione delle Vare, il Giovedì Santo, porta per le strade sedici scene a grandezza naturale."
+			],
+			"de": [
+				"Vom arabischen qal‘at, einer Burg, plus einem zweiten Element, das ein Personenname sein könnte – „die Burg der Nissa“.",
+				"Sie lieferte im 19. Jahrhundert den größten Teil des Schwefels der Welt, abgebaut unter Bedingungen, die Europa empörten und bei denen auch Kinder arbeiteten.",
+				"Die Vara-Prozession am Gründonnerstag trägt sechzehn lebensgroße Szenen durch die Straßen."
+			]
+		}
+	},
+	"siracusa": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Catania",
+			"Ragusa"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Siracusa",
+			"nameDe": "Syrakus",
+			"nameIt": "Siracusa",
+			"population": 123657
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Greek Syrakousai, probably from a Sicel word for a marsh.",
+				"Cicero called it the greatest and most beautiful of all Greek cities; it rivalled Athens and defeated its fleet in 413 BC.",
+				"Archimedes was born, worked and was killed here, and its Greek theatre still stages classical drama each summer."
+			],
+			"it": [
+				"Dal greco Syrakousai, probabilmente da una parola sicula per palude.",
+				"Cicerone la definì la più grande e la più bella di tutte le città greche; rivaleggiò con Atene e ne sconfisse la flotta nel 413 a.C.",
+				"Archimede nacque, lavorò e fu ucciso qui, e il suo teatro greco mette ancora in scena drammi classici ogni estate."
+			],
+			"de": [
+				"Vom griechischen Syrakousai, wahrscheinlich von einem sikulischen Wort für einen Sumpf.",
+				"Cicero nannte sie die größte und schönste aller griechischen Städte; sie rivalisierte mit Athen und besiegte dessen Flotte 413 v. Chr.",
+				"Archimedes wurde hier geboren, wirkte hier und wurde hier getötet, und ihr griechisches Theater führt jeden Sommer noch klassische Dramen auf."
+			]
+		}
+	},
+	"ragusa": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Caltanissetta",
+			"Catania",
+			"Siracusa"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Ragusa",
+			"nameDe": "Ragusa",
+			"nameIt": "Ragusa",
+			"population": 68956
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Possibly from Greek or from Arabic rakkusa; the same name was borne by Dubrovnik.",
+				"Rebuilt in baroque after the 1693 earthquake, and its towns are a UNESCO site.",
+				"Ibla, the old half of the city, is joined to the new by 340 steps, and Montalbano is filmed across the province."
+			],
+			"it": [
+				"Forse dal greco o dall’arabo rakkusa; lo stesso nome lo portava Dubrovnik.",
+				"Ricostruita in stile barocco dopo il terremoto del 1693, ha centri che sono patrimonio UNESCO.",
+				"Ibla, la parte antica della città, è collegata a quella nuova da 340 gradini, e Montalbano si gira in tutta la provincia."
+			],
+			"de": [
+				"Möglicherweise griechisch oder vom arabischen rakkusa; denselben Namen trug Dubrovnik.",
+				"Nach dem Erdbeben von 1693 im Barock wieder aufgebaut, und ihre Städte sind eine UNESCO-Stätte.",
+				"Ibla, die Altstadthälfte, ist mit der neuen durch 340 Stufen verbunden, und in der ganzen Provinz wird Montalbano gedreht."
+			]
+		}
+	}
+}

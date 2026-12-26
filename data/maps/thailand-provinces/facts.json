@@ -1,0 +1,2804 @@
+{
+	"chiang-rai": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดเชียงราย",
+		"borders": [
+			"Chiang Mai",
+			"Lampang",
+			"Phayao"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Chiang Rai",
+			"nameDe": "Chiang Rai",
+			"nameIt": "Chiang Rai",
+			"population": 117127
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Chiang Rai takes its name from King Mangrai, who founded the city in 1262.",
+				"In 2018, twelve young footballers and their coach were rescued from Chiang Rai’s flooded Tham Luang cave.",
+				"The artist Chalermchai Kositpipat began rebuilding Wat Rong Khun, the White Temple, in 1997."
+			],
+			"it": [
+				"Chiang Rai prende il nome dal re Mangrai, che fondò la città nel 1262.",
+				"Nel 2018 dodici giovani calciatori e il loro allenatore furono salvati dalla grotta allagata Tham Luang, nella provincia di Chiang Rai.",
+				"L’artista Chalermchai Kositpipat iniziò a ricostruire Wat Rong Khun, il Tempio Bianco, nel 1997."
+			],
+			"de": [
+				"Chiang Rai ist nach König Mangrai benannt, der die Stadt 1262 gründete.",
+				"2018 wurden zwölf junge Fußballer und ihr Trainer aus Chiang Rais überfluteter Höhle Tham Luang gerettet.",
+				"Der Künstler Chalermchai Kositpipat begann 1997 mit dem Wiederaufbau von Wat Rong Khun, dem Weißen Tempel."
+			]
+		}
+	},
+	"phayao": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดพะเยา",
+		"borders": [
+			"Chiang Rai",
+			"Lampang",
+			"Nan",
+			"Phrae"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Phayao",
+			"nameDe": "Phayao",
+			"nameIt": "Phayao",
+			"population": 21058
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Phayao developed from a town known by the older name Phu Kam Yao.",
+				"Phayao became a separate province in 1977 after its division from Chiang Rai.",
+				"Wat Tilok Aram was submerged when a water gate raised Kwan Phayao’s water level in 1939."
+			],
+			"it": [
+				"Phayao si sviluppò da una città conosciuta con il nome antico Phu Kam Yao.",
+				"Phayao divenne una provincia separata nel 1977 dopo la divisione da Chiang Rai.",
+				"Wat Tilok Aram fu sommerso quando una chiusa innalzò il livello del Kwan Phayao nel 1939."
+			],
+			"de": [
+				"Phayao entwickelte sich aus einer unter dem älteren Namen Phu Kam Yao bekannten Stadt.",
+				"Phayao wurde 1977 durch die Abtrennung von Chiang Rai zu einer eigenen Provinz.",
+				"Wat Tilok Aram wurde überflutet, als eine Schleuse 1939 den Wasserspiegel des Kwan Phayao anhob."
+			]
+		}
+	},
+	"nan": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดน่าน",
+		"borders": [
+			"Phayao",
+			"Phrae",
+			"Uttaradit"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Nan",
+			"nameDe": "Nan",
+			"nameIt": "Nan",
+			"population": 82483
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for the Nan river.",
+				"It was a small kingdom of its own under Siam until the early 20th century.",
+				"The murals of Wat Phumin, of the 19th century, include a couple whispering, one of the best-loved images in Thailand."
+			],
+			"it": [
+				"Prende il nome dal fiume Nan.",
+				"Fu un piccolo regno a sé sotto il Siam fino all’inizio del Novecento.",
+				"Gli affreschi di Wat Phumin, dell’Ottocento, comprendono una coppia che si sussurra all’orecchio, una delle immagini più amate della Thailandia."
+			],
+			"de": [
+				"Nach dem Fluss Nan benannt.",
+				"Sie war unter Siam bis ins frühe 20. Jahrhundert ein kleines eigenes Königreich.",
+				"Zu den Wandgemälden von Wat Phumin aus dem 19. Jahrhundert gehört ein flüsterndes Paar, eines der beliebtesten Bilder Thailands."
+			]
+		}
+	},
+	"chiang-mai": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดเชียงใหม่",
+		"borders": [
+			"Chiang Rai",
+			"Lampang",
+			"Lamphun",
+			"Mae Hong Son",
+			"Tak"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Chiang Mai",
+			"nameDe": "Chiang Mai",
+			"nameIt": "Chiang Mai",
+			"population": 397211
+		},
+		"peak": {
+			"name": "Doi Inthanon",
+			"elevation": 2580
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Chiang Mai means new city, reflecting King Mangrai’s foundation of the Lanna capital in 1296.",
+				"Chiang Mai’s historic centre preserves a square inner enclosure surrounded by walls and a moat.",
+				"During Chiang Mai’s Yi Peng festival, paper lanterns are released into the night sky."
+			],
+			"it": [
+				"Chiang Mai significa città nuova e ricorda la fondazione della capitale del Lanna da parte del re Mangrai nel 1296.",
+				"Il centro storico di Chiang Mai conserva un recinto interno quadrato circondato da mura e fossato.",
+				"Durante la festa di Yi Peng a Chiang Mai vengono liberate nel cielo notturno lanterne di carta."
+			],
+			"de": [
+				"Chiang Mai bedeutet neue Stadt und erinnert an die Gründung der Lanna-Hauptstadt durch König Mangrai 1296.",
+				"Chiang Mais historischer Kern bewahrt eine quadratische innere Anlage mit Mauern und einem Graben.",
+				"Beim Yi-Peng-Fest in Chiang Mai werden Papierlaternen in den Nachthimmel entlassen."
+			]
+		}
+	},
+	"mae-hong-son": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดแม่ฮ่องสอน",
+		"borders": [
+			"Chiang Mai",
+			"Tak"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Mae Hong Son",
+			"nameDe": "Mae Hong Son",
+			"nameIt": "Mae Hong Son",
+			"population": 9109
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Mae Hong Son’s name recalls the elephant-training camps established here by Chiang Mai’s rulers.",
+				"At Mae Hong Son’s Poy Sang Long festival, Shan boys dress as princes and are carried on adults’ shoulders before novice ordination.",
+				"Tham Lod cave in Pang Mapha contains ancient wooden log coffins in its upper chambers."
+			],
+			"it": [
+				"Il nome Mae Hong Son ricorda gli accampamenti per l’addestramento degli elefanti creati qui dai governanti di Chiang Mai.",
+				"Alla festa Poy Sang Long di Mae Hong Son i ragazzi shan si vestono da principi e vengono portati sulle spalle degli adulti prima dell’ordinazione come novizi.",
+				"La grotta Tham Lod a Pang Mapha contiene antiche bare ricavate da tronchi nelle camere superiori."
+			],
+			"de": [
+				"Mae Hong Sons Name erinnert an die hier von Chiang Mais Herrschern eingerichteten Elefanten-Ausbildungslager.",
+				"Beim Poy-Sang-Long-Fest in Mae Hong Son kleiden sich Shan-Jungen als Prinzen und werden vor der Novizenweihe auf den Schultern Erwachsener getragen.",
+				"Die Höhle Tham Lod in Pang Mapha enthält alte Holzsärge aus Baumstämmen in ihren oberen Kammern."
+			]
+		}
+	},
+	"lampang": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดลำปาง",
+		"borders": [
+			"Chiang Mai",
+			"Chiang Rai",
+			"Lamphun",
+			"Phayao",
+			"Phrae",
+			"Sukhothai",
+			"Tak"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Lampang",
+			"nameDe": "Lampang",
+			"nameIt": "Lampang",
+			"population": 204081
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"Wat Phra That Lampang Luang, a walled temple of the Lanna style, is one of the finest in the north.",
+				"The Thai Elephant Conservation Center, run by the state, is here."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Wat Phra That Lampang Luang, un tempio cinto da mura in stile Lanna, è uno dei più belli del nord.",
+				"Qui si trova il Centro statale per la conservazione dell’elefante thailandese."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Wat Phra That Lampang Luang, ein ummauerter Tempel im Lanna-Stil, ist einer der schönsten im Norden.",
+				"Das staatlich betriebene Thai Elephant Conservation Center befindet sich hier."
+			]
+		}
+	},
+	"phrae": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดแพร่",
+		"borders": [
+			"Lampang",
+			"Nan",
+			"Phayao",
+			"Sukhothai",
+			"Uttaradit"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Phrae",
+			"nameDe": "Phrae",
+			"nameIt": "Phrae",
+			"population": 38538
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"It grew rich on teak, and its old teak mansions still stand.",
+				"In 1902 Shan workers rose against Siamese rule here, in the Shan rebellion."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Si arricchì con il teak, e le sue vecchie dimore di teak sono ancora in piedi.",
+				"Nel 1902 i lavoratori shan si ribellarono qui al dominio siamese, nella rivolta shan."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Sie wurde durch Teak reich, und ihre alten Teakvillen stehen noch.",
+				"1902 erhoben sich hier Shan-Arbeiter gegen die siamesische Herrschaft, im Shan-Aufstand."
+			]
+		}
+	},
+	"bueng-kan": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดหนองคาย",
+		"borders": [
+			"Nakhon Phanom",
+			"Nong Khai",
+			"Sakon Nakhon"
+		],
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Bueng Kan became the name of a separate province in 2011 after its division from Nong Khai.",
+				"At Wat Phu Tok, monks and villagers built wooden stairways and walkways around a steep sandstone mountain.",
+				"Hin Sam Wan, the Three Whales Rock, is named for the whale-like shapes of its three massive sandstone formations."
+			],
+			"it": [
+				"Bueng Kan divenne il nome di una provincia separata nel 2011 dopo la divisione da Nong Khai.",
+				"A Wat Phu Tok monaci e abitanti costruirono scale e passerelle di legno intorno a una ripida montagna di arenaria.",
+				"Hin Sam Wan, la Roccia delle Tre Balene, prende il nome dalle forme simili a balene delle sue tre imponenti formazioni di arenaria."
+			],
+			"de": [
+				"Bueng Kan wurde 2011 nach der Abtrennung von Nong Khai zum Namen einer eigenen Provinz.",
+				"Am Wat Phu Tok bauten Mönche und Dorfbewohner Holztreppen und Stege um einen steilen Sandsteinberg.",
+				"Hin Sam Wan, der Drei-Wale-Felsen, ist nach den walähnlichen Formen seiner drei gewaltigen Sandsteinformationen benannt."
+			]
+		}
+	},
+	"lamphun": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดลำพูน",
+		"borders": [
+			"Chiang Mai",
+			"Lampang",
+			"Tak"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Lamphun",
+			"nameDe": "Lamphun",
+			"nameIt": "Lamphun",
+			"population": 14030
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Lamphun was formerly known as Hariphunchai, the Mon royal city traditionally associated with Queen Chamadevi.",
+				"Lamphun’s Biaokhiao longans have firm, sweet white flesh and are protected by a geographical indication.",
+				"Wat Cham Thewi’s stepped square stupa contains sixty standing Buddha images arranged in tiers."
+			],
+			"it": [
+				"Lamphun era conosciuta come Hariphunchai, la città reale mon tradizionalmente associata alla regina Chamadevi.",
+				"I longan Biaokhiao di Lamphun hanno polpa bianca, soda e dolce e sono tutelati da un’indicazione geografica.",
+				"Lo stupa quadrato a gradoni di Wat Cham Thewi contiene sessanta immagini del Buddha in piedi disposte su più livelli."
+			],
+			"de": [
+				"Lamphun hieß früher Hariphunchai, die traditionell mit Königin Chamadevi verbundene monische Königsstadt.",
+				"Lamphuns Biaokhiao-Longans haben festes, süßes weißes Fruchtfleisch und sind durch eine geografische Angabe geschützt.",
+				"Wat Cham Thewis quadratische Stufenstupa enthält sechzig in Ebenen angeordnete stehende Buddhafiguren."
+			]
+		}
+	},
+	"nong-khai": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดหนองคาย",
+		"borders": [
+			"Bueng Kan",
+			"Loei",
+			"Sakon Nakhon",
+			"Udon Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Nong Khai",
+			"nameDe": "Nong Khai",
+			"nameIt": "Nong Khai",
+			"population": 104505
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Nong Khai took its name from a large pond near the town established in 1827.",
+				"At the end of Buddhist Lent, Nong Khai’s Naga-fireball celebrations centre on lights said to rise from the Mekong.",
+				"Sala Keoku contains giant concrete sculptures combining Buddhist and Hindu imagery, created under Bunleua Sulilat’s direction."
+			],
+			"it": [
+				"Nong Khai prese il nome da un grande stagno presso la città fondata nel 1827.",
+				"Alla fine della Quaresima buddista le celebrazioni delle palle di fuoco del Naga a Nong Khai ruotano intorno a luci che si dice salgano dal Mekong.",
+				"Sala Keoku contiene gigantesche sculture in cemento che uniscono immagini buddiste e induiste, create sotto la direzione di Bunleua Sulilat."
+			],
+			"de": [
+				"Nong Khai erhielt seinen Namen von einem großen Teich bei der 1827 gegründeten Stadt.",
+				"Am Ende der buddhistischen Fastenzeit stehen bei Nong Khais Naga-Feuerballfeiern Lichter im Mittelpunkt, die aus dem Mekong aufsteigen sollen.",
+				"Sala Keoku enthält riesige Betonskulpturen mit buddhistischen und hinduistischen Motiven, die unter Bunleua Sulilats Leitung entstanden."
+			]
+		}
+	},
+	"uttaradit": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดอุตรดิตถ์",
+		"borders": [
+			"Nan",
+			"Phitsanulok",
+			"Phrae",
+			"Sukhothai"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Uttaradit",
+			"nameDe": "Uttaradit",
+			"nameIt": "Uttaradit",
+			"population": 76630
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Uttaradit means northern landing, recalling the town’s trading port on the Nan River.",
+				"According to tradition, Uttaradit’s hero Phraya Phichai Dap Hak fought on after a sword broke in battle in 1773.",
+				"Sirikit Dam in Uttaradit was completed in 1972 to help manage water, irrigation and flooding in the Nan River basin."
+			],
+			"it": [
+				"Uttaradit significa approdo settentrionale e ricorda il porto commerciale della città sul fiume Nan.",
+				"Secondo la tradizione, l’eroe di Uttaradit Phraya Phichai Dap Hak continuò a combattere dopo che una spada si spezzò in battaglia nel 1773.",
+				"La diga Sirikit nella provincia di Uttaradit fu completata nel 1972 per contribuire alla gestione idrica, all’irrigazione e al controllo delle piene nel bacino del Nan."
+			],
+			"de": [
+				"Uttaradit bedeutet nördliche Anlegestelle und erinnert an den Handelshafen der Stadt am Nan.",
+				"Uttaradits Held Phraya Phichai Dap Hak kämpfte einer Überlieferung zufolge 1773 nach dem Zerbrechen eines Schwertes weiter.",
+				"Der Sirikit-Damm in Uttaradit wurde 1972 zur Wasserbewirtschaftung, Bewässerung und Hochwasserregulierung im Nan-Becken fertiggestellt."
+			]
+		}
+	},
+	"loei": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดเลย",
+		"borders": [
+			"Khon Kaen",
+			"Nong Bua Lam Phu",
+			"Nong Khai",
+			"Phetchabun",
+			"Phitsanulok",
+			"Udon Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Loei",
+			"nameDe": "Loei",
+			"nameIt": "Loei",
+			"population": 35273
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"At Dan Sai, the Phi Ta Khon festival fills the streets with masked ghosts.",
+				"Phu Kradueng is a flat-topped mountain, climbed on foot for its plateau of pines."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"A Dan Sai la festa del Phi Ta Khon riempie le strade di fantasmi mascherati.",
+				"Il Phu Kradueng è una montagna dalla cima piatta, che si sale a piedi per il suo altopiano di pini."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"In Dan Sai füllt das Phi-Ta-Khon-Fest die Straßen mit maskierten Geistern.",
+				"Der Phu Kradueng ist ein Tafelberg, den man wegen seiner Hochfläche mit Kiefernwald zu Fuß besteigt."
+			]
+		}
+	},
+	"udon-thani": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดอุดรธานี",
+		"borders": [
+			"Kalasin",
+			"Khon Kaen",
+			"Loei",
+			"Nong Bua Lam Phu",
+			"Nong Khai",
+			"Sakon Nakhon"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Udon Thani",
+			"nameDe": "Udon Thani",
+			"nameIt": "Udon Thani",
+			"population": 247231
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"The northern city\".",
+				"Ban Chiang, where a Bronze Age culture left painted pottery, is a UNESCO site.",
+				"Each winter a lake here turns pink with flowering water lilies, the Red Lotus Sea."
+			],
+			"it": [
+				"\"La città del nord\".",
+				"Ban Chiang, dove una cultura dell’età del bronzo lasciò ceramiche dipinte, è un sito UNESCO.",
+				"Ogni inverno un lago qui si tinge di rosa per le ninfee in fiore: il Mare di loti rossi."
+			],
+			"de": [
+				"„Die nördliche Stadt“.",
+				"Ban Chiang, wo eine bronzezeitliche Kultur bemalte Keramik hinterließ, ist ein UNESCO-Welterbe.",
+				"Jeden Winter färbt sich hier ein See vom Blühen der Seerosen rosa – das Rote Lotusmeer."
+			]
+		}
+	},
+	"sakon-nakhon": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสกลนคร",
+		"borders": [
+			"Bueng Kan",
+			"Kalasin",
+			"Mukdahan",
+			"Nakhon Phanom",
+			"Nong Khai",
+			"Udon Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sakhon Nakhon",
+			"nameDe": "Sakon Nakhon",
+			"nameIt": "Sakon Nakhon",
+			"population": 76237
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Sakon Nakhon’s provincial town was formerly called Sakon Thawapi and received its present name in 1830.",
+				"Phra That Dum preserves a laterite Khmer sanctuary with carved images of deities and animals.",
+				"Sakon Nakhon’s Wax Castle Procession features elaborate wax models of temples at the end of Buddhist Lent."
+			],
+			"it": [
+				"Il capoluogo di Sakon Nakhon si chiamava anticamente Sakon Thawapi e ricevette il nome attuale nel 1830.",
+				"Phra That Dum conserva un santuario khmer in laterite con immagini scolpite di divinità e animali.",
+				"La Processione dei Castelli di Cera di Sakon Nakhon presenta elaborati modelli in cera di templi alla fine della Quaresima buddista."
+			],
+			"de": [
+				"Sakon Nakhons Provinzhauptstadt hieß früher Sakon Thawapi und erhielt 1830 ihren heutigen Namen.",
+				"Phra That Dum bewahrt ein Khmer-Heiligtum aus Laterit mit geschnitzten Darstellungen von Gottheiten und Tieren.",
+				"Sakon Nakhons Wachsschlossprozession zeigt am Ende der buddhistischen Fastenzeit aufwendige Tempelmodelle aus Wachs."
+			]
+		}
+	},
+	"nakhon-phanom": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดนครพนม",
+		"borders": [
+			"Bueng Kan",
+			"Mukdahan",
+			"Sakon Nakhon"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Nakhon Phanom",
+			"nameDe": "Nakhon Phanom",
+			"nameIt": "Nakhon Phanom",
+			"population": 55377
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"The city of the mountains\", for the hills across the Mekong.",
+				"Its stupa, Phra That Phanom, is one of the holiest in the northeast.",
+				"Ho Chi Minh lived for a time in a village here, around 1928."
+			],
+			"it": [
+				"\"La città dei monti\", per le colline al di là del Mekong.",
+				"Il suo stupa, il Phra That Phanom, è uno dei più sacri del nord-est.",
+				"Ho Chi Minh visse per qualche tempo in un villaggio della provincia, intorno al 1928."
+			],
+			"de": [
+				"„Die Stadt der Berge“, nach den Hügeln jenseits des Mekong.",
+				"Ihr Stupa, Phra That Phanom, ist einer der heiligsten im Nordosten.",
+				"Ho Chi Minh lebte um 1928 eine Zeit lang in einem Dorf hier."
+			]
+		}
+	},
+	"sukhothai": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสุโขทัย",
+		"borders": [
+			"Kamphaeng Phet",
+			"Lampang",
+			"Phitsanulok",
+			"Phrae",
+			"Tak",
+			"Uttaradit"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sukhothai",
+			"nameDe": "Sukhothai Thani",
+			"nameIt": "Sukhothai Thani",
+			"population": 10276
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"The dawn of happiness\".",
+				"The kingdom of Sukhothai, in the 13th and 14th centuries, is seen in Thailand as the first Thai state.",
+				"The ruins of its old capital are a UNESCO site."
+			],
+			"it": [
+				"\"L’alba della felicità\".",
+				"Il regno di Sukhothai, nel XIII e XIV secolo, è considerato in Thailandia il primo stato thai.",
+				"Le rovine della sua antica capitale sono un sito UNESCO."
+			],
+			"de": [
+				"„Die Morgenröte des Glücks“.",
+				"Das Königreich Sukhothai im 13. und 14. Jahrhundert gilt in Thailand als der erste thailändische Staat.",
+				"Die Ruinen seiner alten Hauptstadt sind ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"nong-bua-lam-phu": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดหนองบัวลำภู",
+		"borders": [
+			"Khon Kaen",
+			"Loei",
+			"Udon Thani"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Nong Bua Lam Phu’s older name was Lum Phu; it became a separate province in 1993.",
+				"Ban Huai Duea’s Shell Fossil Museum displays mollusc fossils estimated to be 140–150 million years old.",
+				"Ban Khong Sawan’s craftspeople make pottery and decorative sculptures for gardens."
+			],
+			"it": [
+				"Il nome antico di Nong Bua Lam Phu era Lum Phu; divenne una provincia separata nel 1993.",
+				"Il Museo dei Fossili di Conchiglie di Ban Huai Duea espone fossili di molluschi stimati tra 140 e 150 milioni di anni.",
+				"Gli artigiani di Ban Khong Sawan realizzano ceramiche e sculture decorative per giardini."
+			],
+			"de": [
+				"Nong Bua Lam Phus älterer Name war Lum Phu; 1993 wurde es zu einer eigenen Provinz.",
+				"Das Muschelfossilienmuseum in Ban Huai Duea zeigt auf 140–150 Millionen Jahre geschätzte Weichtierfossilien.",
+				"Die Handwerker von Ban Khong Sawan fertigen Töpferwaren und dekorative Gartenskulpturen."
+			]
+		}
+	},
+	"phitsanulok": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดพิษณุโลก",
+		"borders": [
+			"Kamphaeng Phet",
+			"Loei",
+			"Phetchabun",
+			"Phichit",
+			"Sukhothai",
+			"Uttaradit"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Phitsanulok",
+			"nameDe": "Phitsanulok",
+			"nameIt": "Phitsanulok",
+			"population": 164017
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Phitsanulok’s name means Vishnu’s world, combining Sanskrit-derived words for the god and the world.",
+				"King Naresuan was born at Chan Palace in Phitsanulok in 1555.",
+				"Phitsanulok’s bronze Phra Phuttha Chinnarat Buddha image is distinguished by its flame-shaped halo."
+			],
+			"it": [
+				"Il nome Phitsanulok significa mondo di Visnù e unisce parole derivate dal sanscrito per il dio e per il mondo.",
+				"Il re Naresuan nacque nel palazzo Chan a Phitsanulok nel 1555.",
+				"L’immagine bronzea del Buddha Phra Phuttha Chinnarat di Phitsanulok si distingue per l’aureola a forma di fiamma."
+			],
+			"de": [
+				"Phitsanuloks Name bedeutet Vishnus Welt und verbindet aus dem Sanskrit stammende Wörter für den Gott und die Welt.",
+				"König Naresuan wurde 1555 im Chan-Palast in Phitsanulok geboren.",
+				"Phitsanuloks bronzene Buddhafigur Phra Phuttha Chinnarat zeichnet sich durch ihren flammenförmigen Strahlenkranz aus."
+			]
+		}
+	},
+	"kalasin": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดกาฬสินธุ์",
+		"borders": [
+			"Khon Kaen",
+			"Maha Sarakham",
+			"Mukdahan",
+			"Roi Et",
+			"Sakon Nakhon",
+			"Udon Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Kalasin",
+			"nameDe": "Kalasin",
+			"nameIt": "Kalasin",
+			"population": 55102
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Kalasin means black water; King Rama I bestowed the name on Ban Kaeng Samrong in 1793.",
+				"The Sirindhorn Museum at Phu Kum Khao preserves a dinosaur excavation site where bones of several sauropods were found.",
+				"Wat Phuttha Nimit’s wooden ordination hall was built with timber recovered from the Lam Pao Dam area."
+			],
+			"it": [
+				"Kalasin significa acqua nera; il re Rama I conferì il nome a Ban Kaeng Samrong nel 1793.",
+				"Il Sirindhorn Museum a Phu Kum Khao conserva un sito di scavo dove furono trovate ossa di diversi dinosauri sauropodi.",
+				"La sala delle ordinazioni in legno di Wat Phuttha Nimit fu costruita con legname recuperato nell’area della diga Lam Pao."
+			],
+			"de": [
+				"Kalasin bedeutet schwarzes Wasser; König Rama I. verlieh Ban Kaeng Samrong den Namen 1793.",
+				"Das Sirindhorn Museum am Phu Kum Khao bewahrt eine Dinosauriergrabung, an der Knochen mehrerer Sauropoden gefunden wurden.",
+				"Wat Phuttha Nimits hölzerne Ordinationshalle wurde aus Holz errichtet, das aus dem Gebiet des Lam-Pao-Damms geborgen wurde."
+			]
+		}
+	},
+	"mukdahan": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดมุกดาหาร",
+		"borders": [
+			"Amnat Charoen",
+			"Kalasin",
+			"Nakhon Phanom",
+			"Roi Et",
+			"Sakon Nakhon",
+			"Yasothon"
+		],
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Mukdahan’s name is linked to a local legend about a glowing jewel called Kaeo Mukdahan.",
+				"Phu Pha Thoep’s unusual sandstone formations were sculpted by erosion acting differently on harder and softer rock layers.",
+				"Ho Kaeo Tower, opened in 1996, houses exhibitions about Mukdahan’s history and ethnic communities."
+			],
+			"it": [
+				"Il nome Mukdahan è legato a una leggenda locale su un gioiello luminoso chiamato Kaeo Mukdahan.",
+				"Le insolite formazioni di arenaria di Phu Pha Thoep furono scolpite dall’erosione che agisce diversamente sugli strati di roccia più duri e più teneri.",
+				"La torre Ho Kaeo, aperta nel 1996, ospita esposizioni sulla storia e sulle comunità etniche di Mukdahan."
+			],
+			"de": [
+				"Mukdahans Name ist mit einer örtlichen Legende über ein leuchtendes Juwel namens Kaeo Mukdahan verbunden.",
+				"Phu Pha Thoeps ungewöhnliche Sandsteinformationen entstanden durch die unterschiedlich starke Abtragung härterer und weicherer Gesteinsschichten.",
+				"Der 1996 eröffnete Ho-Kaeo-Turm beherbergt Ausstellungen über Mukdahans Geschichte und ethnische Gemeinschaften."
+			]
+		}
+	},
+	"tak": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดตาก",
+		"borders": [
+			"Chiang Mai",
+			"Kamphaeng Phet",
+			"Kanchanaburi",
+			"Lampang",
+			"Lamphun",
+			"Mae Hong Son",
+			"Nakhon Sawan",
+			"Sukhothai",
+			"Uthai Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Mae Sot",
+			"nameDe": "Mae Sot",
+			"nameIt": "Mae Sot",
+			"population": 45781
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"King Taksin took his name from it: he had been the governor of Tak, and was known as Phraya Tak.",
+				"The Bhumibol Dam, finished in 1964, was Thailand’s first great dam.",
+				"Thi Lo Su is often called the largest waterfall in Thailand."
+			],
+			"it": [
+				"Il re Taksin prese il nome da qui: era stato governatore di Tak, ed era noto come Phraya Tak.",
+				"La diga di Bhumibol, terminata nel 1964, fu la prima grande diga della Thailandia.",
+				"Il Thi Lo Su è spesso indicato come la più grande cascata della Thailandia."
+			],
+			"de": [
+				"König Taksin nahm seinen Namen von ihr: Er war Gouverneur von Tak gewesen und als Phraya Tak bekannt.",
+				"Der Bhumibol-Damm, 1964 fertiggestellt, war Thailands erster großer Staudamm.",
+				"Thi Lo Su wird oft der größte Wasserfall Thailands genannt."
+			]
+		}
+	},
+	"khon-kaen": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดขอนแก่น",
+		"borders": [
+			"Buri Ram",
+			"Chaiyaphum",
+			"Kalasin",
+			"Loei",
+			"Maha Sarakham",
+			"Nakhon Ratchasima",
+			"Nong Bua Lam Phu",
+			"Phetchabun",
+			"Udon Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Khon Kaen",
+			"nameDe": "Khon Kaen",
+			"nameIt": "Khon Kaen",
+			"population": 251056
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Khon Kaen developed from Ban Bueng Bon, which became an officially recognised town under King Rama I in 1797.",
+				"In 1976, a geologist prospecting for uranium found a sauropod thigh-bone fragment at Phu Wiang.",
+				"Khon Kaen University was founded in 1964 to expand higher education in northeastern Thailand."
+			],
+			"it": [
+				"Khon Kaen si sviluppò da Ban Bueng Bon, che divenne una città ufficialmente riconosciuta sotto il re Rama I nel 1797.",
+				"Nel 1976 un geologo in cerca di uranio trovò a Phu Wiang un frammento di femore di un dinosauro sauropode.",
+				"L’Università di Khon Kaen fu fondata nel 1964 per ampliare l’istruzione superiore nella Thailandia nordorientale."
+			],
+			"de": [
+				"Khon Kaen entwickelte sich aus Ban Bueng Bon, das 1797 unter König Rama I. als Stadt offiziell anerkannt wurde.",
+				"1976 fand ein nach Uran suchender Geologe am Phu Wiang das Fragment eines Sauropoden-Oberschenkelknochens.",
+				"Die Khon Kaen University wurde 1964 zur Erweiterung der Hochschulbildung in Nordostthailand gegründet."
+			]
+		}
+	},
+	"kamphaeng-phet": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดกำแพงเพชร",
+		"borders": [
+			"Nakhon Sawan",
+			"Phichit",
+			"Phitsanulok",
+			"Sukhothai",
+			"Tak"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Kamphaeng Phet",
+			"nameDe": "Kamphaeng Phet",
+			"nameIt": "Kamphaeng Phet",
+			"population": 58787
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Kamphaeng Phet means diamond wall, referring to its historic fortifications.",
+				"Kamphaeng Phet’s historic town forms part of the UNESCO World Heritage property shared with Sukhothai and Si Satchanalai.",
+				"Wat Chang Rop’s raised stupa platform is surrounded by sixty-eight sculpted elephant forequarters."
+			],
+			"it": [
+				"Kamphaeng Phet significa muro di diamante e richiama le fortificazioni storiche.",
+				"La città storica di Kamphaeng Phet fa parte del sito UNESCO condiviso con Sukhothai e Si Satchanalai.",
+				"La piattaforma rialzata dello stupa di Wat Chang Rop è circondata da sessantotto sculture delle parti anteriori di elefanti."
+			],
+			"de": [
+				"Kamphaeng Phet bedeutet Diamantmauer und verweist auf die historischen Befestigungen.",
+				"Kamphaeng Phets historische Stadt gehört zur UNESCO-Welterbestätte mit Sukhothai und Si Satchanalai.",
+				"Die erhöhte Stupaplattform von Wat Chang Rop ist von achtundsechzig plastischen Elefantenvorderkörpern umgeben."
+			]
+		}
+	},
+	"phichit": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดพิจิตร",
+		"borders": [
+			"Kamphaeng Phet",
+			"Nakhon Sawan",
+			"Phetchabun",
+			"Phitsanulok"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Phichit",
+			"nameDe": "Phichit",
+			"nameIt": "Phichit",
+			"population": 35760
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Phichit’s older town was known as Sa Luang during the Sukhothai period.",
+				"Phichit is the setting of Krai Thong, a folktale about a hero who defeats a crocodile king.",
+				"Phichit’s long-boat racing tradition includes races on the Nan River beside Wat Tha Luang."
+			],
+			"it": [
+				"L’antica città di Phichit era conosciuta come Sa Luang durante il periodo di Sukhothai.",
+				"Phichit è lo scenario di Krai Thong, un racconto popolare su un eroe che sconfigge un re coccodrillo.",
+				"La tradizione delle gare di lunghe imbarcazioni a remi di Phichit comprende corse sul fiume Nan presso Wat Tha Luang."
+			],
+			"de": [
+				"Phichits ältere Stadt war während der Sukhothai-Zeit als Sa Luang bekannt.",
+				"Phichit ist Schauplatz von Krai Thong, einer Volkserzählung über einen Helden, der einen Krokodilkönig besiegt.",
+				"Zu Phichits Langbootrenntradition gehören Rennen auf dem Nan neben Wat Tha Luang."
+			]
+		}
+	},
+	"phetchabun": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "อำเภอเมืองเพชรบูรณ์",
+		"borders": [
+			"Chaiyaphum",
+			"Khon Kaen",
+			"Loei",
+			"Lop Buri",
+			"Nakhon Ratchasima",
+			"Nakhon Sawan",
+			"Phichit",
+			"Phitsanulok"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Phetchabun",
+			"nameDe": "Phetchabun",
+			"nameIt": "Phetchabun",
+			"population": 50656
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Phetchabun’s name is commonly translated as abundance of diamonds.",
+				"Si Thep’s ancient town and Dvaravati monuments joined UNESCO’s World Heritage List in 2023.",
+				"Phetchabun’s Intrachai Archaeology Hall occupies the former provincial hall, built in 1962."
+			],
+			"it": [
+				"Il nome Phetchabun viene comunemente tradotto come abbondanza di diamanti.",
+				"L’antica città di Si Thep e i suoi monumenti dvaravati entrarono nella Lista del Patrimonio Mondiale UNESCO nel 2023.",
+				"L’Intrachai Archaeology Hall di Phetchabun occupa l’ex sede provinciale, costruita nel 1962."
+			],
+			"de": [
+				"Phetchabuns Name wird gewöhnlich als Überfluss an Diamanten übersetzt.",
+				"Si Theps antike Stadt und ihre Dvaravati-Monumente wurden 2023 in die UNESCO-Welterbeliste aufgenommen.",
+				"Phetchabuns Intrachai Archaeology Hall nutzt das 1962 gebaute ehemalige Provinzverwaltungsgebäude."
+			]
+		}
+	},
+	"maha-sarakham": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดมหาสารคาม",
+		"borders": [
+			"Buri Ram",
+			"Kalasin",
+			"Khon Kaen",
+			"Roi Et",
+			"Surin"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Maha Sarakham",
+			"nameDe": "Maha Sarakham",
+			"nameIt": "Maha Sarakham",
+			"population": 51584
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Maha Sarakham was established under that name in 1865 as a satellite town of Roi Et.",
+				"Maha Sarakham’s educational institutions earned it the nickname Taxila of Isan, after the ancient South Asian centre of learning.",
+				"Wat Mahachai was formerly called Wat Nua and received its present name in 1929."
+			],
+			"it": [
+				"Maha Sarakham fu fondata con questo nome nel 1865 come città satellite di Roi Et.",
+				"Gli istituti d’istruzione di Maha Sarakham le valsero il soprannome Taxila dell’Isan, dall’antico centro di studi dell’Asia meridionale.",
+				"Wat Mahachai si chiamava anticamente Wat Nua e ricevette il nome attuale nel 1929."
+			],
+			"de": [
+				"Maha Sarakham wurde 1865 unter diesem Namen als Satellitenstadt von Roi Et gegründet.",
+				"Maha Sarakhams Bildungseinrichtungen brachten ihm den Beinamen Taxila des Isan ein, nach dem antiken südasiatischen Bildungszentrum.",
+				"Wat Mahachai hieß früher Wat Nua und erhielt 1929 seinen heutigen Namen."
+			]
+		}
+	},
+	"chaiyaphum": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดชัยนาท",
+		"borders": [
+			"Khon Kaen",
+			"Lop Buri",
+			"Nakhon Ratchasima",
+			"Phetchabun"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Chaiyaphum",
+			"nameDe": "Chaiyaphum",
+			"nameIt": "Chaiyaphum",
+			"population": 58350
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Chaiyaphum means land of victory, from Sanskrit-derived words for victory and land.",
+				"The rainy-season Siam tulips at Pa Hin Ngam and Sai Thong national parks are flowering relatives of ginger, rather than true tulips.",
+				"Mo Hin Khao in Phu Laenkha National Park features five prominent sandstone pillars shaped by erosion."
+			],
+			"it": [
+				"Chaiyaphum significa terra della vittoria, da parole derivate dal sanscrito per vittoria e terra.",
+				"I tulipani del Siam che fioriscono nella stagione delle piogge nei parchi nazionali Pa Hin Ngam e Sai Thong sono parenti dello zenzero, anziché veri tulipani.",
+				"Mo Hin Khao nel Parco Nazionale Phu Laenkha presenta cinque imponenti pilastri di arenaria modellati dall’erosione."
+			],
+			"de": [
+				"Chaiyaphum bedeutet Land des Sieges, aus Sanskritwörtern für Sieg und Land.",
+				"Die zur Regenzeit blühenden Siam-Tulpen in den Nationalparks Pa Hin Ngam und Sai Thong sind Ingwerverwandte und keine echten Tulpen.",
+				"Mo Hin Khao im Nationalpark Phu Laenkha weist fünf markante, durch Erosion geformte Sandsteinsäulen auf."
+			]
+		}
+	},
+	"roi-et": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "ร้อยเอ็ด",
+		"borders": [
+			"Kalasin",
+			"Maha Sarakham",
+			"Mukdahan",
+			"Si Sa Ket",
+			"Surin",
+			"Yasothon"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Roi Et",
+			"nameDe": "Roi Et",
+			"nameIt": "Roi Et",
+			"population": 39328
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Roi Et means one hundred and one in Thai.",
+				"Roi Et’s Bun Phawet festival retells the story of the Buddha’s previous life as Prince Vessantara in thirteen sermons.",
+				"Phra Maha Chedi Chai Mongkhon has a white stupa decorated with golden motifs and surrounded by smaller stupas at eight compass points."
+			],
+			"it": [
+				"Roi Et significa centouno in thailandese.",
+				"La festa Bun Phawet di Roi Et racconta la storia della vita precedente del Buddha come principe Vessantara in tredici sermoni.",
+				"Phra Maha Chedi Chai Mongkhon ha uno stupa bianco decorato con motivi dorati e circondato da stupa minori negli otto punti della bussola."
+			],
+			"de": [
+				"Roi Et bedeutet auf Thai einhunderteins.",
+				"Roi Ets Bun-Phawet-Fest erzählt in dreizehn Predigten die Geschichte von Buddhas früherem Leben als Prinz Vessantara.",
+				"Phra Maha Chedi Chai Mongkhon besitzt eine weiße, mit goldenen Motiven verzierte Stupa, die an acht Himmelsrichtungen von kleineren Stupas umgeben ist."
+			]
+		}
+	},
+	"amnat-charoen": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดอำนาจเจริญ",
+		"borders": [
+			"Mukdahan",
+			"Ubon Ratchathani",
+			"Yasothon"
+		],
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"The name Amnat Charoen was bestowed on Ban Kho Yai in 1858; a separate province took the name in 1993.",
+				"Phu Thai communities in Amnat Charoen’s Chanuman district specialise in patterned khit weaving.",
+				"Phra Mongkhon Ming Mueang, created in 1965, is a reinforced-concrete Buddha image covered in golden mosaic."
+			],
+			"it": [
+				"Il nome Amnat Charoen fu conferito a Ban Kho Yai nel 1858; una provincia separata assunse il nome nel 1993.",
+				"Le comunità phu thai del distretto di Chanuman, nella provincia di Amnat Charoen, sono specializzate nella tessitura khit a motivi decorativi.",
+				"Phra Mongkhon Ming Mueang, creato nel 1965, è un’immagine del Buddha in cemento armato rivestita di mosaico dorato."
+			],
+			"de": [
+				"Der Name Amnat Charoen wurde Ban Kho Yai 1858 verliehen; 1993 übernahm eine eigenständige Provinz diesen Namen.",
+				"Die Phu-Thai-Gemeinschaften in Amnat Charoens Bezirk Chanuman sind auf gemusterte Khit-Weberei spezialisiert.",
+				"Phra Mongkhon Ming Mueang, 1965 geschaffen, ist eine mit goldfarbenem Mosaik bedeckte Buddhafigur aus Stahlbeton."
+			]
+		}
+	},
+	"yasothon": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดยโสธร",
+		"borders": [
+			"Amnat Charoen",
+			"Mukdahan",
+			"Roi Et",
+			"Si Sa Ket",
+			"Ubon Ratchathani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Yasothon",
+			"nameDe": "Yasothon",
+			"nameIt": "Yasothon",
+			"population": 21643
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Yasothon’s town was previously called Ban Sing Tha and received the name Mueang Yasothon from King Rama II in 1814.",
+				"Yasothon’s Bun Bang Fai festival launches homemade rockets as traditional offerings seeking rain.",
+				"The village of Ban Si Than is known for its triangular khit-patterned pillows."
+			],
+			"it": [
+				"La città di Yasothon si chiamava precedentemente Ban Sing Tha e ricevette il nome Mueang Yasothon dal re Rama II nel 1814.",
+				"La festa Bun Bang Fai di Yasothon lancia razzi fatti in casa come offerte tradizionali per chiedere la pioggia.",
+				"Il villaggio di Ban Si Than è conosciuto per i cuscini triangolari con motivi khit."
+			],
+			"de": [
+				"Yasothons Stadt hieß früher Ban Sing Tha und erhielt 1814 von König Rama II. den Namen Mueang Yasothon.",
+				"Beim Bun-Bang-Fai-Fest in Yasothon werden selbstgebaute Raketen als traditionelle Opfergaben mit der Bitte um Regen gestartet.",
+				"Das Dorf Ban Si Than ist für seine dreieckigen Kissen mit Khit-Mustern bekannt."
+			]
+		}
+	},
+	"nakhon-sawan": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดนครสวรรค์",
+		"borders": [
+			"Chai Nat",
+			"Kamphaeng Phet",
+			"Lop Buri",
+			"Phetchabun",
+			"Phichit",
+			"Sing Buri",
+			"Tak",
+			"Uthai Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Nakhon Sawan",
+			"nameDe": "Nakhon Sawan",
+			"nameIt": "Nakhon Sawan",
+			"population": 111915
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"The heavenly city\".",
+				"The Chao Phraya, Thailand’s great river, begins here, where the Ping and the Nan meet.",
+				"Bueng Boraphet is the largest freshwater marsh in Thailand."
+			],
+			"it": [
+				"\"La città celeste\".",
+				"Il Chao Phraya, il grande fiume della Thailandia, nasce qui, dove si incontrano il Ping e il Nan.",
+				"Il Bueng Boraphet è la più vasta palude d’acqua dolce della Thailandia."
+			],
+			"de": [
+				"„Die himmlische Stadt“.",
+				"Der Chao Phraya, Thailands großer Fluss, entsteht hier, wo sich Ping und Nan treffen.",
+				"Bueng Boraphet ist das größte Süßwassersumpfgebiet Thailands."
+			]
+		}
+	},
+	"uthai-thani": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดอุทัยธานี",
+		"borders": [
+			"Chai Nat",
+			"Kanchanaburi",
+			"Nakhon Sawan",
+			"Suphan Buri",
+			"Tak"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Uthai Thani",
+			"nameDe": "Uthai Thani",
+			"nameIt": "Uthai Thani",
+			"population": 22219
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Uthai Thani’s older provincial seat was at Uthai Kao in today’s Nong Chang district.",
+				"Huai Kha Khaeng, partly in Uthai Thani, belongs to a UNESCO forest complex that protects tigers and elephants.",
+				"Sakae Krang’s raft-house communities combine wooden homes on bamboo floats with fish farming."
+			],
+			"it": [
+				"L’antica sede provinciale di Uthai Thani si trovava a Uthai Kao, nell’attuale distretto di Nong Chang.",
+				"Huai Kha Khaeng, situato in parte a Uthai Thani, appartiene a un complesso forestale UNESCO che protegge tigri ed elefanti.",
+				"Le comunità di case galleggianti del Sakae Krang uniscono abitazioni di legno su zattere di bambù all’allevamento di pesci."
+			],
+			"de": [
+				"Uthai Thanis älterer Provinzsitz lag in Uthai Kao im heutigen Bezirk Nong Chang.",
+				"Huai Kha Khaeng, teilweise in Uthai Thani gelegen, gehört zu einem UNESCO-Waldkomplex, der Tiger und Elefanten schützt.",
+				"Die Hausbootgemeinschaften am Sakae Krang verbinden Holzhäuser auf Bambusflößen mit Fischzucht."
+			]
+		}
+	},
+	"chai-nat": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดชัยนาท",
+		"borders": [
+			"Nakhon Sawan",
+			"Sing Buri",
+			"Suphan Buri",
+			"Uthai Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Chainat",
+			"nameDe": "Chainat",
+			"nameIt": "Chainat",
+			"population": 15469
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Chai Nat’s name means place of victory.",
+				"The Chao Phraya Dam opened in 1957 to divert water to rice fields on the central plain.",
+				"Chai Nat Muni National Museum preserves a Dvaravati stone panel showing the Buddha between a Dharma wheel and a stupa."
+			],
+			"it": [
+				"Il nome Chai Nat significa luogo della vittoria.",
+				"La diga del Chao Phraya fu aperta nel 1957 per deviare l’acqua verso le risaie della pianura centrale.",
+				"Il Chai Nat Muni National Museum conserva un pannello di pietra dvaravati che raffigura il Buddha tra una ruota del Dharma e uno stupa."
+			],
+			"de": [
+				"Chai Nats Name bedeutet Ort des Sieges.",
+				"Der Chao-Phraya-Damm wurde 1957 eröffnet, um Wasser zu den Reisfeldern der Zentralebene abzuleiten.",
+				"Das Chai Nat Muni National Museum bewahrt eine Dvaravati-Steinplatte mit Buddha zwischen einem Dharmarad und einer Stupa."
+			]
+		}
+	},
+	"ubon-ratchathani": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดอุบลราชธานี",
+		"borders": [
+			"Amnat Charoen",
+			"Si Sa Ket",
+			"Yasothon"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ubon Ratchathani",
+			"nameDe": "Ubon Ratchathani",
+			"nameIt": "Ubon Ratchathani",
+			"population": 273893
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Ubon Ratchathani’s name refers to lotuses, which also appear in its provincial emblem.",
+				"Pha Taem’s prehistoric cliff paintings, around 3,000 years old, depict people, animals and fishing equipment.",
+				"At the start of Buddhist Lent, Ubon Ratchathani’s Candle Procession parades giant carved candles."
+			],
+			"it": [
+				"Il nome Ubon Ratchathani si riferisce ai loti, presenti anche nell’emblema provinciale.",
+				"Le pitture rupestri preistoriche di Pha Taem, risalenti a circa 3.000 anni fa, raffigurano persone, animali e attrezzi da pesca.",
+				"All’inizio della Quaresima buddista la Processione delle Candele di Ubon Ratchathani fa sfilare enormi candele intagliate."
+			],
+			"de": [
+				"Ubon Ratchathanis Name bezieht sich auf Lotusblumen, die auch im Provinzwappen erscheinen.",
+				"Pha Taems etwa 3.000 Jahre alte vorgeschichtliche Felsmalereien zeigen Menschen, Tiere und Fischfanggeräte.",
+				"Zu Beginn der buddhistischen Fastenzeit führt Ubon Ratchathanis Kerzenprozession riesige geschnitzte Kerzen vor."
+			]
+		}
+	},
+	"lop-buri": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "ลพบุรี",
+		"borders": [
+			"Ang Thong",
+			"Chaiyaphum",
+			"Nakhon Ratchasima",
+			"Nakhon Sawan",
+			"Phetchabun",
+			"Phra Nakhon Si Ayutthaya",
+			"Saraburi",
+			"Sing Buri"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Lop Buri",
+			"nameDe": "Lop Buri",
+			"nameIt": "Lopburi",
+			"population": 57761
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The old town was Lavo, a centre of the Mon and later the Khmer.",
+				"King Narai of Ayutthaya made it his second capital in the 17th century.",
+				"Hundreds of monkeys live around its Khmer temple, Phra Prang Sam Yot, and are given a banquet each year."
+			],
+			"it": [
+				"L’antica città era Lavo, un centro dei Mon e poi dei Khmer.",
+				"Il re Narai di Ayutthaya ne fece la sua seconda capitale nel Seicento.",
+				"Centinaia di scimmie vivono intorno al suo tempio khmer, il Phra Prang Sam Yot, e ogni anno ricevono un banchetto."
+			],
+			"de": [
+				"Die alte Stadt war Lavo, ein Zentrum der Mon und später der Khmer.",
+				"König Narai von Ayutthaya machte sie im 17. Jahrhundert zu seiner zweiten Hauptstadt.",
+				"Hunderte von Affen leben rund um ihren Khmer-Tempel Phra Prang Sam Yot und bekommen jedes Jahr ein Festmahl."
+			]
+		}
+	},
+	"nakhon-ratchasima": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดนครราชสีมา",
+		"borders": [
+			"Buri Ram",
+			"Chaiyaphum",
+			"Khon Kaen",
+			"Lop Buri",
+			"Nakhon Nayok",
+			"Phetchabun",
+			"Prachin Buri",
+			"Sa Kaeo",
+			"Saraburi"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Nakhon Ratchasima",
+			"nameDe": "Nakhon Ratchasima",
+			"nameIt": "Nakhon Ratchasima",
+			"population": 334984
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for its city, usually read as \"the royal frontier city\".",
+				"The Khmer temple of Phimai was built in the 11th and 12th centuries.",
+				"Much of Khao Yai, Thailand’s first national park, opened in 1962, lies here."
+			],
+			"it": [
+				"Prende il nome dalla sua città, di solito interpretato come \"la città reale di frontiera\".",
+				"Il tempio khmer di Phimai fu costruito nell’XI e XII secolo.",
+				"Qui si trova gran parte del Khao Yai, il primo parco nazionale della Thailandia, aperto nel 1962."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, meist als „die königliche Grenzstadt“ gedeutet.",
+				"Der Khmer-Tempel von Phimai wurde im 11. und 12. Jahrhundert erbaut.",
+				"Ein großer Teil des 1962 eröffneten Khao Yai, Thailands erstem Nationalpark, liegt hier."
+			]
+		}
+	},
+	"si-sa-ket": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดศรีสะเกษ",
+		"borders": [
+			"Roi Et",
+			"Surin",
+			"Ubon Ratchathani",
+			"Yasothon"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sisaket",
+			"nameDe": "Si Sa Ket",
+			"nameIt": "Sisaket",
+			"population": 44751
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Si Sa Ket province received its present name in 1938, replacing Khukhan.",
+				"Wat Pa Maha Chedi Kaeo incorporates more than a million donated glass bottles into its buildings.",
+				"Prasat Sa Kamphaeng Yai’s Khmer complex has six main structures enclosed by a rectangular gallery."
+			],
+			"it": [
+				"La provincia di Si Sa Ket ricevette il nome attuale nel 1938, sostituendo Khukhan.",
+				"Wat Pa Maha Chedi Kaeo incorpora nei suoi edifici oltre un milione di bottiglie di vetro donate.",
+				"Il complesso khmer di Prasat Sa Kamphaeng Yai ha sei strutture principali racchiuse da una galleria rettangolare."
+			],
+			"de": [
+				"Die Provinz Si Sa Ket erhielt 1938 anstelle von Khukhan ihren heutigen Namen.",
+				"Wat Pa Maha Chedi Kaeo verwendet in seinen Gebäuden mehr als eine Million gespendete Glasflaschen.",
+				"Der Khmer-Komplex Prasat Sa Kamphaeng Yai besitzt sechs Hauptbauten innerhalb einer rechteckigen Galerie."
+			]
+		}
+	},
+	"buri-ram": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดบุรีรัมย์",
+		"borders": [
+			"Khon Kaen",
+			"Maha Sarakham",
+			"Nakhon Ratchasima",
+			"Sa Kaeo",
+			"Surin"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Buriram",
+			"nameDe": "Buri Ram",
+			"nameIt": "Buriram",
+			"population": 47292
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for its town; buri is \"town\", and the rest is often read as \"pleasant\".",
+				"Phanom Rung, a Khmer temple on an extinct volcano, is built so that the sun shines through its fifteen doors a few days a year.",
+				"Its motor-racing circuit hosts a round of the MotoGP world championship."
+			],
+			"it": [
+				"Prende il nome dalla sua città; buri significa \"città\", e il resto è spesso interpretato come \"piacevole\".",
+				"Phanom Rung, un tempio khmer su un vulcano spento, è costruito in modo che il sole passi per le sue quindici porte pochi giorni all’anno.",
+				"Il suo circuito automobilistico ospita una prova del mondiale di MotoGP."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt; buri bedeutet „Stadt“, und der Rest wird oft als „angenehm“ gedeutet.",
+				"Phanom Rung, ein Khmer-Tempel auf einem erloschenen Vulkan, ist so gebaut, dass die Sonne an wenigen Tagen im Jahr durch seine fünfzehn Türen scheint.",
+				"Ihre Rennstrecke ist Austragungsort eines Laufs der Motorrad-Weltmeisterschaft MotoGP."
+			]
+		}
+	},
+	"sing-buri": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสิงห์บุรี",
+		"borders": [
+			"Ang Thong",
+			"Chai Nat",
+			"Lop Buri",
+			"Nakhon Sawan",
+			"Suphan Buri"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sing Buri",
+			"nameDe": "Singburi",
+			"nameIt": "Singburi",
+			"population": 20046
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Sing Buri means lion city, from Sanskrit-derived words for lion and town.",
+				"The Bang Rachan memorial honours villagers remembered for resisting the Burmese invasion before Ayutthaya fell in 1767.",
+				"The Mae Nam Noi kilns produced pottery and clay pipes during the Ayutthaya period."
+			],
+			"it": [
+				"Sing Buri significa città del leone, da parole derivate dal sanscrito per leone e città.",
+				"Il memoriale di Bang Rachan onora gli abitanti ricordati per la resistenza all’invasione birmana prima della caduta di Ayutthaya nel 1767.",
+				"Le fornaci del Mae Nam Noi producevano ceramiche e tubi d’argilla durante il periodo di Ayutthaya."
+			],
+			"de": [
+				"Sing Buri bedeutet Löwenstadt, aus Sanskritwörtern für Löwe und Stadt.",
+				"Das Denkmal von Bang Rachan ehrt Dorfbewohner, an deren Widerstand gegen die birmanische Invasion vor Ayutthayas Fall 1767 erinnert wird.",
+				"Die Brennöfen am Mae Nam Noi stellten während der Ayutthaya-Zeit Keramik und Tonrohre her."
+			]
+		}
+	},
+	"surin": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสุรินทร์",
+		"borders": [
+			"Buri Ram",
+			"Maha Sarakham",
+			"Roi Et",
+			"Si Sa Ket"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Surin",
+			"nameDe": "Surin",
+			"nameIt": "Surin",
+			"population": 62536
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Surin’s town was renamed from Prathai Saman in 1786 in honour of its governor, Phraya Surin Phakdi.",
+				"Surin’s elephant festival celebrates Kuy traditions of elephant keeping and training.",
+				"Ban Tha Sawang’s weavers produced gold-brocaded silk for the shirts of twenty-one APEC leaders in 2003."
+			],
+			"it": [
+				"La città di Surin fu rinominata da Prathai Saman nel 1786 in onore del governatore Phraya Surin Phakdi.",
+				"La festa degli elefanti di Surin celebra le tradizioni kuy di allevamento e addestramento degli elefanti.",
+				"I tessitori di Ban Tha Sawang produssero broccato di seta dorato per le camicie di ventuno leader APEC nel 2003."
+			],
+			"de": [
+				"Surins Stadt wurde 1786 zu Ehren ihres Gouverneurs Phraya Surin Phakdi von Prathai Saman umbenannt.",
+				"Surins Elefantenfest würdigt die Kuy-Traditionen der Elefantenhaltung und des Trainings.",
+				"Die Weber von Ban Tha Sawang fertigten 2003 Goldbrokatseide für die Hemden von einundzwanzig APEC-Staats- und Regierungschefs."
+			]
+		}
+	},
+	"kanchanaburi": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "อำเภอเมืองกาญจนบุรี",
+		"borders": [
+			"Nakhon Pathom",
+			"Ratchaburi",
+			"Suphan Buri",
+			"Tak",
+			"Uthai Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Kanchanaburi",
+			"nameDe": "Kanchanaburi",
+			"nameIt": "Kanchanaburi",
+			"population": 63699
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"The city of gold\".",
+				"The Bridge on the River Kwai carried the Death Railway, built by prisoners of war and forced labourers for Japan in 1942 and 1943.",
+				"The Erawan Falls drop in seven tiers of turquoise pools."
+			],
+			"it": [
+				"\"La città d’oro\".",
+				"Il ponte sul fiume Kwai portava la Ferrovia della morte, costruita per il Giappone da prigionieri di guerra e lavoratori forzati nel 1942 e 1943.",
+				"Le cascate di Erawan scendono in sette gradini di pozze turchesi."
+			],
+			"de": [
+				"„Die Stadt des Goldes“.",
+				"Die Brücke am Kwai trug die Todeseisenbahn, die 1942 und 1943 von Kriegsgefangenen und Zwangsarbeitern für Japan gebaut wurde.",
+				"Die Erawan-Fälle stürzen in sieben Stufen türkisfarbener Becken hinab."
+			]
+		}
+	},
+	"ang-thong": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดอ่างทอง",
+		"borders": [
+			"Lop Buri",
+			"Phra Nakhon Si Ayutthaya",
+			"Sing Buri",
+			"Suphan Buri"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ang Thong",
+			"nameDe": "Ang Thong",
+			"nameIt": "Ang Thong",
+			"population": 13738
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Ang Thong means golden bowl and succeeded the older provincial centre of Wiset Chai Chan.",
+				"Wat Muang’s seated Buddha is about ninety-two metres tall and was completed in 2008.",
+				"The drum makers of Ekkarat in Pa Mok traditionally use rain-tree wood and cowhide."
+			],
+			"it": [
+				"Ang Thong significa ciotola d’oro e succedette all’antico centro provinciale di Wiset Chai Chan.",
+				"Il Buddha seduto di Wat Muang è alto circa novantadue metri e fu completato nel 2008.",
+				"I fabbricanti di tamburi di Ekkarat a Pa Mok utilizzano tradizionalmente legno dell’albero della pioggia e pelle bovina."
+			],
+			"de": [
+				"Ang Thong bedeutet goldene Schale und folgte auf das ältere Provinzzentrum Wiset Chai Chan.",
+				"Wat Muangs sitzender Buddha ist etwa zweiundneunzig Meter hoch und wurde 2008 vollendet.",
+				"Die Trommelbauer von Ekkarat in Pa Mok verwenden traditionell Regenbaumholz und Rinderhaut."
+			]
+		}
+	},
+	"suphan-buri": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสุพรรณบุรี",
+		"borders": [
+			"Ang Thong",
+			"Chai Nat",
+			"Kanchanaburi",
+			"Nakhon Pathom",
+			"Phra Nakhon Si Ayutthaya",
+			"Sing Buri",
+			"Uthai Thani"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Supham Buri",
+			"nameDe": "Suphan Buri",
+			"nameIt": "Suphanburi",
+			"population": 53399
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Suphan Buri means city of gold, from Sanskrit-derived words for gold and city.",
+				"Don Chedi commemorates the traditional story of King Naresuan’s victory in an elephant duel against the Burmese crown prince.",
+				"Beads recovered at ancient U Thong include Roman glass and finely worked gold, reflecting early international trade."
+			],
+			"it": [
+				"Suphan Buri significa città d’oro, da parole derivate dal sanscrito per oro e città.",
+				"Don Chedi commemora il racconto tradizionale della vittoria del re Naresuan in un duello su elefanti contro il principe ereditario birmano.",
+				"Le perline recuperate nell’antica U Thong comprendono vetro romano e oro finemente lavorato, testimonianze di antichi commerci internazionali."
+			],
+			"de": [
+				"Suphan Buri bedeutet Stadt des Goldes, aus Sanskritwörtern für Gold und Stadt.",
+				"Don Chedi erinnert an die Überlieferung von König Naresuans Sieg in einem Elefantenduell gegen den birmanischen Kronprinzen.",
+				"Zu den im antiken U Thong geborgenen Perlen gehören römisches Glas und fein gearbeitetes Gold als Zeugnisse frühen internationalen Handels."
+			]
+		}
+	},
+	"saraburi": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสระบุรี",
+		"borders": [
+			"Lop Buri",
+			"Nakhon Nayok",
+			"Nakhon Ratchasima",
+			"Pathum Thani",
+			"Phra Nakhon Si Ayutthaya"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Saraburi",
+			"nameDe": "Saraburi",
+			"nameIt": "Saraburi",
+			"population": 70769
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Saraburi combines sara, meaning pond, with buri, meaning city.",
+				"Wat Phra Phutthabat was built in the seventeenth century around a rock impression revered as the Buddha’s footprint.",
+				"Namtok Chet Sao Noi descends over seven low waterfall tiers on the Muak Lek stream."
+			],
+			"it": [
+				"Saraburi unisce sara, che significa stagno, a buri, che significa città.",
+				"Wat Phra Phutthabat fu costruito nel Seicento intorno a un’impronta nella roccia venerata come impronta del Buddha.",
+				"Namtok Chet Sao Noi scende su sette bassi livelli di cascata lungo il corso d’acqua Muak Lek."
+			],
+			"de": [
+				"Saraburi verbindet sara, das Wort für Teich, mit buri, dem Wort für Stadt.",
+				"Wat Phra Phutthabat wurde im 17. Jahrhundert um eine als Fußabdruck Buddhas verehrte Felsvertiefung gebaut.",
+				"Namtok Chet Sao Noi fällt am Bach Muak Lek über sieben niedrige Wasserfallstufen."
+			]
+		}
+	},
+	"phra-nakhon-si-ayutthaya": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดพระนครศรีอยุธยา",
+		"borders": [
+			"Ang Thong",
+			"Lop Buri",
+			"Nakhon Pathom",
+			"Nonthaburi",
+			"Pathum Thani",
+			"Saraburi",
+			"Suphan Buri"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ayutthaya",
+			"nameDe": "Phra Nakhon Si Ayutthaya",
+			"nameIt": "Ayutthaya",
+			"population": 145615
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Ayutthaya takes its name from Ayodhya, Rama’s city in the Ramayana.",
+				"Ayutthaya served as Siam’s capital until a Burmese army destroyed the city in 1767.",
+				"Wat Niwet Thammaprawat in Bang Pa-In is a Buddhist temple built to resemble a Gothic Christian church."
+			],
+			"it": [
+				"Ayutthaya prende il nome da Ayodhya, la città di Rama nel Ramayana.",
+				"Ayutthaya fu la capitale del Siam fino alla distruzione della città da parte di un esercito birmano nel 1767.",
+				"Wat Niwet Thammaprawat a Bang Pa-In è un tempio buddista costruito per assomigliare a una chiesa cristiana gotica."
+			],
+			"de": [
+				"Ayutthaya ist nach Ayodhya, Ramas Stadt im Ramayana, benannt.",
+				"Ayutthaya war Siams Hauptstadt, bis ein birmanisches Heer die Stadt 1767 zerstörte.",
+				"Wat Niwet Thammaprawat in Bang Pa-In ist ein buddhistischer Tempel, der einer gotischen christlichen Kirche nachempfunden wurde."
+			]
+		}
+	},
+	"nakhon-nayok": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดนครนายก",
+		"borders": [
+			"Bangkok",
+			"Chachoengsao",
+			"Nakhon Ratchasima",
+			"Pathum Thani",
+			"Prachin Buri",
+			"Saraburi"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Nakhon Nayok",
+			"nameDe": "Nakhon Nayok",
+			"nameIt": "Nakhon Nayok",
+			"population": 21309
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"One explanation links Nakhon Nayok’s name to a historical exemption from rice-field taxes.",
+				"Haew Narok waterfall in Khao Yai tumbles through three tiers.",
+				"Dong Lakhon preserves the moats and earthworks of an ancient Dvaravati community."
+			],
+			"it": [
+				"Una spiegazione collega il nome Nakhon Nayok a una storica esenzione dalle tasse sulle risaie.",
+				"La cascata Haew Narok nel Khao Yai scende su tre livelli.",
+				"Dong Lakhon conserva i fossati e i terrapieni di un’antica comunità dvaravati."
+			],
+			"de": [
+				"Eine Erklärung verbindet Nakhon Nayoks Namen mit einer historischen Befreiung von Reisfeldsteuern.",
+				"Der Wasserfall Haew Narok im Khao Yai fällt über drei Stufen.",
+				"Dong Lakhon bewahrt die Gräben und Erdwälle einer alten Dvaravati-Gemeinschaft."
+			]
+		}
+	},
+	"pathum-thani": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดปทุมธานี",
+		"borders": [
+			"Bangkok",
+			"Chachoengsao",
+			"Nakhon Nayok",
+			"Nonthaburi",
+			"Phra Nakhon Si Ayutthaya",
+			"Saraburi"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Pathum Thani",
+			"nameDe": "Pathum Thani",
+			"nameIt": "Pathum Thani",
+			"population": 154412
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Pathum Thani was formerly called Sam Khok; King Rama II gave it its present name, meaning lotus city, in 1815.",
+				"The Rangsit canal project, begun in 1890, transformed wetlands into irrigated rice fields.",
+				"Mon communities from what is now Myanmar established settlements around Sam Khok more than three centuries ago."
+			],
+			"it": [
+				"Pathum Thani si chiamava Sam Khok; nel 1815 Rama II le diede il nome attuale, che significa città del loto.",
+				"Il progetto dei canali di Rangsit, iniziato nel 1890, trasformò zone umide in risaie irrigate.",
+				"Comunità mon provenienti dall’odierno Myanmar fondarono insediamenti intorno a Sam Khok oltre tre secoli fa."
+			],
+			"de": [
+				"Pathum Thani hieß früher Sam Khok; König Rama II. gab dem Ort 1815 seinen heutigen Namen, der Lotusstadt bedeutet.",
+				"Das 1890 begonnene Rangsit-Kanalprojekt verwandelte Feuchtgebiete in bewässerte Reisfelder.",
+				"Mon-Gemeinschaften aus dem heutigen Myanmar gründeten vor mehr als drei Jahrhunderten Siedlungen um Sam Khok."
+			]
+		}
+	},
+	"prachin-buri": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดปราจีนบุรี",
+		"borders": [
+			"Chachoengsao",
+			"Nakhon Nayok",
+			"Nakhon Ratchasima",
+			"Sa Kaeo"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Prachin Buri",
+			"nameDe": "Prachin Buri",
+			"nameIt": "Prachinburi",
+			"population": 79757
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Prachin Buri means eastern city, combining a word for east with buri, meaning city.",
+				"The Abhaibhubejhr mansion was built in 1909 to accommodate King Rama V, who died before he could stay there.",
+				"Wat Kaeo Phichit combines Thai, Chinese, European and Cambodian architectural influences."
+			],
+			"it": [
+				"Prachin Buri significa città orientale, unendo una parola per est a buri, che significa città.",
+				"La dimora Abhaibhubejhr fu costruita nel 1909 per ospitare Rama V, che morì prima di potervi soggiornare.",
+				"Wat Kaeo Phichit combina influenze architettoniche thailandesi, cinesi, europee e cambogiane."
+			],
+			"de": [
+				"Prachin Buri bedeutet östliche Stadt und verbindet ein Wort für Osten mit buri, dem Wort für Stadt.",
+				"Das Abhaibhubejhr-Herrenhaus wurde 1909 für König Rama V. gebaut, der jedoch vor einem möglichen Aufenthalt starb.",
+				"Wat Kaeo Phichit verbindet thailändische, chinesische, europäische und kambodschanische Architektureinflüsse."
+			]
+		}
+	},
+	"nonthaburi": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดนนทบุรี",
+		"borders": [
+			"Bangkok",
+			"Nakhon Pathom",
+			"Pathum Thani",
+			"Phra Nakhon Si Ayutthaya"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Nonthaburi",
+			"nameDe": "Nonthaburi",
+			"nameIt": "Nonthaburi",
+			"population": 258550
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Nonthaburi developed from Ban Talat Khwan, which King Maha Chakkraphat elevated to a town in 1549.",
+				"Growers of Nonthaburi’s Nont durian traditionally use Thong Lang tree leaves as fertiliser.",
+				"Ko Kret is renowned for terracotta pottery and has a museum displaying pottery-making tools."
+			],
+			"it": [
+				"Nonthaburi si sviluppò da Ban Talat Khwan, che il re Maha Chakkraphat elevò al rango di città nel 1549.",
+				"I coltivatori del durian Nont di Nonthaburi usano tradizionalmente foglie dell’albero Thong Lang come fertilizzante.",
+				"Ko Kret è rinomata per la ceramica in terracotta e ospita un museo con strumenti per la sua lavorazione."
+			],
+			"de": [
+				"Nonthaburi entstand aus Ban Talat Khwan, das König Maha Chakkraphat 1549 zur Stadt erhob.",
+				"Die Anbauer der Nont-Durian aus Nonthaburi verwenden traditionell Blätter des Thong-Lang-Baums als Dünger.",
+				"Ko Kret ist für Terrakottatöpferei bekannt und besitzt ein Museum mit Werkzeugen zur Keramikherstellung."
+			]
+		}
+	},
+	"nakhon-pathom": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "อำเภอเมืองนครปฐม",
+		"borders": [
+			"Bangkok",
+			"Kanchanaburi",
+			"Nonthaburi",
+			"Phra Nakhon Si Ayutthaya",
+			"Ratchaburi",
+			"Samut Sakhon",
+			"Suphan Buri"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Nakhon Pathom",
+			"nameDe": "Nakhon Pathom",
+			"nameIt": "Nakhon Pathom",
+			"population": 117927
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Nakhon Pathom means first city; the province previously bore the name Nakhon Chai Si.",
+				"Nakhon Pathom was an important centre of the Buddhist Dvaravati culture from around the sixth century.",
+				"King Mongkut’s nineteenth-century rebuilding of Phra Pathom Chedi enclosed an older stupa inside the new monument."
+			],
+			"it": [
+				"Nakhon Pathom significa prima città; la provincia portava in precedenza il nome Nakhon Chai Si.",
+				"Nakhon Pathom fu un importante centro della cultura buddhista Dvaravati a partire dal VI secolo circa.",
+				"La ricostruzione ottocentesca del Phra Pathom Chedi voluta da Mongkut inglobò uno stupa più antico nel nuovo monumento."
+			],
+			"de": [
+				"Nakhon Pathom bedeutet erste Stadt; die Provinz trug zuvor den Namen Nakhon Chai Si.",
+				"Nakhon Pathom war etwa seit dem sechsten Jahrhundert ein wichtiges Zentrum der buddhistischen Dvaravati-Kultur.",
+				"Beim Wiederaufbau des Phra Pathom Chedi unter König Mongkut im 19. Jahrhundert wurde ein älterer Stupa vom neuen Bau umschlossen."
+			]
+		}
+	},
+	"bangkok": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดเชียงใหม่",
+		"borders": [
+			"Chachoengsao",
+			"Nakhon Nayok",
+			"Nakhon Pathom",
+			"Nonthaburi",
+			"Pathum Thani",
+			"Samut Prakan",
+			"Samut Sakhon"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Bangkok",
+			"nameDe": "Bangkok",
+			"nameIt": "Bangkok",
+			"population": 6704000
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Its full ceremonial name, which begins Krung Thep Maha Nakhon, is listed by Guinness as the longest place name in the world.",
+				"King Rama I made it his capital in 1782.",
+				"It is not a province but a special administrative area, with its own elected governor."
+			],
+			"it": [
+				"Il suo nome cerimoniale completo, che comincia con Krung Thep Maha Nakhon, è indicato dal Guinness come il toponimo più lungo del mondo.",
+				"Il re Rama I ne fece la sua capitale nel 1782.",
+				"Non è una provincia ma un’area amministrativa speciale, con un proprio governatore eletto."
+			],
+			"de": [
+				"Sein vollständiger Zeremonienname, der mit Krung Thep Maha Nakhon beginnt, wird von Guinness als der längste Ortsname der Welt geführt.",
+				"König Rama I. machte es 1782 zu seiner Hauptstadt.",
+				"Es ist keine Provinz, sondern ein besonderes Verwaltungsgebiet mit eigenem gewähltem Gouverneur."
+			]
+		}
+	},
+	"sa-kaeo": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสระแก้ว",
+		"borders": [
+			"Buri Ram",
+			"Chachoengsao",
+			"Chanthaburi",
+			"Nakhon Ratchasima",
+			"Prachin Buri"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Aranyaprathet",
+			"nameDe": "Aranyaprathet",
+			"nameIt": "Aranyaprathet",
+			"population": 22472
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Sa Kaeo takes its name from historic ponds associated with water used in royal ceremonies.",
+				"The Khmer temple Sdok Kok Thom produced a 1053 inscription recording generations of service to the kings of Angkor.",
+				"At Lalu, ground subsidence and erosion have shaped the soil into pillars and miniature canyon walls."
+			],
+			"it": [
+				"Sa Kaeo prende il nome da antichi stagni legati all’acqua usata nelle cerimonie reali.",
+				"Dal tempio khmer Sdok Kok Thom proviene un’iscrizione del 1053 che racconta generazioni di servizio ai sovrani di Angkor.",
+				"A Lalu, cedimenti del terreno ed erosione hanno modellato il suolo in pilastri e pareti simili a piccoli canyon."
+			],
+			"de": [
+				"Sa Kaeo ist nach historischen Teichen benannt, deren Wasser mit königlichen Zeremonien verbunden ist.",
+				"Aus dem Khmer-Tempel Sdok Kok Thom stammt eine Inschrift von 1053, die den Dienst mehrerer Generationen für die Könige von Angkor beschreibt.",
+				"Bei Lalu haben Bodensenkungen und Erosion den Boden zu Säulen und kleinen Schluchtwänden geformt."
+			]
+		}
+	},
+	"samut-prakan": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสมุทรปราการ",
+		"borders": [
+			"Bangkok",
+			"Chachoengsao"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Samut Prakan",
+			"nameDe": "Samut Prakan",
+			"nameIt": "Samut Prakan",
+			"population": 388920
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Samut Prakan’s name means coastal wall, reflecting its historical role as a defensive outpost.",
+				"Suvarnabhumi Airport opened in 2006 in Bang Phli district, within Samut Prakan province.",
+				"The Erawan Museum is crowned by a gigantic three-headed elephant whose outer skin is made of copper sheets."
+			],
+			"it": [
+				"Il nome Samut Prakan significa muro costiero e riflette il suo storico ruolo difensivo.",
+				"L’aeroporto di Suvarnabhumi aprì nel 2006 nel distretto di Bang Phli, nella provincia di Samut Prakan.",
+				"Il Museo Erawan è sormontato da un gigantesco elefante a tre teste rivestito di lastre di rame."
+			],
+			"de": [
+				"Samut Prakan bedeutet Küstenmauer und verweist auf die historische Funktion als Verteidigungsposten.",
+				"Der Flughafen Suvarnabhumi wurde 2006 im Bezirk Bang Phli in der Provinz Samut Prakan eröffnet.",
+				"Das Erawan-Museum wird von einem riesigen dreiköpfigen Elefanten gekrönt, dessen Außenhaut aus Kupferblechen besteht."
+			]
+		}
+	},
+	"samut-sakhon": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสมุทรสาคร",
+		"borders": [
+			"Bangkok",
+			"Nakhon Pathom",
+			"Ratchaburi",
+			"Samut Songkhram"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Samut Sakhon",
+			"nameDe": "Samut Sakhon",
+			"nameIt": "Samut Sakhon",
+			"population": 63498
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Samut Sakhon’s older name Tha Chin means Chinese landing, recalling a trading settlement used by Chinese merchants.",
+				"Workers from Myanmar have long played an important role in Samut Sakhon’s fishing and seafood-processing industries.",
+				"Ban Phaeo aromatic coconuts are prized for sweet water with a pandan-like fragrance."
+			],
+			"it": [
+				"L’antico nome di Samut Sakhon, Tha Chin, significa approdo cinese e ricorda un insediamento commerciale frequentato da mercanti cinesi.",
+				"I lavoratori provenienti dal Myanmar svolgono da tempo un ruolo importante nella pesca e nella lavorazione dei prodotti ittici di Samut Sakhon.",
+				"Le noci di cocco aromatiche di Ban Phaeo sono apprezzate per l’acqua dolce dal profumo simile al pandano."
+			],
+			"de": [
+				"Samut Sakhons früherer Name Tha Chin bedeutet chinesischer Anlegeplatz und erinnert an eine Handelssiedlung chinesischer Kaufleute.",
+				"Arbeitskräfte aus Myanmar spielen seit Langem eine wichtige Rolle in Samut Sakhons Fischerei und Meeresfrüchteverarbeitung.",
+				"Die aromatischen Kokosnüsse aus Ban Phaeo sind für ihr süßes Wasser mit pandanähnlichem Duft geschätzt."
+			]
+		}
+	},
+	"chachoengsao": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดฉะเชิงเทรา",
+		"borders": [
+			"Bangkok",
+			"Chanthaburi",
+			"Chon Buri",
+			"Nakhon Nayok",
+			"Pathum Thani",
+			"Prachin Buri",
+			"Sa Kaeo",
+			"Samut Prakan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Chachoengsao",
+			"nameDe": "Chachoengsao",
+			"nameIt": "Chachoengsao",
+			"population": 49741
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Chachoengsao is also traditionally known as Paet Riu.",
+				"Wat Sothon Wararam houses the deeply revered Luang Pho Sothon Buddha image.",
+				"Bang Khla Floating Market was established by the local municipality in 2007 to sell local food and products."
+			],
+			"it": [
+				"Chachoengsao è tradizionalmente conosciuta anche come Paet Riu.",
+				"Wat Sothon Wararam custodisce la veneratissima immagine del Buddha Luang Pho Sothon.",
+				"Il mercato galleggiante di Bang Khla fu istituito dal comune nel 2007 per vendere cibi e prodotti locali."
+			],
+			"de": [
+				"Chachoengsao ist traditionell auch unter dem Namen Paet Riu bekannt.",
+				"Wat Sothon Wararam beherbergt das hochverehrte Buddha-Bildnis Luang Pho Sothon.",
+				"Der schwimmende Markt von Bang Khla wurde 2007 von der Gemeinde zum Verkauf örtlicher Lebensmittel und Erzeugnisse eingerichtet."
+			]
+		}
+	},
+	"ratchaburi": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดราชบุรี",
+		"borders": [
+			"Kanchanaburi",
+			"Nakhon Pathom",
+			"Phetchaburi",
+			"Samut Sakhon",
+			"Samut Songkhram"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ratchaburi",
+			"nameDe": "Ratchaburi",
+			"nameIt": "Ratchaburi",
+			"population": 106996
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Ratchaburi’s name means city of the king or royal town.",
+				"At Damnoen Saduak Floating Market, vendors paddle boats carrying fruit, flowers and hot noodles.",
+				"Ratchaburi’s Tao Hong Tai ceramics factory developed from traditional jar-making into contemporary ceramic art."
+			],
+			"it": [
+				"Il nome Ratchaburi significa città del re o città reale.",
+				"Al mercato galleggiante di Damnoen Saduak, i venditori remano su barche cariche di frutta, fiori e zuppe di pasta calde.",
+				"La fabbrica di ceramiche Tao Hong Tai di Ratchaburi passò dalla tradizionale produzione di giare all’arte ceramica contemporanea."
+			],
+			"de": [
+				"Ratchaburi bedeutet Stadt des Königs oder königliche Stadt.",
+				"Auf dem schwimmenden Markt von Damnoen Saduak paddeln Händler Boote mit Obst, Blumen und heißen Nudelsuppen.",
+				"Ratchaburis Keramikfabrik Tao Hong Tai entwickelte sich von der traditionellen Krugherstellung zur zeitgenössischen Keramikkunst."
+			]
+		}
+	},
+	"samut-songkhram": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสมุทรสงคราม",
+		"borders": [
+			"Phetchaburi",
+			"Ratchaburi",
+			"Samut Sakhon"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Samut Songkhram",
+			"nameDe": "Samut Songkhram",
+			"nameIt": "Samut Songkhram",
+			"population": 35065
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for its town; samut is \"sea\".",
+				"At the Maeklong railway market, traders pull back their awnings for the train to pass through the stalls.",
+				"King Rama II, a poet, was born at Amphawa in 1767."
+			],
+			"it": [
+				"Prende il nome dalla sua città; samut significa \"mare\".",
+				"Al mercato ferroviario di Maeklong i venditori ritirano le tende per far passare il treno fra le bancarelle.",
+				"Il re Rama II, poeta, nacque ad Amphawa nel 1767."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt; samut bedeutet „Meer“.",
+				"Auf dem Eisenbahnmarkt von Maeklong ziehen die Händler ihre Markisen zurück, damit der Zug durch die Stände fahren kann.",
+				"König Rama II., ein Dichter, wurde 1767 in Amphawa geboren."
+			]
+		}
+	},
+	"chon-buri": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดชลบุรี",
+		"borders": [
+			"Chachoengsao",
+			"Chanthaburi",
+			"Rayong"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Chon Buri",
+			"nameDe": "Chon Buri",
+			"nameIt": "Chonburi",
+			"population": 226618
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Chon Buri’s name means water city, combining Sanskrit-derived words for water and city.",
+				"Pattaya’s resort industry expanded during the Vietnam War as American servicemen visited on leave.",
+				"Chon Buri’s buffalo-racing festival honours farm animals and is traditionally held around the end of Buddhist Lent."
+			],
+			"it": [
+				"Il nome Chon Buri significa città dell’acqua e unisce parole di origine sanscrita per acqua e città.",
+				"L’attività turistica di Pattaya si ampliò durante la guerra del Vietnam, con le visite dei militari statunitensi in licenza.",
+				"La festa delle corse dei bufali di Chon Buri rende omaggio agli animali da lavoro e si tiene tradizionalmente verso la fine della quaresima buddhista."
+			],
+			"de": [
+				"Chon Buri bedeutet Wasserstadt und verbindet aus dem Sanskrit stammende Wörter für Wasser und Stadt.",
+				"Pattayas Tourismus wuchs während des Vietnamkriegs, als amerikanische Soldaten ihren Urlaub dort verbrachten.",
+				"Chon Buris Büffelrennen ehrt die Arbeitstiere der Landwirtschaft und findet traditionell gegen Ende der buddhistischen Regenzeitklausur statt."
+			]
+		}
+	},
+	"phetchaburi": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดเพชรบุรี",
+		"borders": [
+			"Prachuap Khiri Khan",
+			"Ratchaburi",
+			"Samut Songkhram"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Phetchaburi",
+			"nameDe": "Phetchaburi",
+			"nameIt": "Phetchaburi",
+			"population": 90497
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"The city of diamonds\".",
+				"King Mongkut built a hilltop palace here, Phra Nakhon Khiri, in the 1860s.",
+				"Its palm-sugar sweets are famous across Thailand."
+			],
+			"it": [
+				"\"La città dei diamanti\".",
+				"Il re Mongkut vi costruì un palazzo in cima a una collina, il Phra Nakhon Khiri, negli anni Sessanta dell’Ottocento.",
+				"I suoi dolci allo zucchero di palma sono famosi in tutta la Thailandia."
+			],
+			"de": [
+				"„Die Stadt der Diamanten“.",
+				"König Mongkut baute hier in den 1860er-Jahren einen Palast auf einem Hügel, Phra Nakhon Khiri.",
+				"Ihre Süßigkeiten aus Palmzucker sind in ganz Thailand berühmt."
+			]
+		}
+	},
+	"rayong": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดระยอง",
+		"borders": [
+			"Chanthaburi",
+			"Chon Buri"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Rayong",
+			"nameDe": "Rayong",
+			"nameIt": "Rayong",
+			"population": 37035
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"Ko Samet is the island where the poet Sunthorn Phu set part of his epic Phra Aphai Mani.",
+				"Map Ta Phut is one of the largest industrial estates in Southeast Asia."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Ko Samet è l’isola dove il poeta Sunthorn Phu ambientò parte del suo poema epico Phra Aphai Mani.",
+				"Map Ta Phut è uno dei più grandi poli industriali del Sud-est asiatico."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Ko Samet ist die Insel, auf der der Dichter Sunthorn Phu einen Teil seines Epos „Phra Aphai Mani“ spielen ließ.",
+				"Map Ta Phut ist eines der größten Industriegebiete Südostasiens."
+			]
+		}
+	},
+	"chanthaburi": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จันทบุรี",
+		"borders": [
+			"Chachoengsao",
+			"Chon Buri",
+			"Rayong",
+			"Sa Kaeo",
+			"Trat"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Chanthaburi",
+			"nameDe": "Chanthaburi",
+			"nameIt": "Chanthaburi",
+			"population": 99819
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"The city of the moon\".",
+				"France occupied it from 1893 to 1905, as a pledge in a dispute over Laos.",
+				"It is a centre of the trade in gems, and of durians and mangosteens."
+			],
+			"it": [
+				"\"La città della luna\".",
+				"La Francia la occupò dal 1893 al 1905, come pegno in una disputa sul Laos.",
+				"È un centro del commercio di pietre preziose, e di durian e mangostani."
+			],
+			"de": [
+				"„Die Stadt des Mondes“.",
+				"Frankreich besetzte sie von 1893 bis 1905 als Pfand in einem Streit um Laos.",
+				"Sie ist ein Zentrum des Edelsteinhandels sowie von Durian und Mangostan."
+			]
+		}
+	},
+	"trat": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดตราด",
+		"borders": [
+			"Chanthaburi"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Trat",
+			"nameDe": "Trat",
+			"nameIt": "Trat",
+			"population": 21590
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Trat appears as Trat or Thung Yai in Siamese administrative law dated 1636.",
+				"France controlled Trat from 1904 to 1907, returning it through an agreement involving Cambodian territories including Battambang and Siem Reap.",
+				"Craftspeople at Ban Nam Chiao make ngop hats by hand from palm leaves."
+			],
+			"it": [
+				"Trat compare come Trat o Thung Yai in una legge amministrativa siamese del 1636.",
+				"La Francia controllò Trat dal 1904 al 1907 e la restituì con un accordo che coinvolgeva territori cambogiani, tra cui Battambang e Siem Reap.",
+				"Gli artigiani di Ban Nam Chiao realizzano a mano cappelli ngop con foglie di palma."
+			],
+			"de": [
+				"Trat erscheint in einem siamesischen Verwaltungsgesetz von 1636 als Trat oder Thung Yai.",
+				"Frankreich kontrollierte Trat von 1904 bis 1907 und gab es durch ein Abkommen zurück, das kambodschanische Gebiete einschließlich Battambang und Siem Reap betraf.",
+				"Handwerker in Ban Nam Chiao fertigen Ngop-Hüte von Hand aus Palmblättern."
+			]
+		}
+	},
+	"prachuap-khiri-khan": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดประจวบคีรีขันธ์",
+		"borders": [
+			"Chumphon",
+			"Phetchaburi"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Hua Hin",
+			"nameDe": "Hua Hin",
+			"nameIt": "Hua Hin",
+			"population": 50456
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"King Rama IV gave Prachuap Khiri Khan its present name when he combined Bang Nang Rom with neighbouring towns.",
+				"King Rama VII commissioned Klai Kangwon Palace in Hua Hin in 1926 as a gift for Queen Rambai Barni.",
+				"Phraya Nakhon Cave contains the Kuha Kharuehat pavilion, built for King Chulalongkorn’s visit in 1890."
+			],
+			"it": [
+				"Rama IV diede a Prachuap Khiri Khan il nome attuale quando unì Bang Nang Rom ad alcune città vicine.",
+				"Rama VII commissionò il palazzo Klai Kangwon a Hua Hin nel 1926 come dono per la regina Rambai Barni.",
+				"La grotta Phraya Nakhon contiene il padiglione Kuha Kharuehat, costruito per la visita di Chulalongkorn nel 1890."
+			],
+			"de": [
+				"König Rama IV. gab Prachuap Khiri Khan seinen heutigen Namen, als er Bang Nang Rom mit benachbarten Städten zusammenlegte.",
+				"König Rama VII. ließ 1926 den Klai-Kangwon-Palast in Hua Hin als Geschenk für Königin Rambai Barni errichten.",
+				"In der Phraya-Nakhon-Höhle steht der Kuha-Kharuehat-Pavillon, der 1890 für einen Besuch König Chulalongkorns gebaut wurde."
+			]
+		}
+	},
+	"chumphon": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดชุมพร",
+		"borders": [
+			"Prachuap Khiri Khan",
+			"Ranong",
+			"Surat Thani"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Chumphon",
+			"nameDe": "Chumphon",
+			"nameIt": "Chumphon",
+			"population": 85686
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Chumphon is named among the southern towns in Ayutthaya-era laws dated 1454.",
+				"Typhoon Gay struck Chumphon on 4 November 1989, causing widespread destruction.",
+				"Researchers at Khao Dinsor have used satellite tags to trace migrating birds of prey to wintering grounds in Indonesia."
+			],
+			"it": [
+				"Chumphon è citata tra le città meridionali in leggi dell’epoca di Ayutthaya datate 1454.",
+				"Il tifone Gay colpì Chumphon il 4 novembre 1989, causando vaste distruzioni.",
+				"I ricercatori a Khao Dinsor hanno usato trasmettitori satellitari per seguire rapaci migratori fino alle aree di svernamento in Indonesia."
+			],
+			"de": [
+				"Chumphon wird in Gesetzen aus der Ayutthaya-Zeit mit der Datierung 1454 unter den südlichen Städten genannt.",
+				"Taifun Gay traf Chumphon am 4. November 1989 und verursachte weitreichende Zerstörungen.",
+				"Forscher am Khao Dinsor haben mit Satellitensendern wandernde Greifvögel bis zu ihren Winterquartieren in Indonesien verfolgt."
+			]
+		}
+	},
+	"ranong": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดระนอง",
+		"borders": [
+			"Chumphon",
+			"Phang Nga",
+			"Surat Thani"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Ranong",
+			"nameDe": "Ranong",
+			"nameIt": "Ranong",
+			"population": 24561
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"It is the rainiest province in Thailand.",
+				"Its hot springs rise right in the town."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"È la provincia più piovosa della Thailandia.",
+				"Le sue sorgenti calde sgorgano nel mezzo della città."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Sie ist die regenreichste Provinz Thailands.",
+				"Ihre heißen Quellen entspringen mitten in der Stadt."
+			]
+		}
+	},
+	"surat-thani": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสุราษฎร์ธานี",
+		"borders": [
+			"Chumphon",
+			"Krabi",
+			"Nakhon Si Thammarat",
+			"Phang Nga",
+			"Ranong"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Surat Thani",
+			"nameDe": "Surat Thani",
+			"nameIt": "Surat Thani",
+			"population": 157627
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"\"The city of good people\", a name given by King Vajiravudh in 1915.",
+				"The islands of Ko Samui and Ko Pha Ngan belong to it.",
+				"Chaiya was a centre of the Srivijaya empire, around the 8th century."
+			],
+			"it": [
+				"\"La città della brava gente\", un nome dato dal re Vajiravudh nel 1915.",
+				"Le isole di Ko Samui e Ko Pha Ngan fanno parte della provincia.",
+				"Chaiya fu un centro dell’impero di Srivijaya, intorno all’VIII secolo."
+			],
+			"de": [
+				"„Die Stadt der guten Menschen“, ein Name, den König Vajiravudh 1915 vergab.",
+				"Die Inseln Ko Samui und Ko Pha Ngan gehören zu ihr.",
+				"Chaiya war um das 8. Jahrhundert ein Zentrum des Srivijaya-Reiches."
+			]
+		}
+	},
+	"phang-nga": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดพังงา",
+		"borders": [
+			"Krabi",
+			"Ranong",
+			"Surat Thani"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Phangnga",
+			"nameDe": "Phang-nga",
+			"nameIt": "Phang Nga",
+			"population": 9676
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"A limestone pillar in Phang Nga Bay became known as James Bond Island after The Man with the Golden Gun, of 1974.",
+				"The tsunami of 2004 struck Khao Lak here harder than anywhere else in Thailand."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Un pinnacolo di calcare nella baia di Phang Nga divenne l’isola di James Bond dopo Agente 007 - L’uomo dalla pistola d’oro, del 1974.",
+				"Lo tsunami del 2004 colpì qui Khao Lak più duramente di qualsiasi altro luogo della Thailandia."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Ein Kalksteinpfeiler in der Bucht von Phang Nga wurde nach „Der Mann mit dem goldenen Colt“ von 1974 als James-Bond-Insel bekannt.",
+				"Der Tsunami von 2004 traf Khao Lak hier härter als jeden anderen Ort in Thailand."
+			]
+		}
+	},
+	"nakhon-si-thammarat": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดนครศรีธรรมราช",
+		"borders": [
+			"Krabi",
+			"Phatthalung",
+			"Songkhla",
+			"Surat Thani",
+			"Trang"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Nakhon Si Thammarat",
+			"nameDe": "Nakhon Si Thammarat",
+			"nameIt": "Nakhon Si Thammarat",
+			"population": 232335
+		},
+		"peak": {
+			"name": "Khao Luang",
+			"elevation": 1780
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Nakhon Si Thammarat means majestic city of the virtuous king, invoking the Buddhist ideal of a ruler guided by Dharma.",
+				"The shadow-puppet museum founded by Suchart Subsin preserves carved leather puppets and the performing tradition of nang talung.",
+				"Nakhon Si Thammarat’s nielloware contrasts silver designs with dark metal inlay."
+			],
+			"it": [
+				"Nakhon Si Thammarat significa maestosa città del re virtuoso e richiama l’ideale buddhista di un sovrano guidato dal Dharma.",
+				"Il museo delle marionette d’ombra fondato da Suchart Subsin conserva figure di cuoio intagliato e la tradizione teatrale del nang talung.",
+				"Gli oggetti niellati di Nakhon Si Thammarat accostano motivi in argento a intarsi di metallo scuro."
+			],
+			"de": [
+				"Nakhon Si Thammarat bedeutet majestätische Stadt des tugendhaften Königs und verweist auf das buddhistische Ideal eines vom Dharma geleiteten Herrschers.",
+				"Das von Suchart Subsin gegründete Schattenspielmuseum bewahrt geschnitzte Lederfiguren und die Nang-Talung-Aufführungstradition.",
+				"Die Nielloarbeiten aus Nakhon Si Thammarat verbinden silberne Muster mit dunklen Metalleinlagen."
+			]
+		}
+	},
+	"krabi": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดกระบี่",
+		"borders": [
+			"Nakhon Si Thammarat",
+			"Phang Nga",
+			"Surat Thani",
+			"Trang"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Krabi",
+			"nameDe": "Krabi",
+			"nameIt": "Krabi",
+			"population": 31219
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Krabi means sword, a meaning reflected in the crossed swords on the provincial seal.",
+				"Maya Bay on Ko Phi Phi Le was a setting for the film The Beach, released in 2000.",
+				"Tham Phi Hua To preserves prehistoric rock paintings inside a limestone cave."
+			],
+			"it": [
+				"Krabi significa spada, un significato richiamato dalle spade incrociate sullo stemma provinciale.",
+				"Maya Bay, sull’isola di Ko Phi Phi Le, fu una delle ambientazioni del film The Beach, uscito nel 2000.",
+				"Tham Phi Hua To conserva pitture rupestri preistoriche all’interno di una grotta calcarea."
+			],
+			"de": [
+				"Krabi bedeutet Schwert, was die gekreuzten Schwerter im Provinzwappen aufgreifen.",
+				"Maya Bay auf Ko Phi Phi Le war ein Schauplatz des im Jahr 2000 erschienenen Films The Beach.",
+				"Tham Phi Hua To bewahrt prähistorische Felsmalereien in einer Kalksteinhöhle."
+			]
+		}
+	},
+	"phuket": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดภูเก็ต",
+		"coastal": true,
+		"largestCity": {
+			"name": "Phuket",
+			"nameDe": "Phuket",
+			"nameIt": "città di Phuket",
+			"population": 141618
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Phuket appeared on older European maps under the name Jungceylon.",
+				"Phuket’s tin-mining economy drew Chinese migrants whose legacy includes the Sino-Portuguese shophouses of the old town.",
+				"During Phuket’s Vegetarian Festival, some spirit mediums practise ritual body piercing in public processions."
+			],
+			"it": [
+				"Phuket compariva sulle antiche carte europee con il nome Jungceylon.",
+				"Le miniere di stagno di Phuket attirarono migranti cinesi, la cui eredità comprende le case-bottega sino-portoghesi della città vecchia.",
+				"Durante la Festa vegetariana di Phuket, alcuni medium praticano perforazioni rituali del corpo nelle processioni pubbliche."
+			],
+			"de": [
+				"Phuket erschien auf älteren europäischen Karten unter dem Namen Jungceylon.",
+				"Phukets Zinnbergbau zog chinesische Einwanderer an, deren Erbe die sinoportugiesischen Geschäftshäuser der Altstadt umfasst.",
+				"Während Phukets Vegetarierfest führen einige spirituelle Medien bei öffentlichen Prozessionen rituelle Körperpiercings durch."
+			]
+		}
+	},
+	"trang": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดตรัง",
+		"borders": [
+			"Krabi",
+			"Nakhon Si Thammarat",
+			"Phatthalung",
+			"Satun",
+			"Songkhla"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Trang",
+			"nameDe": "Trang",
+			"nameIt": "Trang",
+			"population": 147820
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Trang’s present capital was formerly called Thap Thiang; the provincial seat moved there from Kantang in 1915.",
+				"Trang is known for underwater wedding ceremonies in which couples celebrate beneath the sea.",
+				"Phraya Ratsadanupradit helped introduce rubber cultivation to Trang, laying the foundation for an important regional industry."
+			],
+			"it": [
+				"L’attuale capoluogo di Trang si chiamava Thap Thiang; la sede provinciale vi fu trasferita da Kantang nel 1915.",
+				"Trang è conosciuta per le cerimonie nuziali subacquee, durante le quali le coppie festeggiano sotto il mare.",
+				"Phraya Ratsadanupradit contribuì a introdurre la coltivazione della gomma a Trang, gettando le basi di un’importante attività regionale."
+			],
+			"de": [
+				"Trangs heutige Hauptstadt hieß früher Thap Thiang; der Provinzsitz wurde 1915 von Kantang dorthin verlegt.",
+				"Trang ist für Unterwasser-Hochzeitszeremonien bekannt, bei denen Paare unter der Meeresoberfläche feiern.",
+				"Phraya Ratsadanupradit half, den Kautschukanbau in Trang einzuführen, und legte damit den Grundstein für einen wichtigen regionalen Wirtschaftszweig."
+			]
+		}
+	},
+	"phatthalung": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดพัทลุง",
+		"borders": [
+			"Nakhon Si Thammarat",
+			"Songkhla",
+			"Trang"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Phatthalung",
+			"nameDe": "Phatthalung",
+			"nameIt": "Phatthalung",
+			"population": 43522
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"In 1924, King Rama VI ordered Phatthalung’s administrative centre moved to its present site at Khuha Sawan.",
+				"Phatthalung is closely associated with nang talung, the southern Thai tradition of leather shadow puppetry.",
+				"At Thale Noi, water buffalo husbandry has shaped a wetland landscape rich in waterbirds and aquatic plants."
+			],
+			"it": [
+				"Nel 1924 Rama VI ordinò il trasferimento del centro amministrativo di Phatthalung nell’attuale sede di Khuha Sawan.",
+				"Phatthalung è strettamente legata al nang talung, la tradizione thailandese meridionale del teatro d’ombre con figure di cuoio.",
+				"A Thale Noi, l’allevamento dei bufali ha modellato un paesaggio umido ricco di uccelli acquatici e piante d’acqua."
+			],
+			"de": [
+				"1924 ordnete König Rama VI. die Verlegung von Phatthalungs Verwaltungszentrum an den heutigen Standort Khuha Sawan an.",
+				"Phatthalung ist eng mit Nang Talung verbunden, der südthailändischen Schattenspieltradition mit Lederfiguren.",
+				"Am Thale Noi hat die Wasserbüffelhaltung eine Feuchtlandschaft geprägt, die reich an Wasservögeln und Wasserpflanzen ist."
+			]
+		}
+	},
+	"songkhla": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสงขลา",
+		"borders": [
+			"Nakhon Si Thammarat",
+			"Pattani",
+			"Phatthalung",
+			"Satun",
+			"Trang",
+			"Yala"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Hat Yai",
+			"nameDe": "Hat Yai",
+			"nameIt": "Hat Yai",
+			"population": 317954
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Songkhla was known to European traders as Singora, a name still recorded on a local gravestone dated 1909.",
+				"Songkhla Lake is a lagoon where river water mixes with seawater, creating fresh and brackish habitats.",
+				"Songkhla National Museum occupies a mansion built in 1878 for the deputy governor’s family."
+			],
+			"it": [
+				"Songkhla era nota ai mercanti europei come Singora, un nome ancora inciso su una lapide locale datata 1909.",
+				"Il lago di Songkhla è una laguna in cui l’acqua dei fiumi si mescola a quella marina, creando habitat dolci e salmastri.",
+				"Il Museo nazionale di Songkhla occupa una dimora costruita nel 1878 per la famiglia del vicegovernatore."
+			],
+			"de": [
+				"Europäische Händler kannten Songkhla als Singora; dieser Name ist noch auf einem örtlichen Grabstein von 1909 verzeichnet.",
+				"Der Songkhla-See ist eine Lagune, in der sich Fluss- und Meerwasser mischen und Süß- sowie Brackwasserlebensräume bilden.",
+				"Das Nationalmuseum Songkhla befindet sich in einem 1878 für die Familie des Vizegouverneurs erbauten Herrenhaus."
+			]
+		}
+	},
+	"satun": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดสตูล",
+		"borders": [
+			"Songkhla",
+			"Trang"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Satun",
+			"nameDe": "Satun",
+			"nameIt": "Satun",
+			"population": 34544
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin; most of its people are Muslim.",
+				"The islands of Tarutao held a prison for political prisoners and criminals in the 1930s and 1940s.",
+				"The Satun Geopark became Thailand’s first UNESCO Global Geopark in 2018."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta; la maggior parte dei suoi abitanti è musulmana.",
+				"Le isole di Tarutao ospitarono una prigione per detenuti politici e criminali negli anni Trenta e Quaranta del Novecento.",
+				"Il Satun Geopark è diventato nel 2018 il primo geoparco mondiale UNESCO della Thailandia."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs; die meisten ihrer Einwohner sind Muslime.",
+				"Auf den Inseln von Tarutao befand sich in den 1930er- und 1940er-Jahren ein Gefängnis für politische Gefangene und Kriminelle.",
+				"Der Satun-Geopark wurde 2018 Thailands erster UNESCO-Global-Geopark."
+			]
+		}
+	},
+	"pattani": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดปัตตานี",
+		"borders": [
+			"Narathiwat",
+			"Songkhla",
+			"Yala"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Pattani",
+			"nameDe": "Pattani",
+			"nameIt": "Pattani",
+			"population": 150000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Pattani preserves the name of the Malay sultanate of Patani, which Siam conquered in 1786.",
+				"Pattani and neighbouring provinces have experienced a renewed armed insurgency since 2004.",
+				"Pattani Central Mosque opened in 1963 after nine years of construction."
+			],
+			"it": [
+				"Pattani conserva il nome del sultanato malese di Patani, conquistato dal Siam nel 1786.",
+				"Pattani e le province vicine sono teatro di una rinnovata insurrezione armata dal 2004.",
+				"La Moschea centrale di Pattani aprì nel 1963 dopo nove anni di lavori."
+			],
+			"de": [
+				"Pattani bewahrt den Namen des malaiischen Sultanats Patani, das Siam 1786 eroberte.",
+				"Pattani und benachbarte Provinzen erleben seit 2004 einen erneut aufgeflammten bewaffneten Aufstand.",
+				"Die Zentralmoschee von Pattani wurde 1963 nach neun Jahren Bauzeit eröffnet."
+			]
+		}
+	},
+	"narathiwat": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดนราธิวาส",
+		"borders": [
+			"Pattani",
+			"Yala"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Narathiwat",
+			"nameDe": "Narathiwat",
+			"nameIt": "Narathiwat",
+			"population": 68112
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"King Rama VI renamed Bang Nara as Narathiwat in 1915.",
+				"The fishing community of Ban Thon is known for building colourful ko lae wooden boats.",
+				"The Sirindhorn peat-swamp forest preserves a distinctive ecosystem of trees rooted in waterlogged peat."
+			],
+			"it": [
+				"Rama VI ribattezzò Bang Nara con il nome Narathiwat nel 1915.",
+				"La comunità di pescatori di Ban Thon è conosciuta per la costruzione di colorate barche di legno ko lae.",
+				"La foresta paludosa di Sirindhorn conserva un particolare ecosistema di alberi radicati nella torba impregnata d’acqua."
+			],
+			"de": [
+				"König Rama VI. benannte Bang Nara 1915 in Narathiwat um.",
+				"Die Fischergemeinschaft Ban Thon ist für den Bau farbenfroher hölzerner Ko-Lae-Boote bekannt.",
+				"Der Sirindhorn-Torfsumpfwald bewahrt ein besonderes Ökosystem mit Bäumen, die in wassergesättigtem Torf wurzeln."
+			]
+		}
+	},
+	"yala": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "จังหวัดยะลา",
+		"borders": [
+			"Narathiwat",
+			"Pattani",
+			"Songkhla"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Yala",
+			"nameDe": "Yala",
+			"nameIt": "Yala",
+			"population": 148140
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Yala’s name comes from the Malay word jala, meaning net.",
+				"The Piyamit Tunnel near Betong was built in 1976 by Malayan communist guerrillas as a shelter and supply store.",
+				"Wat Khuha Phimuk’s cave contains a reclining Buddha built around an older sacred image."
+			],
+			"it": [
+				"Il nome Yala deriva dalla parola malese jala, che significa rete.",
+				"Il tunnel Piyamit, presso Betong, fu costruito nel 1976 dai guerriglieri comunisti malesi come rifugio e deposito di rifornimenti.",
+				"La grotta del Wat Khuha Phimuk contiene un Buddha reclinato costruito intorno a una più antica immagine sacra."
+			],
+			"de": [
+				"Yalas Name stammt vom malaiischen Wort jala für Netz.",
+				"Der Piyamit-Tunnel bei Betong wurde 1976 von malaiischen kommunistischen Guerillas als Schutzraum und Vorratslager gebaut.",
+				"Die Höhle des Wat Khuha Phimuk enthält einen liegenden Buddha, der um ein älteres heiliges Bildnis gebaut wurde."
+			]
+		}
+	}
+}

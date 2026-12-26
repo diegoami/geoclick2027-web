@@ -1,0 +1,1008 @@
+{
+	"trento": {
+		"kind": "city",
+		"population": 107808,
+		"populationRank": 37,
+		"region": "Trentino-Alto Adige",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Tridentum, \"three teeth\", for the three peaks above it — the city’s symbol is still a trident.",
+				"The Council of Trent met here from 1545 to 1563 and defined the Catholic response to the Reformation.",
+				"Its MUSE science museum was designed by Renzo Piano, and the province makes most of Italy’s metodo classico sparkling wine."
+			],
+			"it": [
+				"Da Tridentum, \"tre denti\", per le tre cime che la sovrastano: il simbolo della città è ancora un tridente.",
+				"Il Concilio di Trento si riunì qui dal 1545 al 1563 e definì la risposta cattolica alla Riforma.",
+				"Il suo museo della scienza, il MUSE, è opera di Renzo Piano, e la provincia produce la maggior parte dello spumante metodo classico italiano."
+			],
+			"de": [
+				"Von Tridentum, „drei Zähne“, nach den drei Gipfeln über der Stadt – ihr Wahrzeichen ist noch heute ein Dreizack.",
+				"Das Konzil von Trient tagte hier von 1545 bis 1563 und legte die katholische Antwort auf die Reformation fest.",
+				"Ihr Wissenschaftsmuseum MUSE wurde von Renzo Piano entworfen, und die Provinz erzeugt den größten Teil des italienischen Metodo-classico-Schaumweins."
+			]
+		}
+	},
+	"udine": {
+		"kind": "city",
+		"population": 119009,
+		"populationRank": 35,
+		"region": "Friuli-Venezia Giulia",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Possibly from a pre-Roman word for a height, or from Udene, an old settlement name.",
+				"The capital of Friuli, where Friulian is spoken — a Romance language in its own right, not an Italian dialect.",
+				"Its castle hill is said to have been raised by Attila’s men so he could watch Aquileia burn."
+			],
+			"it": [
+				"Forse da una parola preromana che indicava un’altura, o da Udene, antico nome di un insediamento.",
+				"La capitale del Friuli, dove si parla friulano: una lingua romanza a sé, non un dialetto italiano.",
+				"Si racconta che il colle del castello sia stato innalzato dagli uomini di Attila, perché lui potesse guardare Aquileia bruciare."
+			],
+			"de": [
+				"Möglicherweise von einem vorrömischen Wort für eine Anhöhe oder von Udene, einem alten Siedlungsnamen.",
+				"Die Hauptstadt Friauls, wo Friaulisch gesprochen wird – eine eigenständige romanische Sprache, kein italienischer Dialekt.",
+				"Ihr Burghügel soll von Attilas Männern aufgeschüttet worden sein, damit er zusehen konnte, wie Aquileia brannte."
+			]
+		}
+	},
+	"como": {
+		"kind": "city",
+		"population": 250000,
+		"populationRank": 17,
+		"region": "Lombardia",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Comum, a pre-Roman name of unclear meaning; Caesar settled colonists here in 59 BC.",
+				"Alessandro Volta was born here and invented the battery; the volt is named after him and there is a temple to him on the lakefront.",
+				"Its silk industry has woven for Paris and Milan since the 1500s."
+			],
+			"it": [
+				"Da Comum, nome preromano di significato oscuro; Cesare vi insediò dei coloni nel 59 a.C.",
+				"Qui nacque Alessandro Volta, l’inventore della pila; il volt prende il nome da lui, e sul lungolago c’è un tempio a lui dedicato.",
+				"La sua industria della seta tesse per Parigi e Milano dal Cinquecento."
+			],
+			"de": [
+				"Von Comum, einem vorrömischen Namen unklarer Bedeutung; Caesar siedelte hier 59 v. Chr. Kolonisten an.",
+				"Alessandro Volta wurde hier geboren und erfand die Batterie; das Volt ist nach ihm benannt, und am Seeufer steht ein Tempel für ihn.",
+				"Ihre Seidenindustrie webt seit dem 16. Jahrhundert für Paris und Mailand."
+			]
+		}
+	},
+	"bergamo": {
+		"kind": "city",
+		"population": 200000,
+		"populationRank": 22,
+		"region": "Lombardia",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Bergomum, probably Celtic or Ligurian, from a root meaning mountain.",
+				"Its Città Alta sits inside Venetian walls that are a UNESCO site, reached by funicular from the lower town.",
+				"Donizetti was born here, and the province was the hardest hit place in Europe in the first wave of the 2020 pandemic."
+			],
+			"it": [
+				"Da Bergomum, probabilmente celtico o ligure, da una radice che significa monte.",
+				"La Città Alta è racchiusa da mura veneziane patrimonio UNESCO, e dalla città bassa ci si arriva in funicolare.",
+				"Qui nacque Donizetti, e nella prima ondata della pandemia del 2020 la provincia fu il luogo più colpito d’Europa."
+			],
+			"de": [
+				"Von Bergomum, wahrscheinlich keltisch oder ligurisch, von einer Wurzel mit der Bedeutung Berg.",
+				"Die Città Alta liegt innerhalb venezianischer Mauern, die eine UNESCO-Stätte sind, und ist von der Unterstadt per Standseilbahn zu erreichen.",
+				"Donizetti wurde hier geboren, und die Provinz war in der ersten Welle der Pandemie 2020 der am schwersten getroffene Ort Europas."
+			]
+		}
+	},
+	"treviso": {
+		"kind": "city",
+		"population": 177309,
+		"populationRank": 24,
+		"region": "Veneto",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Tarvisium, probably Celtic tarvos, \"bull\".",
+				"Prosecco comes mainly from its hills at Conegliano and Valdobbiadene, a UNESCO landscape.",
+				"Radicchio and tiramisù are both claimed by this province, the second with reasonable evidence from a restaurant in the town."
+			],
+			"it": [
+				"Da Tarvisium, probabilmente dal celtico tarvos, \"toro\".",
+				"Il prosecco viene soprattutto dalle sue colline di Conegliano e Valdobbiadene, un paesaggio patrimonio UNESCO.",
+				"Questa provincia rivendica sia il radicchio sia il tiramisù, il secondo con prove ragionevoli che portano a un ristorante della città."
+			],
+			"de": [
+				"Von Tarvisium, wahrscheinlich vom keltischen tarvos, „Stier“.",
+				"Prosecco stammt hauptsächlich aus seinen Hügeln bei Conegliano und Valdobbiadene, einer UNESCO-Landschaft.",
+				"Radicchio und Tiramisù werden beide von dieser Provinz beansprucht, Letzteres mit guten Belegen aus einem Restaurant in der Stadt."
+			]
+		}
+	},
+	"trieste": {
+		"kind": "city",
+		"population": 216035,
+		"populationRank": 19,
+		"region": "Friuli-Venezia Giulia",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Tergeste, probably from a pre-Roman root terg, a market.",
+				"It was Austria’s only major port for five centuries, which is why it has Viennese coffee houses and a Habsburg waterfront.",
+				"Joyce lived here for eleven years and wrote much of Ulysses in the city, and Svevo was his English pupil."
+			],
+			"it": [
+				"Da Tergeste, probabilmente dalla radice preromana terg, \"mercato\".",
+				"Per cinque secoli fu l’unico grande porto dell’Austria: per questo ha i caffè viennesi e un lungomare asburgico.",
+				"Joyce visse qui undici anni e vi scrisse buona parte dell’Ulisse, e Svevo fu suo allievo d’inglese."
+			],
+			"de": [
+				"Von Tergeste, wahrscheinlich von einer vorrömischen Wurzel terg, einem Markt.",
+				"Es war fünf Jahrhunderte lang Österreichs einziger bedeutender Hafen, weshalb es Wiener Kaffeehäuser und eine Hafenfront aus der Habsburgerzeit hat.",
+				"Joyce lebte hier elf Jahre und schrieb einen Großteil des „Ulysses“ in der Stadt, und Svevo war sein Englischschüler."
+			]
+		}
+	},
+	"milano": {
+		"kind": "city",
+		"population": 2945000,
+		"populationRank": 2,
+		"population1950": 1883000,
+		"region": "Lombardia",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Mediolanum, \"in the middle of the plain\" — medio plus a Celtic word for a plain.",
+				"Leonardo painted the Last Supper here, on a wall that has been deteriorating since he finished it in 1498.",
+				"It is Italy’s financial capital and one of the world’s four fashion capitals, and its Duomo took nearly six centuries to build."
+			],
+			"it": [
+				"Da Mediolanum, \"in mezzo alla pianura\": medio più una parola celtica che significa pianura.",
+				"Qui Leonardo dipinse il Cenacolo, su un muro che si deteriora da quando lo finì, nel 1498.",
+				"È la capitale finanziaria d’Italia e una delle quattro capitali mondiali della moda, e per costruire il suo Duomo ci sono voluti quasi sei secoli."
+			],
+			"de": [
+				"Von Mediolanum, „mitten in der Ebene“ – medio plus ein keltisches Wort für eine Ebene.",
+				"Leonardo malte hier das Abendmahl, an einer Wand, die seit seiner Vollendung 1498 verfällt.",
+				"Es ist Italiens Finanzhauptstadt und eine der vier Modehauptstädte der Welt, und sein Dom brauchte fast sechs Jahrhunderte bis zur Fertigstellung."
+			]
+		}
+	},
+	"novara": {
+		"kind": "city",
+		"population": 100910,
+		"populationRank": 39,
+		"region": "Piemonte",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Novaria — nov is new and aria probably a Celtic word for a plain.",
+				"It grows more rice than anywhere else in Europe, flooded paddies that mirror the Alps in spring.",
+				"The Basilica di San Gaudenzio’s dome, 121 m, is one of the tallest brick structures in the world."
+			],
+			"it": [
+				"Da Novaria: nov è \"nuovo\" e aria probabilmente una parola celtica per \"pianura\".",
+				"Produce più riso di qualunque altro luogo d’Europa, in risaie allagate che in primavera riflettono le Alpi.",
+				"La cupola della basilica di San Gaudenzio, alta 121 m, è una delle strutture in mattoni più alte del mondo."
+			],
+			"de": [
+				"Von Novaria – nov ist „neu“ und aria wahrscheinlich ein keltisches Wort für eine Ebene.",
+				"Hier wird mehr Reis angebaut als irgendwo sonst in Europa, überflutete Felder, in denen sich im Frühjahr die Alpen spiegeln.",
+				"Die Kuppel der Basilika San Gaudenzio, 121 m hoch, ist eines der höchsten Backsteinbauwerke der Welt."
+			]
+		}
+	},
+	"verona": {
+		"kind": "city",
+		"population": 347459,
+		"populationRank": 12,
+		"region": "Veneto",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Of uncertain origin, possibly Etruscan or from a Celtic personal name.",
+				"Its Roman arena from 30 AD still stages opera to 15,000 people, and the city is a UNESCO site.",
+				"Shakespeare set Romeo and Juliet here without ever visiting; the balcony was added to a medieval house in the 1930s."
+			],
+			"it": [
+				"Di origine incerta, forse etrusca o da un nome personale celtico.",
+				"La sua Arena romana, del 30 d.C., ospita ancora l’opera davanti a 15.000 spettatori, e la città è patrimonio UNESCO.",
+				"Shakespeare vi ambientò Romeo e Giulietta senza esserci mai stato; il balcone fu aggiunto a una casa medievale negli anni Trenta del Novecento."
+			],
+			"de": [
+				"Von ungewisser Herkunft, möglicherweise etruskisch oder von einem keltischen Personennamen.",
+				"In ihrer römischen Arena von 30 n. Chr. wird noch heute vor 15.000 Zuschauern Oper aufgeführt, und die Stadt ist eine UNESCO-Stätte.",
+				"Shakespeare ließ „Romeo und Julia“ hier spielen, ohne je dort gewesen zu sein; der Balkon wurde in den 1930er-Jahren an ein mittelalterliches Haus angebaut."
+			]
+		}
+	},
+	"venezia": {
+		"kind": "city",
+		"population": 270816,
+		"populationRank": 15,
+		"region": "Veneto",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From the Veneti, the pre-Roman people of the region.",
+				"The city is built on about 118 islands on millions of wooden piles, and was an independent republic for 1,100 years.",
+				"Marco Polo, Vivaldi and Casanova were all Venetians, and the city has no roads at all in its historic centre."
+			],
+			"it": [
+				"Dai Veneti, il popolo preromano della regione.",
+				"La città sorge su circa 118 isole, sopra milioni di pali di legno, e fu una repubblica indipendente per 1.100 anni.",
+				"Marco Polo, Vivaldi e Casanova erano tutti veneziani, e nel centro storico non c’è nemmeno una strada carrozzabile."
+			],
+			"de": [
+				"Von den Venetern, dem vorrömischen Volk der Region.",
+				"Die Stadt steht auf etwa 118 Inseln über Millionen von Holzpfählen und war 1.100 Jahre lang eine unabhängige Republik.",
+				"Marco Polo, Vivaldi und Casanova waren alle Venezianer, und in der Altstadt gibt es überhaupt keine Straßen."
+			]
+		}
+	},
+	"torino": {
+		"kind": "city",
+		"population": 1652000,
+		"populationRank": 4,
+		"population1950": 1011000,
+		"region": "Piemonte",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Augusta Taurinorum — the Taurini were the local Celtic-Ligurian people, and the bull on the city arms is a pun on their name.",
+				"It was the first capital of united Italy, from 1861 to 1865, and Fiat was founded here in 1899.",
+				"Its Mole Antonelliana, built as a synagogue and now the film museum, was the tallest brick building in the world."
+			],
+			"it": [
+				"Da Augusta Taurinorum: i Taurini erano il popolo celto-ligure del luogo, e il toro dello stemma cittadino è un gioco di parole sul loro nome.",
+				"Fu la prima capitale dell’Italia unita, dal 1861 al 1865, e nel 1899 vi nacque la Fiat.",
+				"La sua Mole Antonelliana, nata come sinagoga e oggi sede del Museo del Cinema, era l’edificio in mattoni più alto del mondo."
+			],
+			"de": [
+				"Von Augusta Taurinorum – die Taurini waren das hier ansässige keltisch-ligurische Volk, und der Stier im Stadtwappen ist ein Wortspiel mit ihrem Namen.",
+				"Es war von 1861 bis 1865 die erste Hauptstadt des geeinten Italiens, und Fiat wurde hier 1899 gegründet.",
+				"Die Mole Antonelliana, als Synagoge gebaut und heute das Filmmuseum, war das höchste Backsteingebäude der Welt."
+			]
+		}
+	},
+	"ferrara": {
+		"kind": "city",
+		"population": 130992,
+		"populationRank": 32,
+		"region": "Emilia-Romagna",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Possibly from ferrum, iron, or from a word for a ferry crossing on the Po.",
+				"The Este dukes made it a Renaissance capital, and its 1492 town extension is considered the first modern urban plan in Europe.",
+				"It is a UNESCO site, and the whole city is ringed by nine kilometres of walls you can cycle on."
+			],
+			"it": [
+				"Forse da ferrum, il ferro, o da una parola che indica un passaggio in traghetto sul Po.",
+				"Gli Este ne fecero una capitale del Rinascimento, e il suo ampliamento urbano del 1492 è considerato il primo piano urbanistico moderno d’Europa.",
+				"È patrimonio UNESCO, e l’intera città è cinta da nove chilometri di mura che si possono percorrere in bicicletta."
+			],
+			"de": [
+				"Möglicherweise von ferrum, Eisen, oder von einem Wort für eine Fährüberfahrt über den Po.",
+				"Die Herzöge von Este machten sie zu einer Hauptstadt der Renaissance, und ihre Stadterweiterung von 1492 gilt als der erste moderne Stadtplan Europas.",
+				"Sie ist eine UNESCO-Stätte, und die ganze Stadt ist von neun Kilometern Stadtmauer umgeben, auf der man Rad fahren kann."
+			]
+		}
+	},
+	"parma": {
+		"kind": "city",
+		"population": 166011,
+		"populationRank": 26,
+		"region": "Emilia-Romagna",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from an Etruscan or Ligurian word, or from the Latin for a round shield.",
+				"Parmigiano Reggiano and prosciutto di Parma are both from here and both protected.",
+				"Correggio painted its cathedral dome, Verdi was born in the province, and Toscanini in the city."
+			],
+			"it": [
+				"Probabilmente da una parola etrusca o ligure, o dal termine latino per lo scudo rotondo.",
+				"Il Parmigiano Reggiano e il prosciutto di Parma vengono entrambi da qui, ed entrambi sono tutelati.",
+				"Correggio affrescò la cupola del suo duomo, Verdi nacque in provincia e Toscanini in città."
+			],
+			"de": [
+				"Wahrscheinlich von einem etruskischen oder ligurischen Wort oder vom lateinischen Wort für einen runden Schild.",
+				"Parmigiano Reggiano und Parmaschinken stammen beide von hier und sind beide geschützt.",
+				"Correggio malte ihre Domkuppel, Verdi wurde in der Provinz geboren und Toscanini in der Stadt."
+			]
+		}
+	},
+	"modena": {
+		"kind": "city",
+		"population": 175502,
+		"populationRank": 25,
+		"region": "Emilia-Romagna",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Mutina, probably Etruscan.",
+				"Ferrari, Maserati, Lamborghini, De Tomaso and Pagani are all built within a few kilometres of the city.",
+				"Its cathedral and Ghirlandina tower are a UNESCO site, and traditional balsamic vinegar is aged here for at least twelve years."
+			],
+			"it": [
+				"Da Mutina, probabilmente etrusco.",
+				"Ferrari, Maserati, Lamborghini, De Tomaso e Pagani si costruiscono tutte a pochi chilometri dalla città.",
+				"Il duomo e la torre Ghirlandina sono patrimonio UNESCO, e qui l’aceto balsamico tradizionale invecchia per almeno dodici anni."
+			],
+			"de": [
+				"Von Mutina, wahrscheinlich etruskisch.",
+				"Ferrari, Maserati, Lamborghini, De Tomaso und Pagani werden alle im Umkreis weniger Kilometer um die Stadt gebaut.",
+				"Ihr Dom und der Turm Ghirlandina sind eine UNESCO-Stätte, und traditioneller Aceto balsamico wird hier mindestens zwölf Jahre gereift."
+			]
+		}
+	},
+	"bologna": {
+		"kind": "city",
+		"population": 488172,
+		"populationRank": 11,
+		"region": "Emilia-Romagna",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Bononia, a Celtic Boii settlement Latinised — the Boii also named Bohemia.",
+				"Its university, founded 1088, is the oldest continuously operating one in the world.",
+				"It has about 38 km of arcaded porticoes, a UNESCO site, and is nicknamed la dotta, la grassa, la rossa — learned, fat and red."
+			],
+			"it": [
+				"Da Bononia, un centro celtico dei Boi poi latinizzato: i Boi diedero il nome anche alla Boemia.",
+				"La sua università, fondata nel 1088, è la più antica del mondo tra quelle in attività ininterrotta.",
+				"Ha circa 38 km di portici, patrimonio UNESCO, ed è soprannominata la dotta, la grassa, la rossa."
+			],
+			"de": [
+				"Von Bononia, einer latinisierten Siedlung der keltischen Boier – die Boier gaben auch Böhmen seinen Namen.",
+				"Ihre 1088 gegründete Universität ist die älteste ununterbrochen arbeitende der Welt.",
+				"Sie hat etwa 38 km Arkadengänge, eine UNESCO-Stätte, und trägt den Beinamen la dotta, la grassa, la rossa – die Gelehrte, die Fette und die Rote."
+			]
+		}
+	},
+	"ravenna": {
+		"kind": "city",
+		"population": 134631,
+		"populationRank": 31,
+		"region": "Emilia-Romagna",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Of uncertain, possibly Etruscan or Umbrian, origin.",
+				"It was capital of the Western Roman Empire, then of the Ostrogoths, then of Byzantine Italy.",
+				"Its eight early Christian buildings hold the finest mosaics in the world and are a UNESCO site; Dante is buried here."
+			],
+			"it": [
+				"Di origine incerta, forse etrusca o umbra.",
+				"Fu capitale dell’Impero romano d’Occidente, poi degli Ostrogoti, poi dell’Italia bizantina.",
+				"I suoi otto edifici paleocristiani custodiscono i mosaici più belli del mondo e sono patrimonio UNESCO; qui è sepolto Dante."
+			],
+			"de": [
+				"Von ungewisser, möglicherweise etruskischer oder umbrischer Herkunft.",
+				"Sie war Hauptstadt des Weströmischen Reichs, dann der Ostgoten, dann des byzantinischen Italiens.",
+				"Ihre acht frühchristlichen Bauten bergen die schönsten Mosaiken der Welt und sind eine UNESCO-Stätte; Dante ist hier begraben."
+			]
+		}
+	},
+	"genova": {
+		"kind": "city",
+		"population": 647497,
+		"populationRank": 9,
+		"region": "Liguria",
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Possibly from a Ligurian root genu, a knee or a mouth — the bend of its harbour.",
+				"Columbus was born here, and the republic of Genoa ran a trading empire from Crimea to Gibraltar.",
+				"Its Rolli palaces are a UNESCO site, and pesto, focaccia and the jeans fabric named for Gênes all come from the city."
+			],
+			"it": [
+				"Forse dalla radice ligure genu, \"ginocchio\" o \"bocca\": la curva del suo porto.",
+				"Qui nacque Colombo, e la Repubblica di Genova resse un impero commerciale dalla Crimea a Gibilterra.",
+				"I palazzi dei Rolli sono patrimonio UNESCO, e dalla città vengono il pesto, la focaccia e il tessuto dei jeans, che prende il nome da Gênes."
+			],
+			"de": [
+				"Möglicherweise von einer ligurischen Wurzel genu, einem Knie oder einer Mündung – die Biegung ihres Hafens.",
+				"Kolumbus wurde hier geboren, und die Republik Genua unterhielt ein Handelsreich von der Krim bis nach Gibraltar.",
+				"Die Rolli-Paläste sind eine UNESCO-Stätte, und Pesto, Focaccia und der nach Gênes benannte Jeansstoff kommen alle aus der Stadt."
+			]
+		}
+	},
+	"firenze": {
+		"kind": "city",
+		"population": 1500000,
+		"populationRank": 5,
+		"region": "Toscana",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Florentia, \"flourishing\" — a Roman colony of 59 BC for Caesar’s veterans.",
+				"The Renaissance began here: Brunelleschi’s dome, still the largest masonry dome in the world, was raised without a supporting framework.",
+				"Its dialect became standard Italian because Dante, Petrarch and Boccaccio all wrote in it."
+			],
+			"it": [
+				"Da Florentia, \"la fiorente\": colonia romana del 59 a.C. per i veterani di Cesare.",
+				"Qui è cominciato il Rinascimento: la cupola del Brunelleschi, ancora oggi la più grande cupola in muratura del mondo, fu innalzata senza centine.",
+				"Il suo dialetto è diventato l’italiano perché Dante, Petrarca e Boccaccio scrissero tutti in fiorentino."
+			],
+			"de": [
+				"Von Florentia, „blühend“ – eine römische Kolonie von 59 v. Chr. für Caesars Veteranen.",
+				"Die Renaissance begann hier: Brunelleschis Kuppel, noch immer die größte gemauerte Kuppel der Welt, wurde ohne tragendes Gerüst errichtet.",
+				"Ihr Dialekt wurde zum Standarditalienisch, weil Dante, Petrarca und Boccaccio alle darin schrieben."
+			]
+		}
+	},
+	"pisa": {
+		"kind": "city",
+		"population": 203336,
+		"populationRank": 20,
+		"region": "Toscana",
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from a Ligurian or Greek word for a river mouth or marshy ground.",
+				"Its tower began leaning before the third storey was finished, because the ground is soft on one side; it took 199 years to build.",
+				"Pisa was a maritime republic that once rivalled Genoa, and Galileo was born here."
+			],
+			"it": [
+				"Probabilmente da una parola ligure o greca per una foce di fiume o un terreno paludoso.",
+				"La sua torre cominciò a pendere prima che fosse finito il terzo piano, perché da un lato il terreno è cedevole; per costruirla ci vollero 199 anni.",
+				"Pisa fu una repubblica marinara che un tempo rivaleggiava con Genova, e qui nacque Galileo."
+			],
+			"de": [
+				"Wahrscheinlich von einem ligurischen oder griechischen Wort für eine Flussmündung oder sumpfigen Boden.",
+				"Ihr Turm begann zu neigen, bevor das dritte Geschoss fertig war, weil der Boden auf einer Seite weich ist; der Bau dauerte 199 Jahre.",
+				"Pisa war eine Seerepublik, die einst mit Genua rivalisierte, und Galilei wurde hier geboren."
+			]
+		}
+	},
+	"ancona": {
+		"kind": "city",
+		"population": 100507,
+		"populationRank": 40,
+		"region": "Marche",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Greek ankon, \"elbow\" — the shape of its promontory; it was founded by Greeks from Syracuse.",
+				"Its harbour is the only one on the Adriatic coast that faces east, so the sun both rises and sets over the sea.",
+				"Trajan’s arch of 115 AD still stands on the quay, built to thank him for paying for the port."
+			],
+			"it": [
+				"Dal greco ankon, \"gomito\", la forma del suo promontorio; la fondarono Greci venuti da Siracusa.",
+				"Il suo porto è l’unico della costa adriatica rivolto a est, così il sole vi sorge e vi tramonta sul mare.",
+				"L’arco di Traiano del 115 d.C. è ancora in piedi sulla banchina, eretto per ringraziarlo di aver finanziato il porto."
+			],
+			"de": [
+				"Vom griechischen ankon, „Ellbogen“ – die Form ihrer Landzunge; sie wurde von Griechen aus Syrakus gegründet.",
+				"Ihr Hafen ist der einzige an der Adriaküste, der nach Osten blickt, sodass die Sonne über dem Meer sowohl auf- als auch untergeht.",
+				"Trajans Bogen von 115 n. Chr. steht noch am Kai, errichtet, um ihm für die Finanzierung des Hafens zu danken."
+			]
+		}
+	},
+	"livorno": {
+		"kind": "city",
+		"population": 156274,
+		"populationRank": 28,
+		"region": "Toscana",
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Of uncertain origin; the English called it Leghorn, which is why the chicken breed is named that.",
+				"The Medici made it a free port in 1591 with a law guaranteeing religious tolerance, which drew Jews, Greeks, Armenians and Protestants.",
+				"Modigliani and Mascagni were both born here, and its Venezia quarter is cut through by canals."
+			],
+			"it": [
+				"Di origine incerta; gli inglesi la chiamavano Leghorn, ed è per questo che la razza di galline porta quel nome.",
+				"I Medici ne fecero un porto franco nel 1591, con una legge che garantiva la tolleranza religiosa e che attirò ebrei, greci, armeni e protestanti.",
+				"Modigliani e Mascagni nacquero entrambi qui, e il suo quartiere della Venezia è attraversato da canali."
+			],
+			"de": [
+				"Von ungewisser Herkunft; die Engländer nannten sie Leghorn, woher die gleichnamige Hühnerrasse ihren Namen hat.",
+				"Die Medici machten sie 1591 mit einem Gesetz, das religiöse Toleranz garantierte, zum Freihafen, was Juden, Griechen, Armenier und Protestanten anzog.",
+				"Modigliani und Mascagni wurden beide hier geboren, und ihr Viertel Venezia wird von Kanälen durchzogen."
+			]
+		}
+	},
+	"perugia": {
+		"kind": "city",
+		"population": 149125,
+		"populationRank": 30,
+		"region": "Umbria",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Perusia, an Etruscan city; the name is pre-Roman and not explained.",
+				"Its Etruscan arch is still the main gate, and the university for foreigners has taught Italian to the world since 1921.",
+				"Perugina makes Baci chocolates here, and the Umbria Jazz festival is one of Europe’s largest."
+			],
+			"it": [
+				"Da Perusia, città etrusca; il nome è preromano e resta senza spiegazione.",
+				"Il suo arco etrusco è ancora la porta principale, e l’Università per Stranieri insegna l’italiano al mondo dal 1921.",
+				"La Perugina vi produce i Baci, e Umbria Jazz è uno dei festival più grandi d’Europa."
+			],
+			"de": [
+				"Von Perusia, einer etruskischen Stadt; der Name ist vorrömisch und ungeklärt.",
+				"Ihr etruskischer Bogen ist noch immer das Haupttor, und die Universität für Ausländer lehrt der Welt seit 1921 Italienisch.",
+				"Perugina stellt hier die Baci-Pralinen her, und das Festival Umbria Jazz ist eines der größten Europas."
+			]
+		}
+	},
+	"pescara": {
+		"kind": "city",
+		"population": 314789,
+		"populationRank": 13,
+		"region": "Abruzzo",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Piscaria, \"abounding in fish\", the name of the river.",
+				"Gabriele d’Annunzio was born here, and the province was created in 1927 out of parts of two others.",
+				"It has the widest beach on the Adriatic and the largest port in Abruzzo."
+			],
+			"it": [
+				"Da Piscaria, \"ricca di pesci\", il nome del fiume.",
+				"Qui nacque Gabriele d’Annunzio, e la provincia fu creata nel 1927 con parti di altre due.",
+				"Ha la spiaggia più ampia dell’Adriatico e il porto più grande d’Abruzzo."
+			],
+			"de": [
+				"Von Piscaria, „fischreich“, dem Namen des Flusses.",
+				"Gabriele d’Annunzio wurde hier geboren, und die Provinz wurde 1927 aus Teilen zweier anderer geschaffen.",
+				"Sie hat den breitesten Strand an der Adria und den größten Hafen der Abruzzen."
+			]
+		}
+	},
+	"roma": {
+		"kind": "city",
+		"population": 3339000,
+		"populationRank": 1,
+		"population1950": 1884000,
+		"region": "Lazio",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Legend says Romulus; more likely from Etruscan Ruma, a family name, or from an old word for the river.",
+				"It was the largest city in the world for about five centuries and the first to reach a million people.",
+				"Its historic centre, the Vatican and the extraterritorial properties are jointly a UNESCO site, and the Pantheon’s dome is still the largest unreinforced concrete dome ever built."
+			],
+			"it": [
+				"La leggenda dice Romolo; più probabilmente viene dall’etrusco Ruma, nome di famiglia, o da un’antica parola per il fiume.",
+				"Fu la città più grande del mondo per circa cinque secoli e la prima a raggiungere il milione di abitanti.",
+				"Il centro storico, il Vaticano e le proprietà extraterritoriali sono insieme patrimonio UNESCO, e la cupola del Pantheon è ancora la più grande cupola in calcestruzzo non armato mai costruita."
+			],
+			"de": [
+				"Die Sage sagt Romulus; wahrscheinlicher kommt er vom etruskischen Ruma, einem Familiennamen, oder von einem alten Wort für den Fluss.",
+				"Es war etwa fünf Jahrhunderte lang die größte Stadt der Welt und die erste, die eine Million Einwohner erreichte.",
+				"Das historische Zentrum, der Vatikan und die exterritorialen Besitzungen bilden zusammen eine UNESCO-Stätte, und die Kuppel des Pantheons ist noch immer die größte unbewehrte Betonkuppel, die je gebaut wurde."
+			]
+		}
+	},
+	"foggia": {
+		"kind": "city",
+		"population": 155203,
+		"populationRank": 29,
+		"region": "Apulia",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Probably from Latin fovea, a pit — grain was stored in underground pits here, and some survive under the streets.",
+				"The Tavoliere around it is the second largest plain in Italy and its main durum wheat area.",
+				"The Gargano promontory in the province is the spur of the boot, with its own ancient forest and the shrine of Monte Sant’Angelo, a UNESCO site."
+			],
+			"it": [
+				"Probabilmente dal latino fovea, \"fossa\": qui il grano si conservava in fosse sotterranee, e alcune sopravvivono sotto le strade.",
+				"Il Tavoliere che la circonda è la seconda pianura d’Italia per estensione e la sua principale area di grano duro.",
+				"Il promontorio del Gargano, in provincia, è lo sperone dello stivale, con la sua antica foresta e il santuario di Monte Sant’Angelo, patrimonio UNESCO."
+			],
+			"de": [
+				"Wahrscheinlich vom lateinischen fovea, einer Grube – hier wurde Getreide in unterirdischen Gruben gelagert, und einige sind unter den Straßen erhalten.",
+				"Das Tavoliere darum herum ist die zweitgrößte Ebene Italiens und sein wichtigstes Hartweizenanbaugebiet.",
+				"Das Gargano-Vorgebirge in der Provinz ist der Sporn des Stiefels, mit eigenem uraltem Wald und dem Heiligtum von Monte Sant’Angelo, einer UNESCO-Stätte."
+			]
+		}
+	},
+	"barletta": {
+		"kind": "city",
+		"population": 107830,
+		"populationRank": 36,
+		"region": "Apulia",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From an older Barduli, of uncertain origin — the town shares its name with the Barletta-Andria-Trani province it helps head.",
+				"The Disfida di Barletta of 1503 was a duel of thirteen Italian knights against thirteen French, and Italy has celebrated the win ever since.",
+				"Its Colossus, a 5 m bronze Roman emperor, has stood in the street since crusaders left it behind in the 1200s."
+			],
+			"it": [
+				"Da un più antico Barduli, di origine incerta: la città condivide il nome con la provincia di Barletta-Andria-Trani, di cui è uno dei capoluoghi.",
+				"La Disfida di Barletta, nel 1503, fu un duello tra tredici cavalieri italiani e tredici francesi, e da allora l’Italia celebra quella vittoria.",
+				"Il suo Colosso, un imperatore romano in bronzo alto 5 m, sta in strada da quando i crociati lo lasciarono lì nel Duecento."
+			],
+			"de": [
+				"Von einem älteren Barduli, von ungewisser Herkunft – die Stadt teilt ihren Namen mit der Provinz Barletta-Andria-Trani, die sie mit anführt.",
+				"Die Disfida di Barletta von 1503 war ein Duell von dreizehn italienischen Rittern gegen dreizehn französische, und Italien feiert den Sieg seither.",
+				"Ihr Koloss, ein 5 m hoher bronzener römischer Kaiser, steht seit dem 13. Jahrhundert auf der Straße, seit Kreuzfahrer ihn zurückgelassen haben."
+			]
+		}
+	},
+	"bari": {
+		"kind": "city",
+		"population": 500577,
+		"populationRank": 10,
+		"region": "Apulia",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Barium, of pre-Roman origin.",
+				"The relics of St Nicholas were stolen from Myra by Bari sailors in 1087 and brought here, making it a pilgrimage site for Orthodox Christians too.",
+				"Its old town women make orecchiette pasta by hand in the street, and the province is a major olive oil producer."
+			],
+			"it": [
+				"Da Barium, di origine preromana.",
+				"Le reliquie di san Nicola furono trafugate da Mira da marinai baresi nel 1087 e portate qui, facendone meta di pellegrinaggio anche per i cristiani ortodossi.",
+				"Nella città vecchia le donne fanno le orecchiette a mano per strada, e la provincia è una grande produttrice di olio d’oliva."
+			],
+			"de": [
+				"Von Barium, vorrömischen Ursprungs.",
+				"Die Gebeine des heiligen Nikolaus wurden 1087 von Seeleuten aus Bari aus Myra gestohlen und hierher gebracht, was die Stadt auch für orthodoxe Christen zum Wallfahrtsort macht.",
+				"In ihrer Altstadt formen Frauen Orecchiette-Nudeln von Hand auf der Straße, und die Provinz ist ein bedeutender Olivenölerzeuger."
+			]
+		}
+	},
+	"caserta": {
+		"kind": "city",
+		"population": 250000,
+		"populationRank": 18,
+		"region": "Campania",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From casa irta, \"the house on the height\", the old hilltop village.",
+				"Its royal palace has 1,200 rooms and is the largest by volume in the world, built to rival Versailles; it is a UNESCO site.",
+				"Its aqueduct, also UNESCO-listed, carries water 38 km including across a three-tier bridge."
+			],
+			"it": [
+				"Da casa irta, la casa arroccata sull’altura: l’antico borgo in collina.",
+				"La sua Reggia ha 1.200 stanze ed è la più grande al mondo per volume, costruita per rivaleggiare con Versailles; è patrimonio UNESCO.",
+				"Il suo acquedotto, anch’esso patrimonio UNESCO, porta l’acqua per 38 km, passando anche su un ponte a tre ordini di arcate."
+			],
+			"de": [
+				"Von casa irta, „das Haus auf der Anhöhe“, dem alten Dorf auf dem Hügel.",
+				"Ihr Königspalast hat 1.200 Räume und ist dem Volumen nach der größte der Welt, gebaut, um mit Versailles zu rivalisieren; er ist eine UNESCO-Stätte.",
+				"Ihr ebenfalls zum UNESCO-Erbe zählendes Aquädukt führt Wasser über 38 km, auch über eine dreigeschossige Brücke."
+			]
+		}
+	},
+	"napoli": {
+		"kind": "city",
+		"population": 2250000,
+		"populationRank": 3,
+		"population1950": 1498000,
+		"region": "Campania",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Greek Neapolis, \"new city\" — founded by Greeks around 600 BC, so the \"new\" city is 2,600 years old.",
+				"Vesuvius above it buried Pompeii and Herculaneum in 79 AD, and both are UNESCO sites.",
+				"Pizza was invented here, and Neapolitan pizza-making is on the UNESCO intangible heritage list."
+			],
+			"it": [
+				"Dal greco Neapolis, \"città nuova\": fondata dai Greci intorno al 600 a.C., la città \"nuova\" ha 2.600 anni.",
+				"Il Vesuvio, che la sovrasta, seppellì Pompei ed Ercolano nel 79 d.C., ed entrambe sono patrimonio UNESCO.",
+				"Qui è nata la pizza, e l’arte del pizzaiuolo napoletano è nella lista UNESCO del patrimonio immateriale."
+			],
+			"de": [
+				"Vom griechischen Neapolis, „Neustadt“ – um 600 v. Chr. von Griechen gegründet, sodass die „neue“ Stadt 2.600 Jahre alt ist.",
+				"Der Vesuv über ihr begrub 79 n. Chr. Pompeji und Herculaneum, und beide sind UNESCO-Stätten.",
+				"Die Pizza wurde hier erfunden, und die neapolitanische Pizzabäckerkunst steht auf der UNESCO-Liste des immateriellen Erbes."
+			]
+		}
+	},
+	"sassari": {
+		"kind": "city",
+		"population": 120729,
+		"populationRank": 34,
+		"region": "Sardegna",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Of uncertain origin, possibly from a Latin or Sardinian word for a stony place.",
+				"Its Cavalcata Sarda brings costumes from across Sardinia, and the Candelieri festival carries wooden columns through the streets.",
+				"The province holds many of the island’s nuraghi, Bronze Age stone towers found nowhere else in the world."
+			],
+			"it": [
+				"Di origine incerta, forse da una parola latina o sarda per un luogo pietroso.",
+				"La sua Cavalcata Sarda raduna costumi da tutta la Sardegna, e la festa dei Candelieri porta per le strade colonne di legno.",
+				"La provincia custodisce molti dei nuraghi dell’isola, torri di pietra dell’età del bronzo che non esistono in nessun’altra parte del mondo."
+			],
+			"de": [
+				"Von ungewisser Herkunft, möglicherweise von einem lateinischen oder sardischen Wort für einen steinigen Ort.",
+				"Ihre Cavalcata Sarda bringt Trachten aus ganz Sardinien zusammen, und beim Candelieri-Fest werden hölzerne Säulen durch die Straßen getragen.",
+				"Die Provinz birgt viele der Nuraghen der Insel, bronzezeitliche Steintürme, die es nirgends sonst auf der Welt gibt."
+			]
+		}
+	},
+	"salerno": {
+		"kind": "city",
+		"population": 954265,
+		"populationRank": 6,
+		"region": "Campania",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Probably from a pre-Roman root sal, salt or a river name.",
+				"Its medical school was the first in the Western world, active from the 800s, and admitted women.",
+				"The Amalfi Coast is in this province, a UNESCO site, and the Greek temples at Paestum are better preserved than most in Greece."
+			],
+			"it": [
+				"Probabilmente da una radice preromana sal, \"sale\", o da un nome di fiume.",
+				"La sua Scuola Medica fu la prima del mondo occidentale, attiva dal IX secolo, e ammetteva le donne.",
+				"La Costiera Amalfitana, patrimonio UNESCO, è in questa provincia, e i templi greci di Paestum sono meglio conservati di quasi tutti quelli in Grecia."
+			],
+			"de": [
+				"Wahrscheinlich von einer vorrömischen Wurzel sal, Salz oder ein Flussname.",
+				"Ihre medizinische Schule war die erste der westlichen Welt, seit dem 9. Jahrhundert tätig, und nahm auch Frauen auf.",
+				"Die Amalfiküste liegt in dieser Provinz, eine UNESCO-Stätte, und die griechischen Tempel von Paestum sind besser erhalten als die meisten in Griechenland."
+			]
+		}
+	},
+	"brindisi": {
+		"kind": "city",
+		"population": 104437,
+		"populationRank": 38,
+		"region": "Apulia",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Messapic brention, \"deer’s head\", for the shape of its harbour.",
+				"The Appian Way ended here, and its terminal column still stands on the waterfront.",
+				"Virgil died in the town in 19 BC on his way back from Greece."
+			],
+			"it": [
+				"Dal messapico brention, \"testa di cervo\", per la forma del suo porto.",
+				"Qui finiva la via Appia, e la sua colonna terminale è ancora in piedi sul lungomare.",
+				"Virgilio morì in città nel 19 a.C., di ritorno dalla Grecia."
+			],
+			"de": [
+				"Vom messapischen brention, „Hirschkopf“, nach der Form ihres Hafens.",
+				"Die Via Appia endete hier, und ihre Endsäule steht noch an der Hafenpromenade.",
+				"Vergil starb 19 v. Chr. in der Stadt auf der Rückreise aus Griechenland."
+			]
+		}
+	},
+	"taranto": {
+		"kind": "city",
+		"population": 202033,
+		"populationRank": 21,
+		"region": "Apulia",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Greek Taras, named for a son of Poseidon; it was the most powerful Greek colony in Italy.",
+				"It has two seas: a closed lagoon and the open gulf, joined by a channel with a swing bridge.",
+				"Its Ilva steelworks is the largest in Europe and has been the subject of a long fight over pollution and employment."
+			],
+			"it": [
+				"Dal greco Taras, dal nome di un figlio di Poseidone; fu la più potente colonia greca d’Italia.",
+				"Ha due mari: una laguna chiusa e il golfo aperto, uniti da un canale con un ponte girevole.",
+				"La sua acciaieria, l’Ilva, è la più grande d’Europa ed è da anni al centro di un lungo scontro tra inquinamento e occupazione."
+			],
+			"de": [
+				"Vom griechischen Taras, benannt nach einem Sohn Poseidons; es war die mächtigste griechische Kolonie in Italien.",
+				"Es hat zwei Meere: eine geschlossene Lagune und den offenen Golf, verbunden durch einen Kanal mit einer Drehbrücke.",
+				"Sein Stahlwerk Ilva ist das größte Europas und seit Langem Gegenstand eines Streits um Umweltverschmutzung und Arbeitsplätze."
+			]
+		}
+	},
+	"lecce": {
+		"kind": "city",
+		"population": 162582,
+		"populationRank": 27,
+		"region": "Apulia",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Lupiae, a Messapic town.",
+				"Called the Florence of the south for its baroque, carved from a local limestone soft enough to work like wood.",
+				"The Salento around it is where pizzica, the tarantella danced to cure a spider bite, comes from."
+			],
+			"it": [
+				"Da Lupiae, città messapica.",
+				"È detta la Firenze del Sud per il suo barocco, scolpito in una pietra calcarea locale così tenera da lavorarsi come il legno.",
+				"Dal Salento che la circonda viene la pizzica, la tarantella danzata per guarire dal morso di un ragno."
+			],
+			"de": [
+				"Von Lupiae, einer messapischen Stadt.",
+				"Wegen ihres Barocks „Florenz des Südens“ genannt, aus einem lokalen Kalkstein gehauen, der weich genug ist, um wie Holz bearbeitet zu werden.",
+				"Das Salento darum herum ist die Heimat der Pizzica, der Tarantella, die man tanzte, um einen Spinnenbiss zu heilen."
+			]
+		}
+	},
+	"cagliari": {
+		"kind": "city",
+		"population": 291511,
+		"populationRank": 14,
+		"region": "Sardegna",
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"From Karalis, probably Phoenician, meaning something like \"rocky place\".",
+				"Its Roman amphitheatre is cut directly into the rock of the hillside.",
+				"Flamingos breed in the salt pans inside the city limits, thousands of them, within sight of the apartment blocks."
+			],
+			"it": [
+				"Da Karalis, probabilmente fenicio, con un significato simile a \"luogo roccioso\".",
+				"Il suo anfiteatro romano è scavato direttamente nella roccia della collina.",
+				"I fenicotteri nidificano a migliaia nelle saline dentro i confini comunali, in vista dei condomini."
+			],
+			"de": [
+				"Von Karalis, wahrscheinlich phönizisch, mit der ungefähren Bedeutung „felsiger Ort“.",
+				"Ihr römisches Amphitheater ist direkt in den Fels des Hügels geschlagen.",
+				"In den Salzpfannen innerhalb der Stadtgrenzen brüten Flamingos, Tausende von ihnen, in Sichtweite der Wohnblocks."
+			]
+		}
+	},
+	"messina": {
+		"kind": "city",
+		"population": 252026,
+		"populationRank": 16,
+		"region": "Sicily",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Greek Messene, renamed after the city in the Peloponnese.",
+				"The 1908 earthquake and tsunami killed about 80,000 people and destroyed almost the entire city.",
+				"Its strait is where Scylla and Charybdis were placed in the Odyssey, and the currents there really are dangerous."
+			],
+			"it": [
+				"Dal greco Messene: fu ribattezzata così dalla città omonima del Peloponneso.",
+				"Il terremoto e il maremoto del 1908 uccisero circa 80.000 persone e distrussero quasi tutta la città.",
+				"Nel suo stretto l’Odissea colloca Scilla e Cariddi, e le correnti lì sono davvero pericolose."
+			],
+			"de": [
+				"Vom griechischen Messene, umbenannt nach der Stadt auf der Peloponnes.",
+				"Das Erdbeben und der Tsunami von 1908 töteten etwa 80.000 Menschen und zerstörten fast die ganze Stadt.",
+				"In ihrer Meerenge wurden in der Odyssee Skylla und Charybdis angesiedelt, und die Strömungen dort sind tatsächlich gefährlich."
+			]
+		}
+	},
+	"palermo": {
+		"kind": "city",
+		"population": 863000,
+		"populationRank": 7,
+		"population1950": 594000,
+		"region": "Sicily",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Greek Panormos, \"all harbour\" — the whole bay is one.",
+				"It has been Phoenician, Greek, Roman, Byzantine, Arab, Norman, Swabian and Spanish, and its Arab-Norman buildings are a UNESCO site.",
+				"Its street markets still use Arabic-derived cries, and the Capuchin catacombs hold 8,000 mummified bodies."
+			],
+			"it": [
+				"Dal greco Panormos, \"tutto porto\": l’intera baia è un unico porto.",
+				"È stata fenicia, greca, romana, bizantina, araba, normanna, sveva e spagnola, e i suoi edifici arabo-normanni sono patrimonio UNESCO.",
+				"Nei suoi mercati di strada si sentono ancora grida di origine araba, e le catacombe dei Cappuccini custodiscono 8.000 corpi mummificati."
+			],
+			"de": [
+				"Vom griechischen Panormos, „ganz Hafen“ – die ganze Bucht ist einer.",
+				"Es war phönizisch, griechisch, römisch, byzantinisch, arabisch, normannisch, staufisch und spanisch, und seine arabisch-normannischen Bauten sind eine UNESCO-Stätte.",
+				"Auf ihren Straßenmärkten werden noch immer Rufe mit arabischen Wurzeln verwendet, und die Kapuzinerkatakomben bergen 8.000 mumifizierte Leichen."
+			]
+		}
+	},
+	"reggio-calabria": {
+		"kind": "city",
+		"population": 180353,
+		"populationRank": 23,
+		"region": "Calabria",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Greek Rhegion, probably from rhegnumi, \"to break\" — the point where Sicily broke away from the mainland.",
+				"The Riace bronzes, two Greek warrior statues from about 450 BC, were found offshore in 1972 and are in its museum.",
+				"Its seafront was called the most beautiful kilometre in Italy by d’Annunzio, looking across to Etna."
+			],
+			"it": [
+				"Dal greco Rhegion, probabilmente da rhegnumi, \"spezzare\": il punto in cui la Sicilia si staccò dalla terraferma.",
+				"I Bronzi di Riace, due statue greche di guerrieri del 450 a.C. circa, furono ritrovati in mare nel 1972 e sono nel suo museo.",
+				"D’Annunzio definì il suo lungomare, affacciato sull’Etna, il più bel chilometro d’Italia."
+			],
+			"de": [
+				"Vom griechischen Rhegion, wahrscheinlich von rhegnumi, „brechen“ – der Punkt, an dem Sizilien sich vom Festland löste.",
+				"Die Bronzen von Riace, zwei griechische Kriegerstatuen von etwa 450 v. Chr., wurden 1972 vor der Küste gefunden und stehen in ihrem Museum.",
+				"D’Annunzio nannte ihre Uferpromenade den schönsten Kilometer Italiens, mit Blick hinüber zum Ätna."
+			]
+		}
+	},
+	"catania": {
+		"kind": "city",
+		"population": 674542,
+		"populationRank": 8,
+		"region": "Sicily",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Possibly from Sicel katane, a grater or rough stone, for the lava field it is built on.",
+				"Etna has destroyed it repeatedly; after 1693 it was rebuilt in black-and-white baroque that is a UNESCO site.",
+				"Bellini was born here, and the city’s emblem is a Roman elephant carved in lava."
+			],
+			"it": [
+				"Forse dal siculo katane, \"grattugia\" o \"pietra ruvida\", per il campo di lava su cui è costruita.",
+				"L’Etna l’ha distrutta più volte; dopo il 1693 fu ricostruita in un barocco bianco e nero che è patrimonio UNESCO.",
+				"Qui nacque Bellini, e il simbolo della città è un elefante romano scolpito nella lava."
+			],
+			"de": [
+				"Möglicherweise vom sikulischen katane, einem Reibeisen oder rauem Stein, nach dem Lavafeld, auf dem sie gebaut ist.",
+				"Der Ätna hat sie wiederholt zerstört; nach 1693 wurde sie in schwarz-weißem Barock wieder aufgebaut, der eine UNESCO-Stätte ist.",
+				"Bellini wurde hier geboren, und das Wahrzeichen der Stadt ist ein römischer Elefant aus Lava."
+			]
+		}
+	},
+	"siracusa": {
+		"kind": "city",
+		"population": 123657,
+		"populationRank": 33,
+		"region": "Sicily",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Greek Syrakousai, probably from a Sicel word for a marsh.",
+				"Cicero called it the greatest and most beautiful of all Greek cities; it rivalled Athens and defeated its fleet in 413 BC.",
+				"Archimedes was born, worked and was killed here, and its Greek theatre still stages classical drama each summer."
+			],
+			"it": [
+				"Dal greco Syrakousai, probabilmente da una parola sicula per palude.",
+				"Cicerone la definì la più grande e la più bella di tutte le città greche; rivaleggiò con Atene e ne sconfisse la flotta nel 413 a.C.",
+				"Archimede nacque, lavorò e fu ucciso qui, e il suo teatro greco mette ancora in scena drammi classici ogni estate."
+			],
+			"de": [
+				"Vom griechischen Syrakousai, wahrscheinlich von einem sikulischen Wort für einen Sumpf.",
+				"Cicero nannte sie die größte und schönste aller griechischen Städte; sie rivalisierte mit Athen und besiegte dessen Flotte 413 v. Chr.",
+				"Archimedes wurde hier geboren, wirkte hier und wurde hier getötet, und ihr griechisches Theater führt jeden Sommer noch klassische Dramen auf."
+			]
+		}
+	}
+}

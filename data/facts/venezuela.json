@@ -1,0 +1,1197 @@
+{
+	"_note": [
+		"Name-facts for Venezuela (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"v0.19 added the 24 states (La Guaira, renamed from Vargas in 2019, and the Capital District included), each as a \"region\" entry (en, it, de).",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"caracas": {
+		"city": {
+			"en": [
+				"Named for the Caracas people who lived in its valley.",
+				"Simón Bolívar was born here in 1783.",
+				"The Ávila mountain separates it from the Caribbean."
+			],
+			"it": [
+				"Prende il nome dai Caracas, il popolo che viveva nella sua valle.",
+				"Qui nacque Simón Bolívar, nel 1783.",
+				"Il monte Ávila la separa dal mar dei Caraibi."
+			],
+			"de": [
+				"Nach dem Volk der Caracas benannt, das in ihrem Tal lebte.",
+				"Simón Bolívar wurde hier 1783 geboren.",
+				"Der Berg Ávila trennt sie von der Karibik."
+			]
+		}
+	},
+	"falcon": {
+		"region": {
+			"en": [
+				"Named for Juan Crisóstomo Falcón, a general of the Federal War who became president in 1863.",
+				"Coro, its old capital, and its port are a World Heritage Site for their Spanish colonial buildings.",
+				"The sand dunes of Los Médanos de Coro lie almost beside the city."
+			],
+			"it": [
+				"Prende il nome da Juan Crisóstomo Falcón, un generale della Guerra federale che divenne presidente nel 1863.",
+				"Coro, la sua antica capitale, e il suo porto sono Patrimonio dell’Umanità per gli edifici coloniali spagnoli.",
+				"Le dune di Los Médanos de Coro si trovano quasi accanto alla città."
+			],
+			"de": [
+				"Benannt nach Juan Crisóstomo Falcón, einem General des Föderalkriegs, der 1863 Präsident wurde.",
+				"Coro, die alte Hauptstadt, und sein Hafen sind wegen ihrer spanischen Kolonialbauten Welterbe.",
+				"Die Sanddünen von Los Médanos de Coro liegen fast neben der Stadt."
+			]
+		}
+	},
+	"nueva-esparta": {
+		"region": {
+			"en": [
+				"New Sparta: named for the bravery of the islanders in the war of independence, likened to that of the Spartans.",
+				"Its main island, Margarita, was a centre of pearl fishing; margarita is Latin for \"pearl\".",
+				"Nueva Cádiz, founded on the island of Cubagua in the 1520s, was one of the first Spanish towns in South America."
+			],
+			"it": [
+				"Nuova Sparta: il nome ricorda il coraggio degli isolani nella guerra d’indipendenza, paragonato a quello degli spartani.",
+				"La sua isola principale, Margarita, fu un centro della pesca delle perle; margarita in latino significa \"perla\".",
+				"Nueva Cádiz, fondata sull’isola di Cubagua negli anni 1520, fu una delle prime città spagnole del Sud America."
+			],
+			"de": [
+				"Neu-Sparta: Der Name erinnert an die Tapferkeit der Inselbewohner im Unabhängigkeitskrieg, die mit der der Spartaner verglichen wurde.",
+				"Die Hauptinsel Margarita war ein Zentrum der Perlenfischerei; margarita ist lateinisch für „Perle“.",
+				"Nueva Cádiz, in den 1520er-Jahren auf der Insel Cubagua gegründet, war eine der ersten spanischen Städte in Südamerika."
+			]
+		}
+	},
+	"la-guaira": {
+		"region": {
+			"en": [
+				"It was called Vargas until 2019, after José María Vargas, a doctor and president of Venezuela.",
+				"Simón Bolívar International Airport, the country’s main airport, is at Maiquetía on its coast.",
+				"In December 1999 floods and mudslides struck its coast, one of the deadliest natural disasters in Venezuelan history."
+			],
+			"it": [
+				"Si chiamava Vargas fino al 2019, da José María Vargas, un medico e presidente del Venezuela.",
+				"Sulla sua costa, a Maiquetía, si trova l’aeroporto internazionale Simón Bolívar, il principale del paese.",
+				"Nel dicembre 1999 inondazioni e frane colpirono la sua costa, uno dei peggiori disastri naturali della storia venezuelana."
+			],
+			"de": [
+				"Bis 2019 hieß er Vargas, nach José María Vargas, einem Arzt und Präsidenten Venezuelas.",
+				"An seiner Küste, in Maiquetía, liegt der internationale Flughafen Simón Bolívar, der wichtigste des Landes.",
+				"Im Dezember 1999 trafen Überschwemmungen und Erdrutsche seine Küste, eine der schlimmsten Naturkatastrophen der venezolanischen Geschichte."
+			]
+		}
+	},
+	"distrito-capital": {
+		"region": {
+			"en": [
+				"The Capital District is the federal district at the heart of Caracas; the rest of the city lies in the state of Miranda.",
+				"The National Pantheon holds the remains of Simón Bolívar and other national heroes.",
+				"The Teresa Carreño Theatre, opened in 1983, is one of the largest in Latin America."
+			],
+			"it": [
+				"Il Distretto Capitale è il distretto federale nel cuore di Caracas; il resto della città si trova nello stato di Miranda.",
+				"Il Pantheon Nazionale custodisce i resti di Simón Bolívar e di altri eroi nazionali.",
+				"Il Teatro Teresa Carreño, aperto nel 1983, è uno dei più grandi dell’America Latina."
+			],
+			"de": [
+				"Der Hauptstadtdistrikt ist der Bundesdistrikt im Herzen von Caracas; der Rest der Stadt liegt im Staat Miranda.",
+				"Das Nationale Pantheon birgt die Gebeine Simón Bolívars und anderer Nationalhelden.",
+				"Das Teresa-Carreño-Theater, 1983 eröffnet, ist eines der größten Lateinamerikas."
+			]
+		}
+	},
+	"sucre": {
+		"region": {
+			"en": [
+				"Named for Antonio José de Sucre, Bolívar’s general and the first president of Bolivia.",
+				"Cumaná, its capital, was founded in 1523 and is claimed to be the oldest European-founded city still inhabited on the South American mainland.",
+				"Mochima National Park, shared with Anzoátegui, joins mountains and the sea."
+			],
+			"it": [
+				"Prende il nome da Antonio José de Sucre, generale di Bolívar e primo presidente della Bolivia.",
+				"Cumaná, il capoluogo, fu fondata nel 1523 e si dice sia la più antica città di fondazione europea ancora abitata della terraferma sudamericana.",
+				"Il Parco nazionale Mochima, in comune con l’Anzoátegui, unisce montagne e mare."
+			],
+			"de": [
+				"Benannt nach Antonio José de Sucre, Bolívars General und erstem Präsidenten Boliviens.",
+				"Cumaná, die Hauptstadt, wurde 1523 gegründet und gilt als älteste noch bewohnte europäische Gründung auf dem südamerikanischen Festland.",
+				"Der Mochima-Nationalpark, den es sich mit Anzoátegui teilt, verbindet Berge und Meer."
+			]
+		}
+	},
+	"yaracuy": {
+		"region": {
+			"en": [
+				"Named for the Yaracuy river; the origin of the name is indigenous and uncertain.",
+				"The Sorte mountain is the sacred centre of the cult of María Lionza, a spirit worshipped across Venezuela.",
+				"Its valleys grow sugar cane and citrus fruit."
+			],
+			"it": [
+				"Prende il nome dal fiume Yaracuy; l’origine del nome è indigena e incerta.",
+				"La montagna di Sorte è il centro sacro del culto di María Lionza, uno spirito venerato in tutto il Venezuela.",
+				"Nelle sue valli si coltivano canna da zucchero e agrumi."
+			],
+			"de": [
+				"Benannt nach dem Fluss Yaracuy; die Herkunft des Namens ist indigen und ungewiss.",
+				"Der Berg Sorte ist das heilige Zentrum des Kults der María Lionza, eines in ganz Venezuela verehrten Geistes.",
+				"In seinen Tälern werden Zuckerrohr und Zitrusfrüchte angebaut."
+			]
+		}
+	},
+	"miranda": {
+		"region": {
+			"en": [
+				"Named for Francisco de Miranda (1750-1816), a forerunner of Latin American independence.",
+				"The Barlovento coast grows some of the country’s best cacao.",
+				"Guatopo National Park is a rainforest within easy reach of Caracas."
+			],
+			"it": [
+				"Prende il nome da Francisco de Miranda (1750-1816), un precursore dell’indipendenza latinoamericana.",
+				"La costa di Barlovento produce alcuni dei migliori cacao del paese.",
+				"Il Parco nazionale Guatopo è una foresta pluviale facilmente raggiungibile da Caracas."
+			],
+			"de": [
+				"Benannt nach Francisco de Miranda (1750-1816), einem Wegbereiter der lateinamerikanischen Unabhängigkeit.",
+				"Die Küste von Barlovento liefert einen der besten Kakaos des Landes.",
+				"Der Guatopo-Nationalpark ist ein Regenwald in bequemer Reichweite von Caracas."
+			]
+		}
+	},
+	"carabobo": {
+		"region": {
+			"en": [
+				"The origin of the name is uncertain; it is also the name of the plain where a famous battle was fought.",
+				"The Battle of Carabobo on 24 June 1821 won Venezuela its independence from Spain.",
+				"Puerto Cabello, its port, is one of the busiest in the country."
+			],
+			"it": [
+				"L’origine del nome è incerta; è anche il nome della pianura dove si combatté una famosa battaglia.",
+				"La battaglia di Carabobo, il 24 giugno 1821, assicurò al Venezuela l’indipendenza dalla Spagna.",
+				"Puerto Cabello, il suo porto, è uno dei più trafficati del paese."
+			],
+			"de": [
+				"Die Herkunft des Namens ist ungewiss; so heißt auch die Ebene, auf der eine berühmte Schlacht geschlagen wurde.",
+				"Die Schlacht von Carabobo am 24. Juni 1821 sicherte Venezuela die Unabhängigkeit von Spanien.",
+				"Puerto Cabello, der Hafen, ist einer der verkehrsreichsten des Landes."
+			]
+		}
+	},
+	"zulia": {
+		"region": {
+			"en": [
+				"Probably named for the Zulia river, though the origin of the name is uncertain.",
+				"Lake Maracaibo, often called the largest lake in South America, opens into the Caribbean through a narrow channel.",
+				"At the mouth of the Catatumbo river, lightning storms flash on most nights of the year."
+			],
+			"it": [
+				"Probabilmente prende il nome dal fiume Zulia, anche se l’origine del nome è incerta.",
+				"Il lago di Maracaibo, spesso detto il più grande lago del Sud America, si apre sul Caribe attraverso uno stretto canale.",
+				"Alla foce del fiume Catatumbo, i temporali con fulmini si accendono quasi ogni notte dell’anno."
+			],
+			"de": [
+				"Wahrscheinlich nach dem Fluss Zulia benannt, doch die Herkunft des Namens ist ungewiss.",
+				"Der Maracaibosee, oft als größter See Südamerikas bezeichnet, öffnet sich durch einen schmalen Kanal zur Karibik.",
+				"An der Mündung des Catatumbo zucken in den meisten Nächten des Jahres Gewitterblitze."
+			]
+		}
+	},
+	"lara": {
+		"region": {
+			"en": [
+				"Named for Jacinto Lara, a general of the war of independence.",
+				"Barquisimeto, its capital, is called the musical capital of Venezuela.",
+				"Every 14 January, hundreds of thousands of people join the procession of the Divina Pastora there."
+			],
+			"it": [
+				"Prende il nome da Jacinto Lara, un generale della guerra d’indipendenza.",
+				"Barquisimeto, il capoluogo, è detta la capitale musicale del Venezuela.",
+				"Ogni 14 gennaio centinaia di migliaia di persone partecipano là alla processione della Divina Pastora."
+			],
+			"de": [
+				"Benannt nach Jacinto Lara, einem General des Unabhängigkeitskriegs.",
+				"Barquisimeto, die Hauptstadt, wird die Musikhauptstadt Venezuelas genannt.",
+				"Jeden 14. Januar nehmen dort Hunderttausende Menschen an der Prozession der Divina Pastora teil."
+			]
+		}
+	},
+	"aragua": {
+		"region": {
+			"en": [
+				"The origin of the name is indigenous and uncertain.",
+				"Henri Pittier National Park, founded in 1937, is the oldest national park in Venezuela.",
+				"Its beaches at Choroní and Cata are reached by a winding road across the cloud forest of the park."
+			],
+			"it": [
+				"L’origine del nome è indigena e incerta.",
+				"Il Parco nazionale Henri Pittier, fondato nel 1937, è il più antico parco nazionale del Venezuela.",
+				"Le sue spiagge di Choroní e Cata si raggiungono con una strada tortuosa attraverso la foresta nebulosa del parco."
+			],
+			"de": [
+				"Die Herkunft des Namens ist indigen und ungewiss.",
+				"Der Henri-Pittier-Nationalpark, 1937 gegründet, ist der älteste Nationalpark Venezuelas.",
+				"Seine Strände bei Choroní und Cata erreicht man über eine kurvige Straße durch den Nebelwald des Parks."
+			]
+		}
+	},
+	"trujillo": {
+		"region": {
+			"en": [
+				"Named for Trujillo in Extremadura, Spain, the home town of many conquistadors.",
+				"Simón Bolívar signed his Decree of War to the Death in Trujillo in 1813.",
+				"A statue of the Virgin of Peace, more than 40 m high, stands on a hill above the town."
+			],
+			"it": [
+				"Prende il nome da Trujillo in Estremadura, in Spagna, la città natale di molti conquistadores.",
+				"Simón Bolívar firmò a Trujillo nel 1813 il suo Decreto di guerra a morte.",
+				"Una statua della Vergine della Pace, alta oltre 40 m, sorge su una collina sopra la città."
+			],
+			"de": [
+				"Benannt nach Trujillo in der Extremadura in Spanien, der Heimatstadt vieler Konquistadoren.",
+				"Simón Bolívar unterzeichnete 1813 in Trujillo sein Dekret vom Krieg auf Leben und Tod.",
+				"Eine Statue der Jungfrau des Friedens, über 40 m hoch, steht auf einem Hügel über der Stadt."
+			]
+		}
+	},
+	"monagas": {
+		"region": {
+			"en": [
+				"Named for the Monagas brothers, José Tadeo and José Gregorio, who were both presidents of Venezuela.",
+				"The Guácharo Cave near Caripe, where Alexander von Humboldt studied oilbirds in 1799, is a national monument.",
+				"Part of the Orinoco oil belt lies in the state."
+			],
+			"it": [
+				"Prende il nome dai fratelli Monagas, José Tadeo e José Gregorio, entrambi presidenti del Venezuela.",
+				"La grotta del Guácharo, vicino a Caripe, dove Alexander von Humboldt studiò i guácharos nel 1799, è un monumento nazionale.",
+				"Una parte della cintura petrolifera dell’Orinoco si trova nello stato."
+			],
+			"de": [
+				"Benannt nach den Brüdern Monagas, José Tadeo und José Gregorio, die beide Präsidenten Venezuelas waren.",
+				"Die Guácharo-Höhle bei Caripe, wo Alexander von Humboldt 1799 die Fettschwalme untersuchte, ist ein Nationaldenkmal.",
+				"Ein Teil des Orinoco-Ölgürtels liegt im Staat."
+			]
+		}
+	},
+	"cojedes": {
+		"region": {
+			"en": [
+				"Named for the Cojedes river; the origin of the name is uncertain.",
+				"It lies in the Llanos, the great plains of Venezuela, where cattle are raised.",
+				"San Carlos, its capital, is a market town for the farms and ranches of the plains."
+			],
+			"it": [
+				"Prende il nome dal fiume Cojedes; l’origine del nome è incerta.",
+				"Si trova nei Llanos, le grandi pianure del Venezuela, dove si allevano bovini.",
+				"San Carlos, il capoluogo, è una cittadina di mercato per le fattorie e i ranch della pianura."
+			],
+			"de": [
+				"Benannt nach dem Fluss Cojedes; die Herkunft des Namens ist ungewiss.",
+				"Er liegt in den Llanos, den großen Ebenen Venezuelas, wo Rinder gehalten werden.",
+				"San Carlos, die Hauptstadt, ist ein Marktort für die Farmen und Ranches der Ebene."
+			]
+		}
+	},
+	"anzoategui": {
+		"region": {
+			"en": [
+				"Named for José Antonio Anzoátegui, a general of the war of independence.",
+				"The islands and bays of Mochima National Park lie on its coast.",
+				"Puerto La Cruz and Barcelona form a coastal city region with a large oil port."
+			],
+			"it": [
+				"Prende il nome da José Antonio Anzoátegui, un generale della guerra d’indipendenza.",
+				"Le isole e le baie del Parco nazionale Mochima si trovano sulla sua costa.",
+				"Puerto La Cruz e Barcelona formano un’area urbana costiera con un grande porto petrolifero."
+			],
+			"de": [
+				"Benannt nach José Antonio Anzoátegui, einem General des Unabhängigkeitskriegs.",
+				"Die Inseln und Buchten des Mochima-Nationalparks liegen an seiner Küste.",
+				"Puerto La Cruz und Barcelona bilden eine Küstenstadtregion mit einem großen Ölhafen."
+			]
+		}
+	},
+	"portuguesa": {
+		"region": {
+			"en": [
+				"Named for the Portuguesa river.",
+				"Guanare, its capital, is called the spiritual capital of Venezuela, for the shrine of the Virgin of Coromoto.",
+				"Its plains grow maize, sorghum and rice, and graze cattle."
+			],
+			"it": [
+				"Prende il nome dal fiume Portuguesa.",
+				"Guanare, il capoluogo, è detta la capitale spirituale del Venezuela, per il santuario della Vergine di Coromoto.",
+				"Nelle sue pianure si coltivano mais, sorgo e riso e si allevano bovini."
+			],
+			"de": [
+				"Benannt nach dem Fluss Portuguesa.",
+				"Guanare, die Hauptstadt, wird wegen des Heiligtums der Jungfrau von Coromoto die geistliche Hauptstadt Venezuelas genannt.",
+				"Auf seinen Ebenen werden Mais, Sorghum und Reis angebaut und Rinder geweidet."
+			]
+		}
+	},
+	"delta-amacuro": {
+		"region": {
+			"en": [
+				"Named for the Orinoco delta and the Amacuro river, on the border with Guyana.",
+				"The Warao people, the \"boat people\", live here in houses built on stilts along the channels.",
+				"The Orinoco splits into hundreds of channels before reaching the Atlantic."
+			],
+			"it": [
+				"Prende il nome dal delta dell’Orinoco e dal fiume Amacuro, al confine con la Guyana.",
+				"Qui vivono i Warao, il \"popolo delle barche\", in case su palafitte lungo i canali.",
+				"L’Orinoco si divide in centinaia di canali prima di raggiungere l’Atlantico."
+			],
+			"de": [
+				"Benannt nach dem Orinoco-Delta und dem Fluss Amacuro an der Grenze zu Guyana.",
+				"Hier leben die Warao, das „Bootsvolk“, in Pfahlhäusern entlang der Kanäle.",
+				"Der Orinoco teilt sich in Hunderte Kanäle, ehe er den Atlantik erreicht."
+			]
+		}
+	},
+	"guarico": {
+		"region": {
+			"en": [
+				"Named for the Guárico river.",
+				"In 1800 Alexander von Humboldt studied electric eels in the pools near Calabozo.",
+				"It lies in the Llanos, the great plains of Venezuela."
+			],
+			"it": [
+				"Prende il nome dal fiume Guárico.",
+				"Nel 1800 Alexander von Humboldt studiò le anguille elettriche nelle pozze vicino a Calabozo.",
+				"Si trova nei Llanos, le grandi pianure del Venezuela."
+			],
+			"de": [
+				"Benannt nach dem Fluss Guárico.",
+				"Alexander von Humboldt untersuchte 1800 in den Tümpeln bei Calabozo Zitteraale.",
+				"Er liegt in den Llanos, den großen Ebenen Venezuelas."
+			]
+		}
+	},
+	"merida": {
+		"region": {
+			"en": [
+				"Named for Mérida in Extremadura, Spain.",
+				"Pico Bolívar, 4,978 m, the highest mountain in Venezuela, rises above its capital.",
+				"Its cable car, built in 1960, was made as one of the longest and highest in the world and climbs towards the peaks of the Sierra Nevada."
+			],
+			"it": [
+				"Prende il nome da Mérida in Estremadura, in Spagna.",
+				"Sopra il capoluogo si alza il Pico Bolívar, 4.978 m, la montagna più alta del Venezuela.",
+				"La sua funivia, costruita nel 1960, fu realizzata come una delle più lunghe e alte del mondo e sale verso le vette della Sierra Nevada."
+			],
+			"de": [
+				"Benannt nach Mérida in der Extremadura in Spanien.",
+				"Über der Hauptstadt erhebt sich der Pico Bolívar, 4.978 m, der höchste Berg Venezuelas.",
+				"Seine 1960 gebaute Seilbahn sollte eine der längsten und höchsten der Welt sein und führt hinauf zu den Gipfeln der Sierra Nevada."
+			]
+		},
+		"city": {
+			"en": [
+				"Mérida was named in 1558 after the Spanish hometown of its founder, Juan Rodríguez Suárez.",
+				"Mérida’s University of the Andes developed from the San Buenaventura seminary, founded in 1785 and elevated to university status in 1810.",
+				"The Mukumbarí cable-car system ascends from Mérida to Pico Espejo in the Sierra Nevada."
+			],
+			"it": [
+				"Mérida ricevette nel 1558 il nome della città spagnola natale del suo fondatore, Juan Rodríguez Suárez.",
+				"L’Università delle Ande di Mérida si sviluppò dal seminario di San Buenaventura, fondato nel 1785 ed elevato a università nel 1810.",
+				"La funivia Mukumbarí sale da Mérida al Pico Espejo nella Sierra Nevada."
+			],
+			"de": [
+				"Mérida wurde 1558 nach der spanischen Heimatstadt seines Gründers Juan Rodríguez Suárez benannt.",
+				"Méridas Universität der Anden entstand aus dem 1785 gegründeten Seminar San Buenaventura, das 1810 zur Universität erhoben wurde.",
+				"Die Mukumbarí-Seilbahn führt von Mérida zum Pico Espejo in der Sierra Nevada."
+			]
+		}
+	},
+	"barinas": {
+		"region": {
+			"en": [
+				"The origin of the name is uncertain.",
+				"Its plains are home to capybaras, anacondas and caimans.",
+				"The state reaches from the Andean foothills down into the Llanos."
+			],
+			"it": [
+				"L’origine del nome è incerta.",
+				"Nelle sue pianure vivono capibara, anaconde e caimani.",
+				"Lo stato va dalle pendici delle Ande fino ai Llanos."
+			],
+			"de": [
+				"Die Herkunft des Namens ist ungewiss.",
+				"Auf seinen Ebenen leben Wasserschweine, Anakondas und Kaimane.",
+				"Der Staat reicht von den Ausläufern der Anden bis in die Llanos."
+			]
+		},
+		"city": {
+			"en": [
+				"Barinas reached its present site in 1759 after earlier settlements at Altamira de Cáceres and Moromoy.",
+				"Barinas’s Alberto Arvelo Torrealba Museum occupies the colonial house La Pulideña and preserves objects belonging to the poet.",
+				"Barinas’s Cathedral of Our Lady of the Pillar was blessed in 1780."
+			],
+			"it": [
+				"Barinas raggiunse il sito attuale nel 1759 dopo i precedenti insediamenti di Altamira de Cáceres e Moromoy.",
+				"Il Museo Alberto Arvelo Torrealba di Barinas occupa la casa coloniale La Pulideña e conserva oggetti appartenuti al poeta.",
+				"La Cattedrale di Nostra Signora del Pilar di Barinas fu benedetta nel 1780."
+			],
+			"de": [
+				"Barinas erreichte 1759 seinen heutigen Standort nach früheren Siedlungen in Altamira de Cáceres und Moromoy.",
+				"Barinas’ Alberto-Arvelo-Torrealba-Museum befindet sich im Kolonialhaus La Pulideña und bewahrt Gegenstände des Dichters.",
+				"Barinas’ Kathedrale Unserer Lieben Frau vom Pfeiler wurde 1780 gesegnet."
+			]
+		}
+	},
+	"tachira": {
+		"region": {
+			"en": [
+				"Named for the Táchira river, and for the people who lived there; the origin of the word is uncertain.",
+				"It lies in the Andes, on the border with Colombia.",
+				"Its mountain farms are famous for their coffee."
+			],
+			"it": [
+				"Prende il nome dal fiume Táchira e dalle genti che vi vivevano; l’origine della parola è incerta.",
+				"Si trova nelle Ande, al confine con la Colombia.",
+				"Le sue fattorie di montagna sono famose per il caffè."
+			],
+			"de": [
+				"Benannt nach dem Fluss Táchira und dem dort lebenden Volk; die Herkunft des Wortes ist ungewiss.",
+				"Er liegt in den Anden, an der Grenze zu Kolumbien.",
+				"Seine Bergfarmen sind für ihren Kaffee berühmt."
+			]
+		}
+	},
+	"apure": {
+		"region": {
+			"en": [
+				"Named for the Apure river, which flows through the plains to the Orinoco.",
+				"Its savannas are cattle country, home of the llaneros, the Venezuelan cowboys.",
+				"The capybara, the largest rodent in the world, is common in its wetlands."
+			],
+			"it": [
+				"Prende il nome dal fiume Apure, che scorre attraverso le pianure fino all’Orinoco.",
+				"Le sue savane sono terra di bestiame, patria dei llaneros, i cowboy venezuelani.",
+				"Il capibara, il più grande roditore del mondo, è comune nelle sue zone umide."
+			],
+			"de": [
+				"Benannt nach dem Fluss Apure, der durch die Ebenen zum Orinoco fließt.",
+				"Seine Savannen sind Rinderland, Heimat der Llaneros, der venezolanischen Cowboys.",
+				"Das Wasserschwein, das größte Nagetier der Welt, ist in seinen Feuchtgebieten häufig."
+			]
+		}
+	},
+	"bolivar": {
+		"region": {
+			"en": [
+				"Named for Simón Bolívar, the Liberator.",
+				"Angel Falls, 979 m high, is the tallest waterfall in the world.",
+				"The Guri Dam on the Caroní river is one of the largest hydroelectric plants in the world."
+			],
+			"it": [
+				"Prende il nome da Simón Bolívar, il Libertador.",
+				"Il Salto Angel, alto 979 m, è la cascata più alta del mondo.",
+				"La diga di Guri sul fiume Caroní è una delle maggiori centrali idroelettriche del mondo."
+			],
+			"de": [
+				"Benannt nach Simón Bolívar, dem Befreier.",
+				"Der Salto Ángel, 979 m hoch, ist der höchste Wasserfall der Welt.",
+				"Der Guri-Staudamm am Caroní ist eines der größten Wasserkraftwerke der Welt."
+			]
+		}
+	},
+	"amazonas": {
+		"region": {
+			"en": [
+				"Named for the Amazon basin, whose rivers drain part of the state.",
+				"The Casiquiare canal, a natural channel, links the Orinoco and the Amazon basins.",
+				"It is thinly populated and is the home of the Yanomami and other peoples."
+			],
+			"it": [
+				"Prende il nome dal bacino delle Amazzoni, i cui fiumi drenano parte dello stato.",
+				"Il canale del Casiquiare, un canale naturale, collega i bacini dell’Orinoco e delle Amazzoni.",
+				"È scarsamente popolato ed è la patria degli Yanomami e di altri popoli."
+			],
+			"de": [
+				"Benannt nach dem Amazonasbecken, dessen Flüsse einen Teil des Staates entwässern.",
+				"Der Casiquiare, ein natürlicher Kanal, verbindet die Becken des Orinoco und des Amazonas.",
+				"Er ist dünn besiedelt und die Heimat der Yanomami und anderer Völker."
+			]
+		}
+	},
+	"_sources": {
+		"punto-fijo:city": [
+			"https://acading.org.ve/wp-content/uploads/2023/02/LIBRO_INFRAESTRUCTURA_PET_Y_COMUNICACIONES_SIGLO_XIX_y_XX_ALFREDO_CILENTO.pdf",
+			"https://www.produccioncientifica.luz.edu.ve/index.php/multiciencias/article/download/16675/16648/"
+		],
+		"coro:city": [
+			"https://whc.unesco.org/document/153969",
+			"https://whc.unesco.org/en/list/658"
+		],
+		"porlamar:city": [
+			"https://elsoldemargarita.com.ve/posts/post/id%3A237426",
+			"https://ascasogallery.com/publications/ffv_narvaez.pdf",
+			"https://bibliotecadigitalne.org/wp-content/uploads/2024/05/Plan-Ordenacion-del-Territorio-Estado-Nueva-Esparta.-Evolucion-Historica.-Patrimonio-arquitectonico-ambiental_C.-Caraballo-J.-Moreno-MARNR-1987.pdf"
+		],
+		"maracaibo:city": [
+			"https://dialnet.unirioja.es/servlet/articulo?codigo=10833338",
+			"https://www.teatrobaralt.org/__sub/el-teatro/",
+			"https://www.paedica.com.ve/wp-content/uploads/2024/11/Chinita.pdf"
+		],
+		"carupano:city": [
+			"https://diocesisdecarupano.org/wp-content/uploads/2025/02/ANUARIO-DIOCESANO-2022.pdf",
+			"https://bibliofep.fundacionempresaspolar.org/_custom/static/cronologia_hv/zoom/s19/1816-3.html",
+			"https://www.mintur.gob.ve/news/a10c3f87-56e1-4537-bd2f-aa901072a540"
+		],
+		"maiquetia:city": [
+			"https://bibliofep.fundacionempresaspolar.org/media/16832/geo_u1_l44_centro_norte_costero_historia_poblamiento.pdf",
+			"https://iamvenezuela.org/2018/01/plaza-jerusalen-plaza-el-cristo-de-maiquetia/",
+			"https://www.diocesisdelaguaira.com/0%20Cosas%20que%20faltan/Anuario%20Di%C3%B3cesis%20de%20la%20Guaira%202023.pdf",
+			"https://cruz-diez.com/es/works/monumental-artworks/"
+		],
+		"puerto-cabello:city": [
+			"https://ahcarabobo.com/puerto-cabello-5-de-agosto-de-1811-titulo-de-ciudad-escrito-por-eumenes-fuguet-borregales/",
+			"https://ahcarabobo.com/las-fortalezas-de-la-ciudad-marinera/"
+		],
+		"cumana:city": [
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/c/cumana/",
+			"https://www.museonacional.gov.co/el-museo/historia/nacimiento-museo/Paginas/Nacimiento%20Museo.aspx",
+			"https://www.turismosucre.com.ve/cumana/castillosanantonio/masinfocastillosanantonio.html"
+		],
+		"cabimas:city": [
+			"https://es.wikipedia.org/wiki/Municipio_Cabimas",
+			"https://www.anhvenezuela.org.ve/wp-content/uploads/2023/02/Boletin-N%C2%B0-420.pdf",
+			"https://diocesisdecabimas.com/san-benito-palermo/"
+		],
+		"los-teques:city": [
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/l/los-teques/"
+		],
+		"maracay:city": [
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/m/maracay/",
+			"https://ilamdocs.org/blob/Ve21.pdf?classname=Document&fieldname=attachment&record=2533",
+			"https://uvadoc.uva.es/bitstream/10324/75582/1/TFM-A-088.pdf"
+		],
+		"valencia:city": [
+			"https://elbibliote.com/resources/Temas/paises/080_081_carabobo_fundacion_de_valencia.pdf",
+			"https://humanidadesdigitales.uc3m.es/s/ripomphei/item/40076",
+			"https://sga.unae.edu.ec/media/publicacionpersona/2019/06/24/publicacion_201962491117.pdf"
+		],
+		"carora:city": [
+			"https://www.scielo.br/j/ars/a/MKBNM8HfwfyH8gNDhk8YHyd/?lang=es",
+			"https://www.im.va/content/gdm/crosslang/eventi/porte-della-misericordia/catedral-san-juan-bautista-de-carora-diocesis-de-carora.pdf",
+			"https://cortularave.com/storage/2024/05/IPT-Actualizacion-del-directorio-2024-del-Estado-Lara.pdf"
+		],
+		"puerto-la-cruz:city": [
+			"https://es.wikipedia.org/wiki/Puerto_La_Cruz",
+			"https://eltiempove.com/remodelacion-del-elevado-de-puerto-la-cruz-busca-resaltar-la-historia-del-municipio-sotillo/"
+		],
+		"barcelona:city": [
+			"https://ajuntament.barcelona.cat/bcn-llibres/estatics/files/202311/d96ff614_bcn-latinoamericana-baixa.pdf",
+			"https://anzoategui.gob.ve/costumbres/sitios-historicos/",
+			"https://es.wikipedia.org/wiki/Barcelona_%28Venezuela%29"
+		],
+		"ocumare-del-tuy:city": [
+			"https://iamvenezuela.org/2018/04/desde-hace-ocho-anos-no-suenan-las-campanas-de-la-iglesia-de-ocumare-del-tuy/",
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/l/los-teques/",
+			"https://somosdeltuy.com.ve/valles/lander/burra-raices-de-ocumare-de-ocumare-del-tuy/"
+		],
+		"barquisimeto:city": [
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/b/barquisimeto/",
+			"https://cortularave.com/storage/2024/05/IPT-Actualizacion-del-directorio-2024-del-Estado-Lara.pdf",
+			"https://cruz-diez.com/es/works/monumental-artworks/"
+		],
+		"maturin:city": [
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/m/maturin/",
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/r/ramirez-juana/",
+			"https://www.urbipedia.org/hoja/Iglesia_de_San_Sim%C3%B3n_%28Matur%C3%ADn%29",
+			"https://reactivextech.github.io/webs-antiguas/diocesisdematurin/parroquias.html"
+		],
+		"acarigua:city": [
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/a/acarigua/",
+			"https://dialnet.unirioja.es/descarga/articulo/4325814.pdf"
+		],
+		"anaco:city": [
+			"https://radioamerica.com.ve/patrimonio-cultural-de-venezuela-municipio-anaco/",
+			"https://es.scribd.com/doc/85794812/Catalogo-del-Patrimonio-Cultural-mun-Anaco-Pedro-M-Freites"
+		],
+		"valera:city": [
+			"https://www.venciclopedia.org/index.php/Valera",
+			"https://diariodelosandes.com/historias-de-vida-santuario-diocesano-san-juan-bautista-orientador-de-la-vida-parroquial-el-corazon-de-valera/",
+			"https://sbpbrasil.org/revista/edicoes/15_3/08_CarrilloBriceno_et_al.pdf"
+		],
+		"guanare:city": [
+			"https://www.anhvenezuela.org.ve/wp-content/uploads/2020/04/BOLETin-376-5-106.pdf",
+			"https://iamvenezuela.org/2018/08/la-muerte-lenta-del-casco-historico-de-guanare/",
+			"https://virtual.urbe.edu/tesispub/0077612/fase01.pdf"
+		],
+		"calabozo:city": [
+			"https://www.urbipedia.org/hoja/Catedral_de_Todos_los_Santos_%28Calabozo%29",
+			"https://acfiman.org/wp-content/uploads/2023/01/desarrollo-de-estudios-ambientales.pdf"
+		],
+		"el-tigre:city": [
+			"https://diarioelvistazo.com/aniversario-84-tigre-conoce-juan-raydan-los-norteamericanos-margaritenos-fundaron-la-ciudad/",
+			"https://bibliofep.fundacionempresaspolar.org/_custom/static/cronologia_hv/zoom/s20-2/1961-26.html",
+			"https://www.agenciabalcells.com/autores/obra/miguel-otero-silva/oficina-numero-1/",
+			"https://es.scribd.com/document/378030282/Anzoategui-SanJoseGuanipa-SimonRodriguez"
+		],
+		"barinas:city": [
+			"https://www.anhvenezuela.org.ve/wp-content/uploads/2020/04/BOLETin-376-5-106.pdf",
+			"https://iamvenezuela.org/2017/07/centro-historico-de-barinas/",
+			"https://iamvenezuela.org/2017/04/museo-alberto-arvelo-torrealba-barinas/",
+			"https://virgendebarinas.wordpress.com/2011/10/03/primer-acontecimiento-primer-templo-del-estado-barinas-y-construccion-de-la-catedral-nuestra-senora-del-pilar-y-zaragoza/"
+		],
+		"merida:city": [
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/m/merida/",
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/u/universidades/",
+			"https://www.mintur.gob.ve/news/a10eff81-5412-4a87-bd53-9617438ceec5",
+			"https://www.mintur.gob.ve/index.php/news/9f1769ae-3fba-4241-83f8-d6080680a36a"
+		],
+		"ciudad-guayana:city": [
+			"https://www.coam.org/media/Default%20Files/fundacion/biblioteca/revista-arquitectura-100/1959-1973/docs/revista-articulos/revista-arquitectura-1972-n158-pag32-42.pdf",
+			"https://primicia.com.ve/especiales/62-anos-desde-la-fundacion-de-ciudad-guayana/",
+			"https://acading.org.ve/wp-content/uploads/2023/02/BOLETIN_24.pdf",
+			"https://www.procubolivar.com/noticia.php?id=147"
+		],
+		"ciudad-bolivar:city": [
+			"https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/1986/vol69/no275/13.pdf",
+			"https://jesus-soto.com/es/museo-soto/",
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/c/congreso-de-angostura"
+		],
+		"san-fernando-de-apure:city": [
+			"https://bibliofep.fundacionempresaspolar.org/dhv/entradas/s/san-fernando-de-apure/",
+			"https://acading.org.ve/wp-content/uploads/2023/02/BOLETIN_51.pdf"
+		],
+		"san-cristobal:city": [
+			"https://alcaldiasancristobal.gob.ve/san_cristobal/rese.php",
+			"https://www.mintur.gob.ve/documents/viajandos/O9kJov3mnvRvDsYLQDNT3cBjg4p7FpcjnPlOTd9r.pdf"
+		]
+	},
+	"punto-fijo": {
+		"city": {
+			"en": [
+				"Punto Fijo developed in the 1920s as a settlement beside oil-industry installations.",
+				"Refinery construction from the late 1940s drew workers to Punto Fijo and accelerated the town’s growth.",
+				"Guaranao lagoon’s mangroves provide shelter and nursery habitat for fish, birds and marine invertebrates."
+			],
+			"it": [
+				"Punto Fijo si sviluppò negli anni Venti come insediamento accanto agli impianti dell’industria petrolifera.",
+				"La costruzione delle raffinerie dalla fine degli anni Quaranta attirò lavoratori a Punto Fijo e accelerò la crescita cittadina.",
+				"Le mangrovie della laguna di Guaranao offrono rifugio e aree di riproduzione a pesci, uccelli e invertebrati marini."
+			],
+			"de": [
+				"Punto Fijo entstand in den 1920er-Jahren als Siedlung neben Anlagen der Erdölindustrie.",
+				"Der Raffineriebau ab den späten 1940er-Jahren zog Arbeitskräfte nach Punto Fijo und beschleunigte das Stadtwachstum.",
+				"Die Mangroven der Guaranao-Lagune bieten Fischen, Vögeln und wirbellosen Meerestieren Schutz und Aufzuchtgebiete."
+			]
+		}
+	},
+	"coro": {
+		"city": {
+			"en": [
+				"Coro was founded in 1527 under the name Santa Ana de Coro.",
+				"Coro’s historic buildings use adobe, rammed earth and bahareque, a mixture of earth with a timber or cane framework.",
+				"Coro’s architecture combines local building traditions with Spanish Mudéjar and later Dutch influences."
+			],
+			"it": [
+				"Coro fu fondata nel 1527 con il nome Santa Ana de Coro.",
+				"Gli edifici storici di Coro usano mattoni crudi, terra battuta e bahareque, una struttura di legno o canne riempita di terra.",
+				"L’architettura di Coro combina tradizioni costruttive locali con influenze mudéjar spagnole e, più tardi, olandesi."
+			],
+			"de": [
+				"Coro wurde 1527 unter dem Namen Santa Ana de Coro gegründet.",
+				"Coros historische Bauten verwenden Lehmziegel, Stampflehm und Bahareque, eine mit Erde gefüllte Holz- oder Rohrkonstruktion.",
+				"Coros Architektur verbindet örtliche Bautraditionen mit spanischen Mudéjar- und späteren niederländischen Einflüssen."
+			]
+		}
+	},
+	"porlamar": {
+		"city": {
+			"en": [
+				"Porlamar’s name developed from Pueblo de la Mar, an older name associated with the settlement.",
+				"The Francisco Narváez Museum of Contemporary Art opened in Porlamar in 1979.",
+				"Porlamar’s La Puntilla lighthouse was built in 1895 to support the town’s maritime commerce."
+			],
+			"it": [
+				"Il nome Porlamar si sviluppò da Pueblo de la Mar, un nome più antico associato all’insediamento.",
+				"Il Museo d’arte contemporanea Francisco Narváez aprì a Porlamar nel 1979.",
+				"Il faro La Puntilla di Porlamar fu costruito nel 1895 per sostenere il commercio marittimo cittadino."
+			],
+			"de": [
+				"Porlamars Name entwickelte sich aus Pueblo de la Mar, einer älteren Bezeichnung der Siedlung.",
+				"Das Francisco-Narváez-Museum für zeitgenössische Kunst wurde 1979 in Porlamar eröffnet.",
+				"Porlamars Leuchtturm La Puntilla wurde 1895 zur Unterstützung des Seehandels der Stadt gebaut."
+			]
+		}
+	},
+	"maracaibo": {
+		"city": {
+			"en": [
+				"Maracaibo’s lasting colonial settlement was established in 1574 under the name Nueva Zamora.",
+				"Teatro Baralt hosted a landmark screening of early Venezuelan films on 28 January 1897.",
+				"The Basilica of Our Lady of Chiquinquirá preserves a small wooden image venerated as La Chinita."
+			],
+			"it": [
+				"L’insediamento coloniale stabile di Maracaibo fu costituito nel 1574 con il nome Nueva Zamora.",
+				"Il Teatro Baralt ospitò una storica proiezione di primi film venezuelani il 28 gennaio 1897.",
+				"La Basilica di Nostra Signora di Chiquinquirá conserva una piccola immagine lignea venerata come La Chinita."
+			],
+			"de": [
+				"Maracaibos dauerhafte Kolonialsiedlung entstand 1574 unter dem Namen Nueva Zamora.",
+				"Das Teatro Baralt zeigte am 28. Januar 1897 in einer bedeutenden Vorführung frühe venezolanische Filme.",
+				"Die Basilika Unserer Lieben Frau von Chiquinquirá bewahrt ein kleines hölzernes Bildnis, das als La Chinita verehrt wird."
+			]
+		}
+	},
+	"carupano": {
+		"city": {
+			"en": [
+				"Carúpano marks its foundation from a 1647 order to build a church dedicated to Saint Rose.",
+				"In Carúpano in June 1816, Bolívar issued a proclamation offering freedom to enslaved people who joined the patriot forces.",
+				"Carúpano’s carnival is known for street parades, decorated floats and musical celebrations."
+			],
+			"it": [
+				"Carúpano fa risalire la propria fondazione a un ordine del 1647 di costruire una chiesa dedicata a santa Rosa.",
+				"A Carúpano, nel giugno 1816, Bolívar emanò un proclama che offriva la libertà agli schiavi che si univano alle forze patriote.",
+				"Il carnevale di Carúpano è conosciuto per le sfilate di strada, i carri decorati e le celebrazioni musicali."
+			],
+			"de": [
+				"Carúpano datiert seine Gründung auf eine Anordnung von 1647 zum Bau einer der heiligen Rosa geweihten Kirche.",
+				"Im Juni 1816 erließ Bolívar in Carúpano eine Proklamation, die versklavten Menschen bei Eintritt in die patriotischen Truppen Freiheit anbot.",
+				"Carúpanos Karneval ist für Straßenumzüge, geschmückte Festwagen und musikalische Feiern bekannt."
+			]
+		}
+	},
+	"maiquetia": {
+		"city": {
+			"en": [
+				"Maiquetía’s colonial foundation dates to 1670, when a church already served the settlement.",
+				"Maiquetía’s Plaza Jerusalén includes a Christ sculpture and Stations of the Cross reliefs made by the Paris firm La Statue Religieuse.",
+				"At nearby Simón Bolívar Airport, Carlos Cruz-Diez created the monumental colour installation Ambientación de Color Aditivo in 1974."
+			],
+			"it": [
+				"La fondazione coloniale di Maiquetía risale al 1670, quando una chiesa serviva già l’insediamento.",
+				"La Plaza Jerusalén di Maiquetía comprende una scultura di Cristo e rilievi della Via Crucis realizzati dalla ditta parigina La Statue Religieuse.",
+				"Nel vicino aeroporto Simón Bolívar, Carlos Cruz-Diez realizzò nel 1974 la monumentale installazione cromatica Ambientación de Color Aditivo."
+			],
+			"de": [
+				"Maiquetías Kolonialgründung geht auf 1670 zurück, als die Siedlung bereits eine Kirche besaß.",
+				"Maiquetías Plaza Jerusalén besitzt eine Christusfigur und Kreuzwegreliefs der Pariser Firma La Statue Religieuse.",
+				"Am nahen Flughafen Simón Bolívar schuf Carlos Cruz-Diez 1974 die monumentale Farbinstallation Ambientación de Color Aditivo."
+			]
+		}
+	},
+	"puerto-cabello": {
+		"city": {
+			"en": [
+				"In 1811, Puerto Cabello received the official title of city under the name San Juan Bautista de Puerto Cabello.",
+				"The eighteenth-century Castillo San Felipe later served as a prison for opponents of Juan Vicente Gómez.",
+				"Fortín Solano, built in the eighteenth century, survives as part of Puerto Cabello’s former defensive system."
+			],
+			"it": [
+				"Nel 1811 Puerto Cabello ricevette ufficialmente il titolo di città con il nome San Juan Bautista de Puerto Cabello.",
+				"Il settecentesco Castillo San Felipe fu in seguito usato come carcere per gli oppositori di Juan Vicente Gómez.",
+				"Il Fortín Solano, costruito nel Settecento, sopravvive come parte dell’antico sistema difensivo di Puerto Cabello."
+			],
+			"de": [
+				"1811 erhielt Puerto Cabello offiziell den Stadttitel unter dem Namen San Juan Bautista de Puerto Cabello.",
+				"Das im 18. Jahrhundert errichtete Castillo San Felipe diente später als Gefängnis für Gegner von Juan Vicente Gómez.",
+				"Der im 18. Jahrhundert erbaute Fortín Solano ist als Teil des früheren Verteidigungssystems Puerto Cabellos erhalten."
+			]
+		}
+	},
+	"cumana": {
+		"city": {
+			"en": [
+				"Cumaná bore the colonial names Nueva Toledo and Nueva Córdoba before its original name was restored in 1569.",
+				"Antonio José de Sucre, a leading independence commander and later president of Bolivia, was born in Cumaná in 1795.",
+				"Castillo San Antonio de la Eminencia was built in the seventeenth century to defend Cumaná."
+			],
+			"it": [
+				"Cumaná portò i nomi coloniali Nueva Toledo e Nueva Córdoba prima che il nome originale fosse ripristinato nel 1569.",
+				"Antonio José de Sucre, comandante delle guerre d’indipendenza e poi presidente della Bolivia, nacque a Cumaná nel 1795.",
+				"Il Castillo San Antonio de la Eminencia fu costruito nel Seicento per difendere Cumaná."
+			],
+			"de": [
+				"Cumaná trug die Kolonialnamen Nueva Toledo und Nueva Córdoba, bevor 1569 der ursprüngliche Name wiederhergestellt wurde.",
+				"Antonio José de Sucre, ein führender Unabhängigkeitskämpfer und späterer Präsident Boliviens, wurde 1795 in Cumaná geboren.",
+				"Das Castillo San Antonio de la Eminencia wurde im 17. Jahrhundert zur Verteidigung Cumanás erbaut."
+			]
+		}
+	},
+	"cabimas": {
+		"city": {
+			"en": [
+				"Cabimas traces its colonial origins to the Capuchin mission of San Ambrosio de Punta de Piedra, established in 1758.",
+				"The Barroso II oil well erupted at Cabimas in December 1922, dramatically accelerating interest in Venezuela’s oilfields.",
+				"Cabimas celebrates Saint Benedict of Palermo with processions accompanied by chimbángueles drums."
+			],
+			"it": [
+				"Cabimas fa risalire le proprie origini coloniali alla missione cappuccina di San Ambrosio de Punta de Piedra, fondata nel 1758.",
+				"Il pozzo petrolifero Barroso II eruttò a Cabimas nel dicembre 1922, aumentando enormemente l’interesse per i giacimenti venezuelani.",
+				"Cabimas celebra san Benedetto da San Fratello con processioni accompagnate dai tamburi chimbángueles."
+			],
+			"de": [
+				"Cabimas führt seine kolonialen Ursprünge auf die 1758 gegründete Kapuzinermission San Ambrosio de Punta de Piedra zurück.",
+				"Der Ölbrunnen Barroso II brach im Dezember 1922 bei Cabimas aus und verstärkte das Interesse an Venezuelas Ölfeldern enorm.",
+				"Cabimas feiert den heiligen Benedikt von San Fratello mit Prozessionen, die von Chimbángueles-Trommeln begleitet werden."
+			]
+		}
+	},
+	"los-teques": {
+		"city": {
+			"en": [
+				"Los Teques was formally established as a town in 1777 after a visit by Bishop Mariano Martí.",
+				"The Great Venezuela Railway linked Los Teques with Caracas by the early twentieth century.",
+				"Gustavo Knoop, a railway director, created the town’s Knoop Park with native and introduced plants."
+			],
+			"it": [
+				"Los Teques fu formalmente costituita come città nel 1777 dopo una visita del vescovo Mariano Martí.",
+				"La Gran Ferrovia del Venezuela collegava Los Teques a Caracas già all’inizio del Novecento.",
+				"Gustavo Knoop, dirigente ferroviario, creò il parco Knoop cittadino con piante autoctone e introdotte."
+			],
+			"de": [
+				"Los Teques wurde 1777 nach einem Besuch von Bischof Mariano Martí offiziell als Stadt eingerichtet.",
+				"Die Große Venezuela-Eisenbahn verband Los Teques bereits im frühen 20. Jahrhundert mit Caracas.",
+				"Der Eisenbahndirektor Gustavo Knoop schuf den städtischen Knoop-Park mit heimischen und eingeführten Pflanzen."
+			]
+		}
+	},
+	"maracay": {
+		"city": {
+			"en": [
+				"Maracay was established as the parish of San José de Maracay in 1701.",
+				"Maracay’s Aeronautical Museum occupies part of the old airfield and preserves a hangar imported from France in 1920.",
+				"Carlos Raúl Villanueva designed Maracay’s bullring, the Maestranza, which opened in 1933."
+			],
+			"it": [
+				"Maracay fu costituita come parrocchia di San José de Maracay nel 1701.",
+				"Il Museo aeronautico di Maracay occupa parte del vecchio campo d’aviazione e conserva un hangar importato dalla Francia nel 1920.",
+				"Carlos Raúl Villanueva progettò l’arena taurina di Maracay, la Maestranza, inaugurata nel 1933."
+			],
+			"de": [
+				"Maracay wurde 1701 als Pfarrei San José de Maracay eingerichtet.",
+				"Maracays Luftfahrtmuseum liegt auf einem Teil des alten Flugplatzes und bewahrt einen 1920 aus Frankreich eingeführten Hangar.",
+				"Carlos Raúl Villanueva entwarf Maracays Stierkampfarena Maestranza, die 1933 eröffnet wurde."
+			]
+		}
+	},
+	"valencia": {
+		"city": {
+			"en": [
+				"Valencia was known in colonial times as Nueva Valencia del Rey.",
+				"Casa Páez preserves Pedro Castillo’s murals depicting episodes from Venezuela’s independence battles.",
+				"Valencia’s Capitolio houses Arturo Michelena’s painting Bolívar en Carabobo, installed there in 1895."
+			],
+			"it": [
+				"Valencia era conosciuta in epoca coloniale come Nueva Valencia del Rey.",
+				"La Casa Páez conserva pitture murali di Pedro Castillo che raffigurano episodi delle battaglie per l’indipendenza venezuelana.",
+				"Il Capitolio di Valencia ospita il dipinto Bolívar en Carabobo di Arturo Michelena, collocato lì nel 1895."
+			],
+			"de": [
+				"Valencia war in der Kolonialzeit als Nueva Valencia del Rey bekannt.",
+				"Die Casa Páez bewahrt Wandmalereien Pedro Castillos mit Episoden aus Venezuelas Unabhängigkeitskämpfen.",
+				"Valencias Capitolio beherbergt Arturo Michelenas Gemälde Bolívar en Carabobo, das dort 1895 aufgestellt wurde."
+			]
+		}
+	},
+	"carora": {
+		"city": {
+			"en": [
+				"Carora’s colonial settlement bore the names Nuestra Señora de la Madre de Dios de Carora and later El Portillo de Carora.",
+				"Carora’s seventeenth-century Cathedral of Saint John the Baptist preserves a wooden ceiling and an elaborate main altar.",
+				"The Alirio Díaz Foundation in Carora preserves the guitarist’s instruments, recordings and musical archive."
+			],
+			"it": [
+				"L’insediamento coloniale di Carora portò i nomi Nuestra Señora de la Madre de Dios de Carora e, in seguito, El Portillo de Carora.",
+				"La seicentesca Cattedrale di San Giovanni Battista di Carora conserva un soffitto ligneo e un elaborato altare maggiore.",
+				"La Fondazione Alirio Díaz di Carora conserva strumenti, registrazioni e archivio musicale del chitarrista."
+			],
+			"de": [
+				"Caroras Kolonialsiedlung trug die Namen Nuestra Señora de la Madre de Dios de Carora und später El Portillo de Carora.",
+				"Caroras Kathedrale Johannes des Täufers aus dem 17. Jahrhundert bewahrt eine Holzdecke und einen aufwendigen Hauptaltar.",
+				"Die Alirio-Díaz-Stiftung in Carora bewahrt Instrumente, Aufnahmen und das Musikarchiv des Gitarristen."
+			]
+		}
+	},
+	"puerto-la-cruz": {
+		"city": {
+			"en": [
+				"Puerto La Cruz was formerly known as Puerto de la Santa Cruz.",
+				"Puerto La Cruz’s waterfront promenade, formerly Paseo Colón, is now called Paseo de la Cruz y el Mar.",
+				"A municipal glass-fragment mural at a Puerto La Cruz flyover depicts fishers and Our Lady of Amparo, reflecting local history."
+			],
+			"it": [
+				"Puerto La Cruz era precedentemente conosciuta come Puerto de la Santa Cruz.",
+				"Il lungomare di Puerto La Cruz, un tempo Paseo Colón, si chiama oggi Paseo de la Cruz y el Mar.",
+				"Un murale comunale di frammenti di vetro presso un cavalcavia di Puerto La Cruz raffigura pescatori e Nostra Signora di Amparo, richiamando la storia locale."
+			],
+			"de": [
+				"Puerto La Cruz war früher als Puerto de la Santa Cruz bekannt.",
+				"Puerto La Cruz’ Uferpromenade, früher Paseo Colón, heißt heute Paseo de la Cruz y el Mar.",
+				"Ein städtisches Wandbild aus Glasfragmenten an einer Überführung in Puerto La Cruz zeigt Fischer und Unsere Liebe Frau von Amparo als Motive der Ortsgeschichte."
+			]
+		}
+	},
+	"barcelona": {
+		"city": {
+			"en": [
+				"Barcelona was founded in 1638 as Nueva Barcelona del Cerro Santo by the Catalan colonist Joan Orpí.",
+				"Barcelona’s Casa Fuerte was a Franciscan convent converted into a republican stronghold during the independence war.",
+				"The colonial Cathedral of Saint Christopher was completed in 1773 after construction was interrupted by an earthquake."
+			],
+			"it": [
+				"Barcelona fu fondata nel 1638 come Nueva Barcelona del Cerro Santo dal colono catalano Joan Orpí.",
+				"La Casa Fuerte di Barcelona era un convento francescano trasformato in roccaforte repubblicana durante la guerra d’indipendenza.",
+				"La Cattedrale coloniale di San Cristoforo fu completata nel 1773 dopo che un terremoto ne aveva interrotto la costruzione."
+			],
+			"de": [
+				"Barcelona wurde 1638 vom katalanischen Kolonisten Joan Orpí als Nueva Barcelona del Cerro Santo gegründet.",
+				"Barcelonas Casa Fuerte war ein Franziskanerkloster, das im Unabhängigkeitskrieg in eine republikanische Festung umgewandelt wurde.",
+				"Die koloniale Kathedrale des heiligen Christophorus wurde 1773 vollendet, nachdem ein Erdbeben den Bau unterbrochen hatte."
+			]
+		}
+	},
+	"ocumare-del-tuy": {
+		"city": {
+			"en": [
+				"Ocumare del Tuy’s colonial church of San Diego de Alcalá began construction in 1693.",
+				"Ocumare del Tuy served as Miranda’s state capital from 1904 to 1927.",
+				"The local Burra Raíces de Ocumare tradition features a dancer in a colourful donkey costume, popularised by Óscar Machado."
+			],
+			"it": [
+				"La costruzione della chiesa coloniale di San Diego de Alcalá a Ocumare del Tuy iniziò nel 1693.",
+				"Ocumare del Tuy fu capoluogo dello stato di Miranda dal 1904 al 1927.",
+				"La tradizione locale della Burra Raíces de Ocumare presenta un danzatore con un variopinto costume da asina, reso popolare da Óscar Machado."
+			],
+			"de": [
+				"Der Bau der kolonialen Kirche San Diego de Alcalá in Ocumare del Tuy begann 1693.",
+				"Ocumare del Tuy war von 1904 bis 1927 Hauptstadt des Bundesstaats Miranda.",
+				"Bei der örtlichen Tradition Burra Raíces de Ocumare tanzt eine Person in einem farbenfrohen Eselskostüm, das Óscar Machado bekannt machte."
+			]
+		}
+	},
+	"barquisimeto": {
+		"city": {
+			"en": [
+				"Barquisimeto was founded in 1552 under the name Nueva Segovia de Barquisimeto.",
+				"The Flor de Venezuela in Barquisimeto originally served as Venezuela’s pavilion at the Hannover World Expo in 2000.",
+				"Carlos Cruz-Diez’s radial sculpture Homenaje al Sol stands at Barquisimeto’s Las Trinitarias roundabout."
+			],
+			"it": [
+				"Barquisimeto fu fondata nel 1552 con il nome Nueva Segovia de Barquisimeto.",
+				"La Flor de Venezuela di Barquisimeto fu in origine il padiglione venezuelano all’Esposizione universale di Hannover del 2000.",
+				"La scultura radiale Homenaje al Sol di Carlos Cruz-Diez si trova nella rotatoria Las Trinitarias di Barquisimeto."
+			],
+			"de": [
+				"Barquisimeto wurde 1552 unter dem Namen Nueva Segovia de Barquisimeto gegründet.",
+				"Die Flor de Venezuela in Barquisimeto diente ursprünglich als venezolanischer Pavillon bei der Weltausstellung 2000 in Hannover.",
+				"Carlos Cruz-Diez’ radiale Skulptur Homenaje al Sol steht am Kreisverkehr Las Trinitarias in Barquisimeto."
+			]
+		}
+	},
+	"maturin": {
+		"city": {
+			"en": [
+				"Maturín’s mission of San Simón y Judas Tadeo was established by the Capuchin Lucas de Zaragoza in 1760.",
+				"Juana Ramírez, remembered as La Avanzadora, joined the women who defended Maturín in 1813.",
+				"The Church of San Simón, built in the 1880s, uses pointed Gothic-style arches and a central façade tower."
+			],
+			"it": [
+				"La missione di San Simón y Judas Tadeo di Maturín fu fondata dal cappuccino Lucas de Zaragoza nel 1760.",
+				"Juana Ramírez, ricordata come La Avanzadora, partecipò con altre donne alla difesa di Maturín nel 1813.",
+				"La chiesa di San Simón, costruita negli anni Ottanta dell’Ottocento, presenta archi a sesto acuto e una torre al centro della facciata."
+			],
+			"de": [
+				"Maturíns Mission San Simón y Judas Tadeo wurde 1760 vom Kapuziner Lucas de Zaragoza gegründet.",
+				"Juana Ramírez, als La Avanzadora bekannt, gehörte zu den Frauen, die Maturín 1813 verteidigten.",
+				"Die in den 1880er-Jahren erbaute Kirche San Simón besitzt gotische Spitzbögen und einen mittleren Fassadenturm."
+			]
+		}
+	},
+	"acarigua": {
+		"city": {
+			"en": [
+				"The explorer Nicolás Federmann recorded Acarigua under the name Hacarygua in 1530.",
+				"The colonial mission town of San Miguel Arcángel de Acarigua was established in 1620.",
+				"The Acarigua-Araure Museum of Art occupies the former Club Páez and focuses on contemporary art."
+			],
+			"it": [
+				"L’esploratore Nicolás Federmann registrò Acarigua con il nome Hacarygua nel 1530.",
+				"Il centro missionario coloniale di San Miguel Arcángel de Acarigua fu costituito nel 1620.",
+				"Il Museo d’arte Acarigua-Araure occupa l’ex Club Páez ed è dedicato all’arte contemporanea."
+			],
+			"de": [
+				"Der Entdecker Nicolás Federmann verzeichnete Acarigua 1530 unter dem Namen Hacarygua.",
+				"Die koloniale Missionsstadt San Miguel Arcángel de Acarigua wurde 1620 eingerichtet.",
+				"Das Kunstmuseum Acarigua-Araure befindet sich im ehemaligen Club Páez und widmet sich zeitgenössischer Kunst."
+			]
+		}
+	},
+	"anaco": {
+		"city": {
+			"en": [
+				"Anaco grew rapidly around oil-company installations established in 1944, with workers settling outside the formal camps.",
+				"Antonio Márquez founded Anaco’s Santos Luzardo Institute in 1958 to provide local secondary education.",
+				"Argenis Marcano’s photographic collection records Anaco’s early streets, public events and community life."
+			],
+			"it": [
+				"Anaco crebbe rapidamente intorno agli impianti petroliferi installati nel 1944, con lavoratori che si insediavano fuori dai campi aziendali.",
+				"Antonio Márquez fondò l’Istituto Santos Luzardo di Anaco nel 1958 per offrire l’istruzione secondaria nella città.",
+				"La raccolta fotografica di Argenis Marcano documenta le prime strade di Anaco, gli eventi pubblici e la vita comunitaria."
+			],
+			"de": [
+				"Anaco wuchs rasch um 1944 errichtete Anlagen der Ölgesellschaften, wobei sich Arbeiter außerhalb der offiziellen Firmenlager ansiedelten.",
+				"Antonio Márquez gründete 1958 Anacos Institut Santos Luzardo, um vor Ort eine weiterführende Schulbildung anzubieten.",
+				"Argenis Marcanos Fotosammlung dokumentiert Anacos frühe Straßen, öffentliche Ereignisse und Gemeinschaftsleben."
+			]
+		}
+	},
+	"valera": {
+		"city": {
+			"en": [
+				"Valera takes its name from the colonial landholder Marcos Valera.",
+				"Valera’s Church of Saint John the Baptist replaced an older church demolished in 1927.",
+				"A scientific study identified a Cretaceous Xiphactinus fish fossil in the collection of Valera’s Tulene Bertoni Museum."
+			],
+			"it": [
+				"Valera prende il nome dal proprietario terriero coloniale Marcos Valera.",
+				"La chiesa di San Giovanni Battista di Valera sostituì un tempio più antico demolito nel 1927.",
+				"Uno studio scientifico identificò un fossile cretaceo del pesce Xiphactinus nella collezione del Museo Tulene Bertoni di Valera."
+			],
+			"de": [
+				"Valera ist nach dem kolonialen Landbesitzer Marcos Valera benannt.",
+				"Valeras Kirche Johannes des Täufers ersetzte eine ältere, 1927 abgerissene Kirche.",
+				"Eine wissenschaftliche Studie identifizierte ein kreidezeitliches Fischfossil der Gattung Xiphactinus in der Sammlung von Valeras Tulene-Bertoni-Museum."
+			]
+		}
+	},
+	"guanare": {
+		"city": {
+			"en": [
+				"Guanare was founded in 1591 as Espíritu Santo del Valle de Guanaguanare.",
+				"Guanare’s cathedral preserves an elaborate Baroque altarpiece carved by Pantaleón José Quiñones and dated 1739.",
+				"The Inés Mercedes Gómez Álvarez Museum preserves a colonial treasury chest once used for tobacco-sale revenues."
+			],
+			"it": [
+				"Guanare fu fondata nel 1591 con il nome Espíritu Santo del Valle de Guanaguanare.",
+				"La cattedrale di Guanare conserva un elaborato retablo barocco scolpito da Pantaleón José Quiñones e datato 1739.",
+				"Il Museo Inés Mercedes Gómez Álvarez conserva una cassa del tesoro coloniale un tempo usata per i proventi della vendita del tabacco."
+			],
+			"de": [
+				"Guanare wurde 1591 als Espíritu Santo del Valle de Guanaguanare gegründet.",
+				"Guanares Kathedrale bewahrt einen aufwendigen Barockaltar von Pantaleón José Quiñones mit der Jahreszahl 1739.",
+				"Das Inés-Mercedes-Gómez-Álvarez-Museum bewahrt eine koloniale Schatztruhe, in der einst Einnahmen aus Tabakverkäufen aufbewahrt wurden."
+			]
+		}
+	},
+	"calabozo": {
+		"city": {
+			"en": [
+				"Calabozo was founded in 1724 under the name Villa de Todos los Santos de Calabozo.",
+				"In 1800, Humboldt encountered locally made electrical machines built by Carlos del Pozo in Calabozo.",
+				"Calabozo’s Cathedral of All Saints is an important example of Venezuelan Baroque church architecture."
+			],
+			"it": [
+				"Calabozo fu fondata nel 1724 con il nome Villa de Todos los Santos de Calabozo.",
+				"Nel 1800 Humboldt vide a Calabozo macchine elettriche costruite localmente da Carlos del Pozo.",
+				"La Cattedrale di Tutti i Santi di Calabozo è un importante esempio dell’architettura religiosa barocca venezuelana."
+			],
+			"de": [
+				"Calabozo wurde 1724 unter dem Namen Villa de Todos los Santos de Calabozo gegründet.",
+				"1800 begegnete Humboldt in Calabozo elektrischen Maschinen, die Carlos del Pozo vor Ort gebaut hatte.",
+				"Calabozos Allerheiligenkathedrale ist ein bedeutendes Beispiel venezolanischer barocker Kirchenarchitektur."
+			]
+		}
+	},
+	"el-tigre": {
+		"city": {
+			"en": [
+				"El Tigre dates its foundation to the start of drilling at the Oficina No.1 oil well in February 1933.",
+				"Miguel Otero Silva’s 1961 novel Oficina número 1 recounts the emergence of an oil town inspired by El Tigre.",
+				"El Tigre’s Museum of Popular Culture has collected miniature Nativity scenes made from materials including walnut shells and matchsticks."
+			],
+			"it": [
+				"El Tigre fa risalire la propria fondazione all’inizio della perforazione del pozzo petrolifero Oficina n.1 nel febbraio 1933.",
+				"Il romanzo Oficina número 1 di Miguel Otero Silva, del 1961, racconta la nascita di una città petrolifera ispirata a El Tigre.",
+				"Il Museo della cultura popolare di El Tigre ha raccolto presepi in miniatura realizzati con materiali tra cui gusci di noce e fiammiferi."
+			],
+			"de": [
+				"El Tigre datiert seine Gründung auf den Beginn der Bohrung am Ölbrunnen Oficina Nr. 1 im Februar 1933.",
+				"Miguel Otero Silvas Roman Oficina número 1 von 1961 erzählt die Entstehung einer von El Tigre inspirierten Ölstadt.",
+				"El Tigres Museum für Volkskultur hat Miniaturkrippen aus Materialien wie Walnussschalen und Streichhölzern gesammelt."
+			]
+		}
+	},
+	"ciudad-guayana": {
+		"city": {
+			"en": [
+				"Ciudad Guayana was created in 1961 by uniting Puerto Ordaz and San Félix.",
+				"The Sidor steelworks produced its first steel in July 1962, helping shape Ciudad Guayana’s industrial identity.",
+				"La Llovizna Park includes its namesake waterfall and the El Danto lagoon."
+			],
+			"it": [
+				"Ciudad Guayana fu creata nel 1961 unendo Puerto Ordaz e San Félix.",
+				"Le acciaierie Sidor produssero il loro primo acciaio nel luglio 1962, contribuendo a definire l’identità industriale di Ciudad Guayana.",
+				"Il parco La Llovizna comprende la cascata omonima e la laguna El Danto."
+			],
+			"de": [
+				"Ciudad Guayana entstand 1961 durch den Zusammenschluss von Puerto Ordaz und San Félix.",
+				"Das Stahlwerk Sidor erzeugte im Juli 1962 seinen ersten Stahl und prägte damit Ciudad Guayanas industrielle Identität.",
+				"Der Park La Llovizna umfasst den namensgebenden Wasserfall und die Lagune El Danto."
+			]
+		}
+	},
+	"ciudad-bolivar": {
+		"city": {
+			"en": [
+				"Ciudad Bolívar was formerly Angostura and received its present name in 1846 in honour of Simón Bolívar.",
+				"The Congress of Angostura opened here in February 1819, with Bolívar delivering a major address.",
+				"The Jesús Soto Museum of Modern Art, designed by Carlos Raúl Villanueva, opened its first section in 1973."
+			],
+			"it": [
+				"Ciudad Bolívar si chiamava Angostura e ricevette il nome attuale nel 1846 in onore di Simón Bolívar.",
+				"Il Congresso di Angostura si aprì qui nel febbraio 1819, con un importante discorso di Bolívar.",
+				"Il Museo d’arte moderna Jesús Soto, progettato da Carlos Raúl Villanueva, inaugurò la prima sezione nel 1973."
+			],
+			"de": [
+				"Ciudad Bolívar hieß früher Angostura und erhielt 1846 seinen heutigen Namen zu Ehren Simón Bolívars.",
+				"Der Kongress von Angostura wurde hier im Februar 1819 mit einer bedeutenden Rede Bolívars eröffnet.",
+				"Der erste Teil des von Carlos Raúl Villanueva entworfenen Jesús-Soto-Museums für moderne Kunst wurde 1973 eröffnet."
+			]
+		}
+	},
+	"san-fernando-de-apure": {
+		"city": {
+			"en": [
+				"San Fernando de Apure’s name was chosen in 1788 in honour of the Spanish prince Fernando.",
+				"The Barbarito Palace was built in 1912 as a riverside commercial house with European architectural decoration.",
+				"San Fernando’s merchants exported heron feathers for the Parisian hat trade in the late nineteenth and early twentieth centuries."
+			],
+			"it": [
+				"Il nome San Fernando de Apure fu scelto nel 1788 in onore del principe spagnolo Fernando.",
+				"Il Palazzo Barbarito fu costruito nel 1912 come edificio commerciale sul fiume, con decorazioni architettoniche europee.",
+				"I mercanti di San Fernando esportavano piume di airone per i cappellai parigini tra la fine dell’Ottocento e l’inizio del Novecento."
+			],
+			"de": [
+				"San Fernando de Apures Name wurde 1788 zu Ehren des spanischen Prinzen Fernando gewählt.",
+				"Der Barbarito-Palast wurde 1912 als Handelshaus am Fluss mit europäischen Architekturverzierungen errichtet.",
+				"San Fernandos Kaufleute exportierten im späten 19. und frühen 20. Jahrhundert Reiherfedern für die Pariser Hutmode."
+			]
+		}
+	},
+	"san-cristobal": {
+		"city": {
+			"en": [
+				"San Cristóbal was founded by Juan Maldonado in 1561 as a stopping place on the route between Pamplona and Mérida.",
+				"San Cristóbal’s Ateneo del Táchira began in 1907 as the Salón de Lectura literary society.",
+				"The San Sebastián fair honours the city’s patron saint with religious celebrations, floats, music and livestock exhibitions."
+			],
+			"it": [
+				"San Cristóbal fu fondata da Juan Maldonado nel 1561 come tappa sulla via tra Pamplona e Mérida.",
+				"L’Ateneo del Táchira di San Cristóbal nacque nel 1907 come società letteraria Salón de Lectura.",
+				"La fiera di San Sebastián onora il patrono cittadino con celebrazioni religiose, carri, musica ed esposizioni di bestiame."
+			],
+			"de": [
+				"San Cristóbal wurde 1561 von Juan Maldonado als Rastort auf dem Weg zwischen Pamplona und Mérida gegründet.",
+				"San Cristóbals Ateneo del Táchira entstand 1907 als literarische Gesellschaft Salón de Lectura.",
+				"Die San-Sebastián-Messe ehrt den Stadtpatron mit religiösen Feiern, Festwagen, Musik und Viehausstellungen."
+			]
+		}
+	}
+}

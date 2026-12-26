@@ -1,0 +1,309 @@
+{
+	"leeuwarden": {
+		"kind": "city",
+		"population": 125778,
+		"populationRank": 10,
+		"region": "Friesland",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Probably \"the settlement by the sheltered place\", though the lion in its name and arms is a later folk reading.",
+				"Mata Hari was born here in 1876, and M. C. Escher in 1898.",
+				"Its Oldehove tower leans like Pisa’s and was abandoned unfinished in 1533 when it started to tilt."
+			],
+			"it": [
+				"Probabilmente \"l’insediamento presso il luogo riparato\", anche se il leone nel nome e nello stemma è una lettura popolare più tarda.",
+				"Qui nacquero Mata Hari, nel 1876, e M. C. Escher, nel 1898.",
+				"La sua torre Oldehove pende come quella di Pisa e fu abbandonata incompiuta nel 1533, quando cominciò a inclinarsi."
+			],
+			"de": [
+				"Wahrscheinlich „die Siedlung am geschützten Ort“, auch wenn der Löwe in Namen und Wappen eine spätere volkstümliche Deutung ist.",
+				"Mata Hari wurde hier 1876 geboren, und M. C. Escher 1898.",
+				"Ihr Turm Oldehove neigt sich wie der von Pisa und wurde 1533 unvollendet aufgegeben, als er sich zu neigen begann."
+			]
+		}
+	},
+	"groningen": {
+		"kind": "city",
+		"population": 216688,
+		"populationRank": 7,
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"A document from 1040 records the city of Groningen as Cruoninga.",
+				"The University of Groningen was founded in the city of Groningen in 1614.",
+				"Aletta Jacobs was admitted to the University of Groningen in 1871.",
+				"The Groninger Museum’s postmodern building in the city of Groningen opened in 1994."
+			],
+			"it": [
+				"Un documento del 1040 nomina la città di Groningen come Cruoninga.",
+				"L’Università di Groningen fu fondata nella città di Groningen nel 1614.",
+				"Aletta Jacobs fu ammessa all’Università di Groningen nel 1871.",
+				"L’edificio postmoderno del Groninger Museum nella città di Groningen aprì nel 1994."
+			],
+			"de": [
+				"Eine Urkunde von 1040 nennt die Stadt Groningen Cruoninga.",
+				"Die Universität Groningen wurde 1614 in der Stadt Groningen gegründet.",
+				"Aletta Jacobs wurde 1871 zum Studium an der Universität Groningen zugelassen.",
+				"Der postmoderne Bau des Groninger Museums in der Stadt Groningen eröffnete 1994."
+			]
+		}
+	},
+	"zwolle": {
+		"kind": "city",
+		"population": 111805,
+		"populationRank": 12,
+		"region": "Overijssel",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From an old word meaning \"swelling\" or a rise of dry ground in the marsh.",
+				"Its star-shaped fortifications survive as a moat and park ring around the old town.",
+				"Thomas à Kempis, who wrote The Imitation of Christ, the most-read Christian book after the Bible, lived just outside it."
+			],
+			"it": [
+				"Da un’antica parola che significa \"rigonfiamento\", o un rialzo di terra asciutta nella palude.",
+				"Delle sue fortificazioni a stella restano un fossato e un anello di parchi attorno al centro storico.",
+				"Tommaso da Kempis, autore dell’Imitazione di Cristo, il libro cristiano più letto dopo la Bibbia, visse appena fuori città."
+			],
+			"de": [
+				"Von einem alten Wort für „Schwellung“ oder eine Erhebung trockenen Landes im Sumpf.",
+				"Ihre sternförmigen Befestigungen sind als Graben- und Parkring um die Altstadt erhalten.",
+				"Thomas von Kempen, der „Die Nachfolge Christi“ schrieb, nach der Bibel das meistgelesene christliche Buch, lebte unmittelbar vor der Stadt."
+			]
+		}
+	},
+	"haarlem": {
+		"kind": "city",
+		"population": 349957,
+		"populationRank": 6,
+		"region": "Noord-Holland",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From haria-lo-heim, roughly \"settlement on a wooded dune\" — and New York’s Harlem is named after it.",
+				"The Dutch tulip mania of the 1630s centred on this town, where a single bulb briefly cost more than a house.",
+				"Frans Hals lived and painted here, and its Teylers Museum of 1784 is the oldest museum in the Netherlands."
+			],
+			"it": [
+				"Da haria-lo-heim, all’incirca \"insediamento su una duna boscosa\": e Harlem, a New York, prende il nome da qui.",
+				"La tulipomania olandese degli anni Trenta del Seicento ebbe il suo centro in questa città, dove per breve tempo un solo bulbo arrivò a costare più di una casa.",
+				"Frans Hals visse e dipinse qui, e il suo Teylers Museum, del 1784, è il museo più antico dei Paesi Bassi."
+			],
+			"de": [
+				"Von haria-lo-heim, ungefähr „Siedlung auf einer bewaldeten Düne“ – und Harlem in New York ist nach ihr benannt.",
+				"Die niederländische Tulpenmanie der 1630er-Jahre drehte sich um diese Stadt, in der eine einzige Zwiebel kurz mehr kostete als ein Haus.",
+				"Frans Hals lebte und malte hier, und ihr Teylers Museum von 1784 ist das älteste Museum der Niederlande."
+			]
+		}
+	},
+	"amsterdam": {
+		"kind": "city",
+		"population": 1031000,
+		"populationRank": 2,
+		"population1950": 851000,
+		"region": "Noord-Holland",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Dam on the Amstel\" — a dam built about 1270, which is literally where the city and its name began.",
+				"It is built on millions of wooden piles driven into the marsh, and has 165 canals dug in the 1600s, a UNESCO site.",
+				"The Dutch East India Company, founded here in 1602, was the first company to issue tradable shares."
+			],
+			"it": [
+				"\"Diga sull’Amstel\": una diga costruita verso il 1270, ed è letteralmente lì che nacquero la città e il suo nome.",
+				"È costruita su milioni di pali di legno piantati nella palude e ha 165 canali scavati nel Seicento, patrimonio UNESCO.",
+				"La Compagnia olandese delle Indie orientali, fondata qui nel 1602, fu la prima società a emettere azioni negoziabili."
+			],
+			"de": [
+				"„Damm an der Amstel“ – ein um 1270 gebauter Damm, an dem die Stadt und ihr Name buchstäblich begannen.",
+				"Sie ist auf Millionen Holzpfählen im Sumpf erbaut und hat 165 im 17. Jahrhundert gegrabene Grachten, ein UNESCO-Welterbe.",
+				"Die 1602 hier gegründete Niederländische Ostindien-Kompanie war die erste Gesellschaft, die handelbare Aktien ausgab."
+			]
+		}
+	},
+	"utrecht": {
+		"kind": "city",
+		"population": 640000,
+		"populationRank": 4,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The city of Utrecht preserves the Roman place name Traiectum in its name.",
+				"The Dom Tower in the city of Utrecht stands about 112 metres tall.",
+				"Rietveld’s Schröder House in the city of Utrecht was completed in 1924.",
+				"A severe storm destroyed the nave of Utrecht Cathedral in 1674."
+			],
+			"it": [
+				"Il nome della città di Utrecht conserva il toponimo romano Traiectum.",
+				"La torre del duomo nella città di Utrecht è alta circa 112 metri.",
+				"La casa Schröder di Rietveld nella città di Utrecht fu completata nel 1924.",
+				"Una violenta tempesta distrusse la navata del duomo di Utrecht nel 1674."
+			],
+			"de": [
+				"Der Name der Stadt Utrecht bewahrt den römischen Ortsnamen Traiectum.",
+				"Der Domturm in der Stadt Utrecht ist etwa 112 Meter hoch.",
+				"Rietvelds Schröder-Haus in der Stadt Utrecht wurde 1924 fertiggestellt.",
+				"Ein schwerer Sturm zerstörte 1674 das Kirchenschiff des Utrechter Doms."
+			]
+		}
+	},
+	"den-haag": {
+		"kind": "city",
+		"population": 1406000,
+		"populationRank": 1,
+		"region": "Zuid-Holland",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"'s-Gravenhage, \"the count’s hedge\" — a hunting estate that became the seat of government.",
+				"It is the seat of parliament and the monarch but not the capital, which is a Dutch constitutional quirk.",
+				"The International Court of Justice sits here, which is why it is called the city of peace and justice."
+			],
+			"it": [
+				"’s-Gravenhage, \"la siepe del conte\": una tenuta di caccia diventata sede del governo.",
+				"È la sede del parlamento e del sovrano ma non la capitale: una stranezza della costituzione olandese.",
+				"Qui ha sede la Corte internazionale di giustizia, ed è per questo che la chiamano città della pace e della giustizia."
+			],
+			"de": [
+				"’s-Gravenhage, „die Hecke des Grafen“ – ein Jagdgut, das zum Regierungssitz wurde.",
+				"Sie ist Sitz von Parlament und Monarch, aber nicht die Hauptstadt, eine Eigenheit der niederländischen Verfassung.",
+				"Der Internationale Gerichtshof sitzt hier, weshalb sie die Stadt des Friedens und des Rechts genannt wird."
+			]
+		}
+	},
+	"arnhem": {
+		"kind": "city",
+		"population": 141674,
+		"populationRank": 8,
+		"region": "Gelderland",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From arn, an eagle, plus heim, a home — or from an older river name.",
+				"The 1944 airborne operation to take its bridge was the bridge too far; the battle destroyed much of the city.",
+				"Its open-air museum reassembles farmhouses and mills from across the country on one site."
+			],
+			"it": [
+				"Da arn, aquila, più heim, casa: oppure da un più antico nome di fiume.",
+				"L’operazione aviotrasportata del 1944 per conquistarne il ponte fu quella del \"ponte troppo lontano\"; la battaglia distrusse gran parte della città.",
+				"Il suo museo all’aperto rimonta in un unico luogo fattorie e mulini provenienti da tutto il paese."
+			],
+			"de": [
+				"Von arn, ein Adler, plus heim, ein Zuhause – oder von einem älteren Flussnamen.",
+				"Die Luftlandeoperation von 1944, um ihre Brücke zu nehmen, war die „Brücke zu weit“; die Schlacht zerstörte einen großen Teil der Stadt.",
+				"Ihr Freilichtmuseum baut Bauernhäuser und Mühlen aus dem ganzen Land an einem Ort wieder auf."
+			]
+		}
+	},
+	"rotterdam": {
+		"kind": "city",
+		"population": 1005000,
+		"populationRank": 3,
+		"population1950": 764000,
+		"region": "Zuid-Holland",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Dam on the Rotte\" — the same construction as Amsterdam, on a different river.",
+				"Its centre was flattened by bombing in May 1940, which is why it is the one Dutch city built in modern architecture.",
+				"It is Europe’s largest port and was the world’s busiest until 2004."
+			],
+			"it": [
+				"\"Diga sulla Rotte\": la stessa formazione di Amsterdam, su un altro fiume.",
+				"Il suo centro fu raso al suolo dai bombardamenti del maggio 1940, ed è per questo che è l’unica città olandese costruita in architettura moderna.",
+				"È il porto più grande d’Europa e fino al 2004 è stato il più trafficato del mondo."
+			],
+			"de": [
+				"„Damm an der Rotte“ – dieselbe Bildung wie Amsterdam, an einem anderen Fluss.",
+				"Ihr Zentrum wurde im Mai 1940 durch Bomben dem Erdboden gleichgemacht, weshalb sie die einzige niederländische Stadt in moderner Architektur ist.",
+				"Sie ist Europas größter Hafen und war bis 2004 der verkehrsreichste der Welt."
+			]
+		}
+	},
+	"s-hertogenbosch": {
+		"kind": "city",
+		"population": 134520,
+		"populationRank": 9,
+		"region": "Noord-Brabant",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"The duke’s forest\" — a hunting wood of the Duke of Brabant; the Dutch shorten it to Den Bosch.",
+				"Hieronymus Bosch was born, lived and died here and took his name from the town.",
+				"Its Binnendieze river runs under the houses and streets and can be toured by boat."
+			],
+			"it": [
+				"\"Il bosco del duca\": una riserva di caccia del duca di Brabante; gli olandesi lo abbreviano in Den Bosch.",
+				"Hieronymus Bosch vi nacque, vi visse e vi morì, e prese il nome dalla città.",
+				"Il Binnendieze, il suo fiume, scorre sotto le case e le strade e si può percorrere in barca."
+			],
+			"de": [
+				"„Der Wald des Herzogs“ – ein Jagdwald des Herzogs von Brabant; die Niederländer kürzen ihn zu Den Bosch ab.",
+				"Hieronymus Bosch wurde hier geboren, lebte und starb hier und nahm den Namen der Stadt an.",
+				"Ihre Binnendieze fließt unter Häusern und Straßen hindurch und kann mit dem Boot befahren werden."
+			]
+		}
+	},
+	"eindhoven": {
+		"kind": "city",
+		"population": 398053,
+		"populationRank": 5,
+		"region": "Noord-Brabant",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From \"eind\", the end, plus hoven, courtyards — the farms at the end of the settlement.",
+				"Philips was founded here in 1891 and made the town: it built housing, a stadium and a football club, PSV, for its workers.",
+				"Its Strijp-S district, the old Philips factory quarter, is now a design campus, and Dutch Design Week is held in the city every October."
+			],
+			"it": [
+				"Da \"eind\", la fine, più hoven, corti: le fattorie in fondo all’insediamento.",
+				"La Philips nacque qui nel 1891 e fece la città: costruì per i suoi operai case, uno stadio e una squadra di calcio, il PSV.",
+				"Il suo quartiere Strijp-S, l’ex zona industriale della Philips, è oggi un campus del design, e ogni ottobre la città ospita la Dutch Design Week."
+			],
+			"de": [
+				"Von „eind“, Ende, plus hoven, Höfe – die Höfe am Ende der Siedlung.",
+				"Philips wurde hier 1891 gegründet und machte die Stadt: Das Unternehmen baute Wohnungen, ein Stadion und einen Fußballverein, PSV, für seine Arbeiter.",
+				"Ihr Viertel Strijp-S, das alte Fabrikviertel von Philips, ist heute ein Designcampus, und die Dutch Design Week findet jeden Oktober in der Stadt statt."
+			]
+		}
+	},
+	"maastricht": {
+		"kind": "city",
+		"population": 122378,
+		"populationRank": 11,
+		"region": "Limburg",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Latin Mosae Trajectum, \"the crossing of the Meuse\" — the Roman ford.",
+				"The treaty signed here in 1992 created the European Union and the euro.",
+				"Its marl caves were quarried for two thousand years and hold 20,000 wall inscriptions and a wartime hiding place for the Night Watch."
+			],
+			"it": [
+				"Dal latino Mosae Trajectum, \"il passaggio della Mosa\": il guado romano.",
+				"Il trattato firmato qui nel 1992 diede vita all’Unione europea e all’euro.",
+				"Le sue grotte di marna, sfruttate come cave per duemila anni, conservano 20.000 iscrizioni murali e il nascondiglio in cui in tempo di guerra fu custodita la Ronda di notte."
+			],
+			"de": [
+				"Vom lateinischen Mosae Trajectum, „die Maasüberquerung“ – die römische Furt.",
+				"Der hier 1992 unterzeichnete Vertrag schuf die Europäische Union und den Euro.",
+				"Ihre Mergelhöhlen wurden zweitausend Jahre lang abgebaut und tragen 20.000 Wandinschriften und waren ein Versteck für die „Nachtwache“ im Krieg."
+			]
+		}
+	}
+}

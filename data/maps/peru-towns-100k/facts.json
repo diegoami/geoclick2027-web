@@ -1,0 +1,545 @@
+{
+	"tumbes": {
+		"kind": "city",
+		"population": 109223,
+		"populationRank": 22,
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Tumbes proclaimed its independence from Spain on 7 January 1821.",
+				"The city’s cathedral is dedicated to San Nicolás de Tolentino.",
+				"The Paseo de la Concordia beside the main square symbolises friendship between Peru and Ecuador."
+			],
+			"it": [
+				"Tumbes proclamò l’indipendenza dalla Spagna il 7 gennaio 1821.",
+				"La cattedrale della città è dedicata a San Nicolás de Tolentino.",
+				"Il Paseo de la Concordia, accanto alla piazza principale, simboleggia l’amicizia tra Perù ed Ecuador."
+			],
+			"de": [
+				"Tumbes erklärte am 7. Januar 1821 seine Unabhängigkeit von Spanien.",
+				"Die Kathedrale der Stadt ist San Nicolás de Tolentino geweiht.",
+				"Der Paseo de la Concordia neben dem Hauptplatz symbolisiert die Freundschaft zwischen Peru und Ecuador."
+			]
+		}
+	},
+	"iquitos": {
+		"kind": "city",
+		"population": 458729,
+		"populationRank": 6,
+		"region": "Loreto",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"It is the largest city in the world that cannot be reached by road, only by river or by air.",
+				"The rubber boom of the late 19th century made it rich, and left it tiled mansions.",
+				"Its Iron House, shipped in pieces from Europe, is often said to be the work of Gustave Eiffel, though this is doubtful."
+			],
+			"it": [
+				"È la città più grande del mondo che non si può raggiungere su strada, ma solo per fiume o in aereo.",
+				"Il boom della gomma alla fine dell’Ottocento la rese ricca, e le lasciò palazzi rivestiti di piastrelle.",
+				"La sua Casa di ferro, spedita a pezzi dall’Europa, è spesso attribuita a Gustave Eiffel, ma l’attribuzione è dubbia."
+			],
+			"de": [
+				"Sie ist die größte Stadt der Welt, die nicht über eine Straße erreichbar ist, sondern nur über den Fluss oder auf dem Luftweg.",
+				"Der Kautschukboom des späten 19. Jahrhunderts machte sie reich und hinterließ ihr gekachelte Villen.",
+				"Ihr Eisernes Haus, in Einzelteilen aus Europa verschifft, wird oft Gustave Eiffel zugeschrieben, obwohl das zweifelhaft ist."
+			]
+		}
+	},
+	"sullana": {
+		"kind": "city",
+		"population": 160789,
+		"populationRank": 16,
+		"region": "Piura",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Sullana was founded in 1783 by Bishop Baltasar Jaime Martínez Compañón.",
+				"The city stands on the Chira River and is nicknamed the Pearl of the Chira.",
+				"Its Puente Viejo, officially named Isaías Garrido Ugarte, connects Sullana with Marcavelica."
+			],
+			"it": [
+				"Sullana fu fondata nel 1783 dal vescovo Baltasar Jaime Martínez Compañón.",
+				"La città sorge sul fiume Chira ed è soprannominata la Perla del Chira.",
+				"Il suo Puente Viejo, ufficialmente intitolato a Isaías Garrido Ugarte, collega Sullana a Marcavelica."
+			],
+			"de": [
+				"Sullana wurde 1783 von Bischof Baltasar Jaime Martínez Compañón gegründet.",
+				"Die Stadt liegt am Fluss Chira und trägt den Beinamen Perle des Chira.",
+				"Ihr Puente Viejo, offiziell Isaías Garrido Ugarte genannt, verbindet Sullana mit Marcavelica."
+			]
+		}
+	},
+	"piura": {
+		"kind": "city",
+		"population": 396932,
+		"populationRank": 8,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"After several relocations, Piura was established at its present site on 15 August 1588.",
+				"Naval officer Miguel Grau, remembered for the Battle of Angamos, was born in Piura in 1834.",
+				"Piura’s Municipal Vicús Museum displays pre-Hispanic pottery, including vessels from the Vicús culture."
+			],
+			"it": [
+				"Dopo vari trasferimenti, Piura fu insediata nella sua posizione attuale il 15 agosto 1588.",
+				"L’ufficiale di marina Miguel Grau, ricordato per la battaglia di Angamos, nacque a Piura nel 1834.",
+				"Il Museo municipale Vicús di Piura espone ceramiche preispaniche, fra cui vasi della cultura Vicús."
+			],
+			"de": [
+				"Nach mehreren Verlegungen wurde Piura am 15. August 1588 an seinem heutigen Standort angesiedelt.",
+				"Der für die Schlacht von Angamos bekannte Marineoffizier Miguel Grau wurde 1834 in Piura geboren.",
+				"Piuras städtisches Vicús-Museum zeigt vorspanische Keramik, darunter Gefäße der Vicús-Kultur."
+			]
+		}
+	},
+	"chiclayo": {
+		"kind": "city",
+		"population": 596792,
+		"populationRank": 5,
+		"region": "Lambayeque",
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Chiclayo became a city and provincial capital in 1835.",
+				"Santa María Cathedral is one of the landmarks around the city’s central park.",
+				"The Mercado Modelo includes a section selling herbs and other materials used in traditional healing rituals."
+			],
+			"it": [
+				"Chiclayo divenne città e capoluogo provinciale nel 1835.",
+				"La cattedrale di Santa María è uno dei monumenti intorno al parco centrale della città.",
+				"Il Mercado Modelo comprende una sezione che vende erbe e altri materiali usati nei rituali di cura tradizionali."
+			],
+			"de": [
+				"Chiclayo wurde 1835 zur Stadt und Provinzhauptstadt erhoben.",
+				"Die Kathedrale Santa María gehört zu den Wahrzeichen am zentralen Park der Stadt.",
+				"Der Mercado Modelo umfasst eine Abteilung mit Kräutern und anderen Materialien für traditionelle Heilrituale."
+			]
+		}
+	},
+	"cajamarca": {
+		"kind": "city",
+		"population": 142665,
+		"populationRank": 19,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Spanish forces captured the Inca ruler Atahualpa in Cajamarca in November 1532.",
+				"The Cuarto del Rescate recalls Atahualpa’s offer of gold and silver in exchange for his freedom.",
+				"The city’s Belén complex houses an archaeological and ethnographic museum inaugurated in 1986."
+			],
+			"it": [
+				"Le forze spagnole catturarono il sovrano inca Atahualpa a Cajamarca nel novembre 1532.",
+				"Il Cuarto del Rescate ricorda l’offerta di oro e argento di Atahualpa in cambio della libertà.",
+				"Il complesso cittadino di Belén ospita un museo archeologico ed etnografico inaugurato nel 1986."
+			],
+			"de": [
+				"Spanische Truppen nahmen den Inkaherrscher Atahualpa im November 1532 in Cajamarca gefangen.",
+				"Das Cuarto del Rescate erinnert an Atahualpas Angebot von Gold und Silber im Austausch für seine Freiheit.",
+				"Der Belén-Komplex der Stadt beherbergt ein 1986 eröffnetes archäologisches und ethnografisches Museum."
+			]
+		}
+	},
+	"trujillo": {
+		"kind": "city",
+		"population": 765171,
+		"populationRank": 4,
+		"region": "La Libertad",
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Trujillo was named after Francisco Pizarro’s hometown in Extremadura, Spain.",
+				"José Bernardo de Tagle proclaimed the independence of Trujillo on 29 December 1820.",
+				"The city’s Casa de la Emancipación served as a seat of the Constituent Congress in 1823."
+			],
+			"it": [
+				"Trujillo prende il nome dalla città natale di Francisco Pizarro in Estremadura, in Spagna.",
+				"José Bernardo de Tagle proclamò l’indipendenza di Trujillo il 29 dicembre 1820.",
+				"La Casa de la Emancipación della città fu sede del Congresso costituente nel 1823."
+			],
+			"de": [
+				"Trujillo wurde nach Francisco Pizarros Heimatstadt in der spanischen Extremadura benannt.",
+				"José Bernardo de Tagle verkündete am 29. Dezember 1820 Trujillos Unabhängigkeit.",
+				"Die Casa de la Emancipación der Stadt diente 1823 als Sitz des verfassunggebenden Kongresses."
+			]
+		}
+	},
+	"pucallpa": {
+		"kind": "city",
+		"population": 310750,
+		"populationRank": 11,
+		"region": "Ucayali",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Pucallpa is the capital of Ucayali and a river port on the Ucayali River.",
+				"Its present cathedral, beside the Plaza de Armas, was inaugurated on 8 December 2005.",
+				"The city’s art landmarks include the former home of Amazonian painter Pablo Amaringo, known as Usko Ayar."
+			],
+			"it": [
+				"Pucallpa è il capoluogo di Ucayali e un porto fluviale sul fiume Ucayali.",
+				"L’attuale cattedrale, accanto alla Plaza de Armas, fu inaugurata l’8 dicembre 2005.",
+				"Tra i luoghi artistici della città figura l’ex casa del pittore amazzonico Pablo Amaringo, nota come Usko Ayar."
+			],
+			"de": [
+				"Pucallpa ist die Hauptstadt von Ucayali und ein Flusshafen am Ucayali.",
+				"Die heutige Kathedrale an der Plaza de Armas wurde am 8. Dezember 2005 eingeweiht.",
+				"Zu den Kunststätten der Stadt gehört das ehemalige Haus des Amazonasmalers Pablo Amaringo, bekannt als Usko Ayar."
+			]
+		}
+	},
+	"chimbote": {
+		"kind": "city",
+		"population": 349846,
+		"populationRank": 10,
+		"region": "Ancash",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Chimbote’s development as a major port accelerated with a new pier and customs house in 1872.",
+				"Fishmeal factories helped transform the city’s economy from the 1950s onward.",
+				"The steel industry became another pillar of Chimbote’s growth when its steelworks began operating in 1958."
+			],
+			"it": [
+				"Lo sviluppo di Chimbote come grande porto accelerò con un nuovo molo e una dogana nel 1872.",
+				"Le fabbriche di farina di pesce contribuirono a trasformare l’economia cittadina a partire dagli anni Cinquanta.",
+				"L’industria siderurgica divenne un altro pilastro della crescita di Chimbote quando l’acciaieria entrò in funzione nel 1958."
+			],
+			"de": [
+				"Chimbotes Entwicklung zum bedeutenden Hafen beschleunigte sich 1872 mit einem neuen Kai und einem Zollamt.",
+				"Fischmehlfabriken trugen seit den 1950er-Jahren zur Umgestaltung der städtischen Wirtschaft bei.",
+				"Die Stahlindustrie wurde ein weiterer Wachstumspfeiler Chimbotes, als das Stahlwerk 1958 seinen Betrieb aufnahm."
+			]
+		}
+	},
+	"huanuco": {
+		"kind": "city",
+		"population": 158145,
+		"populationRank": 17,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Huánuco’s historic title León de Huánuco recalls the kingdom of León in Spain.",
+				"The city’s Calicanto Bridge crosses the Huallaga River on stone arches built in the late nineteenth century.",
+				"San Sebastián Church has an unusual image of its saint marked with smallpox spots, associated with a local healing tradition."
+			],
+			"it": [
+				"Il titolo storico León de Huánuco ricorda il regno di León in Spagna.",
+				"Il ponte cittadino di Calicanto attraversa il fiume Huallaga su archi in pietra costruiti alla fine dell’Ottocento.",
+				"La chiesa di San Sebastián conserva un’insolita immagine del santo con segni di vaiolo, legata a una tradizione locale di guarigione."
+			],
+			"de": [
+				"Huánucos historischer Titel León de Huánuco erinnert an das spanische Königreich León.",
+				"Die Calicanto-Brücke der Stadt überquert den Huallaga auf Steinbögen aus dem späten 19. Jahrhundert.",
+				"Die Kirche San Sebastián besitzt ein ungewöhnliches Heiligenbild mit Pockenmalen, das mit einer örtlichen Heilungstradition verbunden ist."
+			]
+		}
+	},
+	"cerro-de-pasco": {
+		"kind": "city",
+		"population": 137232,
+		"populationRank": 20,
+		"region": "Pasco",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Cerro de Pasco stands roughly 4,300 metres above sea level, among the world’s highest cities.",
+				"An enormous open-pit mine near the city centre reflects its long history of metal extraction.",
+				"The bronze fountain in Plaza Chaupimarca has reliefs depicting the work of miners."
+			],
+			"it": [
+				"Cerro de Pasco sorge a circa 4.300 metri sul livello del mare, tra le città più alte del mondo.",
+				"Un’enorme miniera a cielo aperto vicino al centro riflette la lunga storia cittadina di estrazione dei metalli.",
+				"La fontana in bronzo di Plaza Chaupimarca presenta rilievi che raffigurano il lavoro dei minatori."
+			],
+			"de": [
+				"Cerro de Pasco liegt rund 4.300 Meter über dem Meeresspiegel und zählt zu den höchstgelegenen Städten der Welt.",
+				"Ein riesiger Tagebau nahe dem Stadtzentrum zeugt von der langen Geschichte der Metallgewinnung.",
+				"Der Bronzebrunnen auf der Plaza Chaupimarca trägt Reliefs mit Darstellungen der Arbeit von Bergleuten."
+			]
+		}
+	},
+	"lima": {
+		"kind": "city",
+		"population": 8012000,
+		"populationRank": 1,
+		"population1950": 1066000,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Francisco Pizarro founded it in 1535 as the City of Kings.",
+				"It hardly ever rains here, though a grey sea mist covers it for months.",
+				"Its cathedral holds the tomb of Francisco Pizarro."
+			],
+			"it": [
+				"Francisco Pizarro la fondò nel 1535 come Città dei Re.",
+				"Qui non piove quasi mai, anche se una nebbia grigia di mare la copre per mesi.",
+				"La sua cattedrale custodisce la tomba di Francisco Pizarro."
+			],
+			"de": [
+				"Francisco Pizarro gründete sie 1535 als Stadt der Könige.",
+				"Hier regnet es kaum, obwohl sie monatelang von einem grauen Seenebel bedeckt ist.",
+				"In ihrer Kathedrale befindet sich das Grab von Francisco Pizarro."
+			]
+		}
+	},
+	"callao": {
+		"kind": "city",
+		"population": 876877,
+		"populationRank": 2,
+		"region": "Lima",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Callao’s Real Felipe Fortress was begun in 1747 after the devastating earthquake and tsunami of 1746.",
+				"The fortress was named after King Philip V of Spain and built with an irregular pentagonal plan.",
+				"The Real Felipe now houses a museum of the Peruvian Army."
+			],
+			"it": [
+				"La fortezza Real Felipe del Callao fu iniziata nel 1747 dopo il devastante terremoto e maremoto del 1746.",
+				"La fortezza fu intitolata al re Filippo V di Spagna e costruita con una pianta pentagonale irregolare.",
+				"Il Real Felipe ospita oggi un museo dell’Esercito peruviano."
+			],
+			"de": [
+				"Der Bau der Festung Real Felipe in Callao begann 1747 nach dem verheerenden Erdbeben und Tsunami von 1746.",
+				"Die Festung wurde nach König Philipp V. von Spanien benannt und mit unregelmäßig fünfeckigem Grundriss errichtet.",
+				"Das Real Felipe beherbergt heute ein Museum des peruanischen Heeres."
+			]
+		}
+	},
+	"huancayo": {
+		"kind": "city",
+		"population": 412733,
+		"populationRank": 7,
+		"region": "Junín",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Ramón Castilla signed Peru’s decree abolishing slavery in Huancayo on 3 December 1854.",
+				"Huancayo is linked to Lima and Callao by the Central Railway across the Andes.",
+				"The city’s Sunday market fills Avenida Huancavelica with crafts, farm produce and food stalls."
+			],
+			"it": [
+				"Ramón Castilla firmò a Huancayo il decreto peruviano che aboliva la schiavitù il 3 dicembre 1854.",
+				"Huancayo è collegata a Lima e al Callao dalla Ferrovia centrale attraverso le Ande.",
+				"Il mercato domenicale della città riempie Avenida Huancavelica di artigianato, prodotti agricoli e bancarelle alimentari."
+			],
+			"de": [
+				"Ramón Castilla unterzeichnete am 3. Dezember 1854 in Huancayo Perus Dekret zur Abschaffung der Sklaverei.",
+				"Huancayo ist durch die Zentralbahn über die Anden mit Lima und Callao verbunden.",
+				"Der Sonntagsmarkt der Stadt füllt die Avenida Huancavelica mit Handwerk, landwirtschaftlichen Produkten und Essensständen."
+			]
+		}
+	},
+	"ayacucho": {
+		"kind": "city",
+		"population": 166314,
+		"populationRank": 15,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Ayacucho was founded as San Juan de la Frontera de Huamanga in 1540.",
+				"The city is nicknamed the City of Thirty-Three Churches for its colonial religious architecture.",
+				"Its Holy Week celebrations combine Catholic processions with local traditions and were recognised as national cultural heritage in 2022."
+			],
+			"it": [
+				"Ayacucho fu fondata come San Juan de la Frontera de Huamanga nel 1540.",
+				"La città è soprannominata Città delle trentatré chiese per la sua architettura religiosa coloniale.",
+				"Le celebrazioni della Settimana santa uniscono processioni cattoliche e tradizioni locali e furono riconosciute come patrimonio culturale nazionale nel 2022."
+			],
+			"de": [
+				"Ayacucho wurde 1540 als San Juan de la Frontera de Huamanga gegründet.",
+				"Wegen ihrer kolonialen Sakralbauten trägt die Stadt den Beinamen Stadt der dreiunddreißig Kirchen.",
+				"Ihre Karwochenfeiern verbinden katholische Prozessionen mit örtlichen Traditionen und wurden 2022 als nationales Kulturerbe anerkannt."
+			]
+		}
+	},
+	"chincha-alta": {
+		"kind": "city",
+		"population": 153076,
+		"populationRank": 18,
+		"region": "Ica",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Chincha Alta’s central square occupies the site of a colonial Indigenous settlement established as Santo Domingo El Real in 1571.",
+				"Chincha Alta became the capital of Chincha province when Pisco was separated in 1900.",
+				"The city’s main church is dedicated to Santo Domingo de Guzmán."
+			],
+			"it": [
+				"La piazza centrale di Chincha Alta occupa il sito di un insediamento indigeno coloniale istituito come Santo Domingo El Real nel 1571.",
+				"Chincha Alta divenne capoluogo della provincia di Chincha quando Pisco ne fu separata nel 1900.",
+				"La chiesa principale della città è dedicata a Santo Domingo de Guzmán."
+			],
+			"de": [
+				"Chincha Altas Hauptplatz liegt am Standort einer kolonialen Indigenensiedlung, die 1571 als Santo Domingo El Real eingerichtet wurde.",
+				"Chincha Alta wurde 1900 nach der Abtrennung Piscos zur Hauptstadt der Provinz Chincha.",
+				"Die Hauptkirche der Stadt ist Santo Domingo de Guzmán geweiht."
+			]
+		}
+	},
+	"cusco": {
+		"kind": "city",
+		"population": 361182,
+		"populationRank": 9,
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Quechua Qusqu, traditionally read as \"navel of the world\", though the derivation is disputed.",
+				"The Spanish built the church of Santo Domingo on the walls of the Qorikancha, the Inca temple of the Sun.",
+				"Every 24 June it stages Inti Raymi, the Inca festival of the Sun."
+			],
+			"it": [
+				"Il quechua Qusqu, tradizionalmente interpretato come \"ombelico del mondo\", anche se l’etimologia è discussa.",
+				"Gli Spagnoli costruirono la chiesa di Santo Domingo sulle mura del Qorikancha, il tempio inca del Sole.",
+				"Ogni 24 giugno vi si celebra l’Inti Raymi, la festa inca del Sole."
+			],
+			"de": [
+				"Quechua Qusqu, traditionell als „Nabel der Welt“ gedeutet, obwohl die Herleitung umstritten ist.",
+				"Die Spanier bauten die Kirche Santo Domingo auf die Mauern des Qorikancha, des Inka-Sonnentempels.",
+				"Jedes Jahr am 24. Juni findet dort das Inti Raymi statt, das Sonnenfest der Inka."
+			]
+		}
+	},
+	"ica": {
+		"kind": "city",
+		"population": 279420,
+		"populationRank": 13,
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Huacachina, a lagoon surrounded by sand dunes, lies about five kilometres from Ica.",
+				"The city’s Adolfo Bermúdez Jenkins Regional Museum was created in 1946.",
+				"The museum displays objects from Paracas, Nasca, Wari and Inca cultures, alongside exhibits on ancient burial practices."
+			],
+			"it": [
+				"Huacachina, una laguna circondata da dune di sabbia, si trova a circa cinque chilometri da Ica.",
+				"Il Museo regionale Adolfo Bermúdez Jenkins della città fu istituito nel 1946.",
+				"Il museo espone oggetti delle culture Paracas, Nasca, Wari e inca, insieme a testimonianze delle antiche pratiche funerarie."
+			],
+			"de": [
+				"Huacachina, eine von Sanddünen umgebene Lagune, liegt etwa fünf Kilometer von Ica entfernt.",
+				"Das Regionalmuseum Adolfo Bermúdez Jenkins der Stadt wurde 1946 gegründet.",
+				"Das Museum zeigt Objekte der Paracas-, Nasca-, Wari- und Inka-Kulturen sowie Ausstellungen zu alten Bestattungspraktiken."
+			]
+		}
+	},
+	"juliaca": {
+		"kind": "city",
+		"population": 245675,
+		"populationRank": 14,
+		"region": "Callao",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Juliaca’s Santa Catalina Church is a landmark of Andean Baroque architecture beside the Plaza de Armas.",
+				"A Franciscan convent stands on the city’s Santa Bárbara hill.",
+				"Juliaca’s carnival brings together traditional dance groups, musicians and offerings to Pachamama."
+			],
+			"it": [
+				"La chiesa di Santa Catalina di Juliaca è un esempio di barocco andino accanto alla Plaza de Armas.",
+				"Un convento francescano sorge sul colle cittadino di Santa Bárbara.",
+				"Il carnevale di Juliaca riunisce gruppi di danza tradizionale, musicisti e offerte alla Pachamama."
+			],
+			"de": [
+				"Juliacas Kirche Santa Catalina ist ein Wahrzeichen des Andenbarocks an der Plaza de Armas.",
+				"Ein Franziskanerkloster steht auf dem städtischen Hügel Santa Bárbara.",
+				"Juliacas Karneval vereint traditionelle Tanzgruppen, Musiker und Opfergaben an Pachamama."
+			]
+		}
+	},
+	"puno": {
+		"kind": "city",
+		"population": 116552,
+		"populationRank": 21,
+		"region": "Callao",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Puno’s February festival of the Virgen de la Candelaria was inscribed on UNESCO’s intangible cultural heritage list in 2014.",
+				"The city’s cathedral has a carved granite façade combining Baroque forms with Andean motifs.",
+				"The Carlos Dreyer Municipal Museum displays archaeological objects, colonial art and documents relating to Puno’s history."
+			],
+			"it": [
+				"La festa di febbraio della Virgen de la Candelaria di Puno entrò nella lista UNESCO del patrimonio culturale immateriale nel 2014.",
+				"La cattedrale della città ha una facciata scolpita in granito che unisce forme barocche e motivi andini.",
+				"Il Museo municipale Carlos Dreyer espone oggetti archeologici, arte coloniale e documenti sulla storia di Puno."
+			],
+			"de": [
+				"Punos Februar-Fest der Virgen de la Candelaria wurde 2014 in die UNESCO-Liste des immateriellen Kulturerbes aufgenommen.",
+				"Die Kathedrale der Stadt hat eine geschnitzte Granitfassade, die barocke Formen mit Andenmotiven verbindet.",
+				"Das städtische Carlos-Dreyer-Museum zeigt archäologische Objekte, koloniale Kunst und Dokumente zu Punos Geschichte."
+			]
+		}
+	},
+	"arequipa": {
+		"kind": "city",
+		"population": 815000,
+		"populationRank": 3,
+		"population1950": 128000,
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The White City, built of sillar, a pale volcanic stone; its centre is a UNESCO site.",
+				"The convent of Santa Catalina, founded in 1579, is a walled town of its own inside the city.",
+				"The novelist Mario Vargas Llosa was born here in 1936."
+			],
+			"it": [
+				"La Città bianca, costruita in sillar, una pietra vulcanica chiara; il suo centro è un sito UNESCO.",
+				"Il convento di Santa Catalina, fondato nel 1579, è una cittadella murata dentro la città.",
+				"Qui nacque nel 1936 lo scrittore Mario Vargas Llosa."
+			],
+			"de": [
+				"Die Weiße Stadt, aus Sillar erbaut, einem hellen Vulkangestein; ihr Zentrum ist ein UNESCO-Welterbe.",
+				"Das 1579 gegründete Kloster Santa Catalina ist eine ummauerte Stadt für sich innerhalb der Stadt.",
+				"Der Schriftsteller Mario Vargas Llosa wurde 1936 hier geboren."
+			]
+		}
+	},
+	"tacna": {
+		"kind": "city",
+		"population": 280098,
+		"populationRank": 12,
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Every 28 August, Tacna’s flag procession commemorates the city’s return to Peruvian administration in 1929.",
+				"Tacna Cathedral was built in stages between 1875 and 1954 in a neo-Renaissance style.",
+				"The city’s Paseo Cívico honours naval commander Miguel Grau and army officer Francisco Bolognesi."
+			],
+			"it": [
+				"Ogni 28 agosto la processione della bandiera di Tacna ricorda il ritorno della città all’amministrazione peruviana nel 1929.",
+				"La cattedrale di Tacna fu costruita in più fasi tra il 1875 e il 1954 in stile neorinascimentale.",
+				"Il Paseo Cívico della città rende omaggio al comandante navale Miguel Grau e all’ufficiale dell’esercito Francisco Bolognesi."
+			],
+			"de": [
+				"Alljährlich am 28. August erinnert Tacnas Flaggenprozession an die Rückkehr der Stadt unter peruanische Verwaltung im Jahr 1929.",
+				"Tacnas Kathedrale wurde zwischen 1875 und 1954 in mehreren Etappen im Neorenaissancestil erbaut.",
+				"Der Paseo Cívico der Stadt ehrt den Marinekommandanten Miguel Grau und den Heeresoffizier Francisco Bolognesi."
+			]
+		}
+	}
+}

@@ -1,0 +1,53 @@
+{
+	"_note": [
+		"Name-facts for Solomon Islands (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"honiara": {
+		"city": {
+			"en": [
+				"It grew from an American base on Guadalcanal after the Second World War.",
+				"It sits on the north coast of Guadalcanal.",
+				"Henderson Field, the airstrip fought over in 1942, is now its airport."
+			],
+			"it": [
+				"Nacque da una base americana su Guadalcanal dopo la Seconda guerra mondiale.",
+				"Si trova sulla costa nord di Guadalcanal.",
+				"Henderson Field, la pista contesa nel 1942, è oggi il suo aeroporto."
+			],
+			"de": [
+				"Sie ging nach dem Zweiten Weltkrieg aus einem amerikanischen Stützpunkt auf Guadalcanal hervor.",
+				"Sie liegt an der Nordküste von Guadalcanal.",
+				"Henderson Field, die 1942 umkämpfte Landebahn, ist heute ihr Flughafen."
+			]
+		}
+	},
+	"gizo": {
+		"city": {
+			"en": [
+				"Gizo town and Ghizo island are spelled differently but pronounced alike.",
+				"A British colonial government station was established here in 1900.",
+				"Its airport occupies the neighbouring island of Nusatupe."
+			],
+			"it": [
+				"La città di Gizo e l’isola di Ghizo si scrivono diversamente ma si pronunciano allo stesso modo.",
+				"Nel 1900 vi fu istituita una stazione del governo coloniale britannico.",
+				"Il suo aeroporto occupa la vicina isola di Nusatupe."
+			],
+			"de": [
+				"Die Stadt Gizo und die Insel Ghizo werden unterschiedlich geschrieben, aber gleich ausgesprochen.",
+				"Hier wurde 1900 eine britische Kolonialverwaltungsstation eingerichtet.",
+				"Ihr Flughafen liegt auf der benachbarten Insel Nusatupe."
+			]
+		}
+	},
+	"_sources": {
+		"gizo": {
+			"city": [
+				"https://oro.open.ac.uk/61462/1/13835582.pdf",
+				"https://en.wikipedia.org/wiki/Gizo,_Solomon_Islands"
+			]
+		}
+	}
+}

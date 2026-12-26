@@ -1,0 +1,54 @@
+{
+	"_note": [
+		"Name-facts for North Macedonia (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"skopje": {
+		"city": {
+			"en": [
+				"Roman Scupi.",
+				"An earthquake destroyed most of it in 1963, and the Japanese architect Kenzo Tange drew the plan for the new city.",
+				"Mother Teresa, born here, has a memorial house in the centre."
+			],
+			"it": [
+				"La romana Scupi.",
+				"Un terremoto la distrusse quasi del tutto nel 1963, e l’architetto giapponese Kenzo Tange disegnò il piano della città nuova.",
+				"Madre Teresa, nata qui, ha una casa della memoria in centro."
+			],
+			"de": [
+				"Das römische Scupi.",
+				"1963 zerstörte ein Erdbeben den größten Teil der Stadt, und der japanische Architekt Kenzo Tange zeichnete den Plan für die neue Stadt.",
+				"Mutter Teresa, die hier geboren wurde, hat im Zentrum ein Gedenkhaus."
+			]
+		}
+	},
+	"tetovo": {
+		"city": {
+			"en": [
+				"Tetovo was known as Kalkandelen during Ottoman rule.",
+				"Tetovo’s Painted Mosque has fifteenth-century origins, while its elaborate interior and exterior paintings date from Abdurrahman Pasha’s rebuilding in 1833–1834.",
+				"Tetovo’s Arabati Baba Tekke is a historic religious complex built for Bektashi Sufi dervishes."
+			],
+			"it": [
+				"Tetovo era conosciuta come Kalkandelen durante il dominio ottomano.",
+				"La Moschea dipinta di Tetovo ha origini quattrocentesche, mentre le elaborate pitture interne ed esterne risalgono alla ricostruzione di Abdurrahman Pascià nel 1833–1834.",
+				"L’Arabati Baba Tekke di Tetovo è uno storico complesso religioso costruito per i dervisci sufi bektashi."
+			],
+			"de": [
+				"Tetovo war während der osmanischen Herrschaft als Kalkandelen bekannt.",
+				"Tetovos Bunte Moschee hat Ursprünge im 15. Jahrhundert, während ihre aufwendigen Innen- und Außenmalereien auf Abdurrahman Paschas Neubau von 1833–1834 zurückgehen.",
+				"Tetovos Arabati-Baba-Tekke ist ein historischer religiöser Komplex, der für Bektaschi-Sufi-Derwische errichtet wurde."
+			]
+		}
+	},
+	"_sources": {
+		"tetovo:city": [
+			"https://dergipark.org.tr/tr/pub/rumeli/article/662238",
+			"https://old.tetova.gov.mk/getartm.aspx?aid=326&lan=3&men=17&sub=111",
+			"https://uzkn.gov.mk/mk/wp-content/uploads/2023/02/Painted-mosque-Tetovo.pdf",
+			"https://tetovo.gov.mk/visit_arabati"
+		]
+	}
+}

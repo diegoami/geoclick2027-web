@@ -1,0 +1,441 @@
+{
+	"_note": [
+		"Name-facts for Belgium (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"FT-73 added the eleven provinces (Brussels counted as one), each as a \"region\" entry beside any town of the same id.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"antwerpen": {
+		"region": {
+			"en": [
+				"Named for its port city; under French rule, from 1795, it was the department of Deux-Nèthes, \"Two Nethes\", after two of its rivers.",
+				"Mechelen was the capital of the Low Countries in the early 16th century, when Margaret of Austria governed them from her court there.",
+				"In Geel, families have taken in people with mental illness as lodgers since the Middle Ages, a custom tied to the shrine of Saint Dymphna."
+			],
+			"it": [
+				"Prende il nome dalla sua città portuale; sotto il dominio francese, dal 1795, fu il dipartimento delle Deux-Nèthes, le \"Due Nete\", da due dei suoi fiumi.",
+				"Malines fu la capitale dei Paesi Bassi all’inizio del Cinquecento, quando Margherita d’Austria li governava dalla sua corte in città.",
+				"A Geel le famiglie accolgono in casa persone con malattie mentali fin dal Medioevo, un’usanza legata al santuario di santa Dinfna."
+			],
+			"de": [
+				"Benannt nach seiner Hafenstadt; unter französischer Herrschaft war es ab 1795 das Département Deux-Nèthes, „Zwei Nethen“, nach zwei seiner Flüsse.",
+				"Mecheln war im frühen 16. Jahrhundert die Hauptstadt der damaligen Niederlande, als Margarete von Österreich sie von ihrem dortigen Hof aus regierte.",
+				"In Geel nehmen Familien seit dem Mittelalter psychisch Kranke als Gäste bei sich auf, ein Brauch, der mit dem Schrein der heiligen Dymphna zusammenhängt."
+			]
+		},
+		"city": {
+			"en": [
+				"Legend says the name means \"hand-throwing\", for a giant’s cut-off hand; it more probably means \"at the wharf\".",
+				"Most of the world’s rough diamonds pass through its trade.",
+				"Rubens lived and painted here."
+			],
+			"it": [
+				"La leggenda dice che il nome significhi \"lancio della mano\", per la mano mozzata di un gigante; più probabilmente vuol dire \"presso l’approdo\".",
+				"La maggior parte dei diamanti grezzi del mondo passa per il suo mercato.",
+				"Qui visse e dipinse Rubens."
+			],
+			"de": [
+				"Der Legende nach bedeutet der Name „Handwerfen“, nach der abgeschlagenen Hand eines Riesen; wahrscheinlicher heißt er „am Kai“.",
+				"Der größte Teil der Rohdiamanten der Welt läuft durch ihren Handel.",
+				"Rubens lebte und malte hier."
+			]
+		}
+	},
+	"brabant-wallon": {
+		"region": {
+			"en": [
+				"Walloon comes from an old Germanic word for foreigners, *walhaz, the same root as Wales and Wallachia.",
+				"The battle of Waterloo, in 1815, was fought mostly south of the town, which gave it its name because Wellington had his headquarters there.",
+				"Louvain-la-Neuve was built from scratch after 1968, when the university of Leuven split and its French-speaking half had to leave Flanders."
+			],
+			"it": [
+				"Vallone viene da un’antica parola germanica per gli stranieri, *walhaz, la stessa radice di Galles e Valacchia.",
+				"La battaglia di Waterloo, nel 1815, si combatté in gran parte a sud della cittadina, che le diede il nome perché Wellington vi aveva il quartier generale.",
+				"Louvain-la-Neuve fu costruita dal nulla dopo il 1968, quando l’università di Lovanio si divise e la sua metà francofona dovette lasciare le Fiandre."
+			],
+			"de": [
+				"Wallonisch kommt von einem alten germanischen Wort für Fremde, *walhaz, derselben Wurzel wie in Wales und Walachei.",
+				"Die Schlacht von Waterloo 1815 wurde größtenteils südlich des Ortes ausgetragen, der ihr den Namen gab, weil Wellington dort sein Hauptquartier hatte.",
+				"Louvain-la-Neuve wurde nach 1968 aus dem Nichts gebaut, als sich die Universität Löwen teilte und ihre französischsprachige Hälfte Flandern verlassen musste."
+			]
+		}
+	},
+	"brugge": {
+		"city": {
+			"en": [
+				"Probably from an old Norse word for a landing stage.",
+				"In the 15th century one of the richest trading towns of northern Europe, until its channel to the sea silted up.",
+				"Its medieval centre is a UNESCO site."
+			],
+			"it": [
+				"Probabilmente da un’antica parola norrena per un approdo.",
+				"Nel Quattrocento una delle città mercantili più ricche del nord Europa, finché il suo canale verso il mare non si insabbiò.",
+				"Il suo centro medievale è un sito UNESCO."
+			],
+			"de": [
+				"Wahrscheinlich von einem altnordischen Wort für eine Landungsbrücke.",
+				"Im 15. Jahrhundert eine der reichsten Handelsstädte Nordeuropas, bis ihr Kanal zum Meer versandete.",
+				"Ihr mittelalterliches Zentrum ist UNESCO-Welterbe."
+			]
+		}
+	},
+	"brussels": {
+		"region": {
+			"en": [
+				"The region takes its name from the city, Bruocsella in the oldest records, probably \"settlement in the marsh\".",
+				"One of Belgium’s three regions since 1989, officially bilingual in French and Dutch, though French is far more widely spoken.",
+				"The Atomium, built for the World’s Fair of 1958, is an iron crystal magnified 165 billion times."
+			],
+			"it": [
+				"La regione prende il nome dalla città, Bruocsella nei documenti più antichi, probabilmente \"insediamento nella palude\".",
+				"Una delle tre regioni del Belgio dal 1989, ufficialmente bilingue, francese e olandese, anche se il francese è di gran lunga il più parlato.",
+				"L’Atomium, costruito per l’Esposizione universale del 1958, è un cristallo di ferro ingrandito 165 miliardi di volte."
+			],
+			"de": [
+				"Die Region hat ihren Namen von der Stadt, in den ältesten Urkunden Bruocsella, wahrscheinlich „Siedlung im Sumpf“.",
+				"Seit 1989 eine von Belgiens drei Regionen, offiziell zweisprachig in Französisch und Niederländisch, obwohl Französisch weit verbreiteter ist.",
+				"Das Atomium, für die Weltausstellung 1958 gebaut, ist ein Eisenkristall, 165 Milliarden Mal vergrößert."
+			]
+		},
+		"city": {
+			"en": [
+				"From Bruocsella, \"settlement in the marsh\".",
+				"The main institutions of the European Union and the headquarters of NATO are here.",
+				"The Manneken Pis, a fountain statue of a small boy, has more than a thousand costumes."
+			],
+			"it": [
+				"Da Bruocsella, \"insediamento nella palude\".",
+				"Qui hanno sede le principali istituzioni dell’Unione europea e il quartier generale della NATO.",
+				"Il Manneken Pis, la statua di una fontana a forma di bambino, ha più di mille costumi."
+			],
+			"de": [
+				"Von Bruocsella, „Siedlung im Sumpf“.",
+				"Die wichtigsten Institutionen der Europäischen Union und das Hauptquartier der NATO sind hier.",
+				"Das Manneken Pis, eine Brunnenfigur eines kleinen Jungen, besitzt mehr als tausend Kostüme."
+			]
+		}
+	},
+	"charleroi": {
+		"city": {
+			"en": [
+				"Charleroi was named in 1666 for King Charles II of Spain.",
+				"The comic magazine Spirou was launched by Jean Dupuis in Marcinelle, now part of Charleroi, in 1938.",
+				"The 1956 fire at Charleroi’s Bois du Cazier coal mine killed 262 miners of twelve nationalities."
+			],
+			"it": [
+				"Charleroi fu chiamata così nel 1666 in onore del re Carlo II di Spagna.",
+				"La rivista di fumetti Spirou fu lanciata da Jean Dupuis nel 1938 a Marcinelle, oggi parte di Charleroi.",
+				"L’incendio del 1956 nella miniera di carbone Bois du Cazier di Charleroi causò la morte di 262 minatori di dodici nazionalità."
+			],
+			"de": [
+				"Charleroi wurde 1666 nach König Karl II. von Spanien benannt.",
+				"Das Comicmagazin Spirou wurde 1938 von Jean Dupuis in Marcinelle gegründet, das heute zu Charleroi gehört.",
+				"Beim Brand im Kohlebergwerk Bois du Cazier in Charleroi starben 1956 insgesamt 262 Bergleute aus zwölf Nationen."
+			]
+		}
+	},
+	"gent": {
+		"city": {
+			"en": [
+				"From a Celtic word for a meeting of rivers, here the Scheldt and the Lys.",
+				"The emperor Charles V was born here in 1500.",
+				"The Ghent Altarpiece of the Van Eyck brothers, finished in 1432, is in its cathedral."
+			],
+			"it": [
+				"Da una parola celtica per la confluenza di due fiumi, qui la Schelda e la Lys.",
+				"Qui nacque l’imperatore Carlo V, nel 1500.",
+				"Il Polittico di Gand dei fratelli Van Eyck, terminato nel 1432, è nella sua cattedrale."
+			],
+			"de": [
+				"Von einem keltischen Wort für einen Zusammenfluss, hier von Schelde und Leie.",
+				"Kaiser Karl V. wurde hier 1500 geboren.",
+				"Der Genter Altar der Brüder van Eyck, 1432 vollendet, steht in ihrer Kathedrale."
+			]
+		}
+	},
+	"hainaut": {
+		"region": {
+			"en": [
+				"Named for the Haine, a small river that crosses it.",
+				"Vincent van Gogh worked as a preacher among the coal miners of the Borinage, around Mons, in 1879 and 1880, before he became a painter.",
+				"Childeric, king of the Franks and father of Clovis, was buried at Tournai; his grave was found by chance in 1653."
+			],
+			"it": [
+				"Prende il nome dalla Haine, un piccolo fiume che la attraversa.",
+				"Vincent van Gogh fu predicatore tra i minatori del Borinage, intorno a Mons, nel 1879 e nel 1880, prima di diventare pittore.",
+				"Childerico, re dei Franchi e padre di Clodoveo, fu sepolto a Tournai; la sua tomba fu ritrovata per caso nel 1653."
+			],
+			"de": [
+				"Benannt nach der Haine, einem kleinen Fluss, der es durchquert.",
+				"Vincent van Gogh wirkte 1879 und 1880 als Prediger unter den Bergleuten des Borinage bei Mons, bevor er Maler wurde.",
+				"Childerich, König der Franken und Vater Chlodwigs, wurde in Tournai begraben; sein Grab wurde 1653 zufällig entdeckt."
+			]
+		}
+	},
+	"liege": {
+		"region": {
+			"en": [
+				"Latin Leodium, a name of uncertain origin; the city spelled it Liége until 1946, when the accent was changed to match how it is said.",
+				"Its eastern cantons, around Eupen, were German until 1920 and still speak German, Belgium’s third official language.",
+				"The town of Spa, whose springs drew visitors from across Europe for centuries, gave English its word for a health resort."
+			],
+			"it": [
+				"In latino Leodium, un nome di origine incerta; la città si scrisse Liége fino al 1946, quando l’accento fu cambiato per adeguarlo alla pronuncia.",
+				"I suoi cantoni orientali, intorno a Eupen, furono tedeschi fino al 1920 e parlano ancora tedesco, la terza lingua ufficiale del Belgio.",
+				"La cittadina di Spa, le cui fonti attirarono per secoli visitatori da tutta Europa, ha dato all’inglese la parola per una stazione termale."
+			],
+			"de": [
+				"Lateinisch Leodium, ein Name unklarer Herkunft; die Stadt schrieb ihn bis 1946 Liége, dann wurde der Akzent der Aussprache angeglichen.",
+				"Die östlichen Kantone um Eupen waren bis 1920 deutsch und sprechen noch immer Deutsch, Belgiens dritte Amtssprache.",
+				"Der Ort Spa, dessen Quellen jahrhundertelang Gäste aus ganz Europa anzogen, gab dem Englischen sein Wort für einen Kurort."
+			]
+		},
+		"city": {
+			"en": [
+				"Liège appears under the Latin name Leodium on historical city views.",
+				"Liège was the capital of a prince-bishopric founded in 980 that lasted for more than eight centuries.",
+				"Georges Simenon, the creator of Maigret, was born in Liège in 1903."
+			],
+			"it": [
+				"Liège compare con il nome latino Leodium nelle vedute storiche della città.",
+				"Liège fu la capitale di un principato vescovile fondato nel 980 e durato oltre otto secoli.",
+				"Georges Simenon, il creatore di Maigret, nacque a Liège nel 1903."
+			],
+			"de": [
+				"Liège erscheint auf historischen Stadtansichten unter dem lateinischen Namen Leodium.",
+				"Liège war die Hauptstadt eines 980 gegründeten Fürstbistums, das mehr als acht Jahrhunderte bestand.",
+				"Georges Simenon, der Schöpfer von Maigret, wurde 1903 in Liège geboren."
+			]
+		}
+	},
+	"limburg": {
+		"region": {
+			"en": [
+				"Named for the old Duchy of Limburg, whose castle town, Limbourg on the Vesdre, is in fact in the province of Liège.",
+				"The coal found under it in 1901 brought miners from Italy, Turkey and beyond; the last pit closed in 1992.",
+				"Tongeren, often called Belgium’s oldest town, has a statue of Ambiorix, who led the Eburones against Caesar in 54 BC."
+			],
+			"it": [
+				"Prende il nome dall’antico ducato di Limburgo, il cui borgo fortificato, Limbourg sulla Vesdre, si trova in realtà nella provincia di Liegi.",
+				"Il carbone scoperto nel suo sottosuolo nel 1901 vi portò minatori dall’Italia, dalla Turchia e da altri paesi; l’ultima miniera chiuse nel 1992.",
+				"Tongeren, spesso detta la città più antica del Belgio, ha una statua di Ambiorige, che guidò gli Eburoni contro Cesare nel 54 a.C."
+			],
+			"de": [
+				"Benannt nach dem alten Herzogtum Limburg, dessen Burgstadt Limbourg an der Vesdre tatsächlich in der Provinz Lüttich liegt.",
+				"Die 1901 unter ihr gefundene Kohle lockte Bergleute aus Italien, der Türkei und anderswoher an; die letzte Zeche schloss 1992.",
+				"Tongeren, oft Belgiens älteste Stadt genannt, hat eine Statue des Ambiorix, der 54 v. Chr. die Eburonen gegen Caesar anführte."
+			]
+		}
+	},
+	"luxembourg": {
+		"region": {
+			"en": [
+				"Named, like the grand duchy, for Lucilinburhuc, \"little castle\", the fort that grew into the city of Luxembourg.",
+				"Until 1839 it was part of the Grand Duchy of Luxembourg, which the Treaty of London cut in two, giving Belgium the larger, western half.",
+				"At Bastogne, besieged in December 1944, the American general McAuliffe answered a German demand to surrender with one word: \"Nuts!\""
+			],
+			"it": [
+				"Prende il nome, come il granducato, da Lucilinburhuc, \"piccolo castello\", la fortezza da cui nacque la città di Lussemburgo.",
+				"Fino al 1839 fece parte del Granducato di Lussemburgo, che il trattato di Londra divise in due, dando al Belgio la metà occidentale, la più grande.",
+				"A Bastogne, assediata nel dicembre 1944, il generale americano McAuliffe rispose alla richiesta tedesca di resa con una sola parola: \"Nuts!\", \"col cavolo!\"."
+			],
+			"de": [
+				"Benannt wie das Großherzogtum nach Lucilinburhuc, „kleine Burg“, der Festung, aus der die Stadt Luxemburg wuchs.",
+				"Bis 1839 gehörte es zum Großherzogtum Luxemburg, das der Londoner Vertrag zweiteilte und Belgien die größere, westliche Hälfte gab.",
+				"In Bastogne, im Dezember 1944 belagert, antwortete der amerikanische General McAuliffe auf die deutsche Aufforderung zur Kapitulation mit einem einzigen Wort: „Nuts!“"
+			]
+		}
+	},
+	"namur": {
+		"region": {
+			"en": [
+				"Namur Province takes its name from its seat, which appears as Namurcum in historical Latin texts.",
+				"Adolphe Sax, who invented the saxophone, was born in Dinant in 1814.",
+				"At Han-sur-Lesse the river Lesse disappears underground, through caves that have drawn visitors since the nineteenth century."
+			],
+			"it": [
+				"La provincia di Namur prende il nome dal capoluogo, che compare come Namurcum nei testi latini storici.",
+				"Adolphe Sax, l’inventore del sassofono, nacque a Dinant nel 1814.",
+				"A Han-sur-Lesse il fiume Lesse scompare sottoterra, attraverso grotte che attirano visitatori dall’Ottocento."
+			],
+			"de": [
+				"Die Provinz Namur ist nach ihrem Verwaltungssitz benannt, der in historischen lateinischen Texten als Namurcum erscheint.",
+				"Adolphe Sax, der Erfinder des Saxophons, wurde 1814 in Dinant geboren.",
+				"Bei Han-sur-Lesse verschwindet die Lesse unter der Erde in Höhlen, die seit dem 19. Jahrhundert Besucher anziehen."
+			]
+		},
+		"city": {
+			"en": [
+				"Namur was also written Namurcum in historical Latin texts.",
+				"Vauban strengthened Namur’s citadel during the French occupation following the siege of 1692.",
+				"Namur’s Félicien Rops Museum presents the artist’s caricatures, prints and connections with the literary world."
+			],
+			"it": [
+				"Nei testi latini storici Namur era indicata anche come Namurcum.",
+				"Vauban rafforzò la cittadella di Namur durante l’occupazione francese seguita all’assedio del 1692.",
+				"Il Museo Félicien Rops di Namur presenta le caricature e le stampe dell’artista e i suoi legami con il mondo letterario."
+			],
+			"de": [
+				"In historischen lateinischen Texten wurde Namur auch Namurcum geschrieben.",
+				"Vauban verstärkte die Zitadelle von Namur während der französischen Besetzung nach der Belagerung von 1692.",
+				"Das Félicien-Rops-Museum in Namur zeigt Karikaturen und Druckgrafiken des Künstlers sowie seine Verbindungen zur Literatur."
+			]
+		}
+	},
+	"oost-vlaanderen": {
+		"region": {
+			"en": [
+				"The eastern half of old Flanders, a name that probably comes from an old Germanic word for flooded land; the derivation is uncertain.",
+				"Gerardus Mercator, whose projection is still used for sea charts and web maps, was born at Rupelmonde in 1512.",
+				"Oudenaarde’s weavers made tapestries for the courts of Europe in the 16th century, and the Tour of Flanders has finished there since 2012."
+			],
+			"it": [
+				"La metà orientale delle antiche Fiandre, un nome che viene probabilmente da un’antica parola germanica per una terra allagata; l’etimologia è incerta.",
+				"Gerardo Mercatore, la cui proiezione si usa ancora per le carte nautiche e le mappe sul web, nacque a Rupelmonde nel 1512.",
+				"Nel Cinquecento gli arazzieri di Oudenaarde tessevano per le corti d’Europa, e dal 2012 il Giro delle Fiandre si conclude lì."
+			],
+			"de": [
+				"Die östliche Hälfte des alten Flandern, ein Name, der wahrscheinlich von einem alten germanischen Wort für überflutetes Land kommt; die Herleitung ist ungewiss.",
+				"Gerhard Mercator, dessen Projektion noch immer für Seekarten und Webkarten verwendet wird, wurde 1512 in Rupelmonde geboren.",
+				"Oudenaardes Weber fertigten im 16. Jahrhundert Wandteppiche für die Höfe Europas, und die Flandern-Rundfahrt endet dort seit 2012."
+			]
+		}
+	},
+	"vlaams-brabant": {
+		"region": {
+			"en": [
+				"The name Brabant is often read as \"fallow district\", from old words for untilled land and for a region, but the derivation is uncertain.",
+				"It was created in 1995, when the old province of Brabant was split along the language border.",
+				"The university of Leuven, founded in 1425, was the first in the Low Countries."
+			],
+			"it": [
+				"Il nome Brabante è spesso interpretato come \"distretto incolto\", da antiche parole per la terra non coltivata e per la regione, ma l’etimologia è incerta.",
+				"Nacque nel 1995, quando l’antica provincia del Brabante fu divisa lungo il confine linguistico.",
+				"L’università di Lovanio, fondata nel 1425, fu la prima dei Paesi Bassi storici."
+			],
+			"de": [
+				"Der Name Brabant wird oft als „Brachland-Bezirk“ gedeutet, aus alten Wörtern für unbestelltes Land und für eine Gegend, doch die Herleitung ist ungewiss.",
+				"Sie wurde 1995 geschaffen, als die alte Provinz Brabant entlang der Sprachgrenze geteilt wurde.",
+				"Die Universität Löwen, 1425 gegründet, war die erste im Raum der heutigen Niederlande und Belgiens."
+			]
+		}
+	},
+	"west-vlaanderen": {
+		"region": {
+			"en": [
+				"The name Flanders first belonged to a small district around Bruges, the pagus Flandrensis of the early Middle Ages.",
+				"At the Menin Gate in Ypres, the Last Post has been sounded almost every evening since 1928, for the soldiers of the First World War with no known grave.",
+				"At Kortrijk in 1302, Flemish town militias beat the knights of France; 11 July, the day of the battle, is the Flemish holiday."
+			],
+			"it": [
+				"Il nome Fiandre apparteneva in origine a un piccolo distretto intorno a Bruges, il pagus Flandrensis dell’alto Medioevo.",
+				"Alla Porta di Menin, a Ypres, quasi ogni sera dal 1928 si suona il Last Post per i soldati della Prima guerra mondiale che non hanno una tomba nota.",
+				"A Courtrai, nel 1302, le milizie cittadine fiamminghe sconfissero i cavalieri francesi; l’11 luglio, il giorno della battaglia, è la festa delle Fiandre."
+			],
+			"de": [
+				"Der Name Flandern gehörte zuerst zu einem kleinen Bezirk um Brügge, dem pagus Flandrensis des frühen Mittelalters.",
+				"Am Menenpoort in Ypern wird seit 1928 fast jeden Abend der Last Post geblasen, für die Soldaten des Ersten Weltkriegs ohne bekanntes Grab.",
+				"1302 schlugen bei Kortrijk flämische Stadtmilizen die Ritter Frankreichs; der 11. Juli, der Tag der Schlacht, ist der flämische Feiertag."
+			]
+		}
+	},
+	"_sources": {
+		"hasselt:city": [
+			"https://inventaris.onroerenderfgoed.be/erfgoedobjecten/140049",
+			"https://inventaris.onroerenderfgoed.be/erfgoedobjecten/134571",
+			"https://www.bja.be/uploads/downloads/tradeflows/2018_3_BJA_Trade_Flows_Cultural_Newsletter_March_2018.pdf",
+			"https://www.jenevermuseum.be/en/collection",
+			"https://www.jenevermuseum.be/en/museum/location"
+		],
+		"liege:city": [
+			"https://lesmuseesdeliege.be/wp-content/uploads/2023/01/Liege-au-Moyen-Age.pdf",
+			"https://www.visitezliege.be/de/page/histoire-de-liege",
+			"https://www.arllfb.be/composition/membres/simenon.html"
+		],
+		"namur:city": [
+			"https://mateo.uni-mannheim.de/camenaref/hofmann/hof3/Hofmann_lexicon_t3_0837_myristica_nvx.html",
+			"https://dipot.ulb.ac.be/dspace/bitstream/2013/274802/4/f6b176bb-7177-4af2-bf31-070c867d793d.txt",
+			"https://citadelle.namur.be/sites/default/files/uploads/dossier_pedagogique_la_citadelle_de_namur.pdf",
+			"https://www.namurtourisme.be/en/musees-culture-patrimoine/musees/musee-felicien-rops/"
+		],
+		"mons:city": [
+			"https://orbi.umons.ac.be/bitstream/20.500.12907/52314/1/2024-25_typo-morphologie_syllabus_MA1_FAU.pdf",
+			"https://www.visitmons.be/en/sites-and-museums/the-belfry-of-mons-791662",
+			"https://paroisse-mons.be/2025-ducasse-amp-doudou/"
+		],
+		"charleroi:city": [
+			"https://connaitrelawallonie.wallonie.be/histoire/timeline/3-septembre-1666-creation-de-charleroi",
+			"https://charleroi-decouverte.be/pages/index.php?id=427",
+			"https://www.charleroi.be/actualites/2026-une-annee-pour-se-souvenir-comprendre-et-partager-au-bois-du-cazier"
+		],
+		"arlon:city": [
+			"https://lupa.at/31736",
+			"https://visitarlon.be/en/activites/activites-culturelles/le-musee-archeologique/",
+			"https://connaitrelawallonie.wallonie.be/culture-et-patrimoine/patrimoine/tour-jupiter"
+		],
+		"namur:region": [
+			"https://dipot.ulb.ac.be/dspace/bitstream/2013/274802/4/f6b176bb-7177-4af2-bf31-070c867d793d.txt",
+			"https://mateo.uni-mannheim.de/camenaref/hofmann/hof3/Hofmann_lexicon_t3_0837_myristica_nvx.html",
+			"https://sax-dinant.be/EN/sax-the-city/house-of-mr-sax",
+			"https://grotte-de-han.be/en/our-pledge/story-cave"
+		]
+	},
+	"hasselt": {
+		"city": {
+			"en": [
+				"Hasselt’s name comes from a word for hazel trees and refers to a place where they grow.",
+				"Hasselt’s Japanese Garden was created through the city’s friendship with Itami in Japan and opened in 1992.",
+				"Hasselt’s Jenever Museum occupies a former distillery and preserves working nineteenth-century distilling equipment."
+			],
+			"it": [
+				"Il nome Hasselt deriva da una parola che indica i noccioli e si riferisce a un luogo in cui crescono.",
+				"Il giardino giapponese di Hasselt nacque dall’amicizia della città con Itami, in Giappone, e aprì nel 1992.",
+				"Il Museo del jenever di Hasselt occupa un’ex distilleria e conserva attrezzature ottocentesche per la distillazione ancora funzionanti."
+			],
+			"de": [
+				"Hasselts Name geht auf ein Wort für Haselsträucher zurück und bezeichnet einen Ort, an dem sie wachsen.",
+				"Der Japanische Garten in Hasselt entstand durch die Freundschaft der Stadt mit Itami in Japan und wurde 1992 eröffnet.",
+				"Das Jenevermuseum in Hasselt befindet sich in einer ehemaligen Brennerei und bewahrt funktionsfähige Destillationsgeräte aus dem 19. Jahrhundert."
+			]
+		}
+	},
+	"mons": {
+		"city": {
+			"en": [
+				"Mons takes its name from the Latin word for a hill.",
+				"Mons’s Baroque belfry was included in the UNESCO World Heritage listing of belfries in 1999.",
+				"Mons’s Doudou festivities include the Lumeçon, a dramatic combat between Saint George and a dragon."
+			],
+			"it": [
+				"Mons prende il nome dalla parola latina che indica una collina.",
+				"Il campanile civico barocco di Mons fu incluso nel patrimonio mondiale UNESCO dei campanili civici nel 1999.",
+				"I festeggiamenti del Doudou di Mons comprendono il Lumeçon, una rappresentazione del combattimento fra san Giorgio e un drago."
+			],
+			"de": [
+				"Mons ist nach dem lateinischen Wort für einen Hügel benannt.",
+				"Der barocke Belfried von Mons wurde 1999 in die UNESCO-Welterbeliste der Belfriede aufgenommen.",
+				"Zu den Doudou-Feierlichkeiten in Mons gehört der Lumeçon, ein inszenierter Kampf zwischen dem heiligen Georg und einem Drachen."
+			]
+		}
+	},
+	"arlon": {
+		"city": {
+			"en": [
+				"Arlon was known in Roman times as Orolaunum.",
+				"Arlon’s Archaeological Museum preserves carved stones from Roman funerary monuments and civic buildings.",
+				"Archaeologists discovered part of Arlon’s Roman defensive wall in 2009 and identified an image of Jupiter in its tower foundations in 2010."
+			],
+			"it": [
+				"In epoca romana Arlon era conosciuta come Orolaunum.",
+				"Il Museo archeologico di Arlon conserva pietre scolpite provenienti da monumenti funerari ed edifici civili romani.",
+				"Nel 2009 gli archeologi scoprirono parte delle mura difensive romane di Arlon e nel 2010 identificarono un’immagine di Giove nelle fondamenta di una torre."
+			],
+			"de": [
+				"In römischer Zeit war Arlon als Orolaunum bekannt.",
+				"Das Archäologische Museum von Arlon bewahrt bearbeitete Steine römischer Grabmäler und öffentlicher Gebäude.",
+				"Archäologen entdeckten 2009 einen Teil der römischen Stadtmauer von Arlon und identifizierten 2010 ein Jupiterbild im Fundament eines Turms."
+			]
+		}
+	}
+}

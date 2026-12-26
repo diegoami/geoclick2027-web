@@ -1,0 +1,53 @@
+{
+	"_note": [
+		"Name-facts for Paraguay (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"asuncion": {
+		"city": {
+			"en": [
+				"Founded on the feast of the Assumption, 15 August 1537.",
+				"It is one of the oldest cities in South America.",
+				"From here the Spanish set out to found Buenos Aires a second time, in 1580."
+			],
+			"it": [
+				"Fondata nel giorno dell’Assunzione, il 15 agosto 1537.",
+				"È una delle città più antiche del Sudamerica.",
+				"Da qui gli spagnoli partirono per fondare Buenos Aires una seconda volta, nel 1580."
+			],
+			"de": [
+				"Am Fest Mariä Himmelfahrt gegründet, am 15. August 1537.",
+				"Sie ist eine der ältesten Städte Südamerikas.",
+				"Von hier brachen die Spanier auf, um 1580 Buenos Aires ein zweites Mal zu gründen."
+			]
+		}
+	},
+	"encarnacion": {
+		"city": {
+			"en": [
+				"Its name refers to the Christian doctrine of the Incarnation.",
+				"The Jesuit Roque González de Santa Cruz founded the mission in 1615.",
+				"The San Roque González bridge opened in 1990, linking it with Posadas in Argentina."
+			],
+			"it": [
+				"Il suo nome richiama la dottrina cristiana dell’Incarnazione.",
+				"Il gesuita Roque González de Santa Cruz fondò la missione nel 1615.",
+				"Il ponte San Roque González aprì nel 1990, collegandola a Posadas in Argentina."
+			],
+			"de": [
+				"Ihr Name verweist auf die christliche Lehre von der Menschwerdung Christi.",
+				"Der Jesuit Roque González de Santa Cruz gründete die Mission 1615.",
+				"Die Brücke San Roque González wurde 1990 eröffnet und verbindet sie mit Posadas in Argentinien."
+			]
+		}
+	},
+	"_sources": {
+		"encarnacion": {
+			"city": [
+				"https://encarnacion.gov.py/noticias/encarnacion-y-su-historia-feliz-405-aniversario/",
+				"https://senatur.gov.py/?download_id=14002&smd_process_download=1"
+			]
+		}
+	}
+}

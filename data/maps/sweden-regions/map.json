@@ -1,0 +1,767 @@
+{
+	"id": "sweden-regions",
+	"name": "Sweden — Regions",
+	"country": "Sweden",
+	"attribution": "Natural Earth (public domain), https://www.naturalearthdata.com",
+	"tiles": "tiles.pmtiles",
+	"targets": [
+		{
+			"id": "norrbotten",
+			"name": "Norrbotten",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				19.79485,
+				67.05205000000001
+			],
+			"bbox": [
+				15.4263,
+				65.0677,
+				24.1634,
+				69.0364
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						17.0856,
+						66.9161
+					],
+					[
+						20.067,
+						67.0671
+					],
+					[
+						23.0483,
+						67.083
+					]
+				],
+				"aspect": 0.77
+			}
+		},
+		{
+			"id": "vasterbotten",
+			"name": "Västerbotten",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				17.96965,
+				64.9063
+			],
+			"bbox": [
+				14.3328,
+				63.4577,
+				21.6065,
+				66.3549
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						15.2177,
+						65.7327
+					],
+					[
+						17.2753,
+						64.6596
+					],
+					[
+						20.4455,
+						64.3019
+					]
+				],
+				"aspect": 1.75
+			}
+		},
+		{
+			"id": "jamtland",
+			"name": "Jämtland",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				14.48075,
+				63.35325
+			],
+			"bbox": [
+				11.9924,
+				61.5915,
+				16.9691,
+				65.115
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						13.6264,
+						62.1331
+					],
+					[
+						14.3157,
+						63.3434
+					],
+					[
+						15.1477,
+						64.4898
+					]
+				],
+				"aspect": 1.85
+			}
+		},
+		{
+			"id": "vasternorrland",
+			"name": "Västernorrland",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				17.0702,
+				63.08255
+			],
+			"bbox": [
+				14.8248,
+				62.1476,
+				19.3156,
+				64.0175
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						16.0738,
+						62.3228
+					],
+					[
+						17.1417,
+						63.045
+					],
+					[
+						18.2711,
+						63.7292
+					]
+				],
+				"aspect": 2.05
+			}
+		},
+		{
+			"id": "gavleborg",
+			"name": "Gävleborg",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				15.99005,
+				61.282799999999995
+			],
+			"bbox": [
+				14.4816,
+				60.2106,
+				17.4985,
+				62.355
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						15.8874,
+						62.1059
+					],
+					[
+						16.4318,
+						61.304
+					],
+					[
+						16.9208,
+						60.4725
+					]
+				],
+				"aspect": 2.5
+			}
+		},
+		{
+			"id": "dalarna",
+			"name": "Dalarna",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				14.43955,
+				61.0775
+			],
+			"bbox": [
+				12.1617,
+				59.8832,
+				16.7174,
+				62.2718
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						12.6305,
+						61.895
+					],
+					[
+						13.9617,
+						61.0585
+					],
+					[
+						15.6383,
+						60.3646
+					]
+				],
+				"aspect": 2.11
+			}
+		},
+		{
+			"id": "uppsala",
+			"name": "Uppsala",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				17.67565,
+				60.0166
+			],
+			"bbox": [
+				16.7968,
+				59.3853,
+				18.5545,
+				60.6479
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						17.2188,
+						59.5978
+					],
+					[
+						17.9531,
+						59.9261
+					],
+					[
+						17.907,
+						60.3961
+					]
+				],
+				"aspect": 1.59
+			}
+		},
+		{
+			"id": "varmland",
+			"name": "Värmland",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.0731,
+				59.8996
+			],
+			"bbox": [
+				11.6774,
+				58.7422,
+				14.4688,
+				61.057
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						12.9533,
+						60.7194
+					],
+					[
+						13.1131,
+						59.9313
+					],
+					[
+						13.3183,
+						59.1272
+					]
+				],
+				"aspect": 1.83
+			}
+		},
+		{
+			"id": "vastmanland",
+			"name": "Västmanland",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				16.4202,
+				59.75790000000001
+			],
+			"bbox": [
+				15.4547,
+				59.2062,
+				17.3857,
+				60.3096
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						15.8461,
+						59.5155
+					],
+					[
+						16.309,
+						59.9363
+					],
+					[
+						17.1677,
+						60.1741
+					]
+				],
+				"aspect": 2.21
+			}
+		},
+		{
+			"id": "stockholm",
+			"name": "Stockholm",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				18.18525,
+				59.5292
+			],
+			"bbox": [
+				17.2853,
+				58.9101,
+				19.0852,
+				60.1483
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						17.6113,
+						59.0895
+					],
+					[
+						18.032,
+						59.575
+					],
+					[
+						18.761,
+						59.9526
+					]
+				],
+				"aspect": 2.96
+			}
+		},
+		{
+			"id": "orebro",
+			"name": "Örebro",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				15.058399999999999,
+				59.372
+			],
+			"bbox": [
+				14.3126,
+				58.6455,
+				15.8042,
+				60.0985
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						14.9108,
+						59.9121
+					],
+					[
+						15.2382,
+						59.3802
+					],
+					[
+						14.8848,
+						58.8396
+					]
+				],
+				"aspect": 1.74
+			}
+		},
+		{
+			"id": "sodermanland",
+			"name": "Södermanland",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				16.6333,
+				59.07875
+			],
+			"bbox": [
+				15.6399,
+				58.6254,
+				17.6267,
+				59.5321
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						16.0084,
+						59.1304
+					],
+					[
+						16.6333,
+						59.0953
+					],
+					[
+						17.2582,
+						59.0595
+					]
+				],
+				"aspect": 0.82
+			}
+		},
+		{
+			"id": "ostergotland",
+			"name": "Östergötland",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				15.64725,
+				58.360749999999996
+			],
+			"bbox": [
+				14.4286,
+				57.7116,
+				16.8659,
+				59.0099
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						14.7482,
+						58.3009
+					],
+					[
+						15.6497,
+						58.423
+					],
+					[
+						16.5512,
+						58.396
+					]
+				],
+				"aspect": 1.15
+			}
+		},
+		{
+			"id": "vastra-gotaland",
+			"name": "Västra Götaland",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				12.95985,
+				58.20595
+			],
+			"bbox": [
+				11.1082,
+				57.157,
+				14.8115,
+				59.2549
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						11.4788,
+						58.4433
+					],
+					[
+						12.8464,
+						57.9917
+					],
+					[
+						14.2141,
+						58.2322
+					]
+				],
+				"aspect": 0.99
+			}
+		},
+		{
+			"id": "jonkoping",
+			"name": "Jönköping",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				14.38985,
+				57.55875
+			],
+			"bbox": [
+				13.1166,
+				56.8931,
+				15.6631,
+				58.2244
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						13.6744,
+						57.3902
+					],
+					[
+						14.5093,
+						57.7188
+					],
+					[
+						15.3443,
+						57.6178
+					]
+				],
+				"aspect": 1.06
+			}
+		},
+		{
+			"id": "gotland",
+			"name": "Gotland",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				18.5698,
+				57.408500000000004
+			],
+			"bbox": [
+				18.0994,
+				56.9152,
+				19.0402,
+				57.9018
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						18.3498,
+						57.1996
+					],
+					[
+						18.4423,
+						57.5177
+					],
+					[
+						18.7271,
+						57.7974
+					]
+				],
+				"aspect": 2.26
+			}
+		},
+		{
+			"id": "kalmar",
+			"name": "Kalmar",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				16.24375,
+				57.177350000000004
+			],
+			"bbox": [
+				15.363,
+				56.2293,
+				17.1245,
+				58.1254
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						15.8498,
+						56.5318
+					],
+					[
+						16.0483,
+						57.2505
+					],
+					[
+						16.2507,
+						57.9551
+					]
+				],
+				"aspect": 3
+			}
+		},
+		{
+			"id": "halland",
+			"name": "Halland",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				12.80325,
+				56.9796
+			],
+			"bbox": [
+				11.9128,
+				56.3428,
+				13.6937,
+				57.6164
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						12.0822,
+						57.4667
+					],
+					[
+						12.9671,
+						57.1007
+					],
+					[
+						13.2579,
+						56.5171
+					]
+				],
+				"aspect": 3.79
+			}
+		},
+		{
+			"id": "kronoberg",
+			"name": "Kronoberg",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				14.5773,
+				56.80885
+			],
+			"bbox": [
+				13.3082,
+				56.3819,
+				15.8464,
+				57.2358
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						13.582,
+						56.7003
+					],
+					[
+						14.6526,
+						56.683
+					],
+					[
+						15.5438,
+						57.0156
+					]
+				],
+				"aspect": 2.08
+			}
+		},
+		{
+			"id": "blekinge",
+			"name": "Blekinge",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				15.23985,
+				56.2564
+			],
+			"bbox": [
+				14.4135,
+				56.0111,
+				16.0662,
+				56.5017
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						14.5876,
+						56.2635
+					],
+					[
+						15.2135,
+						56.3604
+					],
+					[
+						15.8516,
+						56.277
+					]
+				],
+				"aspect": 2.45
+			}
+		},
+		{
+			"id": "skane",
+			"name": "Skåne",
+			"type": "county",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.5458,
+				55.9433
+			],
+			"bbox": [
+				12.5046,
+				55.3454,
+				14.587,
+				56.5412
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						12.9674,
+						55.9112
+					],
+					[
+						13.6178,
+						55.7927
+					],
+					[
+						14.2683,
+						56.0243
+					]
+				],
+				"aspect": 0.71
+			}
+		}
+	],
+	"tourOrder": [
+		"norrbotten",
+		"vasterbotten",
+		"jamtland",
+		"vasternorrland",
+		"gavleborg",
+		"dalarna",
+		"uppsala",
+		"varmland",
+		"vastmanland",
+		"stockholm",
+		"orebro",
+		"sodermanland",
+		"ostergotland",
+		"vastra-gotaland",
+		"jonkoping",
+		"gotland",
+		"kalmar",
+		"halland",
+		"kronoberg",
+		"blekinge",
+		"skane"
+	]
+}

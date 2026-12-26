@@ -1,0 +1,663 @@
+{
+	"_note": [
+		"Name-facts for Australia (FT-41, docs/PLAN_V0.9.md). See italy.json for",
+		"the rules.",
+		"",
+		"Australia's states are the plainest set on the whole map: four are a",
+		"compass point plus the country, two are named for Queen Victoria, and",
+		"Tasmania is named for the man who sighted it. The hook is usually WHICH",
+		"British name and why, and then the thing the state is actually known for."
+	],
+	"northern-territory": {
+		"en": [
+			"Never granted statehood, so it kept the description it was given when South Australia administered it — it is still a territory, run from Darwin.",
+			"Uluru is here, and it was handed back to its Anangu owners in 1985 and leased back as a national park.",
+			"A sixth of Australia's land with about 1% of its people, and the highest Aboriginal population share of any state or territory."
+		],
+		"it": [
+			"Mai elevato a Stato, ha conservato la definizione che gli fu data quando lo amministrava l’Australia Meridionale: è ancora un territorio, governato da Darwin.",
+			"Qui c’è Uluru, restituito nel 1985 ai suoi proprietari anangu e ripreso in affitto come parco nazionale.",
+			"Un sesto del territorio australiano con circa l’1% della popolazione, e la quota di aborigeni più alta di qualsiasi Stato o territorio."
+		],
+		"de": [
+			"Nie zum Bundesstaat erhoben, behielt es die Bezeichnung, die es erhielt, als Südaustralien es verwaltete – es ist noch immer ein Territorium, von Darwin aus regiert.",
+			"Der Uluru liegt hier; er wurde 1985 an seine Anangu-Eigentümer zurückgegeben und als Nationalpark zurückgepachtet.",
+			"Ein Sechstel der Landesfläche Australiens mit etwa 1 % seiner Einwohner und dem höchsten Aborigine-Bevölkerungsanteil aller Bundesstaaten und Territorien."
+		]
+	},
+	"queensland": {
+		"en": [
+			"Queen Victoria named it after herself in 1859 when it separated from New South Wales — she rejected \"Cooksland\".",
+			"The Great Barrier Reef runs 2,300 km along its coast, the largest structure on earth built by living things.",
+			"The Daintree here is the oldest continuously surviving rainforest in the world, at about 180 million years."
+		],
+		"it": [
+			"Nel 1859, quando si staccò dal Nuovo Galles del Sud, la regina Vittoria gli diede il proprio nome, scartando \"Cooksland\".",
+			"La Grande Barriera Corallina corre per 2.300 km lungo la sua costa: la più grande struttura sulla Terra costruita da esseri viventi.",
+			"Il Daintree, qui, è la foresta pluviale più antica del mondo sopravvissuta senza interruzioni: ha circa 180 milioni di anni."
+		],
+		"de": [
+			"Königin Victoria benannte es 1859 nach sich selbst, als es sich von New South Wales trennte – sie lehnte „Cooksland“ ab.",
+			"Das Great Barrier Reef erstreckt sich 2.300 km an seiner Küste entlang, das größte von Lebewesen gebaute Bauwerk der Erde.",
+			"Hier liegt der Daintree, mit etwa 180 Millionen Jahren der älteste ununterbrochen bestehende Regenwald der Welt."
+		]
+	},
+	"western-australia": {
+		"en": [
+			"Exactly what it says, and it says a lot: it is a third of the continent, and the largest subdivision of any country on earth after Russia's Sakha.",
+			"Perth, its capital, is the most isolated major city in the world — the nearest one of any size is 2,100 km away.",
+			"Its stromatolites at Shark Bay are living colonies of the oldest known form of life, still doing what they did 3.5 billion years ago."
+		],
+		"it": [
+			"Il nome dice esattamente cos’è, e dice molto: è un terzo del continente, la suddivisione più vasta di qualunque paese al mondo dopo la Jacuzia russa.",
+			"Perth, la sua capitale, è la grande città più isolata del mondo: la più vicina di qualche dimensione è a 2.100 km.",
+			"Le sue stromatoliti di Shark Bay sono colonie viventi della più antica forma di vita conosciuta, che fanno ancora ciò che facevano 3,5 miliardi di anni fa."
+		],
+		"de": [
+			"Der Name sagt genau, was es ist, und das ist viel: Es ist ein Drittel des Kontinents und nach der russischen Republik Sacha die flächenmäßig größte Gebietseinheit eines Staates weltweit.",
+			"Perth, seine Hauptstadt, ist die abgelegenste Großstadt der Welt – die nächste Stadt von einiger Größe ist 2.100 km entfernt.",
+			"Seine Stromatolithen in der Shark Bay sind lebende Kolonien der ältesten bekannten Lebensform, die noch immer tun, was sie vor 3,5 Milliarden Jahren taten."
+		]
+	},
+	"south-australia": {
+		"en": [
+			"The compass again — and it is the only state founded entirely by free settlers, with no convicts, which its residents have never stopped mentioning.",
+			"The driest state on the driest inhabited continent, yet the Barossa Valley in it is Australia's best-known wine region.",
+			"Coober Pedy in its desert mines most of the world's opal, and its residents live underground to escape 50 °C heat."
+		],
+		"it": [
+			"Ancora la bussola: ed è l’unico Stato fondato interamente da coloni liberi, senza forzati, cosa che i suoi abitanti non hanno mai smesso di ricordare.",
+			"Lo Stato più arido del continente abitato più arido, eppure la sua Barossa Valley è la regione vinicola più nota d’Australia.",
+			"Coober Pedy, nel suo deserto, estrae la maggior parte dell’opale del mondo, e i suoi abitanti vivono sottoterra per sfuggire a caldi da 50 °C."
+		],
+		"de": [
+			"Wieder der Kompass – und es ist der einzige Bundesstaat, der vollständig von freien Siedlern gegründet wurde, ohne Sträflinge, was seine Einwohner bis heute nicht müde werden zu erwähnen.",
+			"Der trockenste Bundesstaat auf dem trockensten bewohnten Kontinent, und doch liegt hier das Barossa Valley, Australiens bekannteste Weinregion.",
+			"Coober Pedy in seiner Wüste baut den größten Teil des Opals der Welt ab, und die Einwohner des Ortes leben unter der Erde, um der Hitze von 50 °C zu entgehen."
+		]
+	},
+	"new-south-wales": {
+		"en": [
+			"Cook named it in 1770, apparently thinking the coast resembled south Wales — the \"new\" was to distinguish it from the original.",
+			"The first British colony in Australia, 1788, and once it covered most of the continent; every eastern state was carved out of it.",
+			"Sydney is here, and its Opera House took sixteen years and some fourteen times its budget, finishing in 1973."
+		],
+		"it": [
+			"Lo battezzò Cook nel 1770, a quanto pare trovando che la costa somigliasse al Galles meridionale: \"nuovo\" serviva a distinguerlo dall’originale.",
+			"La prima colonia britannica in Australia, nel 1788, un tempo estesa su gran parte del continente: ogni Stato orientale è stato ricavato da essa.",
+			"Qui c’è Sydney, e per la sua Opera House ci vollero sedici anni e circa quattordici volte il preventivo: fu completata nel 1973."
+		],
+		"de": [
+			"Cook gab ihm 1770 seinen Namen, offenbar weil er meinte, die Küste ähnele Südwales – das „New“ sollte es vom Original unterscheiden.",
+			"Die erste britische Kolonie in Australien, 1788, und einst umfasste sie den größten Teil des Kontinents; jeder östliche Bundesstaat wurde aus ihr herausgelöst.",
+			"Sydney liegt hier, und sein Opernhaus brauchte sechzehn Jahre und etwa das Vierzehnfache seines Budgets und wurde 1973 fertig."
+		]
+	},
+	"australian-capital-territory": {
+		"en": [
+			"Land taken out of New South Wales in 1911 for a capital, because Sydney and Melbourne could not agree which of them it should be.",
+			"Canberra's name is from a local Ngunnawal word, probably \"meeting place\", and the city was designed by an American, Walter Burley Griffin.",
+			"The smallest jurisdiction, and the only one entirely inland."
+		],
+		"it": [
+			"Terra sottratta al Nuovo Galles del Sud nel 1911 per farne una capitale, perché Sydney e Melbourne non riuscivano ad accordarsi su quale delle due dovesse esserlo.",
+			"Il nome Canberra viene da una parola ngunnawal del posto, probabilmente \"luogo d’incontro\", e la città fu progettata da un americano, Walter Burley Griffin.",
+			"La più piccola delle giurisdizioni, e l’unica senza alcuno sbocco sul mare."
+		],
+		"de": [
+			"1911 aus New South Wales herausgenommenes Land für eine Hauptstadt, weil sich Sydney und Melbourne nicht einigen konnten, welche von ihnen es sein sollte.",
+			"Canberras Name stammt von einem Wort der Ngunnawal, wahrscheinlich „Treffpunkt“, und die Stadt wurde von einem Amerikaner entworfen, Walter Burley Griffin.",
+			"Die kleinste Verwaltungseinheit und die einzige, die ganz im Landesinneren liegt."
+		]
+	},
+	"victoria": {
+		"en": [
+			"The queen again, in 1851 — and the gold rush that started the same year made it briefly the richest place in the world.",
+			"The smallest mainland state, and the most densely populated; Melbourne in it was Australia's capital until 1927.",
+			"The Twelve Apostles on its coast are limestone stacks the Southern Ocean is still knocking down — only eight remain standing."
+		],
+		"it": [
+			"Ancora la regina, nel 1851: e la corsa all’oro iniziata quello stesso anno ne fece per breve tempo il luogo più ricco del mondo.",
+			"Il più piccolo Stato della terraferma, e il più densamente popolato; la sua Melbourne fu la capitale dell’Australia fino al 1927.",
+			"I Dodici Apostoli sulla sua costa sono faraglioni calcarei che l’Oceano Australe continua ad abbattere: ne restano in piedi solo otto."
+		],
+		"de": [
+			"Wieder die Königin, 1851 – und der Goldrausch, der im selben Jahr begann, machte es kurzzeitig zum reichsten Ort der Welt.",
+			"Der kleinste Festlandsbundesstaat und der am dichtesten besiedelte; Melbourne war bis 1927 Australiens Hauptstadt.",
+			"Die Zwölf Apostel an seiner Küste sind Kalksteinsäulen, die der Südliche Ozean noch immer niederreißt – nur acht stehen noch."
+		]
+	},
+	"tasmania": {
+		"en": [
+			"For Abel Tasman, the Dutch navigator who sighted it in 1642; it was Van Diemen's Land until 1856, when the convict associations made a new name attractive.",
+			"Separated from the mainland when the sea rose about 12,000 years ago, which is why the Tasmanian devil survives here and nowhere else.",
+			"Its air, measured at Cape Grim in the north-west, is the cleanest in the world."
+		],
+		"it": [
+			"Prende il nome da Abel Tasman, il navigatore olandese che la avvistò nel 1642; fu Terra di Van Diemen fino al 1856, quando il legame con i forzati rese allettante un nome nuovo.",
+			"Si staccò dal continente quando il mare si alzò, circa 12.000 anni fa: per questo il diavolo della Tasmania sopravvive qui e in nessun altro luogo.",
+			"La sua aria, misurata a Cape Grim, nel nord-ovest, è la più pulita del mondo."
+		],
+		"de": [
+			"Nach Abel Tasman, dem niederländischen Seefahrer, der es 1642 sichtete; es hieß Van-Diemens-Land bis 1856, als die Sträflingsvergangenheit einen neuen Namen reizvoll machte.",
+			"Vom Festland getrennt, als das Meer vor etwa 12.000 Jahren stieg, weshalb der Tasmanische Teufel nur hier überlebt.",
+			"Seine Luft, am Cape Grim im Nordwesten gemessen, ist die sauberste der Welt."
+		]
+	},
+	"cairns": {
+		"en": [
+			"Named in 1876 for William Cairns, then governor of Queensland.",
+			"It is the main gateway to the Great Barrier Reef and to the Daintree rainforest.",
+			"Two UNESCO World Heritage sites meet at its coast, reef and rainforest, which happens almost nowhere else."
+		],
+		"it": [
+			"Nel 1876 prese il nome da William Cairns, allora governatore del Queensland.",
+			"È la principale porta d’accesso alla Grande Barriera Corallina e alla foresta pluviale del Daintree.",
+			"Sulla sua costa si incontrano due siti Patrimonio dell’umanità dell’UNESCO, la barriera e la foresta pluviale: una cosa che non accade quasi da nessun’altra parte."
+		],
+		"de": [
+			"1876 nach William Cairns benannt, damals Gouverneur von Queensland.",
+			"Es ist das wichtigste Tor zum Great Barrier Reef und zum Regenwald des Daintree.",
+			"An seiner Küste treffen zwei UNESCO-Welterbestätten zusammen, Riff und Regenwald, was fast nirgendwo sonst vorkommt."
+		]
+	},
+	"townsville": {
+		"en": [
+			"Named for Robert Towns, a merchant who financed it — and who was also involved in blackbirding, the coerced Pacific labour trade.",
+			"The unofficial capital of north Queensland and home to the largest army base in the country.",
+			"Magnetic Island offshore was named by Cook, who blamed it for a compass error it does not actually cause."
+		],
+		"it": [
+			"Prende il nome da Robert Towns, il mercante che la finanziò e che fu coinvolto anche nel blackbirding, il traffico di manodopera coatta dal Pacifico.",
+			"La capitale non ufficiale del Queensland settentrionale, e sede della più grande base dell’esercito del paese.",
+			"Magnetic Island, al largo, fu battezzata da Cook, che le attribuì un errore della bussola che in realtà non provoca."
+		],
+		"de": [
+			"Nach Robert Towns benannt, einem Kaufmann, der es finanzierte – und der auch am Blackbirding beteiligt war, dem erzwungenen pazifischen Arbeitskräftehandel.",
+			"Die inoffizielle Hauptstadt von Nord-Queensland und Heimat des größten Armeestützpunkts des Landes.",
+			"Magnetic Island vor der Küste wurde von Cook benannt, der ihr einen Kompassfehler zuschrieb, den sie in Wirklichkeit nicht verursacht."
+		]
+	},
+	"brisbane": {
+		"en": [
+			"Named for Sir Thomas Brisbane, governor of New South Wales, who was also a serious astronomer.",
+			"Founded in 1824 as a penal settlement for convicts who had reoffended in Sydney.",
+			"It will host the 2032 Olympics, and its river loops so tightly that the city is built across several peninsulas."
+		],
+		"it": [
+			"Prende il nome da sir Thomas Brisbane, governatore del Nuovo Galles del Sud, che era anche un astronomo di tutto rispetto.",
+			"Fondata nel 1824 come insediamento penale per i forzati che a Sydney erano tornati a delinquere.",
+			"Ospiterà le Olimpiadi del 2032, e il suo fiume fa anse così strette che la città sorge su diverse penisole."
+		],
+		"de": [
+			"Nach Sir Thomas Brisbane benannt, dem Gouverneur von New South Wales, der auch ein ernstzunehmender Astronom war.",
+			"1824 als Strafsiedlung für Sträflinge gegründet, die in Sydney rückfällig geworden waren.",
+			"Es wird 2032 die Olympischen Spiele ausrichten, und sein Fluss windet sich in so engen Schleifen, dass die Stadt auf mehreren Halbinseln gebaut ist."
+		]
+	},
+	"gold-coast": {
+		"en": [
+			"A nickname from a 1950s property boom that stuck and became the official name in 1958.",
+			"It has 57 km of beach and Australia’s tallest building outside Melbourne.",
+			"Surfers Paradise began as a hotel's name in 1925, pure marketing, and in 1933 the name took over the suburb."
+		],
+		"it": [
+			"Un soprannome nato dal boom immobiliare degli anni Cinquanta, che attecchì e nel 1958 divenne il nome ufficiale.",
+			"Ha 57 km di spiaggia e l’edificio più alto d’Australia fuori da Melbourne.",
+			"Surfers Paradise nacque nel 1925 come nome di un albergo, per pura pubblicità, e nel 1933 il nome passò all’intero sobborgo."
+		],
+		"de": [
+			"Ein Spitzname, der im Immobilienboom der 1950er-Jahre aufkam, hängen blieb und 1958 zum amtlichen Namen wurde.",
+			"Sie hat 57 km Strand und Australiens höchstes Gebäude außerhalb Melbournes.",
+			"Surfers Paradise begann 1925 als Hotelname, reines Marketing, und 1933 ging der Name auf den ganzen Vorort über."
+		]
+	},
+	"perth": {
+		"en": [
+			"Named for Perth in Scotland, the birthplace of the minister who secured the colony’s funding.",
+			"The most isolated major city in the world: the nearest city of any size is 2,100 km away.",
+			"Its residents left their lights on in 1962 so John Glenn could see it from orbit, which is why it is called the City of Light."
+		],
+		"it": [
+			"Prende il nome da Perth, in Scozia, città natale del ministro che assicurò alla colonia i suoi finanziamenti.",
+			"La grande città più isolata del mondo: la più vicina di qualche dimensione è a 2.100 km.",
+			"Nel 1962 i suoi abitanti lasciarono le luci accese perché John Glenn potesse vederla dall’orbita: per questo è chiamata la Città della Luce."
+		],
+		"de": [
+			"Nach Perth in Schottland benannt, dem Geburtsort des Ministers, der die Finanzierung der Kolonie sicherte.",
+			"Die abgelegenste Großstadt der Welt: Die nächste Stadt von einiger Größe ist 2.100 km entfernt.",
+			"Ihre Einwohner ließen 1962 die Lichter an, damit John Glenn sie aus dem Orbit sehen konnte, weshalb sie die Stadt des Lichts genannt wird."
+		]
+	},
+	"newcastle": {
+		"en": [
+			"Named for Newcastle upon Tyne, because both are coal ports.",
+			"It is the largest coal export port in the world.",
+			"A 1989 earthquake here killed thirteen people — unusual in a country with very little seismic activity."
+		],
+		"it": [
+			"Prende il nome da Newcastle upon Tyne, perché sono entrambe porti del carbone.",
+			"È il più grande porto di esportazione di carbone del mondo.",
+			"Nel 1989 un terremoto qui uccise tredici persone: un fatto insolito in un paese dall’attività sismica molto scarsa."
+		],
+		"de": [
+			"Nach Newcastle upon Tyne benannt, weil beide Kohlehäfen sind.",
+			"Sie ist der größte Kohleexporthafen der Welt.",
+			"Ein Erdbeben 1989 tötete hier dreizehn Menschen – ungewöhnlich in einem Land mit sehr wenig seismischer Aktivität."
+		]
+	},
+	"sydney": {
+		"en": [
+			"Named for Lord Sydney, the British home secretary who ordered the First Fleet.",
+			"The first British settlement in Australia, 1788, and the country’s largest city.",
+			"Its Opera House took sixteen years and some fourteen times its budget; its architect resigned and never saw it finished."
+		],
+		"it": [
+			"Prende il nome da lord Sydney, il ministro dell’Interno britannico che diede l’ordine di far partire la Prima Flotta.",
+			"Il primo insediamento britannico in Australia, nel 1788, e la città più grande del paese.",
+			"Per la sua Opera House ci vollero sedici anni e circa quattordici volte il preventivo; il suo architetto si dimise e non la vide mai finita."
+		],
+		"de": [
+			"Nach Lord Sydney benannt, dem britischen Innenminister, der die Entsendung der Ersten Flotte anordnete.",
+			"Die erste britische Siedlung in Australien, 1788, und die größte Stadt des Landes.",
+			"Ihr Opernhaus brauchte sechzehn Jahre und etwa das Vierzehnfache seines Budgets; sein Architekt trat zurück und sah es nie vollendet."
+		]
+	},
+	"wollongong": {
+		"en": [
+			"From a Dharawal word, variously given as \"sound of the sea\" or \"five islands\".",
+			"Its steelworks at Port Kembla is one of the largest in the country.",
+			"The escarpment behind it drops straight to the coast, and the Sea Cliff Bridge curves out over the water to get around it."
+		],
+		"it": [
+			"Da una parola dharawal, resa ora come \"suono del mare\", ora come \"cinque isole\".",
+			"La sua acciaieria di Port Kembla è una delle più grandi del paese.",
+			"La scarpata alle sue spalle precipita dritta sulla costa, e il Sea Cliff Bridge si protende in curva sull’acqua per aggirarla."
+		],
+		"de": [
+			"Von einem Wort der Dharawal, unterschiedlich mit „Rauschen des Meeres“ oder „fünf Inseln“ angegeben.",
+			"Ihr Stahlwerk in Port Kembla ist eines der größten des Landes.",
+			"Die Steilstufe hinter ihr fällt unmittelbar zur Küste ab, und die Sea Cliff Bridge schwingt sich über das Wasser, um den Steilhang zu umgehen."
+		]
+	},
+	"adelaide": {
+		"en": [
+			"Named for Queen Adelaide, wife of William IV.",
+			"The only Australian capital founded entirely by free settlers, laid out on a grid ringed by parkland in 1837.",
+			"It is called the city of churches, and South Australia gave women the right to stand for parliament first in the world, in 1894."
+		],
+		"it": [
+			"Prende il nome dalla regina Adelaide, moglie di Guglielmo IV.",
+			"L’unica capitale australiana fondata interamente da coloni liberi, tracciata nel 1837 su una griglia cinta da parchi.",
+			"La chiamano la città delle chiese, e l’Australia Meridionale fu la prima al mondo, nel 1894, a dare alle donne il diritto di candidarsi al parlamento."
+		],
+		"de": [
+			"Nach Königin Adelheid benannt, der Frau Wilhelms IV.",
+			"Die einzige australische Hauptstadt, die vollständig von freien Siedlern gegründet wurde, 1837 auf einem Raster angelegt, das von einem Parkgürtel umringt ist.",
+			"Sie wird die Stadt der Kirchen genannt, und Südaustralien gab Frauen 1894 als erstes Gebiet der Welt das Recht, für das Parlament zu kandidieren."
+		]
+	},
+	"canberra": {
+		"en": [
+			"From a Ngunnawal word, probably \"meeting place\".",
+			"Built as a compromise capital because Sydney and Melbourne could not agree, and designed by an American who won a competition.",
+			"Its street plan is a set of geometric axes aligned to the surrounding hills."
+		],
+		"it": [
+			"Da una parola ngunnawal, probabilmente \"luogo d’incontro\".",
+			"Costruita come capitale di compromesso perché Sydney e Melbourne non riuscivano ad accordarsi, e progettata da un americano che vinse un concorso.",
+			"La sua pianta stradale è un sistema di assi geometrici allineati alle colline circostanti."
+		],
+		"de": [
+			"Von einem Wort der Ngunnawal, wahrscheinlich „Treffpunkt“.",
+			"Als Kompromisshauptstadt gebaut, weil sich Sydney und Melbourne nicht einigen konnten, und von einem Amerikaner entworfen, der einen Wettbewerb gewann.",
+			"Ihr Straßenplan ist ein System geometrischer Achsen, die auf die umliegenden Hügel ausgerichtet sind."
+		]
+	},
+	"albury": {
+		"en": [
+			"Named after a village in Surrey, England.",
+			"It sits on the Murray, the border with Victoria, paired with Wodonga on the other bank.",
+			"Until 1962 passengers had to change trains here because New South Wales and Victoria used different rail gauges."
+		],
+		"it": [
+			"Prende il nome da un villaggio del Surrey, in Inghilterra.",
+			"Sorge sul Murray, il confine con il Victoria, gemella di Wodonga sull’altra sponda.",
+			"Fino al 1962 qui i passeggeri dovevano cambiare treno, perché il Nuovo Galles del Sud e il Victoria usavano scartamenti diversi."
+		],
+		"de": [
+			"Nach einem Dorf in Surrey, England, benannt.",
+			"Sie liegt am Murray, der Grenze zu Victoria, als Zwillingsstadt von Wodonga am anderen Ufer.",
+			"Bis 1962 mussten Fahrgäste hier den Zug wechseln, weil New South Wales und Victoria unterschiedliche Spurweiten hatten."
+		]
+	},
+	"melbourne": {
+		"en": [
+			"Named for Lord Melbourne, the British prime minister of the day — and Queen Victoria’s first premier.",
+			"The gold rush of the 1850s made it briefly the richest city in the world, which is why it has so much Victorian architecture.",
+			"It was Australia’s capital from 1901 to 1927 and hosts the Australian Open and the Melbourne Cup."
+		],
+		"it": [
+			"Prende il nome da lord Melbourne, il primo ministro britannico dell’epoca: il primo capo di governo della regina Vittoria.",
+			"La corsa all’oro degli anni Cinquanta dell’Ottocento ne fece per breve tempo la città più ricca del mondo: ecco perché ha tanta architettura vittoriana.",
+			"Fu la capitale dell’Australia dal 1901 al 1927 e ospita gli Australian Open e la Melbourne Cup."
+		],
+		"de": [
+			"Nach Lord Melbourne benannt, dem damaligen britischen Premierminister – und Königin Victorias erstem Premier.",
+			"Der Goldrausch der 1850er-Jahre machte sie kurzzeitig zur reichsten Stadt der Welt, weshalb sie so viel viktorianische Architektur hat.",
+			"Sie war von 1901 bis 1927 Australiens Hauptstadt und richtet die Australian Open und den Melbourne Cup aus."
+		]
+	},
+	"cranbourne": {
+		"en": [
+			"Named after a place in Berkshire, England.",
+			"One of the fastest-growing outer suburbs of Melbourne, farmland within living memory.",
+			"The Royal Botanic Gardens Cranbourne here is devoted entirely to Australian native plants."
+		],
+		"it": [
+			"Prende il nome da una località del Berkshire, in Inghilterra.",
+			"Uno dei sobborghi periferici di Melbourne in più rapida crescita, dove a memoria d’uomo c’erano ancora campi.",
+			"I Royal Botanic Gardens Cranbourne, qui, sono dedicati interamente alle piante autoctone australiane."
+		],
+		"de": [
+			"Nach einem Ort in Berkshire, England, benannt.",
+			"Einer der am schnellsten wachsenden äußeren Vororte Melbournes, wo vor wenigen Jahrzehnten noch Ackerland war.",
+			"Die Royal Botanic Gardens Cranbourne sind ganz einheimischen australischen Pflanzen gewidmet."
+		]
+	},
+	"geelong": {
+		"en": [
+			"From a Wathaurong word, probably jillong, \"land\" or \"cliffs\".",
+			"Victoria’s second city and its wool port; the National Wool Museum is here.",
+			"Its waterfront is lined with over a hundred painted bollards made from old pier timbers."
+		],
+		"it": [
+			"Da una parola wathaurong, probabilmente jillong, \"terra\" o \"scogliere\".",
+			"La seconda città del Victoria e il suo porto della lana; qui c’è il National Wool Museum.",
+			"Il suo lungomare è costellato da oltre cento paletti dipinti, ricavati dal legname di vecchi pontili."
+		],
+		"de": [
+			"Von einem Wort der Wathaurong, wahrscheinlich jillong, „Land“ oder „Klippen“.",
+			"Victorias zweitgrößte Stadt und sein Wollhafen; das National Wool Museum befindet sich hier.",
+			"Ihre Uferpromenade ist von über hundert bemalten Pollern gesäumt, die aus altem Pierholz gefertigt wurden."
+		]
+	},
+	"darwin": {
+		"city": {
+			"en": [
+				"Its harbour was named after Charles Darwin by his former Beagle shipmates in 1839.",
+				"The town's official name changed from Palmerston to Darwin in 1911.",
+				"Much of the city was rebuilt after Cyclone Tracy in 1974."
+			],
+			"it": [
+				"Il suo porto fu intitolato a Charles Darwin dai suoi ex compagni del Beagle nel 1839.",
+				"Il nome ufficiale della città cambiò da Palmerston a Darwin nel 1911.",
+				"Gran parte della città fu ricostruita dopo il ciclone Tracy del 1974."
+			],
+			"de": [
+				"Ihr Hafen wurde 1839 von früheren Beagle-Schiffskameraden nach Charles Darwin benannt.",
+				"Der offizielle Stadtname änderte sich 1911 von Palmerston zu Darwin.",
+				"Große Teile der Stadt wurden nach Zyklon Tracy 1974 wiederaufgebaut."
+			]
+		}
+	},
+	"_sources": {
+		"darwin": {
+			"city": [
+				"https://www.ntlis.nt.gov.au/placenames/print_extract.jsp?id=12218",
+				"https://en.wikipedia.org/wiki/Darwin,_Northern_Territory"
+			]
+		},
+		"mackay": {
+			"city": [
+				"https://www.mackay.qld.gov.au/Council/About-Council/History/Our-History"
+			]
+		},
+		"rockhampton": {
+			"city": [
+				"https://www.rockhamptonregion.qld.gov.au/AboutCouncil/News-and-announcements/Latest-News/Art-Gallery-exhibition-rediscovers-our-port-city-heritage",
+				"https://library-resources.cqu.edu.au/cqcollection/manuscripts/short-manuscripts/rockhampton.pdf",
+				"https://en.wikipedia.org/wiki/Rockhampton"
+			]
+		},
+		"sunshine-coast": {
+			"city": [
+				"https://heritage.sunshinecoast.qld.gov.au/museums-and-places/place-name-origins"
+			]
+		},
+		"toowoomba": {
+			"city": [
+				"https://statements.qld.gov.au/statements/50043",
+				"https://www.tr.qld.gov.au/Places-and-activities/Our-towns-and-history/Historic-locations/Historic-Toowoomba-Region-locations",
+				"https://www.museum.qld.gov.au/about/our-story/history-of-cobb-and-co-museum"
+			]
+		},
+		"mandurah": {
+			"city": [
+				"https://www.mandurah.wa.gov.au/-/media/Files/CoM/City-and-Council/Council/Council-and-Committee-Meetings/Agendas-and-Minutes/2018/Committee-of-Council/Committee-of-Council-Agenda-Oct-9.pdf",
+				"https://en.wikipedia.org/wiki/Mandurah"
+			]
+		},
+		"nowra": {
+			"city": [
+				"https://www.transport.nsw.gov.au/system/files/media/documents/2025/historic-nowra-truss-bridge-ref-appendices-c-g.pdf",
+				"https://en.wikipedia.org/wiki/Nowra"
+			]
+		},
+		"bendigo": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Bendigo",
+				"https://en.wikipedia.org/wiki/Golden_Dragon_Museum"
+			]
+		},
+		"ballarat": {
+			"city": [
+				"https://www.ballarat.vic.gov.au/news/final-designs-showcase-vibrant-bridge-street-redevelopment",
+				"https://en.wikipedia.org/wiki/Ballarat",
+				"https://www.sovereignhill.com.au/"
+			]
+		},
+		"launceston": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Launceston,_Tasmania",
+				"https://www.launceston.tas.gov.au/News-Media/Alexandra-Suspension-Bridge-works-get-underway"
+			]
+		},
+		"hobart": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Hobart",
+				"https://en.wikipedia.org/wiki/Salamanca_Market"
+			]
+		}
+	},
+	"mackay": {
+		"city": {
+			"en": [
+				"The town was named after the explorer John Mackay.",
+				"The Pioneer River was renamed after HMS Pioneer in 1862.",
+				"Sugar processing became the settlement's early industrial mainstay."
+			],
+			"it": [
+				"La città prende il nome dall’esploratore John Mackay.",
+				"Il fiume Pioneer fu ribattezzato in onore della HMS Pioneer nel 1862.",
+				"La lavorazione dello zucchero divenne presto il pilastro industriale dell’insediamento."
+			],
+			"de": [
+				"Die Stadt wurde nach dem Entdecker John Mackay benannt.",
+				"Der Pioneer River wurde 1862 nach der HMS Pioneer umbenannt.",
+				"Die Zuckerverarbeitung wurde früh zur industriellen Grundlage der Siedlung."
+			]
+		}
+	},
+	"rockhampton": {
+		"city": {
+			"en": [
+				"Its name recalls the rocky bar that limited navigation up the Fitzroy River.",
+				"The Canoona gold rush brought a sudden influx of settlers in 1858.",
+				"The cattle trade helped give it its enduring beef-city identity."
+			],
+			"it": [
+				"Il suo nome richiama la barra rocciosa che limitava la navigazione sul fiume Fitzroy.",
+				"La corsa all’oro di Canoona portò un improvviso afflusso di coloni nel 1858.",
+				"Il commercio del bestiame contribuì alla sua duratura identità di città della carne bovina."
+			],
+			"de": [
+				"Ihr Name erinnert an die Felsbarre, die die Schifffahrt auf dem Fitzroy River begrenzte.",
+				"Der Goldrausch von Canoona brachte 1858 einen plötzlichen Zustrom von Siedlern.",
+				"Der Rinderhandel prägte ihren bis heute bekannten Ruf als Rindfleischstadt."
+			]
+		}
+	},
+	"sunshine-coast": {
+		"city": {
+			"en": [
+				"Sunshine Coast replaced the earlier regional name Near North Coast.",
+				"The promotional name was launched in 1958 and officially adopted in 1967.",
+				"Kabi Kabi and Jinibara place names preserve the region's much older naming heritage."
+			],
+			"it": [
+				"Sunshine Coast sostituì il precedente nome regionale Near North Coast.",
+				"Il nome promozionale fu lanciato nel 1958 e adottato ufficialmente nel 1967.",
+				"I toponimi kabi kabi e jinibara conservano il patrimonio di nomi molto più antico della regione."
+			],
+			"de": [
+				"Sunshine Coast ersetzte den früheren Regionalnamen Near North Coast.",
+				"Der Werbename wurde 1958 vorgestellt und 1967 offiziell übernommen.",
+				"Ortsnamen der Kabi Kabi und Jinibara bewahren die viel ältere Namensgeschichte der Region."
+			]
+		}
+	},
+	"toowoomba": {
+		"city": {
+			"en": [
+				"Proposed Aboriginal meanings of its name include a place of reeds or native melons.",
+				"Its Carnival of Flowers began in 1949.",
+				"The Cobb+Co museum preserves historic horse-drawn carts, carriages and wagons."
+			],
+			"it": [
+				"Tra i significati proposti per il nome aborigeno figurano un luogo di canne o di meloni selvatici.",
+				"Il suo Carnevale dei Fiori iniziò nel 1949.",
+				"Il museo Cobb+Co conserva storici carri e carrozze a cavalli."
+			],
+			"de": [
+				"Als Bedeutungen des indigenen Namens werden ein Ort mit Schilf oder einheimischen Melonen vorgeschlagen.",
+				"Ihr Blumenkarneval begann 1949.",
+				"Das Museum Cobb+Co bewahrt historische Pferdekarren, Kutschen und Wagen."
+			]
+		}
+	},
+	"mandurah": {
+		"city": {
+			"en": [
+				"The Noongar name Mandjoogoordap is interpreted as meeting place of the heart.",
+				"The artificial Dawesville Cut opened in 1994 to improve water exchange in the estuary.",
+				"Its Crab Fest celebrates the area's blue-manna crabs."
+			],
+			"it": [
+				"Il nome noongar Mandjoogoordap viene interpretato come luogo d’incontro del cuore.",
+				"Il canale artificiale Dawesville Cut aprì nel 1994 per migliorare il ricambio d’acqua nell’estuario.",
+				"Il Crab Fest celebra i granchi blue-manna della zona."
+			],
+			"de": [
+				"Der Noongar-Name Mandjoogoordap wird als Treffpunkt des Herzens gedeutet.",
+				"Der künstliche Dawesville Cut wurde 1994 zur Verbesserung des Wasseraustauschs im Ästuar eröffnet.",
+				"Ihr Crab Fest feiert die Blaukrabben der Umgebung."
+			]
+		}
+	},
+	"nowra": {
+		"city": {
+			"en": [
+				"Its Aboriginal name has been interpreted as black cockatoo or camping place.",
+				"The original Nowra bridge opened in 1881, using ironwork prefabricated in Delaware.",
+				"Nearby Bundanon was donated to the Australian people by Arthur and Yvonne Boyd in 1993."
+			],
+			"it": [
+				"Il nome aborigeno è stato interpretato come cacatua nero o luogo d’accampamento.",
+				"Il ponte originale di Nowra aprì nel 1881, con strutture in ferro prefabbricate nel Delaware.",
+				"La vicina Bundanon fu donata al popolo australiano da Arthur e Yvonne Boyd nel 1993."
+			],
+			"de": [
+				"Der indigene Name wird als schwarzer Kakadu oder Lagerplatz gedeutet.",
+				"Die ursprüngliche Nowra-Brücke wurde 1881 mit in Delaware vorgefertigten Eisenteilen eröffnet.",
+				"Das nahe Bundanon wurde 1993 von Arthur und Yvonne Boyd dem australischen Volk geschenkt."
+			]
+		}
+	},
+	"bendigo": {
+		"city": {
+			"en": [
+				"Its name is usually linked, through a shepherd's nickname, to the boxer Bendigo Thompson.",
+				"The discovery of gold in 1851 transformed the settlement.",
+				"The Golden Dragon Museum tells the story of Chinese communities on the goldfields."
+			],
+			"it": [
+				"Il nome viene solitamente collegato, attraverso il soprannome di un pastore, al pugile Bendigo Thompson.",
+				"La scoperta dell’oro nel 1851 trasformò l’insediamento.",
+				"Il Golden Dragon Museum racconta la storia delle comunità cinesi nei campi auriferi."
+			],
+			"de": [
+				"Ihr Name wird meist über den Spitznamen eines Schäfers mit dem Boxer Bendigo Thompson verbunden.",
+				"Der Goldfund von 1851 veränderte die Siedlung grundlegend.",
+				"Das Golden Dragon Museum erzählt von den chinesischen Gemeinschaften auf den Goldfeldern."
+			]
+		}
+	},
+	"ballarat": {
+		"city": {
+			"en": [
+				"Its Wadawurrung name is interpreted as resting place or bent elbow.",
+				"The Eureka Stockade uprising took place here in 1854.",
+				"Sovereign Hill recreates life on the nineteenth-century goldfields."
+			],
+			"it": [
+				"Il nome wadawurrung viene interpretato come luogo di riposo o gomito piegato.",
+				"La rivolta di Eureka Stockade ebbe luogo qui nel 1854.",
+				"Sovereign Hill ricrea la vita nei campi auriferi dell’Ottocento."
+			],
+			"de": [
+				"Ihr Wadawurrung-Name wird als Ruheplatz oder gebeugter Ellbogen gedeutet.",
+				"Hier fand 1854 der Eureka-Stockade-Aufstand statt.",
+				"Sovereign Hill stellt das Leben auf den Goldfeldern des neunzehnten Jahrhunderts nach."
+			]
+		}
+	},
+	"launceston": {
+		"city": {
+			"en": [
+				"It was named after Launceston in Cornwall, England.",
+				"European settlement began here in 1806.",
+				"The original Alexandra suspension bridge over Cataract Gorge opened in 1904."
+			],
+			"it": [
+				"Prende il nome da Launceston, in Cornovaglia, Inghilterra.",
+				"L’insediamento europeo iniziò qui nel 1806.",
+				"Il ponte sospeso Alexandra originale sul Cataract Gorge aprì nel 1904."
+			],
+			"de": [
+				"Nach Launceston in Cornwall, England, benannt.",
+				"Die europäische Besiedlung begann hier 1806.",
+				"Die ursprüngliche Alexandra-Hängebrücke über die Cataract Gorge wurde 1904 eröffnet."
+			]
+		}
+	},
+	"hobart": {
+		"city": {
+			"en": [
+				"Named after Lord Hobart, Britain's secretary for war and the colonies.",
+				"The settlement at Sullivans Cove was established in 1804.",
+				"Salamanca Market began in 1972 beside the historic sandstone warehouses."
+			],
+			"it": [
+				"Prende il nome da lord Hobart, segretario britannico per la guerra e le colonie.",
+				"L’insediamento di Sullivans Cove fu fondato nel 1804.",
+				"Il mercato di Salamanca iniziò nel 1972 accanto agli storici magazzini in arenaria."
+			],
+			"de": [
+				"Nach Lord Hobart benannt, dem britischen Staatssekretär für Krieg und Kolonien.",
+				"Die Siedlung an der Sullivans Cove wurde 1804 gegründet.",
+				"Der Salamanca Market begann 1972 neben den historischen Lagerhäusern aus Sandstein."
+			]
+		}
+	}
+}

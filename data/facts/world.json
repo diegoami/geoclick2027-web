@@ -1,0 +1,2932 @@
+{
+	"_note": [
+		"Name-facts for whole countries, on the continents' Countries maps (FT-69, docs/PLAN_V0.12.md).",
+		"Keyed by the country's target id (finland, czechia). A country's own file is about what is",
+		"inside it - its regions and towns - and a town on a continent map reads that file, not this one.",
+		"Same shape as every country file: { \"en\": [...], \"it\": [...] }, the name first, then the place."
+	],
+	"afghanistan": {
+		"en": [
+			"\"Land of the Afghans\", with the Persian ending -stan, \"place of\".",
+			"The Wakhan Corridor, a strip of mountains in its far north-east, reaches all the way to China.",
+			"The Buddhas of Bamiyan, carved into a cliff in the 6th century, were blown up in 2001."
+		],
+		"it": [
+			"\"Terra degli afghani\", con il suffisso persiano -stan, \"luogo di\".",
+			"Il corridoio del Wakhan, una striscia di montagne all’estremo nord-est, arriva fino alla Cina.",
+			"I Buddha di Bamiyan, scolpiti in una parete di roccia nel VI secolo, furono fatti saltare nel 2001."
+		],
+		"de": [
+			"„Land der Afghanen“, mit der persischen Endung -stan, „Ort des“.",
+			"Der Wakhan-Korridor, ein Gebirgsstreifen im äußersten Nordosten, reicht bis nach China.",
+			"Die Buddhas von Bamiyan, im 6. Jahrhundert in eine Felswand gemeißelt, wurden 2001 gesprengt."
+		]
+	},
+	"albania": {
+		"en": [
+			"Probably from the Albanoi, a tribe Ptolemy placed here in the 2nd century; Albanians themselves call it Shqipëria.",
+			"The black eagle on its flag goes back to Skanderbeg, who held off the Ottomans for 25 years in the 15th century.",
+			"Under Enver Hoxha it declared itself an atheist state in 1967 and covered the country in more than 170,000 concrete bunkers."
+		],
+		"it": [
+			"Probabilmente dagli Albanoi, una tribù che Tolomeo collocò qui nel II secolo; gli albanesi la chiamano Shqipëria.",
+			"L’aquila nera della bandiera risale a Scanderbeg, che nel XV secolo tenne testa agli Ottomani per 25 anni.",
+			"Sotto Enver Hoxha si dichiarò Stato ateo nel 1967 e riempì il paese di oltre 170.000 bunker di cemento."
+		],
+		"de": [
+			"Wahrscheinlich von den Albanoi, einem Stamm, den Ptolemäus im 2. Jahrhundert hier ansiedelte; die Albaner selbst nennen es Shqipëria.",
+			"Der schwarze Adler auf seiner Flagge geht auf Skanderbeg zurück, der die Osmanen im 15. Jahrhundert 25 Jahre lang aufhielt.",
+			"Unter Enver Hoxha erklärte es sich 1967 zum atheistischen Staat und bedeckte das Land mit mehr als 170.000 Betonbunkern."
+		]
+	},
+	"algeria": {
+		"en": [
+			"Named for its capital, Algiers, from Arabic al-Jazā’ir, \"the islands\", for the islets off its harbour.",
+			"The largest country in Africa since South Sudan split from Sudan in 2011.",
+			"More than four fifths of it is Sahara."
+		],
+		"it": [
+			"Prende il nome dalla capitale, Algeri, dall’arabo al-Jazā’ir, \"le isole\", per gli isolotti davanti al suo porto.",
+			"Il paese più grande dell’Africa da quando il Sudan del Sud si è separato dal Sudan nel 2011.",
+			"Più di quattro quinti del suo territorio sono Sahara."
+		],
+		"de": [
+			"Nach seiner Hauptstadt Algier benannt, vom arabischen al-Dschazā’ir, „die Inseln“, nach den Inselchen vor seinem Hafen.",
+			"Seit der Abspaltung des Südsudan vom Sudan 2011 das größte Land Afrikas.",
+			"Mehr als vier Fünftel des Landes sind Sahara."
+		]
+	},
+	"angola": {
+		"en": [
+			"From ngola, the title of the kings of Ndongo, which the Portuguese took for the name of the land.",
+			"A Portuguese colony for four centuries, it became independent in 1975 and was then at civil war until 2002.",
+			"Luanda, founded by the Portuguese in 1576, is one of the oldest cities Europeans built south of the Sahara."
+		],
+		"it": [
+			"Da ngola, il titolo dei re di Ndongo, che i Portoghesi presero come nome del paese.",
+			"Colonia portoghese per quattro secoli, divenne indipendente nel 1975 e fu poi in guerra civile fino al 2002.",
+			"Luanda, fondata dai Portoghesi nel 1576, è una delle città più antiche costruite dagli europei a sud del Sahara."
+		],
+		"de": [
+			"Von ngola, dem Titel der Könige von Ndongo, den die Portugiesen für den Namen des Landes hielten.",
+			"Vier Jahrhunderte lang eine portugiesische Kolonie, wurde es 1975 unabhängig und befand sich dann bis 2002 im Bürgerkrieg.",
+			"Luanda, 1576 von den Portugiesen gegründet, ist eine der ältesten von Europäern südlich der Sahara gebauten Städte."
+		]
+	},
+	"argentina": {
+		"en": [
+			"From Latin argentum, \"silver\", for the silver the Spanish hoped to find up the Río de la Plata.",
+			"Ushuaia, on Tierra del Fuego, calls itself the southernmost city in the world.",
+			"The tango was born in the port districts of Buenos Aires and Montevideo in the late 19th century."
+		],
+		"it": [
+			"Dal latino argentum, \"argento\", per l’argento che gli spagnoli speravano di trovare risalendo il Río de la Plata.",
+			"Ushuaia, nella Terra del Fuoco, si definisce la città più a sud del mondo.",
+			"Il tango nacque nei quartieri del porto di Buenos Aires e Montevideo alla fine dell’Ottocento."
+		],
+		"de": [
+			"Vom lateinischen argentum, „Silber“, nach dem Silber, das die Spanier den Río de la Plata hinauf zu finden hofften.",
+			"Ushuaia auf Feuerland nennt sich die südlichste Stadt der Welt.",
+			"Der Tango entstand im späten 19. Jahrhundert in den Hafenvierteln von Buenos Aires und Montevideo."
+		]
+	},
+	"armenia": {
+		"en": [
+			"Armenians call it Hayastan, after Hayk, their legendary forefather.",
+			"By tradition it became the first state to make Christianity its religion, in 301.",
+			"Mount Ararat, its national symbol, stands across the border in Turkey."
+		],
+		"it": [
+			"Gli armeni la chiamano Hayastan, da Hayk, il loro capostipite leggendario.",
+			"Per tradizione fu il primo Stato a fare del cristianesimo la propria religione, nel 301.",
+			"Il monte Ararat, il suo simbolo nazionale, si trova oltre il confine, in Turchia."
+		],
+		"de": [
+			"Die Armenier nennen es Hayastan, nach Hayk, ihrem legendären Urvater.",
+			"Der Überlieferung nach wurde es 301 der erste Staat, der das Christentum zu seiner Religion machte.",
+			"Der Berg Ararat, sein Nationalsymbol, steht jenseits der Grenze in der Türkei."
+		]
+	},
+	"australia": {
+		"en": [
+			"From Latin australis, \"southern\": the Terra Australis the old maps imagined before anyone had seen it.",
+			"The Great Barrier Reef, off its north-east coast, is the largest coral reef system in the world.",
+			"Canberra was built as a capital because neither Sydney nor Melbourne would let the other be it."
+		],
+		"it": [
+			"Dal latino australis, \"meridionale\": la Terra Australis che le vecchie carte immaginavano prima che qualcuno l’avesse vista.",
+			"La Grande barriera corallina, davanti alla costa nord-orientale, è il più grande sistema di barriere coralline del mondo.",
+			"Canberra fu costruita come capitale perché né Sydney né Melbourne volevano che lo diventasse l’altra."
+		],
+		"de": [
+			"Vom lateinischen australis, „südlich“: die Terra Australis, die die alten Karten sich vorstellten, bevor sie jemand gesehen hatte.",
+			"Das Great Barrier Reef vor seiner Nordostküste ist das größte Korallenriffsystem der Welt.",
+			"Canberra wurde als Hauptstadt gebaut, weil weder Sydney noch Melbourne der anderen Stadt den Vortritt lassen wollte."
+		]
+	},
+	"austria": {
+		"en": [
+			"First written Ostarrîchi in a document of 996: the \"eastern realm\", the eastern edge of the German lands.",
+			"The Habsburgs ruled from Vienna for more than six centuries, until the empire broke up in 1918.",
+			"Vienna was home to Haydn, Mozart, Beethoven and Schubert, which is why it still calls itself the city of music."
+		],
+		"it": [
+			"Scritta per la prima volta Ostarrîchi in un documento del 996: il \"regno orientale\", il margine est delle terre tedesche.",
+			"Gli Asburgo governarono da Vienna per più di sei secoli, finché l’impero si dissolse nel 1918.",
+			"A Vienna vissero Haydn, Mozart, Beethoven e Schubert: per questo si chiama ancora la città della musica."
+		],
+		"de": [
+			"Erstmals 996 in einer Urkunde als Ostarrîchi genannt: das „östliche Reich“, der östliche Rand der deutschen Länder.",
+			"Die Habsburger herrschten mehr als sechs Jahrhunderte lang von Wien aus, bis das Reich 1918 zerfiel.",
+			"Wien war die Heimat von Haydn, Mozart, Beethoven und Schubert, weshalb es sich noch heute Stadt der Musik nennt."
+		]
+	},
+	"azerbaijan": {
+		"en": [
+			"Probably from Atropates, a Persian governor at the time of Alexander the Great, whose land was called Atropatene.",
+			"Around 1900 the oil fields of Baku produced about half of the world’s oil.",
+			"It has hundreds of mud volcanoes, more than any other country."
+		],
+		"it": [
+			"Probabilmente da Atropate, un governatore persiano ai tempi di Alessandro Magno, la cui terra si chiamava Atropatene.",
+			"Intorno al 1900 i pozzi di Baku producevano circa metà del petrolio del mondo.",
+			"Ha centinaia di vulcani di fango, più di qualunque altro paese."
+		],
+		"de": [
+			"Wahrscheinlich von Atropates, einem persischen Statthalter zur Zeit Alexanders des Großen, dessen Land Atropatene hieß.",
+			"Um 1900 erzeugten die Ölfelder von Baku etwa die Hälfte des Erdöls der Welt.",
+			"Es hat Hunderte von Schlammvulkanen, mehr als jedes andere Land."
+		]
+	},
+	"bangladesh": {
+		"en": [
+			"\"Country of the Bengalis\".",
+			"Its independence in 1971 grew out of a movement for the Bengali language; 21 February, its Language Martyrs’ Day, is now International Mother Language Day.",
+			"The Sundarbans, the largest mangrove forest in the world, are home to the Bengal tiger."
+		],
+		"it": [
+			"\"Paese dei bengalesi\".",
+			"La sua indipendenza, nel 1971, nacque da un movimento per la lingua bengalese; il 21 febbraio, giorno dei martiri della lingua, è oggi la Giornata internazionale della lingua madre.",
+			"Le Sundarbans, la più grande foresta di mangrovie del mondo, ospitano la tigre del Bengala."
+		],
+		"de": [
+			"„Land der Bengalen“.",
+			"Seine Unabhängigkeit 1971 ging aus einer Bewegung für die bengalische Sprache hervor; der 21. Februar, der Tag der Sprachmärtyrer, ist heute der Internationale Tag der Muttersprache.",
+			"Die Sundarbans, der größte Mangrovenwald der Welt, sind die Heimat des Bengalischen Tigers."
+		]
+	},
+	"belarus": {
+		"en": [
+			"\"White Rus\": why white is argued over; one reading is \"free\", another an old custom of naming the west by a colour.",
+			"The Białowieża Forest, shared with Poland, is one of the last pieces of the forest that once covered the European plain, and home to its bison.",
+			"It lost about a quarter of its people in the Second World War, by most estimates."
+		],
+		"it": [
+			"\"Rus’ Bianca\": perché bianca è discusso; una lettura è \"libera\", un’altra un’antica usanza di indicare l’ovest con un colore.",
+			"La foresta di Białowieża, condivisa con la Polonia, è uno degli ultimi lembi della foresta che copriva la pianura europea, e ospita i suoi bisonti.",
+			"Nella Seconda guerra mondiale perse circa un quarto della popolazione, secondo la maggior parte delle stime."
+		],
+		"de": [
+			"„Weiße Rus“: Warum „weiß“, ist umstritten; eine Lesart ist „frei“, eine andere ein alter Brauch, den Westen mit einer Farbe zu benennen.",
+			"Der Białowieża-Wald, mit Polen geteilt, ist einer der letzten Reste des Waldes, der einst die europäische Ebene bedeckte, und die Heimat seiner Wisente.",
+			"Nach den meisten Schätzungen verlor es im Zweiten Weltkrieg etwa ein Viertel seiner Bevölkerung."
+		]
+	},
+	"belgium": {
+		"en": [
+			"Named for the Belgae, the people Julius Caesar called the bravest of all the Gauls.",
+			"Independent since 1830, when it broke away from the Netherlands.",
+			"It has three official languages, Dutch, French and German, and a government shaped around them."
+		],
+		"it": [
+			"Prende il nome dai Belgi, il popolo che Giulio Cesare definì il più valoroso di tutti i Galli.",
+			"Indipendente dal 1830, quando si staccò dai Paesi Bassi.",
+			"Ha tre lingue ufficiali, olandese, francese e tedesco, e uno Stato costruito intorno a loro."
+		],
+		"de": [
+			"Nach den Belgae benannt, dem Volk, das Julius Caesar das tapferste unter allen Galliern nannte.",
+			"Seit 1830 unabhängig, als es sich von den Niederlanden löste.",
+			"Es hat drei Amtssprachen, Niederländisch, Französisch und Deutsch, und eine Staatsordnung, die auf sie zugeschnitten ist."
+		]
+	},
+	"belize": {
+		"en": [
+			"Where the name comes from is uncertain: perhaps from a Maya word for muddy water, perhaps from a Scottish buccaneer called Wallace.",
+			"The only country in Central America whose official language is English.",
+			"The Great Blue Hole, a sinkhole in its barrier reef, is more than 300 m across."
+		],
+		"it": [
+			"Da dove venga il nome è incerto: forse da una parola maya per l’acqua fangosa, forse da un bucaniere scozzese di nome Wallace.",
+			"L’unico paese dell’America centrale che ha l’inglese come lingua ufficiale.",
+			"Il Great Blue Hole, una dolina nella sua barriera corallina, è largo più di 300 m."
+		],
+		"de": [
+			"Woher der Name kommt, ist ungewiss: vielleicht von einem Maya-Wort für schlammiges Wasser, vielleicht von einem schottischen Freibeuter namens Wallace.",
+			"Das einzige Land Mittelamerikas, dessen Amtssprache Englisch ist.",
+			"Das Great Blue Hole, ein Einsturzloch in seinem Barriereriff, misst mehr als 300 m im Durchmesser."
+		]
+	},
+	"benin": {
+		"en": [
+			"Named in 1975 for the Bight of Benin, the bay it faces, not for the old Kingdom of Benin, which lay in what is now Nigeria.",
+			"The kingdom of Dahomey, here, kept a regiment of women soldiers that Europeans called the Amazons.",
+			"Vodun, the religion from which Haitian vodou grew, has its own national holiday here, on 10 January."
+		],
+		"it": [
+			"Prese il nome nel 1975 dal golfo del Benin, su cui si affaccia, e non dall’antico regno del Benin, che si trovava nell’attuale Nigeria.",
+			"Il regno del Dahomey, qui, aveva un reggimento di donne soldato che gli europei chiamavano le Amazzoni.",
+			"Il vodun, la religione da cui nacque il vudù haitiano, qui ha una festa nazionale tutta sua, il 10 gennaio."
+		],
+		"de": [
+			"1975 nach der Bucht von Benin benannt, an der es liegt, und nicht nach dem alten Königreich Benin, das im heutigen Nigeria lag.",
+			"Das Königreich Dahomey, das hier lag, unterhielt ein Regiment von Soldatinnen, das die Europäer die Amazonen nannten.",
+			"Vodun, die Religion, aus der der haitianische Vodou hervorging, hat hier am 10. Januar einen eigenen Feiertag."
+		]
+	},
+	"bhutan": {
+		"en": [
+			"Its people call it Druk Yul, \"land of the thunder dragon\".",
+			"It measures its progress by Gross National Happiness as well as by wealth.",
+			"Its forests take in more carbon than the country gives off."
+		],
+		"it": [
+			"I suoi abitanti lo chiamano Druk Yul, \"terra del drago del tuono\".",
+			"Misura il proprio progresso con la Felicità interna lorda, oltre che con la ricchezza.",
+			"Le sue foreste assorbono più carbonio di quanto il paese ne emetta."
+		],
+		"de": [
+			"Seine Bewohner nennen es Druk Yul, „Land des Donnerdrachens“.",
+			"Es misst seinen Fortschritt am Bruttonationalglück ebenso wie am Reichtum.",
+			"Seine Wälder nehmen mehr Kohlenstoff auf, als das Land ausstößt."
+		]
+	},
+	"bolivia": {
+		"en": [
+			"Named for Simón Bolívar, who led its independence from Spain.",
+			"La Paz, the seat of government, is the highest capital in the world; Sucre is the constitutional one.",
+			"The Salar de Uyuni is the largest salt flat in the world."
+		],
+		"it": [
+			"Prende il nome da Simón Bolívar, che guidò la sua indipendenza dalla Spagna.",
+			"La Paz, sede del governo, è la capitale più alta del mondo; Sucre è quella costituzionale.",
+			"Il Salar de Uyuni è la più grande distesa di sale del mondo."
+		],
+		"de": [
+			"Nach Simón Bolívar benannt, der seine Unabhängigkeit von Spanien anführte.",
+			"La Paz, der Regierungssitz, ist die höchstgelegene Hauptstadt der Welt; Sucre ist die verfassungsmäßige.",
+			"Der Salar de Uyuni ist die größte Salzfläche der Welt."
+		]
+	},
+	"bosnia-and-herzegovina": {
+		"en": [
+			"Named for the Bosna river, and Herzegovina for the herceg, the \"duke\", a title a 15th-century lord took.",
+			"The shots that killed Archduke Franz Ferdinand in Sarajevo in 1914 set off the First World War.",
+			"The Old Bridge of Mostar, built by the Ottomans in 1566, was destroyed in 1993 and rebuilt in 2004."
+		],
+		"it": [
+			"Prende il nome dal fiume Bosna, e l’Erzegovina dal herceg, il \"duca\", titolo assunto da un signore del XV secolo.",
+			"I colpi che uccisero l’arciduca Francesco Ferdinando a Sarajevo nel 1914 fecero scoppiare la Prima guerra mondiale.",
+			"Il Ponte Vecchio di Mostar, costruito dagli Ottomani nel 1566, fu distrutto nel 1993 e ricostruito nel 2004."
+		],
+		"de": [
+			"Nach dem Fluss Bosna benannt, und Herzegowina nach dem herceg, dem „Herzog“, einem Titel, den ein Herr im 15. Jahrhundert annahm.",
+			"Die Schüsse, die Erzherzog Franz Ferdinand 1914 in Sarajevo töteten, lösten den Ersten Weltkrieg aus.",
+			"Die Alte Brücke von Mostar, 1566 von den Osmanen erbaut, wurde 1993 zerstört und 2004 wiederaufgebaut."
+		]
+	},
+	"botswana": {
+		"en": [
+			"\"Land of the Tswana\", the people who make up most of its population.",
+			"Among the poorest countries in the world at independence in 1966, it grew rich on diamonds found the year after.",
+			"The Okavango never reaches the sea: it spreads out and vanishes into the Kalahari in one of the largest inland deltas in the world."
+		],
+		"it": [
+			"\"Terra dei Tswana\", il popolo che forma la maggior parte dei suoi abitanti.",
+			"Tra i paesi più poveri del mondo all’indipendenza, nel 1966, si arricchì con i diamanti scoperti l’anno dopo.",
+			"L’Okavango non arriva mai al mare: si allarga e scompare nel Kalahari, in uno dei più grandi delta interni del mondo."
+		],
+		"de": [
+			"„Land der Tswana“, des Volkes, das den größten Teil seiner Bevölkerung ausmacht.",
+			"Bei der Unabhängigkeit 1966 eines der ärmsten Länder der Welt, wurde es durch Diamanten reich, die im Jahr darauf gefunden wurden.",
+			"Der Okavango erreicht nie das Meer: Er breitet sich aus und versickert in der Kalahari in einem der größten Binnendeltas der Welt."
+		]
+	},
+	"brazil": {
+		"en": [
+			"From brazilwood, a tree whose red dye the Portuguese traded; its own name comes from brasa, \"ember\".",
+			"The only country in the Americas whose main language is Portuguese.",
+			"The Amazon carries about a fifth of all the river water that reaches the oceans."
+		],
+		"it": [
+			"Dal legno brasile, un albero la cui tintura rossa i portoghesi commerciavano; il suo nome viene da brasa, \"brace\".",
+			"L’unico paese delle Americhe in cui la lingua principale è il portoghese.",
+			"Il Rio delle Amazzoni porta circa un quinto di tutta l’acqua fluviale che arriva agli oceani."
+		],
+		"de": [
+			"Vom Brasilholz, einem Baum, dessen roten Farbstoff die Portugiesen handelten; sein eigener Name kommt von brasa, „Glut“.",
+			"Das einzige Land Amerikas, dessen Hauptsprache Portugiesisch ist.",
+			"Der Amazonas führt etwa ein Fünftel des gesamten Flusswassers, das die Ozeane erreicht."
+		]
+	},
+	"brunei": {
+		"en": [
+			"Its full name, Brunei Darussalam, adds an Arabic phrase meaning \"abode of peace\".",
+			"Its sultans have ruled for more than six centuries.",
+			"Kampong Ayer, a town of houses on stilts over the Brunei river, is said to have been lived in for a thousand years."
+		],
+		"it": [
+			"Il nome completo, Brunei Darussalam, aggiunge un’espressione araba che significa \"dimora della pace\".",
+			"I suoi sultani regnano da più di sei secoli.",
+			"Kampong Ayer, una città di case su palafitte sul fiume Brunei, sarebbe abitata da mille anni."
+		],
+		"de": [
+			"Sein voller Name, Brunei Darussalam, fügt eine arabische Wendung mit der Bedeutung „Haus des Friedens“ hinzu.",
+			"Seine Sultane herrschen seit mehr als sechs Jahrhunderten.",
+			"Kampong Ayer, eine Stadt aus Pfahlhäusern über dem Brunei-Fluss, soll seit tausend Jahren bewohnt sein."
+		]
+	},
+	"bulgaria": {
+		"en": [
+			"Named for the Bulgars, a Turkic people who came from the steppe in the 7th century and merged with the Slavs.",
+			"The Cyrillic alphabet took shape here, in the First Bulgarian Empire, in the 9th and 10th centuries.",
+			"A nod traditionally means no here, and a shake of the head means yes."
+		],
+		"it": [
+			"Prende il nome dai Bulgari, un popolo turco venuto dalla steppa nel VII secolo e fusosi con gli Slavi.",
+			"L’alfabeto cirillico prese forma qui, nel Primo impero bulgaro, tra il IX e il X secolo.",
+			"Per tradizione qui un cenno del capo vuol dire no, e scuotere la testa vuol dire sì."
+		],
+		"de": [
+			"Nach den Bulgaren benannt, einem Turkvolk, das im 7. Jahrhundert aus der Steppe kam und sich mit den Slawen vermischte.",
+			"Das kyrillische Alphabet entstand hier, im Ersten Bulgarischen Reich, im 9. und 10. Jahrhundert.",
+			"Ein Nicken bedeutet hier traditionell Nein und ein Kopfschütteln Ja."
+		]
+	},
+	"burkina-faso": {
+		"en": [
+			"\"Land of upright people\", a name made of Mooré and Dyula words that Thomas Sankara chose in 1984; before, it was Upper Volta.",
+			"Its capital hosts FESPACO, Africa’s largest film festival, every two years since 1969.",
+			"Its people are the Burkinabè, a word taken from a third language, Fula."
+		],
+		"it": [
+			"\"Terra degli uomini integri\", un nome fatto di parole mooré e diula che Thomas Sankara scelse nel 1984; prima era l’Alto Volta.",
+			"La sua capitale ospita il FESPACO, il più grande festival del cinema africano, ogni due anni dal 1969.",
+			"I suoi abitanti sono i burkinabè, una parola presa da una terza lingua, il fula."
+		],
+		"de": [
+			"„Land der aufrechten Menschen“, ein aus Wörtern des Mooré und des Dioula gebildeter Name, den Thomas Sankara 1984 wählte; zuvor hieß es Obervolta.",
+			"Seine Hauptstadt veranstaltet seit 1969 alle zwei Jahre das FESPACO, Afrikas größtes Filmfestival.",
+			"Seine Einwohner sind die Burkinabè, ein Wort aus einer dritten Sprache, dem Fulfulde."
+		]
+	},
+	"burundi": {
+		"en": [
+			"Named for the old kingdom of Burundi, the country of the Rundi.",
+			"One of the most densely populated countries in Africa.",
+			"Lake Tanganyika, along its western edge, is the second deepest lake in the world."
+		],
+		"it": [
+			"Prende il nome dall’antico regno del Burundi, il paese dei Rundi.",
+			"Uno dei paesi più densamente popolati dell’Africa.",
+			"Il lago Tanganica, lungo il suo confine occidentale, è il secondo lago più profondo del mondo."
+		],
+		"de": [
+			"Nach dem alten Königreich Burundi benannt, dem Land der Rundi.",
+			"Eines der am dichtesten besiedelten Länder Afrikas.",
+			"Der Tanganjikasee an seinem Westrand ist der zweittiefste See der Welt."
+		]
+	},
+	"cabo-verde": {
+		"en": [
+			"\"Green cape\", from Cap-Vert in Senegal, across the sea, the westernmost point of mainland Africa; the islands themselves are mostly dry.",
+			"Nobody lived on the islands until the Portuguese arrived in the 15th century.",
+			"Cesária Évora, the \"barefoot diva\", took its morna around the world."
+		],
+		"it": [
+			"\"Capo verde\", da Cap-Vert in Senegal, al di là del mare, il punto più occidentale dell’Africa continentale; le isole sono quasi tutte aride.",
+			"Le isole erano disabitate finché non arrivarono i Portoghesi, nel XV secolo.",
+			"Cesária Évora, la \"diva scalza\", portò la sua morna in tutto il mondo."
+		],
+		"de": [
+			"„Grünes Kap“, vom Cap-Vert im Senegal jenseits des Meeres, dem westlichsten Punkt des afrikanischen Festlands; die Inseln selbst sind überwiegend trocken.",
+			"Niemand lebte auf den Inseln, bis die Portugiesen im 15. Jahrhundert eintrafen.",
+			"Cesária Évora, die „barfüßige Diva“, brachte ihre Morna in die ganze Welt."
+		]
+	},
+	"cambodia": {
+		"en": [
+			"From Kambuja, \"the sons of Kambu\", a legendary sage the Khmer took as their ancestor.",
+			"Angkor Wat, built in the 12th century, is the largest religious monument in the world, and it is on the flag.",
+			"The Khmer Rouge killed between one and a half and two million people, about a quarter of the population, from 1975 to 1979."
+		],
+		"it": [
+			"Da Kambuja, \"i figli di Kambu\", un saggio leggendario che i khmer consideravano il loro antenato.",
+			"Angkor Wat, costruito nel XII secolo, è il più grande monumento religioso del mondo, ed è sulla bandiera.",
+			"Tra il 1975 e il 1979 i Khmer rossi uccisero da un milione e mezzo a due milioni di persone, circa un quarto della popolazione."
+		],
+		"de": [
+			"Von Kambuja, „die Söhne des Kambu“, eines legendären Weisen, den die Khmer als Ahnherrn annahmen.",
+			"Angkor Wat, im 12. Jahrhundert erbaut, ist das größte religiöse Bauwerk der Welt und auf der Flagge abgebildet.",
+			"Die Roten Khmer töteten von 1975 bis 1979 zwischen anderthalb und zwei Millionen Menschen, etwa ein Viertel der Bevölkerung."
+		]
+	},
+	"cameroon": {
+		"en": [
+			"From Portuguese Rio dos Camarões, \"river of prawns\", for the shrimp in the Wouri estuary.",
+			"Often called \"Africa in miniature\", for having almost every landscape of the continent.",
+			"Its French- and English-speaking regions go back to its division between France and Britain after the First World War."
+		],
+		"it": [
+			"Dal portoghese Rio dos Camarões, \"fiume dei gamberi\", per i gamberetti dell’estuario del Wouri.",
+			"Spesso chiamato \"l’Africa in miniatura\", perché ha quasi tutti i paesaggi del continente.",
+			"Le sue regioni francofone e anglofone risalgono alla divisione tra Francia e Gran Bretagna dopo la Prima guerra mondiale."
+		],
+		"de": [
+			"Vom portugiesischen Rio dos Camarões, „Fluss der Garnelen“, nach den Garnelen in der Wouri-Mündung.",
+			"Oft „Afrika in Miniatur“ genannt, weil es fast alle Landschaften des Kontinents aufweist.",
+			"Seine französisch- und englischsprachigen Regionen gehen auf seine Aufteilung zwischen Frankreich und Großbritannien nach dem Ersten Weltkrieg zurück."
+		]
+	},
+	"canada": {
+		"en": [
+			"From kanata, \"village\" in an Iroquoian language, which Jacques Cartier took for the name of the whole land in 1535.",
+			"It has the longest coastline of any country in the world.",
+			"By one count it holds more lakes than all the rest of the world together."
+		],
+		"it": [
+			"Da kanata, \"villaggio\" in una lingua irochese, che Jacques Cartier nel 1535 prese per il nome di tutta la terra.",
+			"Ha la costa più lunga di qualunque paese del mondo.",
+			"Secondo un conteggio ha più laghi di tutto il resto del mondo messo insieme."
+		],
+		"de": [
+			"Von kanata, „Dorf“ in einer irokesischen Sprache, das Jacques Cartier 1535 für den Namen des ganzen Landes hielt.",
+			"Es hat die längste Küstenlinie aller Länder der Welt.",
+			"Nach einer Zählung hat es mehr Seen als der ganze Rest der Welt zusammen."
+		]
+	},
+	"central-african-republic": {
+		"en": [
+			"Named for where it lies, in the middle of the continent; as a French colony it was Ubangi-Shari, after two rivers.",
+			"Its ruler Jean-Bédel Bokassa crowned himself emperor in 1977, in a ceremony modelled on Napoleon’s.",
+			"The forests of Dzanga-Sangha, in its south-west, shelter forest elephants and lowland gorillas."
+		],
+		"it": [
+			"Prende il nome da dove si trova, al centro del continente; da colonia francese era l’Ubangi-Shari, da due fiumi.",
+			"Il suo capo, Jean-Bédel Bokassa, si incoronò imperatore nel 1977, con una cerimonia sul modello di quella di Napoleone.",
+			"Le foreste di Dzanga-Sangha, a sud-ovest, ospitano elefanti di foresta e gorilla di pianura."
+		],
+		"de": [
+			"Nach seiner Lage benannt, in der Mitte des Kontinents; als französische Kolonie hieß es Ubangi-Schari, nach zwei Flüssen.",
+			"Sein Herrscher Jean-Bédel Bokassa krönte sich 1977 in einer Zeremonie nach napoleonischem Vorbild zum Kaiser.",
+			"Die Wälder von Dzanga-Sangha im Südwesten beherbergen Waldelefanten und Flachlandgorillas."
+		]
+	},
+	"chad": {
+		"en": [
+			"Named for Lake Chad, from a local word for a large expanse of water.",
+			"The lake has shrunk by about nine tenths since the 1960s.",
+			"Toumaï, a skull about seven million years old found here in 2001, is among the oldest known relatives of humans."
+		],
+		"it": [
+			"Prende il nome dal lago Ciad, da una parola locale che indica una grande distesa d’acqua.",
+			"Il lago si è ridotto di circa nove decimi dagli anni Sessanta.",
+			"Toumaï, un cranio di circa sette milioni di anni trovato qui nel 2001, è tra i più antichi parenti conosciuti dell’uomo."
+		],
+		"de": [
+			"Nach dem Tschadsee benannt, von einem einheimischen Wort für eine große Wasserfläche.",
+			"Der See ist seit den 1960er-Jahren um etwa neun Zehntel geschrumpft.",
+			"Toumaï, ein etwa sieben Millionen Jahre alter Schädel, der hier 2001 gefunden wurde, gehört zu den ältesten bekannten Verwandten des Menschen."
+		]
+	},
+	"chile": {
+		"en": [
+			"Where the name comes from is uncertain; one reading, from a native language, is \"where the land ends\".",
+			"About 4,300 km long and on average less than 200 km wide.",
+			"The Atacama, in its north, is the driest desert in the world outside the poles."
+		],
+		"it": [
+			"Da dove venga il nome è incerto; una lettura, da una lingua indigena, è \"dove finisce la terra\".",
+			"Lungo circa 4.300 km e largo in media meno di 200 km.",
+			"L’Atacama, al nord, è il deserto più arido del mondo fuori dai poli."
+		],
+		"de": [
+			"Woher der Name kommt, ist ungewiss; eine Lesart aus einer einheimischen Sprache lautet „wo das Land endet“.",
+			"Etwa 4.300 km lang und im Durchschnitt weniger als 200 km breit.",
+			"Die Atacama im Norden ist die trockenste Wüste der Welt außerhalb der Polargebiete."
+		]
+	},
+	"china": {
+		"en": [
+			"The name probably comes from the Qin dynasty, which united the country in 221 BC; the Chinese call it Zhongguo, the \"middle kingdom\".",
+			"It keeps one time zone across a country about as wide as the continental United States.",
+			"Paper, printing, gunpowder and the compass were all first made here."
+		],
+		"it": [
+			"Il nome viene probabilmente dalla dinastia Qin, che unificò il paese nel 221 a.C.; i cinesi la chiamano Zhongguo, il \"regno di mezzo\".",
+			"Ha un solo fuso orario per un paese largo più o meno quanto gli Stati Uniti continentali.",
+			"La carta, la stampa, la polvere da sparo e la bussola furono inventate qui."
+		],
+		"de": [
+			"Der Name stammt wahrscheinlich von der Qin-Dynastie, die das Land 221 v. Chr. einte; die Chinesen nennen es Zhongguo, das „Reich der Mitte“.",
+			"Es hat eine einzige Zeitzone, in einem Land, das etwa so breit ist wie die zusammenhängenden Vereinigten Staaten.",
+			"Papier, Buchdruck, Schießpulver und Kompass wurden alle zuerst hier hergestellt."
+		]
+	},
+	"colombia": {
+		"en": [
+			"Named for Christopher Columbus, who never set foot there.",
+			"It has more species of birds than any other country.",
+			"Gabriel García Márquez set One Hundred Years of Solitude in a town modelled on his native Aracataca."
+		],
+		"it": [
+			"Prende il nome da Cristoforo Colombo, che non vi mise mai piede.",
+			"Ha più specie di uccelli di qualunque altro paese.",
+			"Gabriel García Márquez ambientò Cent’anni di solitudine in un paese modellato sulla sua Aracataca."
+		],
+		"de": [
+			"Nach Christoph Kolumbus benannt, der es nie betreten hat.",
+			"Es hat mehr Vogelarten als jedes andere Land.",
+			"Gabriel García Márquez siedelte „Hundert Jahre Einsamkeit“ in einer Stadt an, die seinem Geburtsort Aracataca nachempfunden war."
+		]
+	},
+	"costa-rica": {
+		"en": [
+			"\"Rich coast\", from the Spanish, perhaps for the gold its people wore when they arrived.",
+			"It abolished its army in 1948.",
+			"About a quarter of its land is protected in parks and reserves."
+		],
+		"it": [
+			"\"Costa ricca\", dallo spagnolo, forse per l’oro che portavano i suoi abitanti all’arrivo degli spagnoli.",
+			"Ha abolito l’esercito nel 1948.",
+			"Circa un quarto del suo territorio è protetto in parchi e riserve."
+		],
+		"de": [
+			"„Reiche Küste“, aus dem Spanischen, vielleicht nach dem Gold, das seine Bewohner bei der Ankunft der Spanier trugen.",
+			"Es schaffte 1948 sein Heer ab.",
+			"Etwa ein Viertel seiner Fläche ist in Parks und Reservaten geschützt."
+		]
+	},
+	"cote-d-ivoire": {
+		"en": [
+			"\"Ivory Coast\", the name European traders gave it for what they bought here; since 1985 it asks to be called Côte d’Ivoire in every language.",
+			"The largest producer of cocoa in the world.",
+			"The Basilica of Our Lady of Peace in Yamoussoukro is among the largest churches in the world."
+		],
+		"it": [
+			"\"Costa d’Avorio\", il nome che le diedero i mercanti europei per ciò che compravano qui; dal 1985 chiede di essere chiamata Côte d’Ivoire in ogni lingua.",
+			"Il più grande produttore di cacao del mondo.",
+			"La basilica di Nostra Signora della Pace a Yamoussoukro è tra le chiese più grandi del mondo."
+		],
+		"de": [
+			"„Elfenbeinküste“, der Name, den europäische Händler ihm nach dem gaben, was sie hier kauften; seit 1985 bittet es darum, in jeder Sprache Côte d’Ivoire genannt zu werden.",
+			"Der größte Kakaoproduzent der Welt.",
+			"Die Basilika Unserer Lieben Frau des Friedens in Yamoussoukro gehört zu den größten Kirchen der Welt."
+		]
+	},
+	"croatia": {
+		"en": [
+			"From the Croats’ own name, Hrvati, whose origin is disputed; one theory takes it back to an Iranian word.",
+			"The necktie is named for Croatian soldiers in 17th-century France: cravate comes from Croate.",
+			"Dubrovnik was the independent Republic of Ragusa until Napoleon ended it in 1808."
+		],
+		"it": [
+			"Dal nome che i croati danno a sé stessi, Hrvati, di origine discussa; una teoria lo riconduce a una parola iranica.",
+			"La cravatta prende il nome dai soldati croati nella Francia del Seicento: cravate viene da Croate.",
+			"Dubrovnik fu la Repubblica di Ragusa, indipendente, finché Napoleone non vi pose fine nel 1808."
+		],
+		"de": [
+			"Vom Eigennamen der Kroaten, Hrvati, dessen Ursprung umstritten ist; eine Theorie führt ihn auf ein iranisches Wort zurück.",
+			"Die Krawatte ist nach kroatischen Soldaten im Frankreich des 17. Jahrhunderts benannt: cravate kommt von Croate.",
+			"Dubrovnik war die unabhängige Republik Ragusa, bis Napoleon sie 1808 auflöste."
+		]
+	},
+	"cuba": {
+		"en": [
+			"Probably from a Taíno word, though what it meant is disputed.",
+			"Columbus landed here in 1492 and believed it was part of Asia.",
+			"The American cars of the 1950s still on its streets date from before the trade embargo of the early 1960s."
+		],
+		"it": [
+			"Probabilmente da una parola taíno, ma che cosa significasse è discusso.",
+			"Colombo sbarcò qui nel 1492 e credette che fosse parte dell’Asia.",
+			"Le auto americane degli anni Cinquanta ancora in strada risalgono a prima dell’embargo dei primi anni Sessanta."
+		],
+		"de": [
+			"Wahrscheinlich von einem Wort der Taíno, doch was es bedeutete, ist umstritten.",
+			"Kolumbus landete hier 1492 und hielt es für einen Teil Asiens.",
+			"Die amerikanischen Autos der 1950er-Jahre, die noch auf seinen Straßen fahren, stammen aus der Zeit vor dem Handelsembargo der frühen 1960er-Jahre."
+		]
+	},
+	"cyprus": {
+		"en": [
+			"Copper takes its Latin name, cuprum, from the island, where it was mined in antiquity.",
+			"In Greek myth Aphrodite was born from the sea off its coast.",
+			"Since 1974 the island has been divided, and a UN buffer zone runs through the middle of Nicosia."
+		],
+		"it": [
+			"Il rame prende il nome latino, cuprum, dall’isola, dove lo si estraeva già nell’antichità.",
+			"Nel mito greco Afrodite nacque dal mare davanti alle sue coste.",
+			"Dal 1974 l’isola è divisa, e una zona cuscinetto dell’ONU attraversa il centro di Nicosia."
+		],
+		"de": [
+			"Kupfer verdankt seinen lateinischen Namen, cuprum, der Insel, auf der es in der Antike abgebaut wurde.",
+			"In der griechischen Sage wurde Aphrodite im Meer vor ihrer Küste geboren.",
+			"Seit 1974 ist die Insel geteilt, und eine Pufferzone der Vereinten Nationen verläuft mitten durch Nikosia."
+		]
+	},
+	"czechia": {
+		"en": [
+			"Named for the Czechs, whose name legend traces to a forefather, Čech; its real origin is unknown.",
+			"Charles University in Prague, founded in 1348, is the oldest university in central Europe.",
+			"It separated from Slovakia peacefully on 1 January 1993, in what was called the Velvet Divorce."
+		],
+		"it": [
+			"Prende il nome dai cechi, che la leggenda fa discendere da un capostipite, Čech; l’origine vera non si conosce.",
+			"L’Università Carolina di Praga, fondata nel 1348, è la più antica dell’Europa centrale.",
+			"Si separò pacificamente dalla Slovacchia il 1º gennaio 1993, nel cosiddetto divorzio di velluto."
+		],
+		"de": [
+			"Nach den Tschechen benannt, deren Namen die Legende auf einen Urvater, Čech, zurückführt; sein wirklicher Ursprung ist unbekannt.",
+			"Die Karls-Universität in Prag, 1348 gegründet, ist die älteste Universität Mitteleuropas.",
+			"Es trennte sich am 1. Januar 1993 friedlich von der Slowakei, in der sogenannten Samtenen Scheidung."
+		]
+	},
+	"democratic-republic-of-the-congo": {
+		"en": [
+			"Named for the Congo river, and the river for the Kingdom of Kongo at its mouth.",
+			"King Leopold II of Belgium held it as his private property from 1885 to 1908.",
+			"The Congo is the deepest river in the world, more than 200 m in places."
+		],
+		"it": [
+			"Prende il nome dal fiume Congo, e il fiume dal regno del Kongo alla sua foce.",
+			"Il re Leopoldo II del Belgio lo possedette come proprietà privata dal 1885 al 1908.",
+			"Il Congo è il fiume più profondo del mondo, oltre 200 m in alcuni punti."
+		],
+		"de": [
+			"Nach dem Kongo-Fluss benannt, und der Fluss nach dem Königreich Kongo an seiner Mündung.",
+			"König Leopold II. von Belgien hielt es von 1885 bis 1908 als sein Privateigentum.",
+			"Der Kongo ist der tiefste Fluss der Welt, stellenweise mehr als 200 m tief."
+		]
+	},
+	"denmark": {
+		"en": [
+			"Probably the \"march\", the borderland, of the Danes.",
+			"Its red flag with a white cross, the Dannebrog, is by tradition the oldest national flag still in use.",
+			"Greenland and the Faroe Islands belong to the Danish realm too, each governing itself."
+		],
+		"it": [
+			"Probabilmente la \"marca\", la terra di confine, dei Danesi.",
+			"La sua bandiera rossa con la croce bianca, il Dannebrog, è per tradizione la più antica bandiera nazionale ancora in uso.",
+			"Anche la Groenlandia e le Fær Øer fanno parte del regno danese, e ciascuna si governa da sé."
+		],
+		"de": [
+			"Wahrscheinlich die „Mark“, das Grenzland der Dänen.",
+			"Seine rote Flagge mit weißem Kreuz, der Dannebrog, ist der Überlieferung nach die älteste noch benutzte Nationalflagge.",
+			"Grönland und die Färöer gehören ebenfalls zum dänischen Reich, beide mit eigener Selbstverwaltung."
+		]
+	},
+	"djibouti": {
+		"en": [
+			"The country is named for its capital, and where that name comes from is uncertain.",
+			"Lake Assal, about 155 m below sea level, is the lowest point in Africa.",
+			"On the strait into the Red Sea, it hosts the military bases of the United States, France, China and others."
+		],
+		"it": [
+			"Il paese prende il nome dalla capitale, e da dove venga quel nome è incerto.",
+			"Il lago Assal, circa 155 m sotto il livello del mare, è il punto più basso dell’Africa.",
+			"Sullo stretto che porta al Mar Rosso, ospita basi militari di Stati Uniti, Francia, Cina e altri."
+		],
+		"de": [
+			"Das Land ist nach seiner Hauptstadt benannt, und woher dieser Name kommt, ist ungewiss.",
+			"Der Assalsee, etwa 155 m unter dem Meeresspiegel, ist der tiefste Punkt Afrikas.",
+			"An der Meerenge zum Roten Meer beherbergt es die Militärstützpunkte der Vereinigten Staaten, Frankreichs, Chinas und anderer."
+		]
+	},
+	"dominican-republic": {
+		"en": [
+			"Named for its capital, Santo Domingo, and so for Saint Dominic.",
+			"Santo Domingo, founded in 1496, is the oldest city built by Europeans still standing in the Americas.",
+			"It shares the island of Hispaniola with Haiti."
+		],
+		"it": [
+			"Prende il nome dalla capitale, Santo Domingo, e quindi da san Domenico.",
+			"Santo Domingo, fondata nel 1496, è la più antica città costruita dagli europei ancora esistente nelle Americhe.",
+			"Divide l’isola di Hispaniola con Haiti."
+		],
+		"de": [
+			"Nach seiner Hauptstadt Santo Domingo benannt, und damit nach dem heiligen Dominikus.",
+			"Santo Domingo, 1496 gegründet, ist die älteste noch bestehende von Europäern gebaute Stadt Amerikas.",
+			"Es teilt sich die Insel Hispaniola mit Haiti."
+		]
+	},
+	"ecuador": {
+		"en": [
+			"Spanish for \"equator\", which crosses it just north of Quito.",
+			"Its Galápagos Islands, visited by Darwin in 1835, helped him to his theory of evolution.",
+			"Because the earth bulges at the equator, the summit of Chimborazo is the point on its surface farthest from its centre."
+		],
+		"it": [
+			"In spagnolo \"equatore\", che lo attraversa appena a nord di Quito.",
+			"Le sue isole Galápagos, visitate da Darwin nel 1835, lo aiutarono ad arrivare alla teoria dell’evoluzione.",
+			"Poiché la Terra è rigonfia all’equatore, la cima del Chimborazo è il punto della sua superficie più lontano dal centro."
+		],
+		"de": [
+			"Spanisch für „Äquator“, der es knapp nördlich von Quito durchquert.",
+			"Seine Galápagos-Inseln, die Darwin 1835 besuchte, halfen ihm zu seiner Evolutionstheorie.",
+			"Weil sich die Erde am Äquator wölbt, ist der Gipfel des Chimborazo der Punkt auf ihrer Oberfläche, der vom Erdmittelpunkt am weitesten entfernt ist."
+		]
+	},
+	"egypt": {
+		"en": [
+			"From Greek Aigyptos, probably from Hut-ka-Ptah, \"house of the spirit of Ptah\", a name of Memphis; Egyptians call it Misr.",
+			"Almost all Egyptians live on the few hundredths of the land that line the Nile.",
+			"The Great Pyramid of Giza was the tallest building on earth for nearly four thousand years."
+		],
+		"it": [
+			"Dal greco Aigyptos, probabilmente da Hut-ka-Ptah, \"casa dello spirito di Ptah\", un nome di Menfi; gli egiziani lo chiamano Misr.",
+			"Quasi tutti gli egiziani vivono sulla piccola parte del territorio che costeggia il Nilo.",
+			"La Grande Piramide di Giza fu l’edificio più alto della Terra per quasi quattromila anni."
+		],
+		"de": [
+			"Vom griechischen Aigyptos, wahrscheinlich von Hut-ka-Ptah, „Haus des Geistes des Ptah“, einem Namen von Memphis; die Ägypter nennen es Misr.",
+			"Fast alle Ägypter leben auf den wenigen Hundertsteln des Landes, die den Nil säumen.",
+			"Die Große Pyramide von Gizeh war fast viertausend Jahre lang das höchste Gebäude der Erde."
+		]
+	},
+	"el-salvador": {
+		"en": [
+			"\"The Saviour\", named for Christ.",
+			"The smallest country in Central America, and the only one with no Caribbean coast.",
+			"In 2021 it became the first country to make bitcoin legal tender."
+		],
+		"it": [
+			"\"Il Salvatore\", da Cristo.",
+			"Il paese più piccolo dell’America centrale, e l’unico senza una costa sui Caraibi.",
+			"Nel 2021 fu il primo paese a rendere il bitcoin moneta legale."
+		],
+		"de": [
+			"„Der Erlöser“, nach Christus benannt.",
+			"Das kleinste Land Mittelamerikas und das einzige ohne karibische Küste.",
+			"2021 wurde es das erste Land, das Bitcoin zum gesetzlichen Zahlungsmittel machte."
+		]
+	},
+	"equatorial-guinea": {
+		"en": [
+			"Guinea, the old European name for the West African coast, and the equator, which runs between its mainland and its island of Annobón.",
+			"The only country in Africa with Spanish as an official language.",
+			"Its capital, Malabo, is on the island of Bioko, not on the mainland."
+		],
+		"it": [
+			"Guinea, l’antico nome europeo della costa dell’Africa occidentale, ed equatoriale per l’equatore, che passa tra la sua parte continentale e l’isola di Annobón.",
+			"L’unico paese africano con lo spagnolo come lingua ufficiale.",
+			"La sua capitale, Malabo, è sull’isola di Bioko, non sul continente."
+		],
+		"de": [
+			"Guinea, der alte europäische Name der westafrikanischen Küste, und der Äquator, der zwischen dem Festland und der Insel Annobón verläuft.",
+			"Das einzige Land Afrikas mit Spanisch als Amtssprache.",
+			"Seine Hauptstadt Malabo liegt auf der Insel Bioko und nicht auf dem Festland."
+		]
+	},
+	"eritrea": {
+		"en": [
+			"From the Greek name of the Red Sea, Erythra Thalassa, given to the colony by the Italians in 1890.",
+			"Asmara, built largely by Italians in the 1930s, is a UNESCO site for its modernist architecture.",
+			"Independent from Ethiopia since 1993, after a war of thirty years."
+		],
+		"it": [
+			"Dal nome greco del Mar Rosso, Erythra Thalassa, dato alla colonia dagli italiani nel 1890.",
+			"Asmara, costruita in gran parte dagli italiani negli anni Trenta, è un sito UNESCO per la sua architettura modernista.",
+			"Indipendente dall’Etiopia dal 1993, dopo una guerra di trent’anni."
+		],
+		"de": [
+			"Vom griechischen Namen des Roten Meeres, Erythra Thalassa, den die Italiener der Kolonie 1890 gaben.",
+			"Asmara, größtenteils in den 1930er-Jahren von Italienern gebaut, ist wegen seiner modernistischen Architektur ein UNESCO-Welterbe.",
+			"Seit 1993 unabhängig von Äthiopien, nach einem dreißigjährigen Krieg."
+		]
+	},
+	"estonia": {
+		"en": [
+			"Probably from the Aesti, a people Tacitus placed on the Baltic, though his Aesti may have been Balts rather than the Estonians’ ancestors.",
+			"Its language is close to Finnish, not to the Baltic languages of Latvia and Lithuania.",
+			"In the Singing Revolution, from 1988, crowds of hundreds of thousands sang for independence, which came in 1991."
+		],
+		"it": [
+			"Probabilmente dagli Aesti, un popolo che Tacito collocava sul Baltico, anche se i suoi Aesti forse erano Balti e non gli antenati degli estoni.",
+			"La sua lingua è vicina al finlandese, non alle lingue baltiche di Lettonia e Lituania.",
+			"Nella Rivoluzione cantata, dal 1988, folle di centinaia di migliaia di persone cantarono per l’indipendenza, arrivata nel 1991."
+		],
+		"de": [
+			"Wahrscheinlich von den Aesti, einem Volk, das Tacitus an der Ostsee ansiedelte, auch wenn seine Aesti möglicherweise eher Balten als die Vorfahren der Esten waren.",
+			"Seine Sprache ist mit dem Finnischen verwandt und nicht mit den baltischen Sprachen Lettlands und Litauens.",
+			"In der Singenden Revolution ab 1988 sangen Hunderttausende für die Unabhängigkeit, die 1991 kam."
+		]
+	},
+	"eswatini": {
+		"en": [
+			"\"Land of the Swazi\", named for the 19th-century king Mswati II; the present king renamed it from Swaziland in 2018.",
+			"One of the last absolute monarchies in the world.",
+			"Each year the Umhlanga, the reed dance, brings tens of thousands of young women to the royal residence."
+		],
+		"it": [
+			"\"Terra degli Swazi\", dal re Mswati II, dell’Ottocento; l’attuale re la ribattezzò così, al posto di Swaziland, nel 2018.",
+			"Una delle ultime monarchie assolute del mondo.",
+			"Ogni anno l’Umhlanga, la danza delle canne, porta decine di migliaia di ragazze alla residenza reale."
+		],
+		"de": [
+			"„Land der Swazi“, nach dem König Mswati II. des 19. Jahrhunderts benannt; der heutige König benannte es 2018 von Swasiland um.",
+			"Eine der letzten absoluten Monarchien der Welt.",
+			"Jedes Jahr bringt der Umhlanga, der Schilftanz, Zehntausende junger Frauen zur königlichen Residenz."
+		]
+	},
+	"ethiopia": {
+		"en": [
+			"From Greek Aithiops, \"burnt face\", the name the Greeks gave the peoples south of Egypt.",
+			"The only African country never colonised, apart from Italy’s occupation of 1936 to 1941.",
+			"Its calendar has thirteen months and runs seven to eight years behind the Gregorian one."
+		],
+		"it": [
+			"Dal greco Aithiops, \"volto bruciato\", il nome che i Greci davano ai popoli a sud dell’Egitto.",
+			"L’unico paese africano mai colonizzato, a parte l’occupazione italiana dal 1936 al 1941.",
+			"Il suo calendario ha tredici mesi ed è indietro di sette o otto anni rispetto a quello gregoriano."
+		],
+		"de": [
+			"Vom griechischen Aithiops, „verbranntes Gesicht“, dem Namen, den die Griechen den Völkern südlich Ägyptens gaben.",
+			"Das einzige afrikanische Land, das nie kolonisiert wurde, abgesehen von der italienischen Besetzung von 1936 bis 1941.",
+			"Sein Kalender hat dreizehn Monate und liegt sieben bis acht Jahre hinter dem gregorianischen zurück."
+		]
+	},
+	"fiji": {
+		"en": [
+			"From the Tongan form of Viti, the islands’ own name.",
+			"It is made of more than three hundred islands.",
+			"Its rugby sevens team won its first Olympic medal, a gold, in 2016."
+		],
+		"it": [
+			"Dalla forma tongana di Viti, il nome che le isole danno a sé stesse.",
+			"Sono più di trecento isole.",
+			"La sua squadra di rugby a sette vinse la prima medaglia olimpica del paese, un oro, nel 2016."
+		],
+		"de": [
+			"Von der tongaischen Form von Viti, dem eigenen Namen der Inseln.",
+			"Es besteht aus mehr als dreihundert Inseln.",
+			"Seine Rugby-Sevens-Mannschaft gewann 2016 ihre erste olympische Medaille, eine goldene."
+		]
+	},
+	"finland": {
+		"en": [
+			"The Finns call it Suomi, a name whose origin is still argued over.",
+			"It was part of Sweden for six centuries and a Russian grand duchy from 1809, until independence in 1917.",
+			"There are an estimated three million saunas for five and a half million people."
+		],
+		"it": [
+			"I finlandesi la chiamano Suomi, un nome di origine ancora discussa.",
+			"Fece parte della Svezia per sei secoli e fu granducato russo dal 1809, fino all’indipendenza nel 1917.",
+			"Si stimano tre milioni di saune per cinque milioni e mezzo di abitanti."
+		],
+		"de": [
+			"Die Finnen nennen es Suomi, ein Name, dessen Ursprung noch immer umstritten ist.",
+			"Es war sechs Jahrhunderte lang Teil Schwedens und ab 1809 ein russisches Großfürstentum, bis zur Unabhängigkeit 1917.",
+			"Auf fünfeinhalb Millionen Einwohner kommen schätzungsweise drei Millionen Saunen."
+		]
+	},
+	"france": {
+		"en": [
+			"From the Franks, a Germanic people whose king Clovis ruled Gaul around 500.",
+			"The metre was defined here in the 1790s, as one ten-millionth of the distance from the North Pole to the equator through Paris.",
+			"For decades it has been the most visited country in the world."
+		],
+		"it": [
+			"Dai Franchi, un popolo germanico il cui re Clodoveo governava la Gallia intorno al 500.",
+			"Il metro fu definito qui negli anni Novanta del Settecento: un decimilionesimo della distanza dal Polo Nord all’equatore passando per Parigi.",
+			"Da decenni è il paese più visitato del mondo."
+		],
+		"de": [
+			"Von den Franken, einem germanischen Volk, dessen König Chlodwig um 500 über Gallien herrschte.",
+			"Der Meter wurde hier in den 1790er-Jahren definiert, als ein Zehnmillionstel der Entfernung vom Nordpol zum Äquator durch Paris.",
+			"Seit Jahrzehnten ist es das meistbesuchte Land der Welt."
+		]
+	},
+	"gabon": {
+		"en": [
+			"From Portuguese gabão, a hooded cloak, which traders thought the estuary at Libreville looked like.",
+			"Forest covers close to nine tenths of it.",
+			"At Oklo, about two billion years ago, its uranium ran as natural nuclear reactors."
+		],
+		"it": [
+			"Dal portoghese gabão, un mantello con cappuccio, a cui i mercanti paragonarono l’estuario di Libreville.",
+			"La foresta ne copre quasi nove decimi.",
+			"A Oklo, circa due miliardi di anni fa, il suo uranio funzionò da reattore nucleare naturale."
+		],
+		"de": [
+			"Vom portugiesischen gabão, einem Kapuzenmantel, dem die Mündung bei Libreville nach Ansicht der Händler ähnelte.",
+			"Wald bedeckt fast neun Zehntel des Landes.",
+			"In Oklo bildete sein Uran vor etwa zwei Milliarden Jahren natürliche Kernreaktoren."
+		]
+	},
+	"georgia": {
+		"en": [
+			"The English name perhaps comes from the Persian gurj; Georgians call their country Sakartvelo.",
+			"Wine has been made here for about eight thousand years, the oldest evidence found anywhere.",
+			"It writes its language in an alphabet of its own, unlike any other."
+		],
+		"it": [
+			"Il nome inglese viene forse dal persiano gurj; i georgiani chiamano il loro paese Sakartvelo.",
+			"Qui si fa il vino da circa ottomila anni: le tracce più antiche trovate al mondo.",
+			"Scrive la sua lingua con un alfabeto tutto suo, diverso da ogni altro."
+		],
+		"de": [
+			"Der englische Name kommt vielleicht vom persischen gurj; die Georgier nennen ihr Land Sakartwelo.",
+			"Wein wird hier seit etwa achttausend Jahren gemacht, der älteste Beleg, der irgendwo gefunden wurde.",
+			"Es schreibt seine Sprache in einem eigenen Alphabet, anders als jedes andere."
+		]
+	},
+	"germany": {
+		"en": [
+			"The Romans called the land east of the Rhine Germania; the Germans say Deutschland, from an old word for \"the people\".",
+			"Each neighbour names it differently: Allemagne after the Alemanni, Niemcy in Polish, perhaps \"the mute ones\".",
+			"It was reunited on 3 October 1990, eleven months after the Berlin Wall fell."
+		],
+		"it": [
+			"I Romani chiamavano Germania la terra a est del Reno; i tedeschi dicono Deutschland, da un’antica parola per \"il popolo\".",
+			"Ogni vicino la chiama a modo suo: Allemagne dagli Alamanni, Niemcy in polacco, forse \"i muti\".",
+			"Fu riunificata il 3 ottobre 1990, undici mesi dopo la caduta del Muro di Berlino."
+		],
+		"de": [
+			"Die Römer nannten das Land östlich des Rheins Germania; die Deutschen sagen Deutschland, von einem alten Wort für „das Volk“.",
+			"Jeder Nachbar benennt es anders: Allemagne nach den Alemannen, Niemcy auf Polnisch, vielleicht „die Stummen“.",
+			"Es wurde am 3. Oktober 1990 wiedervereinigt, elf Monate nach dem Fall der Berliner Mauer."
+		]
+	},
+	"ghana": {
+		"en": [
+			"Named in 1957 for the medieval empire of Ghana, which lay far to the north-west, in today’s Mali and Mauritania.",
+			"In 1957 it became the first colony south of the Sahara to win its independence.",
+			"Lake Volta, behind the Akosombo dam, is by area the largest reservoir in the world."
+		],
+		"it": [
+			"Prese il nome nel 1957 dall’impero medievale del Ghana, che si trovava molto più a nord-ovest, negli attuali Mali e Mauritania.",
+			"Nel 1957 fu la prima colonia a sud del Sahara a conquistare l’indipendenza.",
+			"Il lago Volta, dietro la diga di Akosombo, è per superficie il più grande bacino artificiale del mondo."
+		],
+		"de": [
+			"1957 nach dem mittelalterlichen Reich Ghana benannt, das weit im Nordwesten lag, im heutigen Mali und Mauretanien.",
+			"1957 wurde es die erste Kolonie südlich der Sahara, die ihre Unabhängigkeit gewann.",
+			"Der Volta-Stausee hinter dem Akosombo-Damm ist der flächenmäßig größte Stausee der Welt."
+		]
+	},
+	"greece": {
+		"en": [
+			"The Greeks call it Hellas; Greece comes, through Latin, from the Graikoi, probably one of the first Greek peoples the Romans met.",
+			"Democracy, the word and the thing: Athens was run by the vote of its citizens from 508 BC.",
+			"It has about six thousand islands and islets, of which only around two hundred are lived on."
+		],
+		"it": [
+			"I greci la chiamano Hellas; Grecia viene, attraverso il latino, dai Graikoi, probabilmente uno dei primi popoli greci incontrati dai Romani.",
+			"La democrazia, la parola e la cosa: dal 508 a.C. Atene era governata dal voto dei suoi cittadini.",
+			"Ha circa seimila isole e isolotti, ma solo duecento circa sono abitati."
+		],
+		"de": [
+			"Die Griechen nennen es Hellas; der Name Griechenland geht über das Lateinische auf die Graikoi zurück, wahrscheinlich eines der ersten griechischen Völker, denen die Römer begegneten.",
+			"Demokratie, das Wort und die Sache: Athen wurde ab 508 v. Chr. durch die Abstimmung seiner Bürger regiert.",
+			"Es hat etwa sechstausend Inseln und Inselchen, von denen nur rund zweihundert bewohnt sind."
+		]
+	},
+	"guatemala": {
+		"en": [
+			"Probably from Nahuatl Quauhtlemallan, \"place of many trees\".",
+			"Tikal, in its northern jungle, was one of the greatest cities of the Maya.",
+			"More than twenty Mayan languages are still spoken here."
+		],
+		"it": [
+			"Probabilmente dal nahuatl Quauhtlemallan, \"luogo di molti alberi\".",
+			"Tikal, nella giungla del nord, fu una delle più grandi città dei Maya.",
+			"Qui si parlano ancora più di venti lingue maya."
+		],
+		"de": [
+			"Wahrscheinlich vom Nahuatl Quauhtlemallan, „Ort vieler Bäume“.",
+			"Tikal im nördlichen Dschungel war eine der größten Städte der Maya.",
+			"Mehr als zwanzig Maya-Sprachen werden hier noch gesprochen."
+		]
+	},
+	"guinea": {
+		"en": [
+			"From the old European name for the West African coast, whose origin is disputed.",
+			"In 1958 it was the only French colony to vote against de Gaulle’s new community, and became independent at once.",
+			"The Niger, the Senegal and the Gambia all rise in its highlands."
+		],
+		"it": [
+			"Dall’antico nome europeo della costa dell’Africa occidentale, di origine discussa.",
+			"Nel 1958 fu l’unica colonia francese a votare contro la nuova comunità di de Gaulle, e divenne subito indipendente.",
+			"Il Niger, il Senegal e il Gambia nascono tutti nei suoi altopiani."
+		],
+		"de": [
+			"Vom alten europäischen Namen der westafrikanischen Küste, dessen Ursprung umstritten ist.",
+			"1958 war es die einzige französische Kolonie, die gegen de Gaulles neue Gemeinschaft stimmte, und wurde sofort unabhängig.",
+			"Der Niger, der Senegal und der Gambia entspringen alle in seinem Hochland."
+		]
+	},
+	"guinea-bissau": {
+		"en": [
+			"Guinea, with its capital’s name added to tell it apart from its larger neighbour.",
+			"The Bijagós islands off its coast are home to hippos that swim in the sea.",
+			"It won independence from Portugal in 1974, after a war led by Amílcar Cabral’s movement."
+		],
+		"it": [
+			"Guinea, con il nome della capitale aggiunto per distinguerla dal vicino più grande.",
+			"Le isole Bijagós, al largo della costa, ospitano ippopotami che nuotano in mare.",
+			"Conquistò l’indipendenza dal Portogallo nel 1974, dopo una guerra guidata dal movimento di Amílcar Cabral."
+		],
+		"de": [
+			"Guinea, mit dem Namen der Hauptstadt versehen, um es von seinem größeren Nachbarn zu unterscheiden.",
+			"Auf den Bijagós-Inseln vor der Küste leben Flusspferde, die im Meer schwimmen.",
+			"Es gewann 1974 die Unabhängigkeit von Portugal, nach einem Krieg unter Führung der Bewegung von Amílcar Cabral."
+		]
+	},
+	"guyana": {
+		"en": [
+			"From an Amerindian word often read as \"land of many waters\".",
+			"The only country in South America whose official language is English.",
+			"Kaieteur Falls drops more than four times as far as Niagara, in a single fall."
+		],
+		"it": [
+			"Da una parola amerindia spesso letta come \"terra di molte acque\".",
+			"L’unico paese del Sudamerica che ha l’inglese come lingua ufficiale.",
+			"Le cascate Kaieteur cadono da un’altezza più di quattro volte quella del Niagara, in un solo salto."
+		],
+		"de": [
+			"Von einem indianischen Wort, oft als „Land der vielen Wasser“ gedeutet.",
+			"Das einzige Land Südamerikas, dessen Amtssprache Englisch ist.",
+			"Die Kaieteur-Fälle stürzen in einer einzigen Stufe mehr als viermal so tief wie die Niagarafälle."
+		]
+	},
+	"haiti": {
+		"en": [
+			"From the Taíno name of the island, often read as \"land of mountains\".",
+			"In 1804, after a revolt of enslaved people, it became the first independent state founded by former slaves.",
+			"The Citadelle Laferrière, on a mountaintop in its north, is the largest fortress in the Americas."
+		],
+		"it": [
+			"Dal nome taíno dell’isola, spesso letto come \"terra di montagne\".",
+			"Nel 1804, dopo una rivolta di schiavi, divenne il primo Stato indipendente fondato da ex schiavi.",
+			"La Citadelle Laferrière, su una vetta del nord, è la più grande fortezza delle Americhe."
+		],
+		"de": [
+			"Vom Taíno-Namen der Insel, oft als „Land der Berge“ gedeutet.",
+			"1804 wurde es nach dem Aufstand der Versklavten der erste von ehemaligen Sklaven gegründete unabhängige Staat.",
+			"Die Zitadelle Laferrière auf einem Berggipfel im Norden ist die größte Festung Amerikas."
+		]
+	},
+	"honduras": {
+		"en": [
+			"Spanish for \"depths\", perhaps for the deep waters off its northern coast.",
+			"Copán, in its west, was a Maya city famous for its carved stone stelae.",
+			"The writer O. Henry coined \"banana republic\" about it in 1904."
+		],
+		"it": [
+			"In spagnolo \"profondità\", forse per le acque profonde davanti alla costa settentrionale.",
+			"Copán, a ovest, fu una città maya famosa per le sue stele di pietra scolpita.",
+			"Lo scrittore O. Henry coniò l’espressione \"repubblica delle banane\" pensando a questo paese, nel 1904."
+		],
+		"de": [
+			"Spanisch für „Tiefen“, vielleicht nach den tiefen Gewässern vor seiner Nordküste.",
+			"Copán im Westen war eine Maya-Stadt, berühmt für ihre geschnitzten Steinstelen.",
+			"Der Schriftsteller O. Henry prägte 1904 über das Land den Begriff „Bananenrepublik“."
+		]
+	},
+	"hungary": {
+		"en": [
+			"The name probably comes, through Slavic, from the Onogurs, a Turkic people; Hungarians call themselves Magyar.",
+			"Hungarian is a Uralic language, distantly related to Finnish and Estonian, not to any of its neighbours’ languages.",
+			"Ernő Rubik invented his cube in Budapest in 1974."
+		],
+		"it": [
+			"Il nome viene probabilmente, attraverso lo slavo, dagli Onoguri, un popolo turco; gli ungheresi si chiamano magiari.",
+			"L’ungherese è una lingua uralica, lontana parente del finlandese e dell’estone, e di nessuna lingua dei paesi vicini.",
+			"Ernő Rubik inventò il suo cubo a Budapest nel 1974."
+		],
+		"de": [
+			"Der Name stammt wahrscheinlich über das Slawische von den Onoguren, einem Turkvolk; die Ungarn nennen sich selbst Magyaren.",
+			"Ungarisch ist eine uralische Sprache, entfernt mit Finnisch und Estnisch verwandt, nicht aber mit den Sprachen seiner Nachbarn.",
+			"Ernő Rubik erfand seinen Würfel 1974 in Budapest."
+		]
+	},
+	"iceland": {
+		"en": [
+			"\"Ice land\": the old story is that a Viking settler named it after seeing a fjord full of drift ice.",
+			"The Althing, founded in 930, is one of the oldest parliaments in the world.",
+			"It sits on the Mid-Atlantic Ridge, where the North American and Eurasian plates pull apart."
+		],
+		"it": [
+			"\"Terra del ghiaccio\": secondo l’antico racconto, un colono vichingo la chiamò così vedendo un fiordo pieno di ghiaccio alla deriva.",
+			"L’Althing, fondato nel 930, è uno dei parlamenti più antichi del mondo.",
+			"Si trova sulla dorsale medio-atlantica, dove la placca nordamericana e quella euroasiatica si allontanano."
+		],
+		"de": [
+			"„Eisland“: Die alte Geschichte besagt, ein Wikinger-Siedler habe es benannt, nachdem er einen Fjord voller Treibeis gesehen hatte.",
+			"Das Althing, 930 gegründet, ist eines der ältesten Parlamente der Welt.",
+			"Es liegt auf dem Mittelatlantischen Rücken, wo sich die Nordamerikanische und die Eurasische Platte auseinanderbewegen."
+		]
+	},
+	"india": {
+		"en": [
+			"From the Indus river, through Persian and Greek; its constitution also calls it Bharat.",
+			"Since 2023 it has had more people than any other country.",
+			"The numerals the West calls Arabic, zero among them, came from India."
+		],
+		"it": [
+			"Dal fiume Indo, attraverso il persiano e il greco; la sua costituzione la chiama anche Bharat.",
+			"Dal 2023 è il paese più popoloso del mondo.",
+			"Le cifre che l’Occidente chiama arabe, zero compreso, vengono dall’India."
+		],
+		"de": [
+			"Vom Fluss Indus, über das Persische und das Griechische; seine Verfassung nennt es auch Bharat.",
+			"Seit 2023 hat es mehr Einwohner als jedes andere Land.",
+			"Die Ziffern, die der Westen arabisch nennt, darunter die Null, kamen aus Indien."
+		]
+	},
+	"indonesia": {
+		"en": [
+			"\"The Indian islands\", from Greek Indos and nesos, a name coined in the 19th century.",
+			"It is made of more than 17,000 islands.",
+			"It has the largest Muslim population of any country."
+		],
+		"it": [
+			"\"Le isole indiane\", dal greco Indos e nesos, un nome coniato nell’Ottocento.",
+			"È formata da più di 17.000 isole.",
+			"Ha la popolazione musulmana più numerosa di qualunque paese."
+		],
+		"de": [
+			"„Die indischen Inseln“, aus dem griechischen Indos und nesos, ein im 19. Jahrhundert geprägter Name.",
+			"Es besteht aus mehr als 17.000 Inseln.",
+			"Es hat die größte muslimische Bevölkerung aller Länder."
+		]
+	},
+	"iran": {
+		"en": [
+			"\"Land of the Aryans\", the name it asked the world to use instead of Persia in 1935.",
+			"Its year begins at the spring equinox, with Nowruz.",
+			"Persepolis, the ceremonial capital of Darius and Xerxes, was burned by Alexander the Great in 330 BC."
+		],
+		"it": [
+			"\"Terra degli ariani\", il nome che nel 1935 chiese al mondo di usare al posto di Persia.",
+			"Il suo anno comincia all’equinozio di primavera, con il Nowruz.",
+			"Persepoli, la capitale cerimoniale di Dario e Serse, fu incendiata da Alessandro Magno nel 330 a.C."
+		],
+		"de": [
+			"„Land der Arier“, der Name, den die Welt nach seiner Bitte von 1935 anstelle von Persien verwenden sollte.",
+			"Sein Jahr beginnt mit Nowruz zur Frühlings-Tagundnachtgleiche.",
+			"Persepolis, die Zeremonialhauptstadt von Darius und Xerxes, wurde 330 v. Chr. von Alexander dem Großen niedergebrannt."
+		]
+	},
+	"iraq": {
+		"en": [
+			"Where the name comes from is disputed: perhaps from the ancient city of Uruk, perhaps from an Arabic word for a river bank.",
+			"Mesopotamia, the land \"between the rivers\" Tigris and Euphrates, is where writing was invented, around 3200 BC.",
+			"The ruins of Babylon stand south of Baghdad, on the Euphrates."
+		],
+		"it": [
+			"Da dove venga il nome è discusso: forse dall’antica città di Uruk, forse da una parola araba per la riva di un fiume.",
+			"La Mesopotamia, la terra \"tra i fiumi\" Tigri ed Eufrate, è il luogo dove fu inventata la scrittura, intorno al 3200 a.C.",
+			"Le rovine di Babilonia sono a sud di Baghdad, sull’Eufrate."
+		],
+		"de": [
+			"Woher der Name kommt, ist umstritten: vielleicht von der antiken Stadt Uruk, vielleicht von einem arabischen Wort für ein Flussufer.",
+			"Mesopotamien, das Land „zwischen den Flüssen“ Tigris und Euphrat, ist der Ort, an dem um 3200 v. Chr. die Schrift erfunden wurde.",
+			"Die Ruinen von Babylon liegen südlich von Bagdad am Euphrat."
+		]
+	},
+	"ireland": {
+		"en": [
+			"From Ériu, a goddess of Irish myth, through the Irish Éire; the \"land\" is English.",
+			"The famine of 1845 to 1852 killed about a million people, and the island still has fewer people than it had before it.",
+			"The harp is its emblem, on its coins and its passports."
+		],
+		"it": [
+			"Da Ériu, una dea del mito irlandese, attraverso l’irlandese Éire; il \"land\" è inglese.",
+			"La carestia del 1845-1852 uccise circa un milione di persone, e l’isola ha ancora meno abitanti di prima.",
+			"L’arpa è il suo emblema, sulle monete e sui passaporti."
+		],
+		"de": [
+			"Von Ériu, einer Göttin der irischen Mythologie, über das irische Éire; das „land“ ist englisch.",
+			"Die Hungersnot von 1845 bis 1852 tötete etwa eine Million Menschen, und die Insel hat noch immer weniger Einwohner als davor.",
+			"Die Harfe ist sein Wappenzeichen, auf seinen Münzen und Pässen."
+		]
+	},
+	"israel": {
+		"en": [
+			"From the name the Bible gives Jacob, Israel, usually read as \"he who strives with God\".",
+			"The shore of the Dead Sea, on its eastern edge, is the lowest place on land on earth.",
+			"Hebrew, not an everyday language for nearly two thousand years, was revived as a spoken tongue from the late 19th century."
+		],
+		"it": [
+			"Dal nome che la Bibbia dà a Giacobbe, Israele, letto di solito come \"colui che lotta con Dio\".",
+			"La riva del Mar Morto, sul suo lato orientale, è il punto più basso delle terre emerse.",
+			"L’ebraico, che non era una lingua quotidiana da quasi duemila anni, tornò a essere parlato dalla fine dell’Ottocento."
+		],
+		"de": [
+			"Von dem Namen, den die Bibel Jakob gibt, Israel, meist als „der mit Gott streitet“ gedeutet.",
+			"Das Ufer des Toten Meeres am Ostrand ist die tiefste Landstelle der Erde.",
+			"Hebräisch, fast zweitausend Jahre keine Alltagssprache, wurde ab dem späten 19. Jahrhundert als gesprochene Sprache wiederbelebt."
+		]
+	},
+	"italy": {
+		"en": [
+			"Italia first named only the toe of the peninsula; the name may come from an Oscan word for \"land of young cattle\".",
+			"It became one kingdom only in 1861, and Rome joined it in 1870.",
+			"It has more UNESCO World Heritage Sites than almost any other country."
+		],
+		"it": [
+			"All’inizio Italia indicava solo la punta dello stivale; il nome potrebbe venire da una parola osca per \"terra dei vitelli\".",
+			"L’unità arrivò solo nel 1861, e Roma entrò nel regno nel 1870.",
+			"Ha più siti UNESCO patrimonio dell’umanità di quasi ogni altro paese."
+		],
+		"de": [
+			"Italia bezeichnete zuerst nur die Spitze der Halbinsel; der Name kommt möglicherweise von einem oskischen Wort für „Land der jungen Rinder“.",
+			"Es wurde erst 1861 zu einem einzigen Königreich vereint, und Rom kam 1870 hinzu.",
+			"Es hat mehr UNESCO-Welterbestätten als fast jedes andere Land."
+		]
+	},
+	"jamaica": {
+		"en": [
+			"From the Taíno Xaymaca, often read as \"land of wood and water\".",
+			"Reggae was born here in the 1960s, and Bob Marley took it around the world.",
+			"Blue Mountain coffee is grown on the mountains of its east."
+		],
+		"it": [
+			"Dal taíno Xaymaca, spesso letto come \"terra di boschi e d’acqua\".",
+			"Il reggae nacque qui negli anni Sessanta, e Bob Marley lo portò in tutto il mondo.",
+			"Il caffè Blue Mountain cresce sulle montagne della sua parte orientale."
+		],
+		"de": [
+			"Vom Taíno Xaymaca, oft als „Land der Wälder und Gewässer“ gedeutet.",
+			"Der Reggae entstand hier in den 1960er-Jahren, und Bob Marley trug ihn um die Welt.",
+			"Blue-Mountain-Kaffee wird in den Bergen des Ostens angebaut."
+		]
+	},
+	"japan": {
+		"en": [
+			"Nihon or Nippon, \"origin of the sun\"; Japan comes to English through Chinese and Malay forms of the same name.",
+			"A count made in 2023 found more than 14,000 islands.",
+			"Its imperial family is the oldest continuous hereditary monarchy in the world."
+		],
+		"it": [
+			"Nihon o Nippon, \"origine del sole\"; Giappone arriva a noi attraverso forme cinesi e malesi dello stesso nome.",
+			"Un conteggio del 2023 ha trovato più di 14.000 isole.",
+			"La sua famiglia imperiale è la più antica monarchia ereditaria ininterrotta del mondo."
+		],
+		"de": [
+			"Nihon oder Nippon, „Ursprung der Sonne“; Japan kommt über chinesische und malaiische Formen desselben Namens ins Deutsche.",
+			"Eine Zählung von 2023 ergab mehr als 14.000 Inseln.",
+			"Seine Kaiserfamilie ist die älteste ununterbrochene erbliche Monarchie der Welt."
+		]
+	},
+	"jordan": {
+		"en": [
+			"Named for the Jordan river.",
+			"Petra, carved into rose-red rock by the Nabataeans, was almost unknown outside the region until a Swiss traveller reached it in 1812.",
+			"Its king belongs to the Hashemite family, which traces its line to the Prophet Muhammad."
+		],
+		"it": [
+			"Prende il nome dal fiume Giordano.",
+			"Petra, scolpita nella roccia rosa dai Nabatei, era quasi sconosciuta fuori dalla regione finché un viaggiatore svizzero non la raggiunse nel 1812.",
+			"Il suo re appartiene alla famiglia hascemita, che fa risalire la sua discendenza al profeta Maometto."
+		],
+		"de": [
+			"Nach dem Fluss Jordan benannt.",
+			"Petra, von den Nabatäern in rosenroten Fels gehauen, war außerhalb der Region fast unbekannt, bis ein Schweizer Reisender es 1812 erreichte.",
+			"Sein König gehört zur Familie der Haschemiten, die ihre Abstammung auf den Propheten Mohammed zurückführt."
+		]
+	},
+	"kazakhstan": {
+		"en": [
+			"\"Land of the Kazakhs\", a name often said to mean \"free\" or \"wanderer\".",
+			"The largest landlocked country in the world.",
+			"Baikonur, from which Yuri Gagarin flew in 1961, is still leased to Russia."
+		],
+		"it": [
+			"\"Terra dei kazaki\", un nome che si dice spesso significhi \"libero\" o \"vagabondo\".",
+			"Il paese senza sbocco sul mare più grande del mondo.",
+			"Baikonur, da cui partì Jurij Gagarin nel 1961, è ancora in affitto alla Russia."
+		],
+		"de": [
+			"„Land der Kasachen“, ein Name, der oft „frei“ oder „Wanderer“ bedeuten soll.",
+			"Das größte Binnenland der Welt.",
+			"Baikonur, von wo Juri Gagarin 1961 startete, ist noch immer an Russland verpachtet."
+		]
+	},
+	"kenya": {
+		"en": [
+			"Named for Mount Kenya, probably from a Kamba name meaning \"ostrich mountain\", perhaps for its black rock and white snow.",
+			"Fossils around Lake Turkana make it one of the richest places on earth for finding human ancestors.",
+			"Each year more than a million wildebeest cross from Tanzania’s Serengeti into its Maasai Mara."
+		],
+		"it": [
+			"Prende il nome dal monte Kenya, probabilmente da un nome kamba che significa \"monte dello struzzo\", forse per la roccia nera e la neve bianca.",
+			"I fossili intorno al lago Turkana ne fanno uno dei luoghi più ricchi della Terra per trovare antenati dell’uomo.",
+			"Ogni anno più di un milione di gnu passa dal Serengeti tanzaniano al suo Maasai Mara."
+		],
+		"de": [
+			"Nach dem Mount Kenya benannt, wahrscheinlich von einem Kamba-Namen mit der Bedeutung „Straußenberg“, vielleicht wegen seines schwarzen Gesteins und weißen Schnees.",
+			"Fossilien rund um den Turkana-See machen es zu einem der reichsten Orte der Erde für Funde menschlicher Vorfahren.",
+			"Jedes Jahr ziehen mehr als eine Million Gnus aus der Serengeti Tansanias in seine Masai Mara."
+		]
+	},
+	"kosovo": {
+		"en": [
+			"From Serbian kos, \"blackbird\": Kosovo Polje is the Field of Blackbirds.",
+			"There, in 1389, Serbs fought the Ottomans in the battle that became the centre of Serbian national memory.",
+			"It declared independence from Serbia in 2008; about a hundred countries recognise it, and Serbia does not."
+		],
+		"it": [
+			"Dal serbo kos, \"merlo\": Kosovo Polje è la Piana dei Merli.",
+			"Qui, nel 1389, i serbi combatterono gli Ottomani nella battaglia divenuta il cuore della memoria nazionale serba.",
+			"Ha dichiarato l’indipendenza dalla Serbia nel 2008; la riconoscono circa cento paesi, la Serbia no."
+		],
+		"de": [
+			"Vom serbischen kos, „Amsel“: Kosovo Polje ist das Amselfeld.",
+			"Dort kämpften 1389 die Serben gegen die Osmanen, in der Schlacht, die zum Mittelpunkt der serbischen nationalen Erinnerung wurde.",
+			"Es erklärte 2008 seine Unabhängigkeit von Serbien; etwa hundert Länder erkennen es an, Serbien nicht."
+		]
+	},
+	"kuwait": {
+		"en": [
+			"A diminutive of Arabic kut, \"fortress\": \"the little fortress\".",
+			"Its dinar is the most valuable currency unit in the world.",
+			"Iraq invaded it in 1990, and it was freed in the Gulf War of 1991."
+		],
+		"it": [
+			"Un diminutivo dell’arabo kut, \"fortezza\": \"la piccola fortezza\".",
+			"Il suo dinaro è l’unità monetaria di maggior valore al mondo.",
+			"L’Iraq lo invase nel 1990, e fu liberato nella guerra del Golfo del 1991."
+		],
+		"de": [
+			"Eine Verkleinerungsform des arabischen kut, „Festung“: „die kleine Festung“.",
+			"Sein Dinar ist die wertvollste Währungseinheit der Welt.",
+			"Der Irak überfiel es 1990, und es wurde im Golfkrieg 1991 befreit."
+		]
+	},
+	"kyrgyzstan": {
+		"en": [
+			"\"Land of the Kyrgyz\", a name often read as \"forty tribes\", though that is disputed.",
+			"The Epic of Manas, recited from memory by bards, is one of the longest poems in the world.",
+			"Issyk-Kul, a lake high in the Tian Shan, is salty enough never to freeze."
+		],
+		"it": [
+			"\"Terra dei kirghisi\", un nome spesso letto come \"quaranta tribù\", ma è discusso.",
+			"L’Epopea di Manas, recitata a memoria dai cantori, è uno dei poemi più lunghi del mondo.",
+			"L’Issyk-Kul, un lago in alto nel Tian Shan, è abbastanza salato da non gelare mai."
+		],
+		"de": [
+			"„Land der Kirgisen“, ein Name, der oft als „vierzig Stämme“ gedeutet wird, obwohl das umstritten ist.",
+			"Das Manas-Epos, von Barden aus dem Gedächtnis vorgetragen, ist eines der längsten Gedichte der Welt.",
+			"Der Yssykköl, ein See hoch im Tian Shan, ist salzig genug, um nie zuzufrieren."
+		]
+	},
+	"laos": {
+		"en": [
+			"Its old kingdom was Lan Xang, the land of \"a million elephants\".",
+			"Counted per person, it is the most heavily bombed country in history, by the United States from 1964 to 1973.",
+			"Nobody is sure what the thousands of stone jars on the Plain of Jars were for."
+		],
+		"it": [
+			"Il suo antico regno era Lan Xang, la terra del \"milione di elefanti\".",
+			"In rapporto agli abitanti è il paese più bombardato della storia, dagli Stati Uniti tra il 1964 e il 1973.",
+			"Nessuno sa con certezza a cosa servissero le migliaia di giare di pietra della Piana delle Giare."
+		],
+		"de": [
+			"Sein altes Königreich war Lan Xang, das Land der „Million Elefanten“.",
+			"Pro Kopf gerechnet ist es das am stärksten bombardierte Land der Geschichte, von den Vereinigten Staaten von 1964 bis 1973.",
+			"Niemand weiß sicher, wofür die Tausende Steinkrüge auf der Ebene der Tonkrüge gedacht waren."
+		]
+	},
+	"latvia": {
+		"en": [
+			"Named for the Latgalians, one of the Baltic tribes that became the Latvians.",
+			"About a third of the buildings in central Riga are Art Nouveau, one of the largest such collections in the world.",
+			"Latvian and Lithuanian are the only two Baltic languages still spoken."
+		],
+		"it": [
+			"Prende il nome dai Latgalli, una delle tribù baltiche da cui nacquero i lettoni.",
+			"Circa un terzo degli edifici del centro di Riga è in stile liberty, una delle raccolte più grandi del mondo.",
+			"Il lettone e il lituano sono le sole due lingue baltiche ancora parlate."
+		],
+		"de": [
+			"Nach den Lettgallern benannt, einem der baltischen Stämme, aus denen die Letten wurden.",
+			"Etwa ein Drittel der Gebäude im Zentrum von Riga ist im Jugendstil erbaut, eines der größten Jugendstil-Ensembles der Welt.",
+			"Lettisch und Litauisch sind die einzigen beiden noch gesprochenen baltischen Sprachen."
+		]
+	},
+	"lebanon": {
+		"en": [
+			"From a Semitic root for \"white\", for the snow on its mountains.",
+			"Byblos, on its coast, gave the Greeks their word for book, and through it the Bible got its name.",
+			"The Phoenicians of its coast spread the alphabet from which the Greek and Latin ones came."
+		],
+		"it": [
+			"Da una radice semitica che significa \"bianco\", per la neve sui suoi monti.",
+			"Biblo, sulla sua costa, diede ai Greci la loro parola per libro, e da essa la Bibbia prese il nome.",
+			"I Fenici della sua costa diffusero l’alfabeto da cui nacquero quello greco e quello latino."
+		],
+		"de": [
+			"Von einer semitischen Wurzel für „weiß“, nach dem Schnee auf seinen Bergen.",
+			"Byblos an seiner Küste gab den Griechen ihr Wort für Buch, und darüber bekam die Bibel ihren Namen.",
+			"Die Phönizier seiner Küste verbreiteten das Alphabet, aus dem das griechische und das lateinische hervorgingen."
+		]
+	},
+	"lesotho": {
+		"en": [
+			"\"Land of the Sotho\", the people who speak Sesotho.",
+			"It is entirely surrounded by South Africa.",
+			"The only country whose whole territory lies more than 1,000 m above sea level."
+		],
+		"it": [
+			"\"Terra dei Sotho\", il popolo che parla il sesotho.",
+			"È interamente circondato dal Sudafrica.",
+			"L’unico paese il cui territorio sta tutto oltre i 1.000 m sul livello del mare."
+		],
+		"de": [
+			"„Land der Sotho“, des Volkes, das Sesotho spricht.",
+			"Es ist vollständig von Südafrika umschlossen.",
+			"Das einzige Land, dessen gesamtes Staatsgebiet höher als 1.000 m über dem Meeresspiegel liegt."
+		]
+	},
+	"liberia": {
+		"en": [
+			"From Latin liber, \"free\": it was founded in 1822 as a home for freed slaves from the United States.",
+			"Its capital, Monrovia, is named for the American president James Monroe.",
+			"Ellen Johnson Sirleaf, elected in 2005, was the first woman elected head of state in Africa."
+		],
+		"it": [
+			"Dal latino liber, \"libero\": fu fondata nel 1822 come patria per gli schiavi liberati degli Stati Uniti.",
+			"La sua capitale, Monrovia, prende il nome dal presidente americano James Monroe.",
+			"Ellen Johnson Sirleaf, eletta nel 2005, fu la prima donna eletta capo di Stato in Africa."
+		],
+		"de": [
+			"Vom lateinischen liber, „frei“: Es wurde 1822 als Heimat für befreite Sklaven aus den Vereinigten Staaten gegründet.",
+			"Seine Hauptstadt Monrovia ist nach dem amerikanischen Präsidenten James Monroe benannt.",
+			"Ellen Johnson Sirleaf, 2005 gewählt, war das erste in Afrika gewählte weibliche Staatsoberhaupt."
+		]
+	},
+	"libya": {
+		"en": [
+			"From the Libu, a people the Egyptians knew west of the Nile; the Greeks used Libya for all of Africa they knew.",
+			"The Great Man-Made River pipes water from ancient aquifers under the Sahara to the coast.",
+			"Leptis Magna, birthplace of the emperor Septimius Severus, is one of the best-preserved Roman cities."
+		],
+		"it": [
+			"Dai Libu, un popolo che gli egizi conoscevano a ovest del Nilo; i Greci chiamavano Libia tutta l’Africa che conoscevano.",
+			"Il Grande fiume artificiale porta alla costa l’acqua di antiche falde sotto il Sahara.",
+			"Leptis Magna, città natale dell’imperatore Settimio Severo, è una delle città romane meglio conservate."
+		],
+		"de": [
+			"Von den Libu, einem Volk, das die Ägypter westlich des Nils kannten; die Griechen verwendeten Libyen für ganz Afrika, soweit sie es kannten.",
+			"Der Große Künstliche Fluss leitet Wasser aus uralten Grundwasserleitern unter der Sahara an die Küste.",
+			"Leptis Magna, Geburtsort des Kaisers Septimius Severus, ist eine der am besten erhaltenen römischen Städte."
+		]
+	},
+	"lithuania": {
+		"en": [
+			"Where the name comes from is uncertain; one theory ties it to a small river, the Lietava.",
+			"It was the last country in Europe to become Christian, in 1387.",
+			"On 11 March 1990 it became the first Soviet republic to declare independence."
+		],
+		"it": [
+			"Da dove venga il nome è incerto; una teoria lo lega a un piccolo fiume, la Lietava.",
+			"Fu l’ultimo paese d’Europa a diventare cristiano, nel 1387.",
+			"L’11 marzo 1990 fu la prima repubblica sovietica a dichiarare l’indipendenza."
+		],
+		"de": [
+			"Woher der Name kommt, ist ungewiss; eine Theorie bringt ihn mit einem kleinen Fluss, der Lietava, in Verbindung.",
+			"Es war 1387 das letzte Land Europas, das christlich wurde.",
+			"Am 11. März 1990 erklärte es als erste Sowjetrepublik seine Unabhängigkeit."
+		]
+	},
+	"luxembourg": {
+		"en": [
+			"From Lucilinburhuc, \"little castle\", the fort a count acquired in 963.",
+			"The last grand duchy in the world.",
+			"A founder of what became the European Union, and home to its Court of Justice."
+		],
+		"it": [
+			"Da Lucilinburhuc, \"piccolo castello\", la fortezza che un conte acquistò nel 963.",
+			"L’ultimo granducato del mondo.",
+			"Tra i fondatori di quella che divenne l’Unione europea, e sede della sua Corte di giustizia."
+		],
+		"de": [
+			"Von Lucilinburhuc, „kleine Burg“, dem Fort, das ein Graf 963 erwarb.",
+			"Das letzte Großherzogtum der Welt.",
+			"Gründungsmitglied der späteren Europäischen Union und Sitz ihres Gerichtshofs."
+		]
+	},
+	"madagascar": {
+		"en": [
+			"Probably through Marco Polo, who seems to have confused it with Mogadishu.",
+			"Its first settlers crossed the Indian Ocean from Borneo, and Malagasy is related to languages of Indonesia.",
+			"About nine in ten of its plants and animals live nowhere else, the lemurs among them."
+		],
+		"it": [
+			"Probabilmente attraverso Marco Polo, che sembra averlo confuso con Mogadiscio.",
+			"I suoi primi abitanti attraversarono l’oceano Indiano dal Borneo, e il malgascio è parente di lingue dell’Indonesia.",
+			"Circa nove su dieci delle sue piante e dei suoi animali non vivono in nessun altro luogo, lemuri compresi."
+		],
+		"de": [
+			"Wahrscheinlich über Marco Polo, der es offenbar mit Mogadischu verwechselte.",
+			"Seine ersten Siedler überquerten den Indischen Ozean von Borneo aus, und Malagasy ist mit Sprachen Indonesiens verwandt.",
+			"Etwa neun von zehn seiner Pflanzen und Tiere leben nirgendwo sonst, darunter die Lemuren."
+		]
+	},
+	"malawi": {
+		"en": [
+			"Probably from Maravi, an old kingdom of the region, a name often read as \"flames\".",
+			"Lake Malawi has more species of fish than any other lake in the world.",
+			"It calls itself the warm heart of Africa."
+		],
+		"it": [
+			"Probabilmente da Maravi, un antico regno della regione, un nome spesso letto come \"fiamme\".",
+			"Il lago Malawi ha più specie di pesci di qualunque altro lago del mondo.",
+			"Si definisce il cuore caldo dell’Africa."
+		],
+		"de": [
+			"Wahrscheinlich von Maravi, einem alten Königreich der Region, dessen Name oft als „Flammen“ gedeutet wird.",
+			"Der Malawisee hat mehr Fischarten als jeder andere See der Welt.",
+			"Es nennt sich das warme Herz Afrikas."
+		]
+	},
+	"malaysia": {
+		"en": [
+			"\"Land of the Malays\".",
+			"Its king is chosen in turn from nine hereditary rulers, for five years at a time.",
+			"The Petronas Towers in Kuala Lumpur were the tallest buildings in the world from 1998 to 2004."
+		],
+		"it": [
+			"\"Terra dei malesi\".",
+			"Il suo re viene scelto a turno fra nove sovrani ereditari, per cinque anni alla volta.",
+			"Le Torri Petronas di Kuala Lumpur furono gli edifici più alti del mondo dal 1998 al 2004."
+		],
+		"de": [
+			"„Land der Malaien“.",
+			"Sein König wird der Reihe nach aus neun erblichen Herrschern gewählt, jeweils für fünf Jahre.",
+			"Die Petronas-Türme in Kuala Lumpur waren von 1998 bis 2004 die höchsten Gebäude der Welt."
+		]
+	},
+	"mali": {
+		"en": [
+			"Named for the medieval Mali Empire; mali may mean \"hippopotamus\" in Mandinka.",
+			"Its emperor Mansa Musa, on pilgrimage to Mecca in 1324, gave away so much gold in Cairo that its price fell.",
+			"The libraries of Timbuktu keep hundreds of thousands of manuscripts, some from the 13th century."
+		],
+		"it": [
+			"Prende il nome dall’impero medievale del Mali; mali potrebbe voler dire \"ippopotamo\" in mandinka.",
+			"Il suo imperatore Mansa Musa, in pellegrinaggio alla Mecca nel 1324, regalò tanto oro al Cairo da farne scendere il prezzo.",
+			"Le biblioteche di Timbuctù custodiscono centinaia di migliaia di manoscritti, alcuni del XIII secolo."
+		],
+		"de": [
+			"Nach dem mittelalterlichen Mali-Reich benannt; mali bedeutet im Mandinka möglicherweise „Flusspferd“.",
+			"Sein Kaiser Mansa Musa verschenkte 1324 auf der Pilgerreise nach Mekka in Kairo so viel Gold, dass dessen Preis fiel.",
+			"Die Bibliotheken von Timbuktu bewahren Hunderttausende von Handschriften, einige aus dem 13. Jahrhundert."
+		]
+	},
+	"mauritania": {
+		"en": [
+			"From Roman Mauretania, the land of the Mauri, the Moors, though that province lay farther north, in today’s Morocco and Algeria.",
+			"It abolished slavery only in 1981, the last country in the world to do so.",
+			"Its iron-ore trains, more than 2 km long, are among the longest in the world."
+		],
+		"it": [
+			"Dalla Mauretania romana, la terra dei Mauri, anche se quella provincia era più a nord, negli attuali Marocco e Algeria.",
+			"Abolì la schiavitù solo nel 1981, l’ultimo paese al mondo a farlo.",
+			"I suoi treni del minerale di ferro, lunghi più di 2 km, sono tra i più lunghi del mondo."
+		],
+		"de": [
+			"Vom römischen Mauretanien, dem Land der Mauri, der Mauren, obwohl diese Provinz weiter nördlich lag, im heutigen Marokko und Algerien.",
+			"Es schaffte die Sklaverei erst 1981 ab, als letztes Land der Welt.",
+			"Seine Eisenerzzüge, mehr als 2 km lang, gehören zu den längsten der Welt."
+		]
+	},
+	"mexico": {
+		"en": [
+			"From the Mexica, the people we call the Aztecs, whose city, Tenochtitlan, lies under Mexico City.",
+			"Maize, chillies and tomatoes were first grown here, and chocolate was first made here.",
+			"Mexico City, built on a drained lake, is sinking, in places by tens of centimetres a year."
+		],
+		"it": [
+			"Dai Mexica, il popolo che chiamiamo aztechi, la cui città, Tenochtitlan, si trova sotto Città del Messico.",
+			"Il mais, il peperoncino e il pomodoro furono coltivati per la prima volta qui, e qui nacque il cioccolato.",
+			"Città del Messico, costruita su un lago prosciugato, sprofonda, in alcuni punti di decine di centimetri all’anno."
+		],
+		"de": [
+			"Von den Mexica, dem Volk, das wir die Azteken nennen, deren Stadt Tenochtitlán unter Mexiko-Stadt liegt.",
+			"Mais, Chili und Tomaten wurden hier zuerst angebaut, und Schokolade wurde hier zuerst hergestellt.",
+			"Mexiko-Stadt, auf einem trockengelegten See gebaut, sinkt, stellenweise um Dutzende Zentimeter pro Jahr."
+		]
+	},
+	"moldova": {
+		"en": [
+			"Named for the Moldova river, in today’s Romania, where the medieval principality began.",
+			"Its language is Romanian, and since 2023 its laws call it that.",
+			"The cellars of Mileștii Mici, dug into old limestone mines, hold what Guinness listed as the largest wine collection in the world."
+		],
+		"it": [
+			"Prende il nome dal fiume Moldova, nell’attuale Romania, dove nacque il principato medievale.",
+			"La sua lingua è il romeno, e dal 2023 anche le sue leggi la chiamano così.",
+			"Le cantine di Mileștii Mici, scavate in vecchie cave di calcare, custodiscono quella che il Guinness indicò come la più grande collezione di vini del mondo."
+		],
+		"de": [
+			"Nach dem Fluss Moldau im heutigen Rumänien benannt, wo das mittelalterliche Fürstentum begann.",
+			"Seine Sprache ist Rumänisch, und seit 2023 nennen seine Gesetze sie so.",
+			"Die Keller von Mileștii Mici, in alte Kalksteinbergwerke gegraben, bergen die nach Guinness größte Weinsammlung der Welt."
+		]
+	},
+	"mongolia": {
+		"en": [
+			"\"Land of the Mongols\".",
+			"Genghis Khan set out from here to build the largest empire of joined-up land in history.",
+			"The most thinly populated country in the world."
+		],
+		"it": [
+			"\"Terra dei mongoli\".",
+			"Da qui partì Gengis Khan per costruire il più grande impero territoriale continuo della storia.",
+			"Il paese meno densamente popolato del mondo."
+		],
+		"de": [
+			"„Land der Mongolen“.",
+			"Dschingis Khan brach von hier auf, um das größte zusammenhängende Landreich der Geschichte aufzubauen.",
+			"Das am dünnsten besiedelte Land der Welt."
+		]
+	},
+	"montenegro": {
+		"en": [
+			"\"Black mountain\", from the Venetian name; in Montenegrin it is Crna Gora, which means the same.",
+			"Independent again since 2006, when a referendum ended its union with Serbia by a narrow majority.",
+			"The Bay of Kotor, often called Europe’s southernmost fjord, is really a drowned river canyon."
+		],
+		"it": [
+			"\"Montagna nera\", dal nome veneziano; in montenegrino è Crna Gora, che vuol dire lo stesso.",
+			"Di nuovo indipendente dal 2006, quando un referendum sciolse l’unione con la Serbia con una maggioranza di stretta misura.",
+			"Le Bocche di Cattaro, spesso chiamate il fiordo più meridionale d’Europa, sono in realtà un canyon fluviale sommerso."
+		],
+		"de": [
+			"„Schwarzer Berg“, vom venezianischen Namen; auf Montenegrinisch heißt es Crna Gora, was dasselbe bedeutet.",
+			"Seit 2006 wieder unabhängig, als ein Referendum seine Union mit Serbien mit knapper Mehrheit beendete.",
+			"Die Bucht von Kotor, oft Europas südlichster Fjord genannt, ist in Wirklichkeit ein überfluteter Flusscanyon."
+		]
+	},
+	"morocco": {
+		"en": [
+			"From Marrakesh, through Spanish Marruecos; in Arabic it is al-Maghrib, \"the west\".",
+			"The University of al-Qarawiyyin in Fez, founded in 859, is often called the oldest university still working.",
+			"Only 14 km of sea separate it from Spain at the Strait of Gibraltar."
+		],
+		"it": [
+			"Da Marrakech, attraverso lo spagnolo Marruecos; in arabo è al-Maghrib, \"l’occidente\".",
+			"L’università di al-Qarawiyyin a Fès, fondata nell’859, è spesso considerata la più antica università ancora attiva.",
+			"Solo 14 km di mare lo separano dalla Spagna, allo stretto di Gibilterra."
+		],
+		"de": [
+			"Von Marrakesch, über das spanische Marruecos; auf Arabisch heißt es al-Maghrib, „der Westen“.",
+			"Die Universität al-Qarawiyyin in Fès, 859 gegründet, wird oft die älteste noch bestehende Universität genannt.",
+			"Nur 14 km Meer trennen es an der Straße von Gibraltar von Spanien."
+		]
+	},
+	"mozambique": {
+		"en": [
+			"From the Island of Mozambique, whose name may come from Mussa bin Bique, an Arab trader who lived there.",
+			"Its flag carries an AK-47, the only national flag with a modern rifle.",
+			"Portuguese until 1975, it was then at civil war until 1992."
+		],
+		"it": [
+			"Dall’isola di Mozambico, il cui nome potrebbe venire da Mussa bin Bique, un mercante arabo che vi abitava.",
+			"La sua bandiera porta un AK-47, l’unica bandiera nazionale con un fucile moderno.",
+			"Portoghese fino al 1975, fu poi in guerra civile fino al 1992."
+		],
+		"de": [
+			"Von der Insel Mosambik, deren Name von Mussa bin Bique stammen könnte, einem arabischen Händler, der dort lebte.",
+			"Seine Flagge trägt eine AK-47, die einzige Nationalflagge mit einem modernen Gewehr.",
+			"Bis 1975 portugiesisch, befand es sich danach bis 1992 im Bürgerkrieg."
+		]
+	},
+	"myanmar": {
+		"en": [
+			"Burma and Myanmar are two forms of the name of the Bamar people, the spoken one and the written one.",
+			"The Shwedagon Pagoda in Yangon is covered in gold and, by tradition, holds relics of four Buddhas.",
+			"Bagan has more than two thousand Buddhist temples and pagodas on one plain."
+		],
+		"it": [
+			"Birmania e Myanmar sono due forme del nome del popolo bamar, quella parlata e quella scritta.",
+			"La pagoda Shwedagon di Yangon è rivestita d’oro e, per tradizione, custodisce reliquie di quattro Buddha.",
+			"Bagan ha più di duemila templi e pagode buddisti su un’unica pianura."
+		],
+		"de": [
+			"Birma und Myanmar sind zwei Formen des Namens des Volkes der Bamar, die gesprochene und die geschriebene.",
+			"Die Shwedagon-Pagode in Yangon ist mit Gold bedeckt und birgt der Überlieferung nach Reliquien von vier Buddhas.",
+			"Bagan hat mehr als zweitausend buddhistische Tempel und Pagoden auf einer einzigen Ebene."
+		]
+	},
+	"namibia": {
+		"en": [
+			"Named for the Namib, a desert whose name means \"vast place\" in Nama.",
+			"The Namib is often called the oldest desert on earth, at least 55 million years old.",
+			"Some of its beetles drink the Atlantic fog that condenses on their backs."
+		],
+		"it": [
+			"Prende il nome dal Namib, un deserto il cui nome in nama vuol dire \"luogo vasto\".",
+			"Il Namib è spesso considerato il deserto più antico della Terra, con almeno 55 milioni di anni.",
+			"Alcuni dei suoi coleotteri bevono la nebbia atlantica che si condensa sul loro dorso."
+		],
+		"de": [
+			"Nach der Namib benannt, einer Wüste, deren Name im Nama „weiter Ort“ bedeutet.",
+			"Die Namib wird oft die älteste Wüste der Erde genannt, mindestens 55 Millionen Jahre alt.",
+			"Einige ihrer Käfer trinken den Atlantiknebel, der sich auf ihrem Rücken niederschlägt."
+		]
+	},
+	"nepal": {
+		"en": [
+			"Where its name comes from is uncertain; its flag is the only national flag that is not a rectangle.",
+			"Eight of the fourteen mountains in the world higher than 8,000 m are on its soil or its borders.",
+			"Lumbini, in its south, is by tradition where the Buddha was born."
+		],
+		"it": [
+			"Da dove venga il nome è incerto; la sua bandiera è l’unica bandiera nazionale che non sia un rettangolo.",
+			"Otto dei quattordici monti del mondo più alti di 8.000 m sono sul suo territorio o sui suoi confini.",
+			"Lumbini, nel sud, è per tradizione il luogo di nascita del Buddha."
+		],
+		"de": [
+			"Woher sein Name kommt, ist ungewiss; seine Flagge ist die einzige Nationalflagge, die kein Rechteck ist.",
+			"Acht der vierzehn Berge der Welt über 8.000 m liegen auf seinem Boden oder an seinen Grenzen.",
+			"Lumbini im Süden ist der Überlieferung nach der Geburtsort des Buddha."
+		]
+	},
+	"netherlands": {
+		"en": [
+			"The \"low lands\": about a quarter of the country lies below sea level.",
+			"Holland is only two of its twelve provinces.",
+			"The Dutch East India Company, founded in 1602, is often called the first company whose shares were traded on an exchange."
+		],
+		"it": [
+			"Le \"terre basse\": circa un quarto del paese è sotto il livello del mare.",
+			"L’Olanda è solo due delle sue dodici province.",
+			"La Compagnia olandese delle Indie orientali, fondata nel 1602, è spesso considerata la prima società con azioni scambiate in borsa."
+		],
+		"de": [
+			"Die „niedrigen Lande“: Etwa ein Viertel des Landes liegt unter dem Meeresspiegel.",
+			"Holland sind nur zwei seiner zwölf Provinzen.",
+			"Die 1602 gegründete Niederländische Ostindien-Kompanie wird oft als das erste Unternehmen bezeichnet, dessen Anteile an einer Börse gehandelt wurden."
+		]
+	},
+	"new-zealand": {
+		"en": [
+			"Named by Dutch mapmakers for the province of Zeeland; its Māori name, Aotearoa, is often read as \"land of the long white cloud\".",
+			"In 1893 it became the first country where women won the vote in national elections.",
+			"People arrived only around 1300, among the last large lands on earth to be settled."
+		],
+		"it": [
+			"I cartografi olandesi le diedero il nome della provincia di Zelanda; il nome maori, Aotearoa, si legge spesso come \"terra della lunga nuvola bianca\".",
+			"Nel 1893 fu il primo paese in cui le donne ottennero il voto nelle elezioni nazionali.",
+			"L’uomo vi arrivò solo intorno al 1300: una delle ultime grandi terre del pianeta a essere abitata."
+		],
+		"de": [
+			"Von niederländischen Kartografen nach der Provinz Zeeland benannt; sein Māori-Name Aotearoa wird oft als „Land der langen weißen Wolke“ gedeutet.",
+			"1893 wurde es das erste Land, in dem Frauen bei nationalen Wahlen das Wahlrecht erhielten.",
+			"Menschen kamen erst um 1300 dorthin; damit gehört es zu den zuletzt besiedelten großen Landmassen der Erde."
+		]
+	},
+	"nicaragua": {
+		"en": [
+			"Perhaps from Nicarao, a chief the Spanish met in 1522.",
+			"Lake Nicaragua is one of the few freshwater lakes with sharks, which swim up the river from the sea.",
+			"Rubén Darío, the poet who founded Spanish-language modernism, was born here."
+		],
+		"it": [
+			"Forse da Nicarao, un capo che gli spagnoli incontrarono nel 1522.",
+			"Il lago Nicaragua è uno dei pochi laghi d’acqua dolce con gli squali, che risalgono il fiume dal mare.",
+			"Qui nacque Rubén Darío, il poeta che fondò il modernismo di lingua spagnola."
+		],
+		"de": [
+			"Vielleicht von Nicarao, einem Häuptling, den die Spanier 1522 trafen.",
+			"Der Nicaraguasee ist einer der wenigen Süßwasserseen mit Haien, die den Fluss vom Meer heraufschwimmen.",
+			"Rubén Darío, der Dichter, der den spanischsprachigen Modernismus begründete, wurde hier geboren."
+		]
+	},
+	"niger": {
+		"en": [
+			"Named for the Niger river, whose own name is uncertain, perhaps from a Tuareg phrase meaning \"river of rivers\".",
+			"It has one of the highest birth rates in the world.",
+			"The Ténéré Tree, once the most isolated tree on earth, was knocked down by a lorry in 1973."
+		],
+		"it": [
+			"Prende il nome dal fiume Niger, il cui nome è incerto, forse da un’espressione tuareg che significa \"fiume dei fiumi\".",
+			"Ha uno dei tassi di natalità più alti del mondo.",
+			"L’Albero del Ténéré, un tempo l’albero più isolato della Terra, fu abbattuto da un camion nel 1973."
+		],
+		"de": [
+			"Nach dem Fluss Niger benannt, dessen eigener Name ungewiss ist, vielleicht von einer Tuareg-Wendung mit der Bedeutung „Fluss der Flüsse“.",
+			"Es hat eine der höchsten Geburtenraten der Welt.",
+			"Der Ténéré-Baum, einst der abgelegenste Baum der Erde, wurde 1973 von einem Lastwagen umgefahren."
+		]
+	},
+	"nigeria": {
+		"en": [
+			"Coined in 1897 by the journalist Flora Shaw, from the Niger river.",
+			"Africa’s most populous country, with more than 200 million people.",
+			"Nollywood makes more films a year than almost any other film industry in the world."
+		],
+		"it": [
+			"Coniato nel 1897 dalla giornalista Flora Shaw, dal fiume Niger.",
+			"Il paese più popoloso dell’Africa, con più di 200 milioni di abitanti.",
+			"Nollywood produce più film all’anno di quasi ogni altra industria cinematografica del mondo."
+		],
+		"de": [
+			"1897 von der Journalistin Flora Shaw nach dem Fluss Niger geprägt.",
+			"Afrikas bevölkerungsreichstes Land, mit mehr als 200 Millionen Einwohnern.",
+			"Nollywood dreht mehr Filme pro Jahr als fast jede andere Filmindustrie der Welt."
+		]
+	},
+	"north-korea": {
+		"en": [
+			"Korea comes from Goryeo, a kingdom of 918 to 1392; the North calls the country Chosŏn.",
+			"The war of 1950 to 1953 with the South ended in an armistice, never in a peace treaty.",
+			"The Ryugyong Hotel in Pyongyang, a 105-storey pyramid begun in 1987, has never opened."
+		],
+		"it": [
+			"Corea viene da Goryeo, un regno del 918-1392; il Nord chiama il paese Chosŏn.",
+			"La guerra del 1950-1953 con il Sud finì con un armistizio, mai con un trattato di pace.",
+			"Il Ryugyong Hotel di Pyongyang, una piramide di 105 piani iniziata nel 1987, non ha mai aperto."
+		],
+		"de": [
+			"Korea kommt von Goryeo, einem Königreich von 918 bis 1392; der Norden nennt das Land Chosŏn.",
+			"Der Krieg von 1950 bis 1953 mit dem Süden endete mit einem Waffenstillstand, nie mit einem Friedensvertrag.",
+			"Das Ryugyong-Hotel in Pjöngjang, eine 105-stöckige Pyramide, 1987 begonnen, wurde nie eröffnet."
+		]
+	},
+	"north-macedonia": {
+		"en": [
+			"Named for ancient Macedonia, whose northern part it holds; \"North\" was added in 2019, ending a 27-year dispute with Greece.",
+			"Lake Ohrid, shared with Albania, is one of the oldest lakes in the world, more than a million years old.",
+			"Mother Teresa was born in Skopje in 1910."
+		],
+		"it": [
+			"Prende il nome dall’antica Macedonia, di cui occupa la parte settentrionale; \"del Nord\" fu aggiunto nel 2019, chiudendo una disputa di 27 anni con la Grecia.",
+			"Il lago di Ocrida, condiviso con l’Albania, è uno dei laghi più antichi del mondo, con oltre un milione di anni.",
+			"Madre Teresa nacque a Skopje nel 1910."
+		],
+		"de": [
+			"Nach dem antiken Makedonien benannt, dessen nördlichen Teil es einnimmt; „Nord“ wurde 2019 hinzugefügt und beendete einen 27 Jahre dauernden Streit mit Griechenland.",
+			"Der Ohridsee, mit Albanien geteilt, ist einer der ältesten Seen der Welt, mehr als eine Million Jahre alt.",
+			"Mutter Teresa wurde 1910 in Skopje geboren."
+		]
+	},
+	"northern-cyprus": {
+		"en": [
+			"The northern part of the island, which declared itself a republic in 1983; only Turkey recognises it.",
+			"Varosha, once a resort of Famagusta, has been fenced off and empty since 1974.",
+			"A merchant ship that sank off Kyrenia around 300 BC is one of the oldest ever raised from the sea."
+		],
+		"it": [
+			"La parte settentrionale dell’isola, che si dichiarò repubblica nel 1983; la riconosce solo la Turchia.",
+			"Varosha, un tempo località balneare di Famagosta, è recintata e vuota dal 1974.",
+			"Una nave mercantile affondata al largo di Kyrenia intorno al 300 a.C. è una delle più antiche mai recuperate dal mare."
+		],
+		"de": [
+			"Der nördliche Teil der Insel, der sich 1983 zur Republik erklärte; nur die Türkei erkennt ihn an.",
+			"Varosha, einst ein Badeort von Famagusta, ist seit 1974 abgesperrt und menschenleer.",
+			"Ein Handelsschiff, das um 300 v. Chr. vor Kyrenia sank, ist eines der ältesten, die je aus dem Meer gehoben wurden."
+		]
+	},
+	"norway": {
+		"en": [
+			"\"The way north\": the sea route along its coast, Norðvegr in Old Norse.",
+			"Counting every fjord and island, its coast is about 100,000 km long.",
+			"The oil found in 1969 went into a state fund that is now the largest of its kind in the world."
+		],
+		"it": [
+			"\"La via del nord\": la rotta per mare lungo la sua costa, Norðvegr in norreno.",
+			"Contando ogni fiordo e ogni isola, la sua costa è lunga circa 100.000 km.",
+			"Il petrolio scoperto nel 1969 finì in un fondo di Stato che oggi è il più grande del suo genere al mondo."
+		],
+		"de": [
+			"„Der Weg nach Norden“: die Seeroute entlang seiner Küste, Norðvegr im Altnordischen.",
+			"Zählt man jeden Fjord und jede Insel, ist seine Küste etwa 100.000 km lang.",
+			"Das 1969 gefundene Öl floss in einen Staatsfonds, der inzwischen der größte seiner Art der Welt ist."
+		]
+	},
+	"oman": {
+		"en": [
+			"Where the name comes from is uncertain; one old explanation is a founder called Oman.",
+			"Frankincense, burned in the temples of the ancient world, still comes from the trees of its Dhofar region.",
+			"In the 19th century its sultans ruled Zanzibar and for a time made it their capital."
+		],
+		"it": [
+			"Da dove venga il nome è incerto; un’antica spiegazione è un fondatore chiamato Oman.",
+			"L’incenso, bruciato nei templi del mondo antico, viene ancora dagli alberi della sua regione del Dhofar.",
+			"Nell’Ottocento i suoi sultani governavano Zanzibar e per un periodo ne fecero la loro capitale."
+		],
+		"de": [
+			"Woher der Name kommt, ist ungewiss; eine alte Erklärung führt ihn auf einen Gründer namens Oman zurück.",
+			"Weihrauch, der in den Tempeln der antiken Welt verbrannt wurde, stammt noch immer von den Bäumen seiner Region Dhofar.",
+			"Im 19. Jahrhundert herrschten seine Sultane über Sansibar und machten es zeitweise zu ihrer Hauptstadt."
+		]
+	},
+	"pakistan": {
+		"en": [
+			"Coined in 1933 from the names of its lands, Punjab, Afghania, Kashmir, Sindh and Balochistan, and read too as \"land of the pure\".",
+			"Mohenjo-daro, one of the first cities in the world, was built here around 2500 BC.",
+			"It was created in 1947, when British India was partitioned."
+		],
+		"it": [
+			"Coniato nel 1933 dai nomi delle sue terre, Punjab, Afghania, Kashmir, Sindh e Belucistan, e letto anche come \"terra dei puri\".",
+			"Mohenjo-daro, una delle prime città del mondo, fu costruita qui intorno al 2500 a.C.",
+			"Nacque nel 1947, con la spartizione dell’India britannica."
+		],
+		"de": [
+			"1933 aus den Namen seiner Landesteile gebildet – Pandschab, Afghania, Kaschmir, Sindh und Belutschistan – und auch als „Land der Reinen“ gedeutet.",
+			"Mohenjo-Daro, eine der ersten Städte der Welt, wurde hier um 2500 v. Chr. gebaut.",
+			"Es wurde 1947 geschaffen, als Britisch-Indien geteilt wurde."
+		]
+	},
+	"palestine": {
+		"en": [
+			"From Philistia, the land of the Philistines, through Greek and Latin.",
+			"Jericho is often called the oldest city in the world, lived in for more than ten thousand years.",
+			"It is made of two pieces of land, the West Bank and the Gaza Strip, with Israel between them."
+		],
+		"it": [
+			"Dalla Filistea, la terra dei Filistei, attraverso il greco e il latino.",
+			"Gerico è spesso considerata la città più antica del mondo, abitata da più di diecimila anni.",
+			"È formata da due territori, la Cisgiordania e la Striscia di Gaza, con Israele in mezzo."
+		],
+		"de": [
+			"Von Philistäa, dem Land der Philister, über das Griechische und Lateinische.",
+			"Jericho wird oft die älteste Stadt der Welt genannt, seit mehr als zehntausend Jahren bewohnt.",
+			"Es besteht aus zwei Landstücken, dem Westjordanland und dem Gazastreifen, mit Israel dazwischen."
+		]
+	},
+	"panama": {
+		"en": [
+			"Probably from a local word for \"abundance of fish\".",
+			"Its canal, opened in 1914, lets ships pass between the Atlantic and the Pacific.",
+			"Because the isthmus bends, there are places where the sun rises over the Pacific."
+		],
+		"it": [
+			"Probabilmente da una parola locale per \"abbondanza di pesci\".",
+			"Il suo canale, aperto nel 1914, permette alle navi di passare dall’Atlantico al Pacifico.",
+			"Poiché l’istmo è curvo, in alcuni punti il sole sorge sul Pacifico."
+		],
+		"de": [
+			"Wahrscheinlich von einem einheimischen Wort für „Fischreichtum“.",
+			"Sein 1914 eröffneter Kanal lässt Schiffe zwischen Atlantik und Pazifik passieren.",
+			"Weil die Landenge sich krümmt, gibt es Orte, an denen die Sonne über dem Pazifik aufgeht."
+		]
+	},
+	"papua-new-guinea": {
+		"en": [
+			"Papua perhaps from a Malay word for \"frizzy\"; New Guinea from a Spanish sailor who thought its people looked like those of Guinea in Africa.",
+			"More than 800 languages are spoken here, more than in any other country.",
+			"The bird of paradise on its flag lives in its forests."
+		],
+		"it": [
+			"Papua forse da una parola malese per \"crespo\"; Nuova Guinea da un marinaio spagnolo a cui i suoi abitanti ricordarono quelli della Guinea africana.",
+			"Qui si parlano più di 800 lingue, più che in qualunque altro paese.",
+			"L’uccello del paradiso della sua bandiera vive nelle sue foreste."
+		],
+		"de": [
+			"Papua vielleicht von einem malaiischen Wort für „kraus“; Neuguinea von einem spanischen Seemann, der meinte, die Bewohner sähen aus wie die von Guinea in Afrika.",
+			"Hier werden mehr als 800 Sprachen gesprochen, mehr als in jedem anderen Land.",
+			"Der Paradiesvogel auf seiner Flagge lebt in seinen Wäldern."
+		]
+	},
+	"paraguay": {
+		"en": [
+			"Named for the Paraguay river, a Guaraní name whose meaning is disputed.",
+			"Most of its people speak Guaraní as well as Spanish, and both are official.",
+			"The Itaipú dam, on its border with Brazil, is one of the largest hydroelectric plants in the world."
+		],
+		"it": [
+			"Prende il nome dal fiume Paraguay, un nome guaraní di significato discusso.",
+			"La maggior parte dei suoi abitanti parla il guaraní oltre allo spagnolo, e sono ufficiali entrambi.",
+			"La diga di Itaipú, al confine con il Brasile, è una delle più grandi centrali idroelettriche del mondo."
+		],
+		"de": [
+			"Nach dem Fluss Paraguay benannt, dessen Guaraní-Name eine umstrittene Bedeutung hat.",
+			"Die meisten seiner Einwohner sprechen neben Spanisch auch Guaraní, und beide sind Amtssprachen.",
+			"Der Itaipú-Damm an der Grenze zu Brasilien ist eines der größten Wasserkraftwerke der Welt."
+		]
+	},
+	"peru": {
+		"en": [
+			"Perhaps from Birú, the name of a chief or a river the Spanish came across on the coast further north.",
+			"Machu Picchu, the Inca city of the 15th century, was hardly known outside the region until 1911.",
+			"The potato was first grown in these Andes, and thousands of varieties are still grown here."
+		],
+		"it": [
+			"Forse da Birú, il nome di un capo o di un fiume che gli spagnoli incontrarono sulla costa più a nord.",
+			"Machu Picchu, la città inca del XV secolo, era quasi sconosciuta fuori dalla regione fino al 1911.",
+			"La patata fu coltivata per la prima volta su queste Ande, e qui se ne coltivano ancora migliaia di varietà."
+		],
+		"de": [
+			"Vielleicht von Birú, dem Namen eines Häuptlings oder eines Flusses, auf den die Spanier weiter nördlich an der Küste stießen.",
+			"Machu Picchu, die Inkastadt des 15. Jahrhunderts, war außerhalb der Region bis 1911 kaum bekannt.",
+			"Die Kartoffel wurde zuerst in diesen Anden angebaut, und Tausende von Sorten wachsen hier noch."
+		]
+	},
+	"philippines": {
+		"en": [
+			"Named for Philip II of Spain, by the explorer Ruy López de Villalobos in 1543.",
+			"It is made of more than seven thousand islands.",
+			"Ferdinand Magellan was killed here, on Mactan, in 1521."
+		],
+		"it": [
+			"Prendono il nome da Filippo II di Spagna, dall’esploratore Ruy López de Villalobos nel 1543.",
+			"Sono formate da più di settemila isole.",
+			"Ferdinando Magellano fu ucciso qui, a Mactan, nel 1521."
+		],
+		"de": [
+			"Nach Philipp II. von Spanien benannt, vom Entdecker Ruy López de Villalobos 1543.",
+			"Die Philippinen bestehen aus mehr als siebentausend Inseln.",
+			"Ferdinand Magellan wurde hier, auf Mactan, 1521 getötet."
+		]
+	},
+	"poland": {
+		"en": [
+			"Named for the Polans, \"the people of the fields\", a Slavic tribe around Gniezno.",
+			"Its constitution of 3 May 1791 was the first of its kind in Europe, and the second in the world after the American one.",
+			"For 123 years, from 1795 to 1918, it was not on the map, divided between Russia, Prussia and Austria."
+		],
+		"it": [
+			"Prende il nome dai Polani, \"il popolo dei campi\", una tribù slava intorno a Gniezno.",
+			"La sua costituzione del 3 maggio 1791 fu la prima del genere in Europa, e la seconda al mondo dopo quella americana.",
+			"Per 123 anni, dal 1795 al 1918, non esistette sulla carta, divisa tra Russia, Prussia e Austria."
+		],
+		"de": [
+			"Nach den Polanen benannt, „den Leuten der Felder“, einem slawischen Stamm um Gnesen.",
+			"Seine Verfassung vom 3. Mai 1791 war die erste ihrer Art in Europa und nach der amerikanischen die zweite der Welt.",
+			"123 Jahre lang, von 1795 bis 1918, stand es nicht auf der Landkarte, aufgeteilt zwischen Russland, Preußen und Österreich."
+		]
+	},
+	"portugal": {
+		"en": [
+			"From Portus Cale, the Roman port at the mouth of the Douro, where Porto stands.",
+			"Its border with Spain has hardly changed since 1297, one of the oldest in Europe.",
+			"Vasco da Gama reached India by sea from here in 1498."
+		],
+		"it": [
+			"Da Portus Cale, il porto romano alla foce del Douro, dove sorge Porto.",
+			"Il confine con la Spagna è quasi immutato dal 1297: uno dei più antichi d’Europa.",
+			"Da qui Vasco da Gama raggiunse l’India per mare nel 1498."
+		],
+		"de": [
+			"Von Portus Cale, dem römischen Hafen an der Mündung des Douro, wo Porto steht.",
+			"Seine Grenze zu Spanien hat sich seit 1297 kaum verändert, eine der ältesten Europas.",
+			"Vasco da Gama erreichte von hier aus 1498 auf dem Seeweg Indien."
+		]
+	},
+	"qatar": {
+		"en": [
+			"Where the name comes from is uncertain; it may go back to a town the Roman writer Pliny mentioned on this coast.",
+			"It has some of the largest natural gas reserves in the world.",
+			"It hosted the football World Cup in 2022, the first in the Arab world."
+		],
+		"it": [
+			"Da dove venga il nome è incerto; potrebbe risalire a una città che lo scrittore romano Plinio citò su questa costa.",
+			"Ha alcune delle più grandi riserve di gas naturale del mondo.",
+			"Nel 2022 ha ospitato i Mondiali di calcio, i primi nel mondo arabo."
+		],
+		"de": [
+			"Woher der Name kommt, ist ungewiss; er geht vielleicht auf eine Stadt zurück, die der römische Schriftsteller Plinius an dieser Küste erwähnte.",
+			"Es hat einige der größten Erdgasreserven der Welt.",
+			"Es war 2022 Gastgeber der Fußballweltmeisterschaft, der ersten in der arabischen Welt."
+		]
+	},
+	"republic-of-the-congo": {
+		"en": [
+			"Named, like its larger neighbour, for the Congo river; the two capitals, Brazzaville and Kinshasa, face each other across it.",
+			"Brazzaville is named for the explorer Pierre Savorgnan de Brazza.",
+			"From 1940 to 1943 Brazzaville was the capital of Free France."
+		],
+		"it": [
+			"Prende il nome, come il suo vicino più grande, dal fiume Congo; le due capitali, Brazzaville e Kinshasa, si fronteggiano sulle sue rive.",
+			"Brazzaville prende il nome dall’esploratore Pietro Savorgnan di Brazzà.",
+			"Dal 1940 al 1943 Brazzaville fu la capitale della Francia libera."
+		],
+		"de": [
+			"Wie sein größerer Nachbar nach dem Kongo-Fluss benannt; die beiden Hauptstädte Brazzaville und Kinshasa liegen sich über ihn hinweg gegenüber.",
+			"Brazzaville ist nach dem Forschungsreisenden Pierre Savorgnan de Brazza benannt.",
+			"Von 1940 bis 1943 war Brazzaville die Hauptstadt des Freien Frankreich."
+		]
+	},
+	"romania": {
+		"en": [
+			"The name says Rome: the land of the Romans, and Romanian comes from Latin.",
+			"Bran Castle is sold as Dracula’s, though Vlad the Impaler probably never lived there.",
+			"The Palace of the Parliament in Bucharest is one of the largest administrative buildings in the world."
+		],
+		"it": [
+			"Il nome dice Roma: la terra dei Romani, e il romeno viene dal latino.",
+			"Il castello di Bran è venduto come quello di Dracula, anche se Vlad l’Impalatore probabilmente non ci visse mai.",
+			"Il Palazzo del Parlamento di Bucarest è uno degli edifici amministrativi più grandi del mondo."
+		],
+		"de": [
+			"Der Name sagt Rom: das Land der Römer, und Rumänisch kommt vom Lateinischen.",
+			"Schloss Bran wird als Draculas Schloss vermarktet, obwohl Vlad der Pfähler dort wahrscheinlich nie gelebt hat.",
+			"Der Parlamentspalast in Bukarest ist eines der größten Verwaltungsgebäude der Welt."
+		]
+	},
+	"russia": {
+		"en": [
+			"From the Rus’, a people probably of Norse origin who ruled Kyiv and Novgorod from the 9th century.",
+			"It spans eleven time zones, from Kaliningrad to Kamchatka.",
+			"Lake Baikal, in Siberia, holds about a fifth of the world’s unfrozen fresh surface water."
+		],
+		"it": [
+			"Dai Rus’, un popolo probabilmente di origine norrena che dal IX secolo governò Kiev e Novgorod.",
+			"Si estende su undici fusi orari, da Kaliningrad alla Kamčatka.",
+			"Il lago Bajkal, in Siberia, contiene circa un quinto dell’acqua dolce di superficie non ghiacciata del mondo."
+		],
+		"de": [
+			"Von der Rus’, einem Volk wahrscheinlich nordischen Ursprungs, das ab dem 9. Jahrhundert über Kiew und Nowgorod herrschte.",
+			"Es erstreckt sich über elf Zeitzonen, von Kaliningrad bis Kamtschatka.",
+			"Der Baikalsee in Sibirien enthält etwa ein Fünftel des ungefrorenen Süßwassers der Erdoberfläche."
+		]
+	},
+	"rwanda": {
+		"en": [
+			"Named for the kingdom that grew here from the 15th century; it calls itself the land of a thousand hills.",
+			"About 800,000 people were killed in the genocide of 1994, in around a hundred days.",
+			"Women hold more than half the seats in its parliament, the highest share in the world."
+		],
+		"it": [
+			"Prende il nome dal regno che crebbe qui dal XV secolo; si definisce il paese delle mille colline.",
+			"Circa 800.000 persone furono uccise nel genocidio del 1994, in un centinaio di giorni.",
+			"Le donne occupano più della metà dei seggi del suo parlamento, la quota più alta del mondo."
+		],
+		"de": [
+			"Nach dem Königreich benannt, das hier ab dem 15. Jahrhundert entstand; es nennt sich das Land der tausend Hügel.",
+			"Beim Völkermord von 1994 wurden in etwa hundert Tagen rund 800.000 Menschen getötet.",
+			"Frauen halten mehr als die Hälfte der Sitze in seinem Parlament, der höchste Anteil der Welt."
+		]
+	},
+	"saudi-arabia": {
+		"en": [
+			"Named in 1932 for the House of Saud, the dynasty that united it.",
+			"Mecca and Medina, the two holiest cities of Islam, are here.",
+			"It has no river that flows all year round."
+		],
+		"it": [
+			"Prende il nome, dal 1932, dalla casa di Saud, la dinastia che la unificò.",
+			"Qui si trovano La Mecca e Medina, le due città più sacre dell’islam.",
+			"Non ha nessun fiume che scorra tutto l’anno."
+		],
+		"de": [
+			"1932 nach dem Haus Saud benannt, der Dynastie, die es einte.",
+			"Mekka und Medina, die beiden heiligsten Städte des Islam, liegen hier.",
+			"Es hat keinen Fluss, der das ganze Jahr über fließt."
+		]
+	},
+	"senegal": {
+		"en": [
+			"Named for the Senegal river, whose name is of uncertain origin.",
+			"Dakar is the westernmost city of mainland Africa.",
+			"Its first president, Léopold Sédar Senghor, was a poet, and the first African elected to the Académie française."
+		],
+		"it": [
+			"Prende il nome dal fiume Senegal, il cui nome è di origine incerta.",
+			"Dakar è la città più occidentale dell’Africa continentale.",
+			"Il suo primo presidente, Léopold Sédar Senghor, era un poeta, e il primo africano eletto all’Académie française."
+		],
+		"de": [
+			"Nach dem Fluss Senegal benannt, dessen Name ungewissen Ursprungs ist.",
+			"Dakar ist die westlichste Stadt des afrikanischen Festlands.",
+			"Sein erster Präsident, Léopold Sédar Senghor, war ein Dichter und der erste Afrikaner, der in die Académie française gewählt wurde."
+		]
+	},
+	"serbia": {
+		"en": [
+			"From the Serbs’ own name, Srbi, of uncertain origin, a Slavic people who settled the Balkans in the 7th century.",
+			"Nikola Tesla was a Serb, born in 1856 in what is now Croatia.",
+			"Belgrade, where the Sava meets the Danube, is said to have been fought over in more than a hundred wars."
+		],
+		"it": [
+			"Dal nome che i serbi danno a sé stessi, Srbi, di origine incerta: un popolo slavo che si stabilì nei Balcani nel VII secolo.",
+			"Nikola Tesla era serbo, nato nel 1856 in quella che oggi è la Croazia.",
+			"Si dice che per Belgrado, dove la Sava incontra il Danubio, si sia combattuto in più di cento guerre."
+		],
+		"de": [
+			"Vom Eigennamen der Serben, Srbi, ungewissen Ursprungs, eines slawischen Volkes, das sich im 7. Jahrhundert auf dem Balkan niederließ.",
+			"Nikola Tesla war Serbe, 1856 im heutigen Kroatien geboren.",
+			"Um Belgrad, wo die Save in die Donau mündet, soll in mehr als hundert Kriegen gekämpft worden sein."
+		]
+	},
+	"sierra-leone": {
+		"en": [
+			"\"Lion mountains\", from the Portuguese navigator Pedro de Sintra in 1462, perhaps for the thunder rolling over its hills.",
+			"Freetown was founded in 1792 for freed slaves, many of them black loyalists from the American War of Independence.",
+			"Its war of the 1990s was fought largely over diamonds, the \"blood diamonds\"."
+		],
+		"it": [
+			"\"Monti del leone\", dal navigatore portoghese Pedro de Sintra nel 1462, forse per il tuono che rimbomba sulle sue colline.",
+			"Freetown fu fondata nel 1792 per schiavi liberati, molti dei quali lealisti neri della guerra d’indipendenza americana.",
+			"La sua guerra degli anni Novanta fu combattuta soprattutto per i diamanti, i \"diamanti insanguinati\"."
+		],
+		"de": [
+			"„Löwenberge“, vom portugiesischen Seefahrer Pedro de Sintra 1462, vielleicht nach dem Donner, der über seine Hügel rollt.",
+			"Freetown wurde 1792 für befreite Sklaven gegründet, viele davon schwarze Loyalisten aus dem amerikanischen Unabhängigkeitskrieg.",
+			"Sein Krieg der 1990er-Jahre wurde größtenteils um Diamanten geführt, die „Blutdiamanten“."
+		]
+	},
+	"slovakia": {
+		"en": [
+			"Named, like Slovenia, from the Slavs’ own word for themselves, probably from slovo, \"word\".",
+			"Bratislava was the city where the kings of Hungary were crowned, from 1563 to 1830.",
+			"It became independent in 1993, when Czechoslovakia split in two without a shot."
+		],
+		"it": [
+			"Prende il nome, come la Slovenia, dalla parola con cui gli Slavi chiamano sé stessi, probabilmente da slovo, \"parola\".",
+			"Bratislava fu la città in cui si incoronavano i re d’Ungheria, dal 1563 al 1830.",
+			"È indipendente dal 1993, quando la Cecoslovacchia si divise in due senza sparare un colpo."
+		],
+		"de": [
+			"Wie Slowenien nach der Selbstbezeichnung der Slawen benannt, wahrscheinlich von slovo, „Wort“.",
+			"In Bratislava wurden von 1563 bis 1830 die Könige von Ungarn gekrönt.",
+			"Es wurde 1993 unabhängig, als die Tschechoslowakei ohne einen Schuss in zwei Staaten zerfiel."
+		]
+	},
+	"slovenia": {
+		"en": [
+			"Named for the Slavs, like Slovakia, and the two are often confused, flags included.",
+			"The caves of Postojna are home to the olm, a blind salamander that can live for a century.",
+			"It left Yugoslavia in 1991, after a war that lasted ten days."
+		],
+		"it": [
+			"Prende il nome dagli Slavi, come la Slovacchia, e le due vengono spesso confuse, bandiere comprese.",
+			"Le grotte di Postumia ospitano il proteo, una salamandra cieca che può vivere un secolo.",
+			"Lasciò la Iugoslavia nel 1991, dopo una guerra durata dieci giorni."
+		],
+		"de": [
+			"Wie die Slowakei nach den Slawen benannt, und die beiden werden oft verwechselt, auch ihre Flaggen.",
+			"In den Höhlen von Postojna lebt der Grottenolm, ein blinder Salamander, der ein Jahrhundert alt werden kann.",
+			"Es verließ Jugoslawien 1991 nach einem Krieg, der zehn Tage dauerte."
+		]
+	},
+	"solomon-islands": {
+		"en": [
+			"Named in 1568 by Álvaro de Mendaña, who hoped they held the riches of King Solomon.",
+			"Guadalcanal, one of its islands, gave its name to one of the great campaigns of the Pacific War, in 1942 and 1943.",
+			"On some islands shell money is still used, above all for the price of a bride."
+		],
+		"it": [
+			"Chiamate così nel 1568 da Álvaro de Mendaña, che sperava vi fossero le ricchezze di re Salomone.",
+			"Guadalcanal, una delle sue isole, diede il nome a una delle grandi campagne della guerra del Pacifico, nel 1942 e 1943.",
+			"In alcune isole si usa ancora la moneta di conchiglie, soprattutto per il prezzo della sposa."
+		],
+		"de": [
+			"1568 von Álvaro de Mendaña benannt, der hoffte, dass sie die Reichtümer des Königs Salomo bargen.",
+			"Guadalcanal, eine ihrer Inseln, gab einem der großen Feldzüge des Pazifikkrieges 1942 und 1943 seinen Namen.",
+			"Auf einigen Inseln wird noch Muschelgeld verwendet, vor allem für den Brautpreis."
+		]
+	},
+	"somalia": {
+		"en": [
+			"Named for the Somali people, whose own name is of uncertain origin.",
+			"It has the longest coastline of any country on the African mainland.",
+			"Poetry is so central to Somali life that travellers have called it a nation of poets."
+		],
+		"it": [
+			"Prende il nome dal popolo somalo, il cui nome è di origine incerta.",
+			"Ha la costa più lunga tra i paesi dell’Africa continentale.",
+			"La poesia è così centrale nella vita somala che i viaggiatori l’hanno chiamata una nazione di poeti."
+		],
+		"de": [
+			"Nach dem Volk der Somali benannt, dessen eigener Name ungewissen Ursprungs ist.",
+			"Es hat die längste Küstenlinie aller Länder des afrikanischen Festlands.",
+			"Die Dichtung ist für das Leben der Somali so zentral, dass Reisende Somalia ein Volk von Dichtern genannt haben."
+		]
+	},
+	"somaliland": {
+		"en": [
+			"Named for the Somali people, as British Somaliland was before it.",
+			"It declared independence from Somalia in 1991 and has governed itself since, largely without international recognition.",
+			"The caves of Laas Geel hold painted cattle thousands of years old, among the finest rock art in Africa."
+		],
+		"it": [
+			"Prende il nome dal popolo somalo, come la Somalia britannica prima di esso.",
+			"Ha dichiarato l’indipendenza dalla Somalia nel 1991 e da allora si governa da sé, in gran parte senza riconoscimento internazionale.",
+			"Le grotte di Laas Geel conservano bovini dipinti di migliaia di anni fa, tra le pitture rupestri più belle dell’Africa."
+		],
+		"de": [
+			"Nach dem Volk der Somali benannt, wie schon Britisch-Somaliland zuvor.",
+			"Es erklärte 1991 seine Unabhängigkeit von Somalia und regiert sich seither selbst, größtenteils ohne internationale Anerkennung.",
+			"Die Höhlen von Laas Geel bergen Tausende Jahre alte Rindermalereien, die zu den schönsten Felsbildern Afrikas gehören."
+		]
+	},
+	"south-africa": {
+		"en": [
+			"Named plainly for where it lies; it has twelve official languages, sign language among them.",
+			"It has three capitals: Pretoria for the government, Cape Town for parliament and Bloemfontein for the courts.",
+			"Nelson Mandela, freed in 1990 after 27 years in prison, became its first democratically elected president in 1994."
+		],
+		"it": [
+			"Prende il nome semplicemente da dove si trova; ha dodici lingue ufficiali, compresa la lingua dei segni.",
+			"Ha tre capitali: Pretoria per il governo, Città del Capo per il parlamento e Bloemfontein per i tribunali.",
+			"Nelson Mandela, liberato nel 1990 dopo 27 anni di carcere, divenne nel 1994 il suo primo presidente eletto democraticamente."
+		],
+		"de": [
+			"Einfach nach seiner Lage benannt; es hat zwölf Amtssprachen, darunter die Gebärdensprache.",
+			"Es hat drei Hauptstädte: Pretoria für die Regierung, Kapstadt für das Parlament und Bloemfontein für die Gerichte.",
+			"Nelson Mandela, 1990 nach 27 Jahren Haft freigelassen, wurde 1994 sein erster demokratisch gewählter Präsident."
+		]
+	},
+	"south-korea": {
+		"en": [
+			"Korea comes from Goryeo, a kingdom of 918 to 1392; the South calls the country Hanguk.",
+			"Its alphabet, Hangul, was created in 1443 under King Sejong so that everyone could learn to read.",
+			"It went from one of the poorest countries in the world in the 1950s to one of the richest."
+		],
+		"it": [
+			"Corea viene da Goryeo, un regno del 918-1392; il Sud chiama il paese Hanguk.",
+			"Il suo alfabeto, l’hangul, fu creato nel 1443 sotto il re Sejong perché tutti potessero imparare a leggere.",
+			"Negli anni Cinquanta era uno dei paesi più poveri del mondo, oggi è tra i più ricchi."
+		],
+		"de": [
+			"Korea kommt von Goryeo, einem Königreich von 918 bis 1392; der Süden nennt das Land Hanguk.",
+			"Sein Alphabet, Hangul, wurde 1443 unter König Sejong geschaffen, damit jeder lesen lernen konnte.",
+			"Es wurde von einem der ärmsten Länder der Welt in den 1950er-Jahren zu einem der reichsten."
+		]
+	},
+	"south-sudan": {
+		"en": [
+			"The south of Sudan, from which it split in 2011, becoming the world’s newest country.",
+			"The Sudd, on the White Nile, is one of the largest wetlands in the world.",
+			"Its vote for independence passed with nearly 99 per cent."
+		],
+		"it": [
+			"Il sud del Sudan, da cui si separò nel 2011, diventando il paese più giovane del mondo.",
+			"Il Sudd, sul Nilo Bianco, è una delle zone umide più grandi del mondo.",
+			"Il suo voto per l’indipendenza passò con quasi il 99 per cento."
+		],
+		"de": [
+			"Der Süden des Sudan, von dem es sich 2011 abspaltete und damit das jüngste Land der Welt wurde.",
+			"Der Sudd am Weißen Nil ist eines der größten Feuchtgebiete der Welt.",
+			"Seine Abstimmung für die Unabhängigkeit ging mit fast 99 Prozent durch."
+		]
+	},
+	"spain": {
+		"en": [
+			"From the Romans’ Hispania, a name perhaps Phoenician; one popular reading is \"land of rabbits\", but it is contested.",
+			"For nearly 800 years, from 711 to 1492, much of it was ruled by Muslims, as al-Andalus.",
+			"Castilian is one of its languages: Catalan, Galician and Basque are official in their own regions."
+		],
+		"it": [
+			"Dall’Hispania dei Romani, un nome forse fenicio; una lettura popolare è \"terra dei conigli\", ma è discussa.",
+			"Per quasi 800 anni, dal 711 al 1492, buona parte fu governata dai musulmani, come al-Andalus.",
+			"Il castigliano è una delle sue lingue: catalano, galiziano e basco sono ufficiali nelle loro regioni."
+		],
+		"de": [
+			"Vom römischen Hispania, einem Namen, der vielleicht phönizisch ist; eine beliebte Lesart ist „Land der Kaninchen“, doch sie ist umstritten.",
+			"Fast 800 Jahre lang, von 711 bis 1492, wurde ein großer Teil des Landes als al-Andalus von Muslimen beherrscht.",
+			"Kastilisch ist eine seiner Sprachen: Katalanisch, Galicisch und Baskisch sind in ihren eigenen Regionen Amtssprachen."
+		]
+	},
+	"sri-lanka": {
+		"en": [
+			"From Sanskrit, \"the resplendent island\"; it was Ceylon until 1972.",
+			"Sirimavo Bandaranaike became the world’s first woman prime minister here, in 1960.",
+			"Its tea is still sold as Ceylon tea."
+		],
+		"it": [
+			"Dal sanscrito, \"l’isola splendente\"; fino al 1972 era Ceylon.",
+			"Sirimavo Bandaranaike divenne qui, nel 1960, la prima donna primo ministro del mondo.",
+			"Il suo tè si vende ancora come tè di Ceylon."
+		],
+		"de": [
+			"Aus dem Sanskrit, „die strahlende Insel“; bis 1972 hieß es Ceylon.",
+			"Sirimavo Bandaranaike wurde hier 1960 die erste Premierministerin der Welt.",
+			"Sein Tee wird noch immer als Ceylon-Tee verkauft."
+		]
+	},
+	"sudan": {
+		"en": [
+			"From Arabic bilād as-sūdān, \"land of the black people\", once used for the whole belt south of the Sahara.",
+			"It has more pyramids than Egypt, at Meroë and other royal cemeteries of Nubia.",
+			"The Blue Nile and the White Nile meet at Khartoum."
+		],
+		"it": [
+			"Dall’arabo bilād as-sūdān, \"terra dei neri\", un tempo usato per tutta la fascia a sud del Sahara.",
+			"Ha più piramidi dell’Egitto, a Meroe e in altre necropoli reali della Nubia.",
+			"Il Nilo Azzurro e il Nilo Bianco si incontrano a Khartum."
+		],
+		"de": [
+			"Vom arabischen bilād as-sūdān, „Land der Schwarzen“, einst für den gesamten Gürtel südlich der Sahara verwendet.",
+			"Es hat mehr Pyramiden als Ägypten, in Meroë und anderen Königsfriedhöfen Nubiens.",
+			"Der Blaue und der Weiße Nil treffen sich in Khartum."
+		]
+	},
+	"suriname": {
+		"en": [
+			"Named for the Suriname river, perhaps after the Surinen, its early inhabitants.",
+			"In 1667 the Dutch kept it in a peace with England that left England New Amsterdam, now New York.",
+			"Forest covers more than nine tenths of it, one of the highest shares in the world."
+		],
+		"it": [
+			"Prende il nome dal fiume Suriname, forse dai Surinen, i suoi primi abitanti.",
+			"Nel 1667 gli olandesi lo tennero in una pace con l’Inghilterra che lasciò agli inglesi Nuova Amsterdam, oggi New York.",
+			"La foresta ne copre più di nove decimi, una delle quote più alte del mondo."
+		],
+		"de": [
+			"Nach dem Fluss Suriname benannt, vielleicht nach den Surinen, seinen frühen Bewohnern.",
+			"1667 behielten die Niederländer es in einem Frieden mit England, der den Engländern Neu-Amsterdam überließ, das heutige New York.",
+			"Wald bedeckt mehr als neun Zehntel des Landes – einer der höchsten Anteile der Welt."
+		]
+	},
+	"sweden": {
+		"en": [
+			"Named for the Svear, the people around Lake Mälaren; Sverige is \"the realm of the Swedes\".",
+			"It has not been at war since 1814.",
+			"It switched from driving on the left to the right overnight, on 3 September 1967."
+		],
+		"it": [
+			"Prende il nome dagli Svear, il popolo intorno al lago Mälaren; Sverige è \"il regno degli svedesi\".",
+			"Non è in guerra dal 1814.",
+			"Passò dalla guida a sinistra a quella a destra in una notte, il 3 settembre 1967."
+		],
+		"de": [
+			"Nach den Svear benannt, dem Volk um den Mälarsee; Sverige ist „das Reich der Schweden“.",
+			"Es befindet sich seit 1814 nicht mehr im Krieg.",
+			"Es wechselte am 3. September 1967 über Nacht vom Links- zum Rechtsverkehr."
+		]
+	},
+	"switzerland": {
+		"en": [
+			"Named for Schwyz, one of the three cantons that swore the alliance of 1291.",
+			"It has four national languages: German, French, Italian and Romansh.",
+			"Its Latin name, Confoederatio Helvetica, after the Helvetii, is why its cars carry CH."
+		],
+		"it": [
+			"Prende il nome da Svitto, uno dei tre cantoni che giurarono l’alleanza del 1291.",
+			"Ha quattro lingue nazionali: tedesco, francese, italiano e romancio.",
+			"Il suo nome latino, Confoederatio Helvetica, dagli Elvezi, è il motivo della sigla CH sulle sue auto."
+		],
+		"de": [
+			"Nach Schwyz benannt, einem der drei Kantone, die das Bündnis von 1291 beschworen.",
+			"Es hat vier Landessprachen: Deutsch, Französisch, Italienisch und Rätoromanisch.",
+			"Sein lateinischer Name, Confoederatio Helvetica, nach den Helvetiern, ist der Grund, warum seine Autos CH tragen."
+		]
+	},
+	"syria": {
+		"en": [
+			"Probably from Assyria, through Greek.",
+			"Damascus and Aleppo are among the oldest continuously inhabited cities in the world.",
+			"Palmyra, a caravan city of the desert, ruled much of the Roman east under Queen Zenobia in the 3rd century."
+		],
+		"it": [
+			"Probabilmente dall’Assiria, attraverso il greco.",
+			"Damasco e Aleppo sono tra le città abitate ininterrottamente più antiche del mondo.",
+			"Palmira, città carovaniera del deserto, governò gran parte dell’oriente romano con la regina Zenobia nel III secolo."
+		],
+		"de": [
+			"Wahrscheinlich von Assyrien, über das Griechische.",
+			"Damaskus und Aleppo gehören zu den ältesten ununterbrochen bewohnten Städten der Welt.",
+			"Palmyra, eine Karawanenstadt der Wüste, beherrschte im 3. Jahrhundert unter Königin Zenobia einen großen Teil des römischen Ostens."
+		]
+	},
+	"taiwan": {
+		"en": [
+			"The Portuguese called the island Formosa, \"beautiful\"; Taiwan may come from the name of a people of its south-west coast.",
+			"Taipei 101 was the tallest building in the world from 2004 to 2010.",
+			"It makes most of the world’s most advanced computer chips."
+		],
+		"it": [
+			"I portoghesi chiamarono l’isola Formosa, \"bella\"; Taiwan potrebbe venire dal nome di un popolo della sua costa sud-occidentale.",
+			"Il Taipei 101 fu l’edificio più alto del mondo dal 2004 al 2010.",
+			"Produce la maggior parte dei chip per computer più avanzati del mondo."
+		],
+		"de": [
+			"Die Portugiesen nannten die Insel Formosa, „die Schöne“; Taiwan stammt möglicherweise vom Namen eines Volkes an der Südwestküste.",
+			"Taipei 101 war von 2004 bis 2010 das höchste Gebäude der Welt.",
+			"Es stellt die meisten der fortschrittlichsten Computerchips der Welt her."
+		]
+	},
+	"tajikistan": {
+		"en": [
+			"\"Land of the Tajiks\", who speak a form of Persian.",
+			"More than nine tenths of it is mountains.",
+			"The Pamirs, in its east, have been called the roof of the world."
+		],
+		"it": [
+			"\"Terra dei tagichi\", che parlano una forma di persiano.",
+			"Più di nove decimi del suo territorio sono montagne.",
+			"Il Pamir, a est, è stato chiamato il tetto del mondo."
+		],
+		"de": [
+			"„Land der Tadschiken“, die eine Form des Persischen sprechen.",
+			"Mehr als neun Zehntel des Landes sind Gebirge.",
+			"Der Pamir im Osten wurde das Dach der Welt genannt."
+		]
+	},
+	"tanzania": {
+		"en": [
+			"A blend of Tanganyika and Zanzibar, which united in 1964.",
+			"At Olduvai Gorge the Leakeys found fossils and tools of some of the earliest humans.",
+			"Freddie Mercury was born in Zanzibar in 1946."
+		],
+		"it": [
+			"Una fusione di Tanganica e Zanzibar, che si unirono nel 1964.",
+			"Nella gola di Olduvai i Leakey trovarono fossili e utensili di alcuni dei primi esseri umani.",
+			"Freddie Mercury nacque a Zanzibar nel 1946."
+		],
+		"de": [
+			"Ein Kofferwort aus Tanganjika und Sansibar, die sich 1964 vereinigten.",
+			"In der Olduvai-Schlucht fanden die Leakeys Fossilien und Werkzeuge einiger der frühesten Menschen.",
+			"Freddie Mercury wurde 1946 auf Sansibar geboren."
+		]
+	},
+	"thailand": {
+		"en": [
+			"\"Land of the Thai\", a word often read as \"free\"; it was called Siam until 1939.",
+			"The only country in Southeast Asia never ruled by a European power.",
+			"Bangkok’s full ceremonial name is one of the longest place names in the world."
+		],
+		"it": [
+			"\"Terra dei thai\", una parola spesso letta come \"liberi\"; fino al 1939 si chiamava Siam.",
+			"L’unico paese del Sud-est asiatico mai governato da una potenza europea.",
+			"Il nome cerimoniale completo di Bangkok è uno dei nomi di luogo più lunghi del mondo."
+		],
+		"de": [
+			"„Land der Thai“, ein Wort, das oft als „frei“ gedeutet wird; bis 1939 hieß es Siam.",
+			"Das einzige Land Südostasiens, das nie von einer europäischen Macht beherrscht wurde.",
+			"Der volle zeremonielle Name Bangkoks ist einer der längsten Ortsnamen der Welt."
+		]
+	},
+	"the-bahamas": {
+		"en": [
+			"Probably from Spanish baja mar, \"shallow sea\".",
+			"Columbus’s first landfall in 1492 was on one of its islands, probably the one now called San Salvador.",
+			"On the islet of Big Major Cay, pigs swim out to meet the boats."
+		],
+		"it": [
+			"Probabilmente dallo spagnolo baja mar, \"mare basso\".",
+			"Il primo approdo di Colombo, nel 1492, fu su una delle sue isole, probabilmente quella che oggi si chiama San Salvador.",
+			"Sull’isolotto di Big Major Cay i maiali nuotano incontro alle barche."
+		],
+		"de": [
+			"Wahrscheinlich vom spanischen baja mar, „seichtes Meer“.",
+			"Kolumbus’ erste Landung 1492 war auf einer ihrer Inseln, wahrscheinlich auf der, die heute San Salvador heißt.",
+			"Auf dem Inselchen Big Major Cay schwimmen Schweine den Booten entgegen."
+		]
+	},
+	"the-gambia": {
+		"en": [
+			"Named for the Gambia river, and \"The\" is officially part of the name.",
+			"The smallest country on the African mainland, a strip along both banks of its river.",
+			"A story has it that its borders follow how far British gunboats could fire from the river."
+		],
+		"it": [
+			"Prende il nome dal fiume Gambia, e l’articolo \"The\" fa ufficialmente parte del nome.",
+			"Il paese più piccolo dell’Africa continentale, una striscia lungo le due rive del suo fiume.",
+			"Si racconta che i suoi confini seguano la gittata delle cannoniere britanniche sul fiume."
+		],
+		"de": [
+			"Nach dem Fluss Gambia benannt, und „The“ gehört amtlich zum Namen.",
+			"Das kleinste Land auf dem afrikanischen Festland, ein Streifen an beiden Ufern seines Flusses.",
+			"Einer Geschichte nach folgen seine Grenzen der Reichweite britischer Kanonenboote vom Fluss aus."
+		]
+	},
+	"timor-leste": {
+		"en": [
+			"From Malay timur, \"east\", and Portuguese leste, \"east\": the east east.",
+			"Independent since 2002, the first new state of the 21st century.",
+			"A Portuguese colony for about four centuries, it keeps Portuguese as an official language."
+		],
+		"it": [
+			"Dal malese timur, \"est\", e dal portoghese leste, \"est\": l’est dell’est.",
+			"Indipendente dal 2002, il primo nuovo Stato del XXI secolo.",
+			"Colonia portoghese per circa quattro secoli, ha ancora il portoghese come lingua ufficiale."
+		],
+		"de": [
+			"Vom malaiischen timur, „Osten“, und dem portugiesischen leste, „Osten“: der „Ost-Osten“.",
+			"Seit 2002 unabhängig, der erste neue Staat des 21. Jahrhunderts.",
+			"Etwa vier Jahrhunderte lang eine portugiesische Kolonie, behält es Portugiesisch als Amtssprache."
+		]
+	},
+	"togo": {
+		"en": [
+			"From Togodo, a lakeside village, a name often read in Ewe as \"beyond the water\".",
+			"A German colony until 1914, it was then divided between France and Britain.",
+			"Koutammakou, the land of the Batammariba and their fortress-like mud houses, is a UNESCO site."
+		],
+		"it": [
+			"Da Togodo, un villaggio sul lago, un nome spesso letto in ewe come \"al di là dell’acqua\".",
+			"Colonia tedesca fino al 1914, fu poi divisa tra Francia e Gran Bretagna.",
+			"Koutammakou, la terra dei Batammariba e delle loro case di fango simili a fortezze, è un sito UNESCO."
+		],
+		"de": [
+			"Von Togodo, einem Dorf am See, dessen Name im Ewe oft als „jenseits des Wassers“ gedeutet wird.",
+			"Bis 1914 eine deutsche Kolonie, wurde es danach zwischen Frankreich und Großbritannien aufgeteilt.",
+			"Koutammakou, das Land der Batammariba mit ihren festungsartigen Lehmhäusern, ist ein UNESCO-Welterbe."
+		]
+	},
+	"trinidad-and-tobago": {
+		"en": [
+			"Trinidad, \"Trinity\", was named by Columbus in 1498, it is said for three hills he saw from the sea.",
+			"The steelpan, made from oil drums, was invented here in the 20th century.",
+			"Its Pitch Lake is the largest natural deposit of asphalt in the world."
+		],
+		"it": [
+			"Trinidad, \"Trinità\", fu chiamata così da Colombo nel 1498, si dice per tre colline che vide dal mare.",
+			"Lo steelpan, fatto con i fusti del petrolio, fu inventato qui nel Novecento.",
+			"Il suo Pitch Lake è il più grande giacimento naturale di asfalto del mondo."
+		],
+		"de": [
+			"Trinidad, „Dreifaltigkeit“, wurde 1498 von Kolumbus benannt, angeblich nach drei Hügeln, die er vom Meer aus sah.",
+			"Die Steelpan, aus Ölfässern gebaut, wurde hier im 20. Jahrhundert erfunden.",
+			"Sein Pechsee ist das größte natürliche Asphaltvorkommen der Welt."
+		]
+	},
+	"tunisia": {
+		"en": [
+			"Named for its capital, Tunis.",
+			"Carthage, whose ruins stand at the edge of Tunis, fought Rome in three wars.",
+			"Its revolution of 2010 and 2011 set off the Arab Spring."
+		],
+		"it": [
+			"Prende il nome dalla capitale, Tunisi.",
+			"Cartagine, le cui rovine sono alle porte di Tunisi, combatté tre guerre contro Roma.",
+			"La sua rivoluzione del 2010-2011 diede inizio alla primavera araba."
+		],
+		"de": [
+			"Nach seiner Hauptstadt Tunis benannt.",
+			"Karthago, dessen Ruinen am Rand von Tunis stehen, führte drei Kriege gegen Rom.",
+			"Seine Revolution von 2010 und 2011 löste den Arabischen Frühling aus."
+		]
+	},
+	"turkey": {
+		"en": [
+			"\"Land of the Turks\"; since 2022 it asks to be called Türkiye.",
+			"Istanbul lies on two continents, on both shores of the Bosphorus.",
+			"Göbekli Tepe, built around 9500 BC, is some six thousand years older than Stonehenge."
+		],
+		"it": [
+			"\"Terra dei turchi\"; dal 2022 chiede di essere chiamata Türkiye.",
+			"Istanbul sta su due continenti, sulle due rive del Bosforo.",
+			"Göbekli Tepe, costruito intorno al 9500 a.C., è più antico di Stonehenge di circa seimila anni."
+		],
+		"de": [
+			"„Land der Türken“; seit 2022 bittet es, Türkiye genannt zu werden.",
+			"Istanbul liegt auf zwei Kontinenten, an beiden Ufern des Bosporus.",
+			"Göbekli Tepe, um 9500 v. Chr. erbaut, ist etwa sechstausend Jahre älter als Stonehenge."
+		]
+	},
+	"turkmenistan": {
+		"en": [
+			"\"Land of the Turkmen\".",
+			"The Darvaza gas crater, the \"Gates of Hell\", has been burning since it was set alight, by most accounts in 1971.",
+			"Its capital, Ashgabat, holds the record for the most buildings clad in white marble."
+		],
+		"it": [
+			"\"Terra dei turkmeni\".",
+			"Il cratere di gas di Darvaza, le \"porte dell’inferno\", brucia da quando vi fu appiccato il fuoco, secondo i più nel 1971.",
+			"La sua capitale, Aşgabat, detiene il record degli edifici rivestiti di marmo bianco."
+		],
+		"de": [
+			"„Land der Turkmenen“.",
+			"Der Gaskrater von Darvaza, das „Tor zur Hölle“, brennt, seit er angezündet wurde, den meisten Berichten zufolge 1971.",
+			"Seine Hauptstadt Aschgabat hält den Rekord für die meisten mit weißem Marmor verkleideten Gebäude."
+		]
+	},
+	"uganda": {
+		"en": [
+			"From Buganda, the kingdom at its heart, through the Swahili form of the name.",
+			"At Jinja the Nile leaves Lake Victoria on its way to the Mediterranean.",
+			"About half the world’s mountain gorillas live here, in the forest of Bwindi."
+		],
+		"it": [
+			"Da Buganda, il regno al suo centro, attraverso la forma swahili del nome.",
+			"A Jinja il Nilo esce dal lago Vittoria per il suo viaggio verso il Mediterraneo.",
+			"Circa metà dei gorilla di montagna del mondo vive qui, nella foresta di Bwindi."
+		],
+		"de": [
+			"Von Buganda, dem Königreich in seinem Herzen, über die Swahili-Form des Namens.",
+			"In Jinja verlässt der Nil den Victoriasee auf seinem Weg zum Mittelmeer.",
+			"Etwa die Hälfte der Berggorillas der Welt lebt hier, im Wald von Bwindi."
+		]
+	},
+	"ukraine": {
+		"en": [
+			"The name is usually read as \"borderland\", or, as many Ukrainians prefer, simply \"country\".",
+			"Kyiv was the capital of Kyivan Rus’, the medieval state to which Ukraine, Belarus and Russia all trace themselves.",
+			"Black earth, among the most fertile soils there are, covers about two thirds of it."
+		],
+		"it": [
+			"Il nome si legge di solito come \"terra di confine\", o, come preferiscono molti ucraini, semplicemente \"paese\".",
+			"Kiev era la capitale della Rus’ di Kiev, lo Stato medievale a cui si richiamano Ucraina, Bielorussia e Russia.",
+			"La terra nera, tra i suoli più fertili che esistano, ne copre circa due terzi."
+		],
+		"de": [
+			"Der Name wird meist als „Grenzland“ gedeutet oder, wie viele Ukrainer es vorziehen, schlicht als „Land“.",
+			"Kiew war die Hauptstadt der Kiewer Rus’, des mittelalterlichen Staates, auf den sich die Ukraine, Belarus und Russland alle zurückführen.",
+			"Schwarzerde, einer der fruchtbarsten Böden überhaupt, bedeckt etwa zwei Drittel des Landes."
+		]
+	},
+	"united-arab-emirates": {
+		"en": [
+			"Seven emirates, which joined together in 1971 and 1972.",
+			"The Burj Khalifa in Dubai is the tallest building in the world.",
+			"In 2020 it sent a probe to Mars, the first Arab mission to another planet."
+		],
+		"it": [
+			"Sette emirati, che si unirono tra il 1971 e il 1972.",
+			"Il Burj Khalifa di Dubai è l’edificio più alto del mondo.",
+			"Nel 2020 ha mandato una sonda su Marte, la prima missione araba verso un altro pianeta."
+		],
+		"de": [
+			"Sieben Emirate, die sich 1971 und 1972 zusammenschlossen.",
+			"Der Burj Khalifa in Dubai ist das höchste Gebäude der Welt.",
+			"2020 schickte es eine Sonde zum Mars, die erste arabische Mission zu einem anderen Planeten."
+		]
+	},
+	"united-kingdom": {
+		"en": [
+			"Its full name is the United Kingdom of Great Britain and Northern Ireland; \"Great\" set Britain apart from Brittany.",
+			"Four nations, England, Scotland, Wales and Northern Ireland, under one crown; the union with Scotland dates from 1707.",
+			"It has no written constitution in a single document."
+		],
+		"it": [
+			"Il nome completo è Regno Unito di Gran Bretagna e Irlanda del Nord; \"Gran\" distingueva la Britannia dalla Bretagna.",
+			"Quattro nazioni, Inghilterra, Scozia, Galles e Irlanda del Nord, sotto una sola corona; l’unione con la Scozia è del 1707.",
+			"Non ha una costituzione scritta in un unico documento."
+		],
+		"de": [
+			"Sein voller Name lautet Vereinigtes Königreich von Großbritannien und Nordirland; „Groß“ unterschied Britannien von der Bretagne.",
+			"Vier Nationen, England, Schottland, Wales und Nordirland, unter einer Krone; die Union mit Schottland stammt von 1707.",
+			"Es hat keine geschriebene Verfassung in einem einzigen Dokument."
+		]
+	},
+	"united-states": {
+		"en": [
+			"America comes from Amerigo Vespucci, the Florentine navigator whose name a German mapmaker put on the New World in 1507.",
+			"Alaska and Hawaii, the last of its fifty states, joined only in 1959.",
+			"Yellowstone, set up in 1872, was the first national park in the world."
+		],
+		"it": [
+			"America viene da Amerigo Vespucci, il navigatore fiorentino il cui nome un cartografo tedesco mise sul Nuovo Mondo nel 1507.",
+			"L’Alaska e le Hawaii, gli ultimi dei suoi cinquanta Stati, entrarono solo nel 1959.",
+			"Yellowstone, istituito nel 1872, fu il primo parco nazionale del mondo."
+		],
+		"de": [
+			"Amerika kommt von Amerigo Vespucci, dem florentinischen Seefahrer, dessen Namen ein deutscher Kartograf 1507 auf die Neue Welt setzte.",
+			"Alaska und Hawaii, die letzten seiner fünfzig Bundesstaaten, kamen erst 1959 dazu.",
+			"Yellowstone, 1872 eingerichtet, war der erste Nationalpark der Welt."
+		]
+	},
+	"uruguay": {
+		"en": [
+			"Named for the Uruguay river, a Guaraní name whose meaning is disputed.",
+			"It hosted and won the first football World Cup, in 1930.",
+			"In 2013 it became the first country to make cannabis fully legal."
+		],
+		"it": [
+			"Prende il nome dal fiume Uruguay, un nome guaraní di significato discusso.",
+			"Ospitò e vinse i primi Mondiali di calcio, nel 1930.",
+			"Nel 2013 fu il primo paese a legalizzare del tutto la cannabis."
+		],
+		"de": [
+			"Nach dem Fluss Uruguay benannt, dessen Guaraní-Name eine umstrittene Bedeutung hat.",
+			"Es war Gastgeber und Sieger der ersten Fußballweltmeisterschaft, 1930.",
+			"2013 wurde es das erste Land, das Cannabis vollständig legalisierte."
+		]
+	},
+	"uzbekistan": {
+		"en": [
+			"\"Land of the Uzbeks\", perhaps named for Özbeg, a khan of the Golden Horde.",
+			"One of only two countries in the world surrounded entirely by other landlocked countries.",
+			"Samarkand, on the Silk Road, was the capital of Timur, Tamerlane."
+		],
+		"it": [
+			"\"Terra degli uzbeki\", forse dal nome di Özbeg, un khan dell’Orda d’oro.",
+			"Uno dei due soli paesi al mondo circondati interamente da altri paesi senza sbocco sul mare.",
+			"Samarcanda, sulla Via della seta, fu la capitale di Timur, Tamerlano."
+		],
+		"de": [
+			"„Land der Usbeken“, vielleicht nach Özbeg benannt, einem Khan der Goldenen Horde.",
+			"Eines von nur zwei Ländern der Welt, die vollständig von anderen Binnenländern umgeben sind.",
+			"Samarkand an der Seidenstraße war die Hauptstadt von Timur, Tamerlan."
+		]
+	},
+	"vanuatu": {
+		"en": [
+			"A name taken at independence in 1980, often read as \"our land forever\"; before, it was the New Hebrides.",
+			"The land divers of Pentecost Island, who leap from towers with vines tied to their ankles, inspired the bungee jump.",
+			"More than a hundred languages are spoken by about 300,000 people, more per person than anywhere else."
+		],
+		"it": [
+			"Un nome scelto all’indipendenza, nel 1980, spesso letto come \"la nostra terra per sempre\"; prima erano le Nuove Ebridi.",
+			"I tuffatori di terra dell’isola di Pentecoste, che saltano da torri con liane legate alle caviglie, ispirarono il bungee jumping.",
+			"Circa 300.000 persone parlano più di cento lingue, più lingue per abitante che in qualunque altro luogo."
+		],
+		"de": [
+			"Ein Name, der bei der Unabhängigkeit 1980 angenommen wurde, oft als „unser Land für immer“ gedeutet; zuvor hieß es Neue Hebriden.",
+			"Die Landtaucher der Insel Pentecost, die mit an den Knöcheln festgebundenen Lianen von Türmen springen, inspirierten das Bungee-Springen.",
+			"Mehr als hundert Sprachen werden von etwa 300.000 Menschen gesprochen, pro Kopf mehr als irgendwo sonst."
+		]
+	},
+	"venezuela": {
+		"en": [
+			"\"Little Venice\", for the houses on stilts the first explorers saw on Lake Maracaibo.",
+			"Angel Falls, the highest waterfall in the world, drops 979 m.",
+			"It has the largest proven oil reserves in the world."
+		],
+		"it": [
+			"\"Piccola Venezia\", per le case su palafitte che i primi esploratori videro sul lago di Maracaibo.",
+			"Il Salto Angel, la cascata più alta del mondo, cade da 979 m.",
+			"Ha le più grandi riserve accertate di petrolio del mondo."
+		],
+		"de": [
+			"„Klein-Venedig“, nach den Pfahlhäusern, die die ersten Entdecker am Maracaibo-See sahen.",
+			"Der Salto Ángel, der höchste Wasserfall der Welt, stürzt 979 m tief.",
+			"Es hat die größten nachgewiesenen Ölreserven der Welt."
+		]
+	},
+	"vietnam": {
+		"en": [
+			"Việt Nam, \"the Viet of the south\", a name the Chinese emperor accepted in 1804.",
+			"Ha Long Bay holds some 1,600 limestone islands and islets.",
+			"It is the second largest exporter of coffee in the world."
+		],
+		"it": [
+			"Việt Nam, \"i Viet del sud\", un nome che l’imperatore cinese accettò nel 1804.",
+			"La baia di Ha Long conta circa 1.600 isole e isolotti di calcare.",
+			"È il secondo esportatore di caffè del mondo."
+		],
+		"de": [
+			"Việt Nam, „die Viet des Südens“, ein Name, den der chinesische Kaiser 1804 anerkannte.",
+			"Die Ha-Long-Bucht birgt etwa 1.600 Kalksteininseln und Inselchen.",
+			"Es ist der zweitgrößte Kaffeeexporteur der Welt."
+		]
+	},
+	"western-sahara": {
+		"en": [
+			"The western end of the Sahara, called Spanish Sahara until 1975.",
+			"Its status is disputed: most of it is administered by Morocco, and the Polisario Front claims it as the Sahrawi Republic.",
+			"A sand wall built by Morocco, some 2,700 km long, runs through it."
+		],
+		"it": [
+			"L’estremità occidentale del Sahara, chiamata Sahara spagnolo fino al 1975.",
+			"Il suo status è conteso: in gran parte è amministrato dal Marocco, e il Fronte Polisario lo rivendica come Repubblica Saharawi.",
+			"Lo attraversa un muro di sabbia costruito dal Marocco, lungo circa 2.700 km."
+		],
+		"de": [
+			"Das westliche Ende der Sahara, bis 1975 Spanisch-Sahara genannt.",
+			"Sein Status ist umstritten: Der größte Teil wird von Marokko verwaltet, und die Frente Polisario beansprucht es als Demokratische Arabische Republik Sahara.",
+			"Eine von Marokko gebaute Sandmauer von etwa 2.700 km Länge durchzieht es."
+		]
+	},
+	"yemen": {
+		"en": [
+			"Perhaps from yamin, \"the right hand\", which is the south for someone facing the rising sun.",
+			"The old city of Sana’a is built of tower houses of mud brick, some of them many storeys high.",
+			"Its island of Socotra has the dragon’s blood tree, found nowhere else."
+		],
+		"it": [
+			"Forse da yamin, \"la mano destra\", che è il sud per chi guarda il sole che sorge.",
+			"La città vecchia di Sana’a è fatta di case-torri di mattoni di fango, alcune alte molti piani.",
+			"La sua isola di Socotra ha l’albero del sangue di drago, che non cresce in nessun altro luogo."
+		],
+		"de": [
+			"Vielleicht von yamin, „die rechte Hand“, was für jemanden, der zur aufgehenden Sonne blickt, der Süden ist.",
+			"Die Altstadt von Sanaa besteht aus Turmhäusern aus Lehmziegeln, einige davon viele Stockwerke hoch.",
+			"Auf seiner Insel Sokotra wächst der Drachenblutbaum, der nirgendwo sonst vorkommt."
+		]
+	},
+	"zambia": {
+		"en": [
+			"Named for the Zambezi river.",
+			"Victoria Falls, on the Zambezi, is Mosi-oa-Tunya in the local language, \"the smoke that thunders\".",
+			"One of Africa’s largest producers of copper, which runs its economy."
+		],
+		"it": [
+			"Prende il nome dal fiume Zambesi.",
+			"Le cascate Vittoria, sullo Zambesi, nella lingua locale sono Mosi-oa-Tunya, \"il fumo che tuona\".",
+			"Uno dei maggiori produttori di rame dell’Africa, che regge la sua economia."
+		],
+		"de": [
+			"Nach dem Sambesi benannt.",
+			"Die Victoriafälle am Sambesi heißen in der Landessprache Mosi-oa-Tunya, „der Rauch, der donnert“.",
+			"Eines der größten Kupfererzeugerländer Afrikas, und das Kupfer bestimmt seine Wirtschaft."
+		]
+	},
+	"zimbabwe": {
+		"en": [
+			"Named for Great Zimbabwe, the stone city of the 11th to 15th centuries, from dzimba dza mabwe, \"houses of stone\".",
+			"In 2008 prices doubled about every day, and it printed a 100-trillion-dollar note.",
+			"The Zimbabwe Bird on its flag is a soapstone carving found at Great Zimbabwe."
+		],
+		"it": [
+			"Prende il nome da Grande Zimbabwe, la città di pietra dell’XI-XV secolo, da dzimba dza mabwe, \"case di pietra\".",
+			"Nel 2008 i prezzi raddoppiavano quasi ogni giorno, e fu stampata una banconota da 100.000 miliardi di dollari.",
+			"L’uccello dello Zimbabwe sulla bandiera è una scultura in steatite trovata a Grande Zimbabwe."
+		],
+		"de": [
+			"Nach Groß-Simbabwe benannt, der Steinstadt des 11. bis 15. Jahrhunderts, von dzimba dza mabwe, „Häuser aus Stein“.",
+			"2008 verdoppelten sich die Preise etwa täglich, und es druckte einen Schein über 100 Billionen Dollar.",
+			"Der Simbabwe-Vogel auf seiner Flagge ist eine Speckstein-Schnitzerei, die in Groß-Simbabwe gefunden wurde."
+		]
+	}
+}

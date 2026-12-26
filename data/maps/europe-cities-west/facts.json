@@ -1,0 +1,1563 @@
+{
+	"edinburgh": {
+		"kind": "city",
+		"population": 504966,
+		"populationRank": 29,
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from Brittonic Din Eidyn, \"the fort of Eidyn\", with the Old English burh replacing din.",
+				"Its old and new towns are together a UNESCO site, the new one laid out on a grid in 1767.",
+				"Its festival is the largest arts festival in the world, and the castle sits on a plug of extinct volcano."
+			],
+			"it": [
+				"Probabilmente dal brittonico Din Eidyn, \"il forte di Eidyn\", con l’antico inglese burh al posto di din.",
+				"La sua città vecchia e la sua città nuova sono insieme patrimonio UNESCO; la nuova fu tracciata a scacchiera nel 1767.",
+				"Il suo festival è il più grande festival artistico del mondo, e il castello sorge sul camino di un vulcano spento."
+			],
+			"de": [
+				"Wahrscheinlich vom britannischen Din Eidyn, „die Festung des Eidyn“, wobei das altenglische burh din ersetzte.",
+				"Alt- und Neustadt sind zusammen eine UNESCO-Stätte, die Neustadt 1767 im Raster angelegt.",
+				"Ihr Festival ist das größte Kunstfestival der Welt, und die Burg sitzt auf dem Pfropfen eines erloschenen Vulkans."
+			]
+		}
+	},
+	"glasgow": {
+		"kind": "city",
+		"population": 1160000,
+		"populationRank": 11,
+		"population1950": 1755000,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Brittonic glas cau, \"green hollow\" — the green place by the Molendinar burn.",
+				"Its Clyde shipyards built a fifth of the world’s ships by 1900, including the Queen Mary.",
+				"Charles Rennie Mackintosh’s buildings made it a capital of art nouveau, and it was the second city of the empire."
+			],
+			"it": [
+				"Dal brittonico glas cau, \"conca verde\": il luogo verde lungo il torrente Molendinar.",
+				"Nel 1900 i suoi cantieri sul Clyde costruivano già un quinto delle navi del mondo; da lì uscì anche la Queen Mary.",
+				"Gli edifici di Charles Rennie Mackintosh ne fecero una capitale dell’art nouveau, e fu la seconda città dell’impero."
+			],
+			"de": [
+				"Vom britannischen glas cau, „grüne Mulde“ – der grüne Ort am Molendinar Burn.",
+				"Ihre Werften am Clyde bauten bis 1900 ein Fünftel der Schiffe der Welt, darunter die Queen Mary.",
+				"Die Bauten von Charles Rennie Mackintosh machten sie zu einer Hauptstadt des Jugendstils, und sie war die zweite Stadt des Empire."
+			]
+		}
+	},
+	"newcastle-upon-tyne": {
+		"kind": "city",
+		"population": 882000,
+		"populationRank": 18,
+		"population1950": 909000,
+		"region": "Tyne and Wear",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"The castle was new in 1080, when William the Conqueror’s son built it — it has been called new ever since.",
+				"Hadrian’s Wall runs through the city, and the Romans had a bridge here first.",
+				"Its Tyne Bridge of 1928 was the model for the Sydney Harbour Bridge, built by the same firm."
+			],
+			"it": [
+				"Il castello era nuovo nel 1080, quando lo costruì il figlio di Guglielmo il Conquistatore: da allora è rimasto \"nuovo\".",
+				"Il Vallo di Adriano attraversa la città, e il primo ponte qui lo costruirono i Romani.",
+				"Il suo Tyne Bridge del 1928 fece da modello al Sydney Harbour Bridge, costruito dalla stessa impresa."
+			],
+			"de": [
+				"Die Burg war 1080 neu, als der Sohn Wilhelms des Eroberers sie baute – und gilt seither als neu.",
+				"Der Hadrianswall verläuft durch die Stadt, und die Römer hatten hier zuerst eine Brücke.",
+				"Ihre Tyne Bridge von 1928 war das Vorbild für die Sydney Harbour Bridge, die von derselben Firma gebaut wurde."
+			]
+		}
+	},
+	"sunderland": {
+		"kind": "city",
+		"population": 452934,
+		"populationRank": 33,
+		"region": "Tyne and Wear",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From \"sundered land\" — land separated from an estate, or from the monastery across the river.",
+				"It was the largest shipbuilding town in the world in the 1800s, building a quarter of British tonnage.",
+				"The Venerable Bede began his monastic life at Monkwearmouth here, and its glassmakers taught the craft to England."
+			],
+			"it": [
+				"Da \"sundered land\", terra separata: staccata da una tenuta, o dal monastero sull’altra riva del fiume.",
+				"Nell’Ottocento fu la più grande città cantieristica del mondo, e costruiva un quarto del tonnellaggio britannico.",
+				"Il Venerabile Beda cominciò qui la vita monastica, a Monkwearmouth, e i suoi vetrai insegnarono il mestiere all’Inghilterra."
+			],
+			"de": [
+				"Von „sundered land“ – von einem Gut abgetrenntes Land oder vom Kloster auf der anderen Flussseite.",
+				"Im 19. Jahrhundert war sie die größte Schiffbaustadt der Welt und baute ein Viertel des britischen Schiffsraums.",
+				"Der Ehrwürdige Beda begann sein Klosterleben hier in Monkwearmouth, und ihre Glasmacher brachten England das Handwerk bei."
+			]
+		}
+	},
+	"belfast": {
+		"kind": "city",
+		"population": 450406,
+		"populationRank": 34,
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Irish Béal Feirste, \"mouth of the sandbank ford\".",
+				"The Titanic was built in its shipyards between 1909 and 1912.",
+				"The writer C. S. Lewis was born here in 1898."
+			],
+			"it": [
+				"Dall’irlandese Béal Feirste, \"foce del guado sul banco di sabbia\".",
+				"Il Titanic fu costruito nei suoi cantieri tra il 1909 e il 1912.",
+				"Qui nacque nel 1898 lo scrittore C. S. Lewis."
+			],
+			"de": [
+				"Vom irischen Béal Feirste, „Mündung der Sandbank-Furt“.",
+				"Die Titanic wurde zwischen 1909 und 1912 auf seinen Werften gebaut.",
+				"Der Schriftsteller C. S. Lewis wurde 1898 hier geboren."
+			]
+		}
+	},
+	"bradford": {
+		"kind": "city",
+		"population": 501700,
+		"populationRank": 31,
+		"region": "West Yorkshire",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"The broad ford\" over the Bradford Beck.",
+				"It was the wool capital of the world, and its Little Germany district was built by German-Jewish textile merchants.",
+				"It is a UNESCO City of Film, the first in the world, and holds the National Science and Media Museum."
+			],
+			"it": [
+				"\"Il guado largo\" sul Bradford Beck.",
+				"Fu la capitale mondiale della lana, e il suo quartiere Little Germany fu costruito da mercanti tessili ebrei tedeschi.",
+				"È Città del Cinema UNESCO, la prima al mondo, e ospita il National Science and Media Museum."
+			],
+			"de": [
+				"„Die breite Furt“ über den Bradford Beck.",
+				"Sie war die Wollhauptstadt der Welt, und ihr Viertel Little Germany wurde von deutsch-jüdischen Textilkaufleuten gebaut.",
+				"Sie ist eine UNESCO-Stadt des Films, die erste weltweit, und beherbergt das National Science and Media Museum."
+			]
+		}
+	},
+	"leeds": {
+		"kind": "city",
+		"population": 1529000,
+		"populationRank": 6,
+		"population1950": 1692000,
+		"region": "West Yorkshire",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Loidis, the name of a Brittonic kingdom or district.",
+				"Its 1816 Leeds and Liverpool Canal and its mills made it a centre of ready-made clothing.",
+				"Louis Le Prince shot what is probably the world’s first moving film on Leeds Bridge in 1888, then vanished from a train."
+			],
+			"it": [
+				"Da Loidis, il nome di un regno o di un distretto brittonico.",
+				"Il canale Leeds-Liverpool, del 1816, e le sue fabbriche tessili ne fecero un centro dell’abbigliamento confezionato.",
+				"Nel 1888 Louis Le Prince girò sul Leeds Bridge quello che è probabilmente il primo filmato della storia, poi scomparve da un treno."
+			],
+			"de": [
+				"Von Loidis, dem Namen eines britannischen Königreichs oder Distrikts.",
+				"Ihr Leeds-and-Liverpool-Kanal von 1816 und ihre Mühlen machten sie zu einem Zentrum der Konfektionskleidung.",
+				"Louis Le Prince drehte 1888 auf der Leeds Bridge wahrscheinlich den ersten Film der Welt mit bewegten Bildern und verschwand dann aus einem Zug."
+			]
+		}
+	},
+	"manchester": {
+		"kind": "city",
+		"population": 2230000,
+		"populationRank": 4,
+		"population1950": 2422000,
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Roman Mamucium, probably \"breast-shaped hill\", plus the -chester that marks a Roman camp.",
+				"The first industrial city in the world, built on cotton, and called Cottonopolis.",
+				"The atom was first split here by Rutherford, and the first stored-program computer ran in the university in 1948."
+			],
+			"it": [
+				"Dal romano Mamucium, probabilmente \"collina a forma di seno\", più il -chester che indica un accampamento romano.",
+				"La prima città industriale del mondo, costruita sul cotone e soprannominata Cottonopolis.",
+				"Qui Rutherford scisse per primo l’atomo, e nel 1948 all’università girò il primo computer a programma memorizzato."
+			],
+			"de": [
+				"Vom römischen Mamucium, wahrscheinlich „brustförmiger Hügel“, plus dem -chester, das ein römisches Lager bezeichnet.",
+				"Die erste Industriestadt der Welt, auf Baumwolle gebaut und „Cottonopolis“ genannt.",
+				"Hier spaltete Rutherford erstmals das Atom, und der erste Computer mit gespeichertem Programm lief 1948 an der Universität."
+			]
+		}
+	},
+	"liverpool": {
+		"kind": "city",
+		"population": 811000,
+		"populationRank": 22,
+		"population1950": 1382000,
+		"region": "Merseyside",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Probably from \"liver\", a thick or muddy pool — the bird on the city arms is a later invention to fit the name.",
+				"It handled about 40% of the world’s trade at its peak, including a large share of the transatlantic slave trade.",
+				"Its waterfront was a UNESCO site until 2021, and the Beatles formed in the city in 1960."
+			],
+			"it": [
+				"Probabilmente da \"liver\", una pozza densa o fangosa: l’uccello dello stemma cittadino è un’invenzione successiva, fatta per accordarsi al nome.",
+				"Al suo apice gestiva circa il 40% del commercio mondiale, compresa una larga parte della tratta atlantica degli schiavi.",
+				"Il suo lungomare fu patrimonio UNESCO fino al 2021, e i Beatles si formarono in città nel 1960."
+			],
+			"de": [
+				"Wahrscheinlich von „liver“, einem dicken oder schlammigen Teich – der Vogel im Stadtwappen ist eine spätere Erfindung, die zum Namen passen sollte.",
+				"Auf ihrem Höhepunkt wickelte sie etwa 40 % des Welthandels ab, darunter einen großen Teil des transatlantischen Sklavenhandels.",
+				"Ihre Uferzone war bis 2021 eine UNESCO-Stätte, und die Beatles gründeten sich 1960 in der Stadt."
+			]
+		}
+	},
+	"sheffield": {
+		"kind": "city",
+		"population": 1292900,
+		"populationRank": 10,
+		"region": "South Yorkshire",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Open land by the river Sheaf\" — sheaf is from an Old English word meaning to divide.",
+				"Crucible steel and then stainless steel were both invented here, in 1740 and 1913.",
+				"It is the greenest large city in England, with over two million trees and a third of it inside the Peak District."
+			],
+			"it": [
+				"\"Terreno aperto presso il fiume Sheaf\": sheaf viene da una parola dell’antico inglese che significa dividere.",
+				"Qui furono inventati sia l’acciaio al crogiolo sia l’acciaio inossidabile, nel 1740 e nel 1913.",
+				"È la grande città più verde d’Inghilterra, con oltre due milioni di alberi e un terzo del territorio dentro il Peak District."
+			],
+			"de": [
+				"„Offenes Land am Fluss Sheaf“ – sheaf kommt von einem altenglischen Wort mit der Bedeutung „teilen“.",
+				"Tiegelstahl und später rostfreier Stahl wurden beide hier erfunden, 1740 und 1913.",
+				"Sie ist Englands grünste Großstadt, mit über zwei Millionen Bäumen und einem Drittel ihrer Fläche im Peak District."
+			]
+		}
+	},
+	"dublin": {
+		"kind": "city",
+		"population": 1059000,
+		"populationRank": 12,
+		"population1950": 626000,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Irish Dubh Linn, \"black pool\"; in Irish today it is mostly Baile Átha Cliath.",
+				"It began as a Viking settlement in 841.",
+				"The Book of Kells, an illuminated gospel of around 800, is kept at Trinity College."
+			],
+			"it": [
+				"Dall’irlandese Dubh Linn, \"stagno nero\"; oggi in irlandese si chiama per lo più Baile Átha Cliath.",
+				"Nacque come insediamento vichingo nell’841.",
+				"Il Libro di Kells, un vangelo miniato dell’800 circa, è custodito al Trinity College."
+			],
+			"de": [
+				"Vom irischen Dubh Linn, „schwarzer Teich“; auf Irisch heißt sie heute meist Baile Átha Cliath.",
+				"Sie begann 841 als Wikingersiedlung.",
+				"Das Book of Kells, ein illuminiertes Evangeliar von etwa 800, wird am Trinity College aufbewahrt."
+			]
+		}
+	},
+	"leeuwarden": {
+		"kind": "city",
+		"population": 125778,
+		"populationRank": 58,
+		"region": "Friesland",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Probably \"the settlement by the sheltered place\", though the lion in its name and arms is a later folk reading.",
+				"Mata Hari was born here in 1876, and M. C. Escher in 1898.",
+				"Its Oldehove tower leans like Pisa’s and was abandoned unfinished in 1533 when it started to tilt."
+			],
+			"it": [
+				"Probabilmente \"l’insediamento presso il luogo riparato\", anche se il leone nel nome e nello stemma è una lettura popolare più tarda.",
+				"Qui nacquero Mata Hari, nel 1876, e M. C. Escher, nel 1898.",
+				"La sua torre Oldehove pende come quella di Pisa e fu abbandonata incompiuta nel 1533, quando cominciò a inclinarsi."
+			],
+			"de": [
+				"Wahrscheinlich „die Siedlung am geschützten Ort“, auch wenn der Löwe in Namen und Wappen eine spätere volkstümliche Deutung ist.",
+				"Mata Hari wurde hier 1876 geboren, und M. C. Escher 1898.",
+				"Ihr Turm Oldehove neigt sich wie der von Pisa und wurde 1533 unvollendet aufgegeben, als er sich zu neigen begann."
+			]
+		}
+	},
+	"groningen": {
+		"kind": "city",
+		"population": 216688,
+		"populationRank": 53,
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"A document from 1040 records the city of Groningen as Cruoninga.",
+				"The University of Groningen was founded in the city of Groningen in 1614.",
+				"Aletta Jacobs was admitted to the University of Groningen in 1871.",
+				"The Groninger Museum’s postmodern building in the city of Groningen opened in 1994."
+			],
+			"it": [
+				"Un documento del 1040 nomina la città di Groningen come Cruoninga.",
+				"L’Università di Groningen fu fondata nella città di Groningen nel 1614.",
+				"Aletta Jacobs fu ammessa all’Università di Groningen nel 1871.",
+				"L’edificio postmoderno del Groninger Museum nella città di Groningen aprì nel 1994."
+			],
+			"de": [
+				"Eine Urkunde von 1040 nennt die Stadt Groningen Cruoninga.",
+				"Die Universität Groningen wurde 1614 in der Stadt Groningen gegründet.",
+				"Aletta Jacobs wurde 1871 zum Studium an der Universität Groningen zugelassen.",
+				"Der postmoderne Bau des Groninger Museums in der Stadt Groningen eröffnete 1994."
+			]
+		}
+	},
+	"nottingham": {
+		"kind": "city",
+		"population": 825600,
+		"populationRank": 21,
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Snotingaham, \"the homestead of Snot’s people\" — the Normans dropped the S because they found it hard to say.",
+				"The Robin Hood story is set in its sheriff’s county, and the castle stands on caves cut into sandstone.",
+				"There are over 800 of those caves under the city, the largest such network in Britain."
+			],
+			"it": [
+				"Da Snotingaham, \"la fattoria della gente di Snot\": i Normanni tolsero la S perché la trovavano difficile da pronunciare.",
+				"La leggenda di Robin Hood è ambientata nella contea del suo sceriffo, e il castello sorge su grotte scavate nell’arenaria.",
+				"Sotto la città si contano oltre 800 grotte scavate nell’arenaria, la rete più estesa di questo tipo in Gran Bretagna."
+			],
+			"de": [
+				"Von Snotingaham, „die Siedlung von Snots Leuten“ – die Normannen ließen das S weg, weil sie es schwer aussprechen konnten.",
+				"Die Robin-Hood-Sage spielt in der Grafschaft ihres Sheriffs, und die Burg steht auf in den Sandstein geschlagenen Höhlen.",
+				"Es gibt über 800 dieser Höhlen unter der Stadt, das größte derartige Netz Großbritanniens."
+			]
+		}
+	},
+	"leicester": {
+		"kind": "city",
+		"population": 457983,
+		"populationRank": 32,
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From the Ligore people plus the Roman -cester — \"the Roman fort of the Ligore\".",
+				"Richard III was buried here after Bosworth and found under a car park in 2012.",
+				"It is one of the most diverse cities in Britain and holds the largest Diwali celebration outside India."
+			],
+			"it": [
+				"Dal popolo dei Ligore più il -cester romano: \"il forte romano dei Ligore\".",
+				"Riccardo III fu sepolto qui dopo Bosworth e ritrovato sotto un parcheggio nel 2012.",
+				"È una delle città più multiculturali della Gran Bretagna e ospita la più grande festa di Diwali fuori dall’India."
+			],
+			"de": [
+				"Vom Volk der Ligore plus dem römischen -cester – „die römische Festung der Ligore“.",
+				"Richard III. wurde nach Bosworth hier begraben und 2012 unter einem Parkplatz gefunden.",
+				"Sie ist eine der vielfältigsten Städte Großbritanniens und feiert das größte Diwali-Fest außerhalb Indiens."
+			]
+		}
+	},
+	"zwolle": {
+		"kind": "city",
+		"population": 111805,
+		"populationRank": 60,
+		"region": "Overijssel",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From an old word meaning \"swelling\" or a rise of dry ground in the marsh.",
+				"Its star-shaped fortifications survive as a moat and park ring around the old town.",
+				"Thomas à Kempis, who wrote The Imitation of Christ, the most-read Christian book after the Bible, lived just outside it."
+			],
+			"it": [
+				"Da un’antica parola che significa \"rigonfiamento\", o un rialzo di terra asciutta nella palude.",
+				"Delle sue fortificazioni a stella restano un fossato e un anello di parchi attorno al centro storico.",
+				"Tommaso da Kempis, autore dell’Imitazione di Cristo, il libro cristiano più letto dopo la Bibbia, visse appena fuori città."
+			],
+			"de": [
+				"Von einem alten Wort für „Schwellung“ oder eine Erhebung trockenen Landes im Sumpf.",
+				"Ihre sternförmigen Befestigungen sind als Graben- und Parkring um die Altstadt erhalten.",
+				"Thomas von Kempen, der „Die Nachfolge Christi“ schrieb, nach der Bibel das meistgelesene christliche Buch, lebte unmittelbar vor der Stadt."
+			]
+		}
+	},
+	"birmingham": {
+		"kind": "city",
+		"population": 2285000,
+		"populationRank": 3,
+		"population1950": 2229000,
+		"region": "West Midlands",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"The homestead of Beorma’s people\" — a personal name plus -ing and -ham.",
+				"It had more canal miles than Venice at its peak, built to move coal and iron.",
+				"The Lunar Society met here and included Boulton, Watt, Priestley and Darwin’s grandfather."
+			],
+			"it": [
+				"\"La fattoria della gente di Beorma\": un nome di persona più -ing e -ham.",
+				"Al suo apice aveva più chilometri di canali di Venezia, scavati per trasportare carbone e ferro.",
+				"Qui si riuniva la Lunar Society, di cui facevano parte Boulton, Watt, Priestley e il nonno di Darwin."
+			],
+			"de": [
+				"„Die Siedlung von Beormas Leuten“ – ein Personenname plus -ing und -ham.",
+				"Auf ihrem Höhepunkt hatte sie mehr Kanalkilometer als Venedig, gebaut, um Kohle und Eisen zu befördern.",
+				"Die Lunar Society traf sich hier und zählte Boulton, Watt, Priestley und Darwins Großvater zu ihren Mitgliedern."
+			]
+		}
+	},
+	"haarlem": {
+		"kind": "city",
+		"population": 349957,
+		"populationRank": 44,
+		"region": "Noord-Holland",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From haria-lo-heim, roughly \"settlement on a wooded dune\" — and New York’s Harlem is named after it.",
+				"The Dutch tulip mania of the 1630s centred on this town, where a single bulb briefly cost more than a house.",
+				"Frans Hals lived and painted here, and its Teylers Museum of 1784 is the oldest museum in the Netherlands."
+			],
+			"it": [
+				"Da haria-lo-heim, all’incirca \"insediamento su una duna boscosa\": e Harlem, a New York, prende il nome da qui.",
+				"La tulipomania olandese degli anni Trenta del Seicento ebbe il suo centro in questa città, dove per breve tempo un solo bulbo arrivò a costare più di una casa.",
+				"Frans Hals visse e dipinse qui, e il suo Teylers Museum, del 1784, è il museo più antico dei Paesi Bassi."
+			],
+			"de": [
+				"Von haria-lo-heim, ungefähr „Siedlung auf einer bewaldeten Düne“ – und Harlem in New York ist nach ihr benannt.",
+				"Die niederländische Tulpenmanie der 1630er-Jahre drehte sich um diese Stadt, in der eine einzige Zwiebel kurz mehr kostete als ein Haus.",
+				"Frans Hals lebte und malte hier, und ihr Teylers Museum von 1784 ist das älteste Museum der Niederlande."
+			]
+		}
+	},
+	"amsterdam": {
+		"kind": "city",
+		"population": 1031000,
+		"populationRank": 14,
+		"population1950": 851000,
+		"region": "Noord-Holland",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Dam on the Amstel\" — a dam built about 1270, which is literally where the city and its name began.",
+				"It is built on millions of wooden piles driven into the marsh, and has 165 canals dug in the 1600s, a UNESCO site.",
+				"The Dutch East India Company, founded here in 1602, was the first company to issue tradable shares."
+			],
+			"it": [
+				"\"Diga sull’Amstel\": una diga costruita verso il 1270, ed è letteralmente lì che nacquero la città e il suo nome.",
+				"È costruita su milioni di pali di legno piantati nella palude e ha 165 canali scavati nel Seicento, patrimonio UNESCO.",
+				"La Compagnia olandese delle Indie orientali, fondata qui nel 1602, fu la prima società a emettere azioni negoziabili."
+			],
+			"de": [
+				"„Damm an der Amstel“ – ein um 1270 gebauter Damm, an dem die Stadt und ihr Name buchstäblich begannen.",
+				"Sie ist auf Millionen Holzpfählen im Sumpf erbaut und hat 165 im 17. Jahrhundert gegrabene Grachten, ein UNESCO-Welterbe.",
+				"Die 1602 hier gegründete Niederländische Ostindien-Kompanie war die erste Gesellschaft, die handelbare Aktien ausgab."
+			]
+		}
+	},
+	"utrecht": {
+		"kind": "city",
+		"population": 640000,
+		"populationRank": 25,
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"The city of Utrecht preserves the Roman place name Traiectum in its name.",
+				"The Dom Tower in the city of Utrecht stands about 112 metres tall.",
+				"Rietveld’s Schröder House in the city of Utrecht was completed in 1924.",
+				"A severe storm destroyed the nave of Utrecht Cathedral in 1674."
+			],
+			"it": [
+				"Il nome della città di Utrecht conserva il toponimo romano Traiectum.",
+				"La torre del duomo nella città di Utrecht è alta circa 112 metri.",
+				"La casa Schröder di Rietveld nella città di Utrecht fu completata nel 1924.",
+				"Una violenta tempesta distrusse la navata del duomo di Utrecht nel 1674."
+			],
+			"de": [
+				"Der Name der Stadt Utrecht bewahrt den römischen Ortsnamen Traiectum.",
+				"Der Domturm in der Stadt Utrecht ist etwa 112 Meter hoch.",
+				"Rietvelds Schröder-Haus in der Stadt Utrecht wurde 1924 fertiggestellt.",
+				"Ein schwerer Sturm zerstörte 1674 das Kirchenschiff des Utrechter Doms."
+			]
+		}
+	},
+	"den-haag": {
+		"kind": "city",
+		"population": 1406000,
+		"populationRank": 8,
+		"region": "Zuid-Holland",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"'s-Gravenhage, \"the count’s hedge\" — a hunting estate that became the seat of government.",
+				"It is the seat of parliament and the monarch but not the capital, which is a Dutch constitutional quirk.",
+				"The International Court of Justice sits here, which is why it is called the city of peace and justice."
+			],
+			"it": [
+				"’s-Gravenhage, \"la siepe del conte\": una tenuta di caccia diventata sede del governo.",
+				"È la sede del parlamento e del sovrano ma non la capitale: una stranezza della costituzione olandese.",
+				"Qui ha sede la Corte internazionale di giustizia, ed è per questo che la chiamano città della pace e della giustizia."
+			],
+			"de": [
+				"’s-Gravenhage, „die Hecke des Grafen“ – ein Jagdgut, das zum Regierungssitz wurde.",
+				"Sie ist Sitz von Parlament und Monarch, aber nicht die Hauptstadt, eine Eigenheit der niederländischen Verfassung.",
+				"Der Internationale Gerichtshof sitzt hier, weshalb sie die Stadt des Friedens und des Rechts genannt wird."
+			]
+		}
+	},
+	"arnhem": {
+		"kind": "city",
+		"population": 141674,
+		"populationRank": 56,
+		"region": "Gelderland",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From arn, an eagle, plus heim, a home — or from an older river name.",
+				"The 1944 airborne operation to take its bridge was the bridge too far; the battle destroyed much of the city.",
+				"Its open-air museum reassembles farmhouses and mills from across the country on one site."
+			],
+			"it": [
+				"Da arn, aquila, più heim, casa: oppure da un più antico nome di fiume.",
+				"L’operazione aviotrasportata del 1944 per conquistarne il ponte fu quella del \"ponte troppo lontano\"; la battaglia distrusse gran parte della città.",
+				"Il suo museo all’aperto rimonta in un unico luogo fattorie e mulini provenienti da tutto il paese."
+			],
+			"de": [
+				"Von arn, ein Adler, plus heim, ein Zuhause – oder von einem älteren Flussnamen.",
+				"Die Luftlandeoperation von 1944, um ihre Brücke zu nehmen, war die „Brücke zu weit“; die Schlacht zerstörte einen großen Teil der Stadt.",
+				"Ihr Freilichtmuseum baut Bauernhäuser und Mühlen aus dem ganzen Land an einem Ort wieder auf."
+			]
+		}
+	},
+	"rotterdam": {
+		"kind": "city",
+		"population": 1005000,
+		"populationRank": 15,
+		"population1950": 764000,
+		"region": "Zuid-Holland",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Dam on the Rotte\" — the same construction as Amsterdam, on a different river.",
+				"Its centre was flattened by bombing in May 1940, which is why it is the one Dutch city built in modern architecture.",
+				"It is Europe’s largest port and was the world’s busiest until 2004."
+			],
+			"it": [
+				"\"Diga sulla Rotte\": la stessa formazione di Amsterdam, su un altro fiume.",
+				"Il suo centro fu raso al suolo dai bombardamenti del maggio 1940, ed è per questo che è l’unica città olandese costruita in architettura moderna.",
+				"È il porto più grande d’Europa e fino al 2004 è stato il più trafficato del mondo."
+			],
+			"de": [
+				"„Damm an der Rotte“ – dieselbe Bildung wie Amsterdam, an einem anderen Fluss.",
+				"Ihr Zentrum wurde im Mai 1940 durch Bomben dem Erdboden gleichgemacht, weshalb sie die einzige niederländische Stadt in moderner Architektur ist.",
+				"Sie ist Europas größter Hafen und war bis 2004 der verkehrsreichste der Welt."
+			]
+		}
+	},
+	"cork": {
+		"kind": "city",
+		"population": 188907,
+		"populationRank": 54,
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Cork derives from the Irish corcach, meaning marsh, reflected in the city’s Irish name Corcaigh.",
+				"Cork’s English Market was created in 1788 by the city’s Protestant corporation.",
+				"Cork’s Saint Fin Barre’s Cathedral was designed by William Burges and consecrated in 1870."
+			],
+			"it": [
+				"Cork deriva dall’irlandese corcach, che significa palude e si riflette nel nome irlandese della città, Corcaigh.",
+				"Il mercato di Cork chiamato English Market fu creato nel 1788 dall’amministrazione cittadina protestante.",
+				"La cattedrale di San Fin Barre a Cork fu progettata da William Burges e consacrata nel 1870."
+			],
+			"de": [
+				"Cork geht auf das irische Wort corcach für Sumpf zurück, das sich im irischen Stadtnamen Corcaigh widerspiegelt.",
+				"Corks English Market wurde 1788 von der protestantischen Stadtverwaltung gegründet.",
+				"Corks Kathedrale Saint Fin Barre wurde von William Burges entworfen und 1870 geweiht."
+			]
+		}
+	},
+	"s-hertogenbosch": {
+		"kind": "city",
+		"population": 134520,
+		"populationRank": 57,
+		"region": "Noord-Brabant",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"The duke’s forest\" — a hunting wood of the Duke of Brabant; the Dutch shorten it to Den Bosch.",
+				"Hieronymus Bosch was born, lived and died here and took his name from the town.",
+				"Its Binnendieze river runs under the houses and streets and can be toured by boat."
+			],
+			"it": [
+				"\"Il bosco del duca\": una riserva di caccia del duca di Brabante; gli olandesi lo abbreviano in Den Bosch.",
+				"Hieronymus Bosch vi nacque, vi visse e vi morì, e prese il nome dalla città.",
+				"Il Binnendieze, il suo fiume, scorre sotto le case e le strade e si può percorrere in barca."
+			],
+			"de": [
+				"„Der Wald des Herzogs“ – ein Jagdwald des Herzogs von Brabant; die Niederländer kürzen ihn zu Den Bosch ab.",
+				"Hieronymus Bosch wurde hier geboren, lebte und starb hier und nahm den Namen der Stadt an.",
+				"Ihre Binnendieze fließt unter Häusern und Straßen hindurch und kann mit dem Boot befahren werden."
+			]
+		}
+	},
+	"southend-on-sea": {
+		"kind": "city",
+		"population": 618386,
+		"populationRank": 26,
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The \"south end\" of the village of Prittlewell, which it long ago outgrew.",
+				"Its pier is the longest pleasure pier in the world at 2.15 km, with its own railway.",
+				"It became a city in 2022, in tribute to its murdered MP."
+			],
+			"it": [
+				"L’\"estremità sud\" del villaggio di Prittlewell, ormai da tempo molto più grande del villaggio stesso.",
+				"Il suo molo, lungo 2,15 km e con una propria ferrovia, è il pontile da passeggio più lungo del mondo.",
+				"È diventata città nel 2022, in omaggio al suo deputato assassinato."
+			],
+			"de": [
+				"Das „Südende“ des Dorfes Prittlewell, dem sie längst entwachsen ist.",
+				"Ihr Pier ist mit 2,15 km der längste Vergnügungspier der Welt, mit eigener Eisenbahn.",
+				"2022 wurde sie zur Stadt erhoben, zum Gedenken an ihren ermordeten Abgeordneten."
+			]
+		}
+	},
+	"london": {
+		"kind": "city",
+		"population": 8567000,
+		"populationRank": 2,
+		"population1950": 8361000,
+		"region": "Westminster",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Londinium is pre-Roman and unexplained; the best guess is a Brittonic name about the unfordable river.",
+				"It was the largest city in the world from about 1825 to 1925, and about 300 languages are spoken in it.",
+				"Its Underground, opened 1863, was the first in the world, and the 1666 fire destroyed 13,200 houses."
+			],
+			"it": [
+				"Londinium è preromano e senza spiegazione; l’ipotesi migliore è un nome brittonico legato al fiume che non si può guadare.",
+				"Fu la città più grande del mondo all’incirca dal 1825 al 1925, e vi si parlano circa 300 lingue.",
+				"La sua metropolitana, aperta nel 1863, fu la prima del mondo, e l’incendio del 1666 distrusse 13.200 case."
+			],
+			"de": [
+				"Londinium ist vorrömisch und ungeklärt; die beste Vermutung ist ein britannischer Name, der sich auf den nicht durchwatbaren Fluss bezieht.",
+				"Von etwa 1825 bis 1925 war sie die größte Stadt der Welt, und in ihr werden etwa 300 Sprachen gesprochen.",
+				"Ihre 1863 eröffnete U-Bahn war die erste der Welt, und das Feuer von 1666 zerstörte 13.200 Häuser."
+			]
+		}
+	},
+	"cardiff": {
+		"kind": "city",
+		"population": 861400,
+		"populationRank": 19,
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Welsh Caerdydd, probably \"the fort on the Taff\" — caer is a fort, the same word as in Caernarfon.",
+				"It was the largest coal port in the world by 1913, shipping what the valleys dug.",
+				"Its Coal Exchange saw the world’s first recorded million-pound deal, in 1904."
+			],
+			"it": [
+				"In gallese Caerdydd, probabilmente \"il forte sul Taff\": caer è un forte, la stessa parola di Caernarfon.",
+				"Nel 1913 era il più grande porto carbonifero del mondo, e spediva ciò che le valli estraevano.",
+				"Nella sua Borsa del carbone si concluse, nel 1904, il primo affare da un milione di sterline mai registrato al mondo."
+			],
+			"de": [
+				"Walisisch Caerdydd, wahrscheinlich „die Burg am Taff“ – caer ist eine Burg, dasselbe Wort wie in Caernarfon.",
+				"Bis 1913 war es der größte Kohlehafen der Welt und verschiffte, was die Täler förderten.",
+				"An ihrer Coal Exchange wurde 1904 das erste verzeichnete Millionen-Pfund-Geschäft der Welt abgeschlossen."
+			]
+		}
+	},
+	"bristol": {
+		"kind": "city",
+		"population": 553528,
+		"populationRank": 27,
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Brycgstow, \"the place at the bridge\" — the local accent added the final L.",
+				"Its merchants financed a large share of the transatlantic slave trade, which the city has been reckoning with publicly.",
+				"Brunel built the Clifton Suspension Bridge and the SS Great Britain here, and Cabot sailed from it in 1497."
+			],
+			"it": [
+				"Da Brycgstow, \"il luogo presso il ponte\": la L finale l’ha aggiunta l’accento locale.",
+				"I suoi mercanti finanziarono una larga parte della tratta atlantica degli schiavi, con cui la città sta facendo i conti pubblicamente.",
+				"Qui Brunel costruì il Clifton Suspension Bridge e la SS Great Britain, e da qui Giovanni Caboto salpò nel 1497."
+			],
+			"de": [
+				"Von Brycgstow, „der Ort an der Brücke“ – der örtliche Akzent fügte das abschließende L hinzu.",
+				"Ihre Kaufleute finanzierten einen großen Teil des transatlantischen Sklavenhandels, womit sich die Stadt öffentlich auseinandersetzt.",
+				"Brunel baute hier die Clifton Suspension Bridge und die SS Great Britain, und Cabot segelte 1497 von hier ab."
+			]
+		}
+	},
+	"eindhoven": {
+		"kind": "city",
+		"population": 398053,
+		"populationRank": 41,
+		"region": "Noord-Brabant",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From \"eind\", the end, plus hoven, courtyards — the farms at the end of the settlement.",
+				"Philips was founded here in 1891 and made the town: it built housing, a stadium and a football club, PSV, for its workers.",
+				"Its Strijp-S district, the old Philips factory quarter, is now a design campus, and Dutch Design Week is held in the city every October."
+			],
+			"it": [
+				"Da \"eind\", la fine, più hoven, corti: le fattorie in fondo all’insediamento.",
+				"La Philips nacque qui nel 1891 e fece la città: costruì per i suoi operai case, uno stadio e una squadra di calcio, il PSV.",
+				"Il suo quartiere Strijp-S, l’ex zona industriale della Philips, è oggi un campus del design, e ogni ottobre la città ospita la Dutch Design Week."
+			],
+			"de": [
+				"Von „eind“, Ende, plus hoven, Höfe – die Höfe am Ende der Siedlung.",
+				"Philips wurde hier 1891 gegründet und machte die Stadt: Das Unternehmen baute Wohnungen, ein Stadion und einen Fußballverein, PSV, für seine Arbeiter.",
+				"Ihr Viertel Strijp-S, das alte Fabrikviertel von Philips, ist heute ein Designcampus, und die Dutch Design Week findet jeden Oktober in der Stadt statt."
+			]
+		}
+	},
+	"antwerpen": {
+		"kind": "city",
+		"population": 920000,
+		"populationRank": 17,
+		"population1950": 759000,
+		"region": "Antwerp",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Legend says the name means \"hand-throwing\", for a giant’s cut-off hand; it more probably means \"at the wharf\".",
+				"Most of the world’s rough diamonds pass through its trade.",
+				"Rubens lived and painted here."
+			],
+			"it": [
+				"La leggenda dice che il nome significhi \"lancio della mano\", per la mano mozzata di un gigante; più probabilmente vuol dire \"presso l’approdo\".",
+				"La maggior parte dei diamanti grezzi del mondo passa per il suo mercato.",
+				"Qui visse e dipinse Rubens."
+			],
+			"de": [
+				"Der Legende nach bedeutet der Name „Handwerfen“, nach der abgeschlagenen Hand eines Riesen; wahrscheinlicher heißt er „am Kai“.",
+				"Der größte Teil der Rohdiamanten der Welt läuft durch ihren Handel.",
+				"Rubens lebte und malte hier."
+			]
+		}
+	},
+	"brugge": {
+		"kind": "city",
+		"population": 146469,
+		"populationRank": 55,
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Probably from an old Norse word for a landing stage.",
+				"In the 15th century one of the richest trading towns of northern Europe, until its channel to the sea silted up.",
+				"Its medieval centre is a UNESCO site."
+			],
+			"it": [
+				"Probabilmente da un’antica parola norrena per un approdo.",
+				"Nel Quattrocento una delle città mercantili più ricche del nord Europa, finché il suo canale verso il mare non si insabbiò.",
+				"Il suo centro medievale è un sito UNESCO."
+			],
+			"de": [
+				"Wahrscheinlich von einem altnordischen Wort für eine Landungsbrücke.",
+				"Im 15. Jahrhundert eine der reichsten Handelsstädte Nordeuropas, bis ihr Kanal zum Meer versandete.",
+				"Ihr mittelalterliches Zentrum ist UNESCO-Welterbe."
+			]
+		}
+	},
+	"gent": {
+		"kind": "city",
+		"population": 444336,
+		"populationRank": 35,
+		"region": "East Flanders",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From a Celtic word for a meeting of rivers, here the Scheldt and the Lys.",
+				"The emperor Charles V was born here in 1500.",
+				"The Ghent Altarpiece of the Van Eyck brothers, finished in 1432, is in its cathedral."
+			],
+			"it": [
+				"Da una parola celtica per la confluenza di due fiumi, qui la Schelda e la Lys.",
+				"Qui nacque l’imperatore Carlo V, nel 1500.",
+				"Il Polittico di Gand dei fratelli Van Eyck, terminato nel 1432, è nella sua cattedrale."
+			],
+			"de": [
+				"Von einem keltischen Wort für einen Zusammenfluss, hier von Schelde und Leie.",
+				"Kaiser Karl V. wurde hier 1500 geboren.",
+				"Der Genter Altar der Brüder van Eyck, 1432 vollendet, steht in ihrer Kathedrale."
+			]
+		}
+	},
+	"maastricht": {
+		"kind": "city",
+		"population": 122378,
+		"populationRank": 59,
+		"region": "Limburg",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Latin Mosae Trajectum, \"the crossing of the Meuse\" — the Roman ford.",
+				"The treaty signed here in 1992 created the European Union and the euro.",
+				"Its marl caves were quarried for two thousand years and hold 20,000 wall inscriptions and a wartime hiding place for the Night Watch."
+			],
+			"it": [
+				"Dal latino Mosae Trajectum, \"il passaggio della Mosa\": il guado romano.",
+				"Il trattato firmato qui nel 1992 diede vita all’Unione europea e all’euro.",
+				"Le sue grotte di marna, sfruttate come cave per duemila anni, conservano 20.000 iscrizioni murali e il nascondiglio in cui in tempo di guerra fu custodita la Ronda di notte."
+			],
+			"de": [
+				"Vom lateinischen Mosae Trajectum, „die Maasüberquerung“ – die römische Furt.",
+				"Der hier 1992 unterzeichnete Vertrag schuf die Europäische Union und den Euro.",
+				"Ihre Mergelhöhlen wurden zweitausend Jahre lang abgebaut und tragen 20.000 Wandinschriften und waren ein Versteck für die „Nachtwache“ im Krieg."
+			]
+		}
+	},
+	"brussels": {
+		"kind": "city",
+		"population": 1743000,
+		"populationRank": 5,
+		"population1950": 1415000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Bruocsella, \"settlement in the marsh\".",
+				"The main institutions of the European Union and the headquarters of NATO are here.",
+				"The Manneken Pis, a fountain statue of a small boy, has more than a thousand costumes."
+			],
+			"it": [
+				"Da Bruocsella, \"insediamento nella palude\".",
+				"Qui hanno sede le principali istituzioni dell’Unione europea e il quartier generale della NATO.",
+				"Il Manneken Pis, la statua di una fontana a forma di bambino, ha più di mille costumi."
+			],
+			"de": [
+				"Von Bruocsella, „Siedlung im Sumpf“.",
+				"Die wichtigsten Institutionen der Europäischen Union und das Hauptquartier der NATO sind hier.",
+				"Das Manneken Pis, eine Brunnenfigur eines kleinen Jungen, besitzt mehr als tausend Kostüme."
+			]
+		}
+	},
+	"brighton": {
+		"kind": "city",
+		"population": 503008,
+		"populationRank": 30,
+		"region": "Brighton and Hove",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Beorhthelm’s tun, a personal name plus a settlement — worn down to Brighthelmstone and then Brighton.",
+				"The Prince Regent built the Royal Pavilion here in Indian and Chinese style, finished in 1823.",
+				"The railway from London in 1841 made it the first mass seaside resort in the world."
+			],
+			"it": [
+				"Da Beorhthelm’s tun, un nome di persona più un insediamento, consumato dal tempo in Brighthelmstone e poi in Brighton.",
+				"Qui il Principe Reggente fece costruire il Royal Pavilion in stile indiano e cinese, terminato nel 1823.",
+				"La ferrovia da Londra, nel 1841, ne fece la prima località balneare di massa del mondo."
+			],
+			"de": [
+				"Von Beorhthelms tun, einem Personennamen plus einer Siedlung – abgeschliffen zu Brighthelmstone und dann Brighton.",
+				"Der Prinzregent ließ hier den Royal Pavilion im indischen und chinesischen Stil bauen, fertiggestellt 1823.",
+				"Die Eisenbahn von London machte sie 1841 zum ersten Massenbadeort der Welt."
+			]
+		}
+	},
+	"portsmouth": {
+		"kind": "city",
+		"population": 442252,
+		"populationRank": 36,
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"The mouth of the harbour\" — port plus mouth, straightforwardly.",
+				"HMS Victory sits in its dockyard, the oldest commissioned warship in the world, alongside the raised Mary Rose.",
+				"Dickens was born here, and it is the only island city in the United Kingdom."
+			],
+			"it": [
+				"\"La bocca del porto\": port più mouth, senza giri di parole.",
+				"Nel suo arsenale c’è l’HMS Victory, la più antica nave da guerra ancora in servizio al mondo, accanto alla Mary Rose riportata a galla.",
+				"Qui nacque Dickens, ed è l’unica città-isola del Regno Unito."
+			],
+			"de": [
+				"„Die Mündung des Hafens“ – port plus mouth, ganz geradeheraus.",
+				"HMS Victory liegt in ihrer Werft, das älteste noch in Dienst gestellte Kriegsschiff der Welt, neben der gehobenen Mary Rose.",
+				"Dickens wurde hier geboren, und sie ist die einzige Inselstadt des Vereinigten Königreichs."
+			]
+		}
+	},
+	"bournemouth": {
+		"kind": "city",
+		"population": 426945,
+		"populationRank": 39,
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"The mouth of the bourne\" — a bourne is a small stream.",
+				"It was empty heathland until 1810, when one man built a house there as a health resort.",
+				"Mary Shelley is buried in the town, with the heart of Percy Bysshe Shelley reportedly in the grave."
+			],
+			"it": [
+				"\"La foce del bourne\": un bourne è un piccolo ruscello.",
+				"Era una brughiera deserta fino al 1810, quando un uomo vi costruì una casa come luogo di cura.",
+				"Mary Shelley è sepolta in città, e nella sua tomba ci sarebbe il cuore di Percy Bysshe Shelley."
+			],
+			"de": [
+				"„Die Mündung des Bourne“ – ein Bourne ist ein kleiner Bach.",
+				"Bis 1810 war es leeres Heideland, bis ein einzelner Mann dort ein Haus als Kurort baute.",
+				"Mary Shelley ist in der Stadt begraben, und im Grab soll sich auch das Herz von Percy Bysshe Shelley befinden."
+			]
+		}
+	},
+	"lille": {
+		"kind": "city",
+		"population": 1044000,
+		"populationRank": 13,
+		"population1950": 751000,
+		"region": "Nord-Pas-de-Calais",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From l’isle, \"the island\" — the town began on dry ground in the marshes of the Deûle.",
+				"Its Braderie each September is the largest flea market in Europe, with mussels and chips eaten by the tonne.",
+				"Charles de Gaulle was born here, and the old town is Flemish brick rather than French stone."
+			],
+			"it": [
+				"Viene da l’isle, \"l’isola\": la città nacque su un terreno asciutto in mezzo alle paludi della Deûle.",
+				"La sua Braderie, ogni settembre, è il più grande mercatino delle pulci d’Europa, con cozze e patatine mangiate a tonnellate.",
+				"Qui nacque Charles de Gaulle, e il centro storico è di mattoni fiamminghi anziché di pietra francese."
+			],
+			"de": [
+				"Von l’isle, „die Insel“ – die Stadt entstand auf trockenem Grund in den Sümpfen der Deûle.",
+				"Ihre Braderie jeden September ist der größte Flohmarkt Europas, bei dem Muscheln und Pommes tonnenweise gegessen werden.",
+				"Charles de Gaulle wurde hier geboren, und die Altstadt besteht aus flämischem Backstein statt aus französischem Stein."
+			]
+		}
+	},
+	"liege": {
+		"kind": "city",
+		"population": 749110,
+		"populationRank": 24,
+		"region": "Liege",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Liège appears under the Latin name Leodium on historical city views.",
+				"Liège was the capital of a prince-bishopric founded in 980 that lasted for more than eight centuries.",
+				"Georges Simenon, the creator of Maigret, was born in Liège in 1903."
+			],
+			"it": [
+				"Liège compare con il nome latino Leodium nelle vedute storiche della città.",
+				"Liège fu la capitale di un principato vescovile fondato nel 980 e durato oltre otto secoli.",
+				"Georges Simenon, il creatore di Maigret, nacque a Liège nel 1903."
+			],
+			"de": [
+				"Liège erscheint auf historischen Stadtansichten unter dem lateinischen Namen Leodium.",
+				"Liège war die Hauptstadt eines 980 gegründeten Fürstbistums, das mehr als acht Jahrhunderte bestand.",
+				"Georges Simenon, der Schöpfer von Maigret, wurde 1903 in Liège geboren."
+			]
+		}
+	},
+	"namur": {
+		"kind": "city",
+		"population": 106284,
+		"populationRank": 62,
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Namur was also written Namurcum in historical Latin texts.",
+				"Vauban strengthened Namur’s citadel during the French occupation following the siege of 1692.",
+				"Namur’s Félicien Rops Museum presents the artist’s caricatures, prints and connections with the literary world."
+			],
+			"it": [
+				"Nei testi latini storici Namur era indicata anche come Namurcum.",
+				"Vauban rafforzò la cittadella di Namur durante l’occupazione francese seguita all’assedio del 1692.",
+				"Il Museo Félicien Rops di Namur presenta le caricature e le stampe dell’artista e i suoi legami con il mondo letterario."
+			],
+			"de": [
+				"In historischen lateinischen Texten wurde Namur auch Namurcum geschrieben.",
+				"Vauban verstärkte die Zitadelle von Namur während der französischen Besetzung nach der Belagerung von 1692.",
+				"Das Félicien-Rops-Museum in Namur zeigt Karikaturen und Druckgrafiken des Künstlers sowie seine Verbindungen zur Literatur."
+			]
+		}
+	},
+	"charleroi": {
+		"kind": "city",
+		"population": 345367,
+		"populationRank": 45,
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Charleroi was named in 1666 for King Charles II of Spain.",
+				"The comic magazine Spirou was launched by Jean Dupuis in Marcinelle, now part of Charleroi, in 1938.",
+				"The 1956 fire at Charleroi’s Bois du Cazier coal mine killed 262 miners of twelve nationalities."
+			],
+			"it": [
+				"Charleroi fu chiamata così nel 1666 in onore del re Carlo II di Spagna.",
+				"La rivista di fumetti Spirou fu lanciata da Jean Dupuis nel 1938 a Marcinelle, oggi parte di Charleroi.",
+				"L’incendio del 1956 nella miniera di carbone Bois du Cazier di Charleroi causò la morte di 262 minatori di dodici nazionalità."
+			],
+			"de": [
+				"Charleroi wurde 1666 nach König Karl II. von Spanien benannt.",
+				"Das Comicmagazin Spirou wurde 1938 von Jean Dupuis in Marcinelle gegründet, das heute zu Charleroi gehört.",
+				"Beim Brand im Kohlebergwerk Bois du Cazier in Charleroi starben 1956 insgesamt 262 Bergleute aus zwölf Nationen."
+			]
+		}
+	},
+	"luxembourg": {
+		"kind": "city",
+		"population": 107260,
+		"populationRank": 61,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Its fortress made it the \"Gibraltar of the North\", and its old town is a UNESCO site.",
+				"The casemates of the Bock, tunnels cut into the rock, run for about 17 km.",
+				"With Brussels and Strasbourg, it is one of the three official seats of the European Union’s institutions."
+			],
+			"it": [
+				"La sua fortezza la rese la \"Gibilterra del Nord\", e il suo centro storico è un sito UNESCO.",
+				"Le casematte del Bock, gallerie scavate nella roccia, si estendono per circa 17 km.",
+				"Con Bruxelles e Strasburgo è una delle tre sedi ufficiali delle istituzioni dell’Unione europea."
+			],
+			"de": [
+				"Ihre Festung machte sie zum „Gibraltar des Nordens“, und die Altstadt ist UNESCO-Welterbe.",
+				"Die Kasematten des Bock, in den Fels gehauene Tunnel, erstrecken sich über etwa 17 km.",
+				"Zusammen mit Brüssel und Straßburg ist sie einer der drei offiziellen Sitze der Institutionen der Europäischen Union."
+			]
+		}
+	},
+	"le-havre": {
+		"kind": "city",
+		"population": 242124,
+		"populationRank": 50,
+		"region": "Haute-Normandie",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"The harbour\" — founded in 1517 by Francis I as Le Havre-de-Grâce.",
+				"It was almost completely destroyed in 1944 and rebuilt in reinforced concrete by Auguste Perret.",
+				"That reconstruction is a UNESCO site, and Monet’s painting of its port, Impression, soleil levant, gave Impressionism its name."
+			],
+			"it": [
+				"\"Il porto\": fondata nel 1517 da Francesco I con il nome di Le Havre-de-Grâce.",
+				"Fu quasi completamente distrutta nel 1944 e ricostruita in cemento armato da Auguste Perret.",
+				"Quella ricostruzione è patrimonio UNESCO, e il quadro di Monet sul suo porto, Impressione, levar del sole, diede il nome all’Impressionismo."
+			],
+			"de": [
+				"„Der Hafen“ – 1517 von Franz I. als Le Havre-de-Grâce gegründet.",
+				"Sie wurde 1944 fast vollständig zerstört und von Auguste Perret in Stahlbeton wieder aufgebaut.",
+				"Dieser Wiederaufbau ist UNESCO-Welterbe, und Monets Gemälde ihres Hafens, „Impression, soleil levant“, gab dem Impressionismus seinen Namen."
+			]
+		}
+	},
+	"rouen": {
+		"kind": "city",
+		"population": 532559,
+		"populationRank": 28,
+		"region": "Haute-Normandie",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Rotomagus, a Gaulish name meaning roughly \"the market on the rock\".",
+				"Joan of Arc was tried and burned here in 1431, in a square that now holds a church shaped like a flame.",
+				"Its cathedral was painted by Monet more than thirty times in different light."
+			],
+			"it": [
+				"Da Rotomagus, un nome gallico che significa all’incirca \"il mercato sulla roccia\".",
+				"Qui Giovanna d’Arco fu processata e arsa sul rogo nel 1431, in una piazza dove oggi sorge una chiesa a forma di fiamma.",
+				"Monet dipinse la sua cattedrale più di trenta volte, con luci diverse."
+			],
+			"de": [
+				"Von Rotomagus, einem gallischen Namen, der ungefähr „der Markt auf dem Felsen“ bedeutet.",
+				"Jeanne d’Arc wurde hier 1431 verurteilt und verbrannt, auf einem Platz, der heute eine Kirche in Form einer Flamme trägt.",
+				"Ihre Kathedrale malte Monet mehr als dreißigmal in verschiedenem Licht."
+			]
+		}
+	},
+	"metz": {
+		"kind": "city",
+		"population": 409186,
+		"populationRank": 40,
+		"region": "Lorraine",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From the Mediomatrici, a Gaulish tribe — the name wore down from Mediomatrici to Mettis to Metz.",
+				"German from 1871 to 1918, which is why its railway station is a vast Rhenish Romanesque building.",
+				"Its cathedral has about 6,500 m² of stained glass, the largest expanse in the world, including windows by Chagall."
+			],
+			"it": [
+				"Dai Mediomatrici, una tribù gallica: il nome si è consumato col tempo, da Mediomatrici a Mettis fino a Metz.",
+				"Tedesca dal 1871 al 1918: per questo la sua stazione ferroviaria è un enorme edificio in stile romanico renano.",
+				"La sua cattedrale ha circa 6.500 m² di vetrate, la superficie più vasta al mondo, tra cui alcune di Chagall."
+			],
+			"de": [
+				"Von den Mediomatrikern, einem gallischen Stamm – der Name schliff sich von Mediomatrici über Mettis zu Metz ab.",
+				"Von 1871 bis 1918 deutsch, weshalb ihr Bahnhof ein riesiges rheinisches romanisches Gebäude ist.",
+				"Ihre Kathedrale hat rund 6.500 m² Glasfenster, die größte Fläche der Welt, darunter Fenster von Chagall."
+			]
+		}
+	},
+	"paris": {
+		"kind": "city",
+		"population": 9904000,
+		"populationRank": 1,
+		"population1950": 6522000,
+		"region": "Île-de-France",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From the Parisii, the Gaulish tribe on the Île de la Cité; the Romans called it Lutetia.",
+				"The Eiffel Tower was built for the 1889 exposition and meant to be dismantled after twenty years.",
+				"Its catacombs hold the remains of about six million people, moved underground from overflowing cemeteries in 1786."
+			],
+			"it": [
+				"Dai Parisi, la tribù gallica dell’Île de la Cité; i Romani la chiamavano Lutetia.",
+				"La Torre Eiffel fu costruita per l’Esposizione del 1889 e doveva essere smontata dopo vent’anni.",
+				"Le sue catacombe custodiscono i resti di circa sei milioni di persone, trasferiti sottoterra nel 1786 da cimiteri ormai stracolmi."
+			],
+			"de": [
+				"Von den Parisii, dem gallischen Stamm auf der Île de la Cité; die Römer nannten ihre Siedlung Lutetia.",
+				"Der Eiffelturm wurde für die Weltausstellung 1889 gebaut und sollte nach zwanzig Jahren abgebaut werden.",
+				"Ihre Katakomben bergen die Gebeine von etwa sechs Millionen Menschen, die 1786 aus überfüllten Friedhöfen unter die Erde verlegt wurden."
+			]
+		}
+	},
+	"nancy": {
+		"kind": "city",
+		"population": 268976,
+		"populationRank": 47,
+		"region": "Lorraine",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Of uncertain origin, possibly from a personal name, Nantiacum.",
+				"It was the capital of the dukes of Lorraine, and its Place Stanislas is a UNESCO site.",
+				"The École de Nancy made it a capital of Art Nouveau, with Gallé’s glass and Majorelle’s furniture."
+			],
+			"it": [
+				"Di origine incerta, forse da un nome di persona, Nantiacum.",
+				"Fu la capitale dei duchi di Lorena, e la sua Place Stanislas è patrimonio UNESCO.",
+				"L’École de Nancy ne fece una capitale dell’Art Nouveau, con i vetri di Gallé e i mobili di Majorelle."
+			],
+			"de": [
+				"Von ungewisser Herkunft, möglicherweise von einem Personennamen, Nantiacum.",
+				"Sie war die Hauptstadt der Herzöge von Lothringen, und ihre Place Stanislas ist UNESCO-Welterbe.",
+				"Die École de Nancy machte sie zu einer Hauptstadt des Jugendstils, mit Gallés Glas und Majorelles Möbeln."
+			]
+		}
+	},
+	"strasbourg": {
+		"kind": "city",
+		"population": 439972,
+		"populationRank": 37,
+		"region": "Alsace",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"\"Fortress of the roads\" — strasse a road, burg a fortress: the crossing point.",
+				"It has changed between France and Germany four times since 1681.",
+				"Gutenberg developed movable type here before moving to Mainz, and the European Parliament sits in the city."
+			],
+			"it": [
+				"\"Fortezza delle strade\", da strasse, strada, e burg, fortezza: il punto in cui le vie si incrociavano.",
+				"Dal 1681 è passata quattro volte dalla Francia alla Germania e viceversa.",
+				"Gutenberg vi mise a punto i caratteri mobili prima di trasferirsi a Magonza, e in città ha sede il Parlamento europeo."
+			],
+			"de": [
+				"„Burg der Straßen“ – Straße, ein Weg, Burg, eine Festung: der Kreuzungspunkt.",
+				"Sie wechselte seit 1681 viermal zwischen Frankreich und Deutschland.",
+				"Gutenberg entwickelte hier den Buchdruck mit beweglichen Lettern, bevor er nach Mainz ging, und das Europäische Parlament sitzt in der Stadt."
+			]
+		}
+	},
+	"melun": {
+		"kind": "city",
+		"population": 249432,
+		"populationRank": 49,
+		"region": "Île-de-France",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Gaulish Melodunum, probably \"the fort at the black water\".",
+				"Like Paris, its old centre is on an island in the Seine.",
+				"Vaux-le-Vicomte nearby was so magnificent that Louis XIV jailed its owner and hired his architects for Versailles."
+			],
+			"it": [
+				"Dal gallico Melodunum, probabilmente \"il forte sull’acqua nera\".",
+				"Come Parigi, ha il centro storico su un’isola della Senna.",
+				"Il vicino castello di Vaux-le-Vicomte era così sontuoso che Luigi XIV ne fece imprigionare il proprietario e ne prese gli architetti per Versailles."
+			],
+			"de": [
+				"Vom gallischen Melodunum, wahrscheinlich „die Festung am schwarzen Wasser“.",
+				"Wie Paris liegt ihr alter Kern auf einer Insel in der Seine.",
+				"Vaux-le-Vicomte in der Nähe war so prächtig, dass Ludwig XIV. seinen Besitzer einsperren ließ und dessen Architekten für Versailles anstellte."
+			]
+		}
+	},
+	"tours": {
+		"kind": "city",
+		"population": 236096,
+		"populationRank": 51,
+		"region": "Centre",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From the Turones, a Gaulish tribe.",
+				"Charles Martel stopped the Umayyad advance into Europe near here in 732.",
+				"The French spoken in this region is traditionally said to be the purest, and the Loire châteaux are on its doorstep."
+			],
+			"it": [
+				"Dai Turoni, una tribù gallica.",
+				"Nei pressi, nel 732, Carlo Martello fermò l’avanzata degli Omayyadi in Europa.",
+				"Per tradizione il francese parlato in questa regione è considerato il più puro, e i castelli della Loira sono a due passi."
+			],
+			"de": [
+				"Von den Turonen, einem gallischen Stamm.",
+				"Karl Martell stoppte in der Nähe 732 den Vormarsch der Umayyaden nach Europa.",
+				"Das Französisch dieser Region gilt traditionell als das reinste, und die Loire-Schlösser liegen vor der Haustür."
+			]
+		}
+	},
+	"nantes": {
+		"kind": "city",
+		"population": 438537,
+		"populationRank": 38,
+		"region": "Pays de la Loire",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From the Namnetes, a Gaulish tribe.",
+				"The Edict of Nantes in 1598 granted French Protestants toleration; its revocation in 1685 drove them abroad.",
+				"It was France’s largest slave-trading port, and its Machines de l’île now build a giant mechanical elephant that walks the old shipyards."
+			],
+			"it": [
+				"Dai Namneti, una tribù gallica.",
+				"L’editto di Nantes del 1598 concesse la tolleranza ai protestanti francesi; la sua revoca, nel 1685, li spinse all’estero.",
+				"Fu il più grande porto negriero di Francia, e oggi le sue Machines de l’île costruiscono un gigantesco elefante meccanico che passeggia per i vecchi cantieri navali."
+			],
+			"de": [
+				"Von den Namneten, einem gallischen Stamm.",
+				"Das Edikt von Nantes gewährte den französischen Protestanten 1598 Toleranz; seine Aufhebung 1685 trieb sie ins Ausland.",
+				"Sie war Frankreichs größter Sklavenhandelshafen, und ihre Machines de l’île bauen heute einen riesigen mechanischen Elefanten, der über die alten Werftgelände läuft."
+			]
+		}
+	},
+	"clermont-ferrand": {
+		"kind": "city",
+		"population": 233050,
+		"populationRank": 52,
+		"region": "Auvergne",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Clermont is clarus mons, \"bright mountain\"; Ferrand was a separate town joined to it in 1630.",
+				"Michelin was founded here in 1889 and still has its headquarters in the city.",
+				"The Chaîne des Puys, about eighty extinct volcanoes, rises directly behind it and is a UNESCO site."
+			],
+			"it": [
+				"Clermont è clarus mons, \"monte luminoso\"; Ferrand era una città a sé, unita a Clermont nel 1630.",
+				"La Michelin fu fondata qui nel 1889 e ha tuttora la sede in città.",
+				"La Chaîne des Puys, circa ottanta vulcani spenti, si alza proprio alle sue spalle ed è patrimonio UNESCO."
+			],
+			"de": [
+				"Clermont ist clarus mons, „heller Berg“; Ferrand war eine eigene Stadt, die 1630 mit ihr vereinigt wurde.",
+				"Michelin wurde hier 1889 gegründet und hat seinen Hauptsitz noch immer in der Stadt.",
+				"Die Chaîne des Puys, etwa achtzig erloschene Vulkane, erhebt sich unmittelbar hinter ihr und ist UNESCO-Welterbe."
+			]
+		}
+	},
+	"lyon": {
+		"kind": "city",
+		"population": 1423000,
+		"populationRank": 7,
+		"population1950": 731000,
+		"region": "Rhône-Alpes",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Lugdunum, \"the fortress of Lugus\", a Gaulish god — the same dunum as in London.",
+				"It was the capital of Roman Gaul and is the gastronomic capital of France by long consent.",
+				"The Lumière brothers made the first film here in 1895, and the city’s traboules, covered passages, were used by silk workers and later the Resistance."
+			],
+			"it": [
+				"Da Lugdunum, \"la fortezza di Lugus\", un dio gallico: lo stesso dunum che c’è nel nome di Londra.",
+				"Fu la capitale della Gallia romana ed è da tempo riconosciuta come la capitale gastronomica di Francia.",
+				"I fratelli Lumière vi girarono il primo film nel 1895, e le traboules della città, passaggi coperti, servirono ai setaioli e poi alla Resistenza."
+			],
+			"de": [
+				"Von Lugdunum, „die Festung des Lugus“, eines gallischen Gottes – dasselbe dunum wie in London.",
+				"Sie war die Hauptstadt des römischen Galliens und ist seit langem unbestritten die Hauptstadt der französischen Gastronomie.",
+				"Die Brüder Lumière drehten hier 1895 den ersten Film, und die Traboules der Stadt, überdachte Durchgänge, wurden von Seidenwebern und später von der Résistance genutzt."
+			]
+		}
+	},
+	"saint-etienne": {
+		"kind": "city",
+		"population": 265684,
+		"populationRank": 48,
+		"region": "Rhône-Alpes",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Named for St Stephen, the town’s parish church.",
+				"It made French weapons and then bicycles and ribbons; it was the country’s first industrial city.",
+				"It is a UNESCO City of Design, and its slag heaps have been landscaped into parks."
+			],
+			"it": [
+				"Prende il nome da santo Stefano, a cui è dedicata la chiesa parrocchiale della città.",
+				"Fabbricò armi per la Francia, poi biciclette e nastri: fu la prima città industriale del paese.",
+				"È Città del Design UNESCO, e i suoi cumuli di scorie minerarie sono stati trasformati in parchi."
+			],
+			"de": [
+				"Benannt nach dem heiligen Stephan, der Pfarrkirche der Stadt.",
+				"Sie stellte französische Waffen her, dann Fahrräder und Bänder; sie war die erste Industriestadt des Landes.",
+				"Sie ist UNESCO-Stadt des Designs, und ihre Schlackenhalden wurden zu Parks umgestaltet."
+			]
+		}
+	},
+	"grenoble": {
+		"kind": "city",
+		"population": 388574,
+		"populationRank": 42,
+		"region": "Rhône-Alpes",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Gratianopolis, named for the emperor Gratian.",
+				"Its cable car bubbles climb to the Bastille fort above the town, and three mountain ranges meet around it.",
+				"It hosted the 1968 Winter Olympics and is one of Europe’s main research clusters in physics and microelectronics."
+			],
+			"it": [
+				"Da Gratianopolis, dal nome dell’imperatore Graziano.",
+				"Le cabine a bolla della sua funivia salgono al forte della Bastille, sopra la città, e tutt’intorno si incontrano tre catene montuose.",
+				"Ospitò le Olimpiadi invernali del 1968 ed è uno dei principali poli europei di ricerca in fisica e microelettronica."
+			],
+			"de": [
+				"Von Gratianopolis, nach Kaiser Gratian benannt.",
+				"Ihre Seilbahngondeln steigen zum Fort Bastille über der Stadt, und drei Gebirgszüge treffen rund um sie zusammen.",
+				"Sie war 1968 Gastgeberin der Olympischen Winterspiele und ist eines der wichtigsten europäischen Forschungszentren für Physik und Mikroelektronik."
+			]
+		}
+	},
+	"bordeaux": {
+		"kind": "city",
+		"population": 803000,
+		"populationRank": 23,
+		"population1950": 430000,
+		"region": "Aquitaine",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Burdigala, a Gaulish or Aquitanian name of unclear meaning.",
+				"It was English for three centuries through Eleanor of Aquitaine’s marriage, which is why claret became the English wine.",
+				"Its eighteenth-century centre is a UNESCO site, and it is the largest urban area on that list."
+			],
+			"it": [
+				"Da Burdigala, un nome gallico o aquitano dal significato poco chiaro.",
+				"Fu inglese per tre secoli per via del matrimonio di Eleonora d’Aquitania, ed è per questo che il claret divenne il vino degli inglesi.",
+				"Il suo centro settecentesco è patrimonio UNESCO, ed è l’area urbana più vasta di quella lista."
+			],
+			"de": [
+				"Von Burdigala, einem gallischen oder aquitanischen Namen unklarer Bedeutung.",
+				"Sie war dank der Heirat Eleonores von Aquitanien drei Jahrhunderte englisch, weshalb der Claret zum englischen Wein wurde.",
+				"Ihr Zentrum aus dem 18. Jahrhundert ist UNESCO-Welterbe und das größte Stadtgebiet auf dieser Liste."
+			]
+		}
+	},
+	"nice": {
+		"kind": "city",
+		"population": 927000,
+		"populationRank": 16,
+		"population1950": 400000,
+		"region": "Provence-Alpes-Côte-d'Azur",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Greek Nikaia, \"victory\" — founded by Greeks from Marseille around 350 BC.",
+				"It was part of Savoy and only became French in 1860, by plebiscite, which is why its old town looks Italian.",
+				"The Promenade des Anglais was paid for by English winter visitors in 1820."
+			],
+			"it": [
+				"Dal greco Nikaia, \"vittoria\": fondata intorno al 350 a.C. da Greci venuti da Marsiglia.",
+				"Faceva parte della Savoia e divenne francese solo nel 1860, con un plebiscito: per questo il centro storico ha un’aria italiana.",
+				"La Promenade des Anglais fu pagata nel 1820 dagli inglesi che vi passavano l’inverno."
+			],
+			"de": [
+				"Vom griechischen Nikaia, „Sieg“ – um 350 v. Chr. von Griechen aus Marseille gegründet.",
+				"Sie gehörte zu Savoyen und wurde erst 1860 per Volksabstimmung französisch, weshalb ihre Altstadt italienisch aussieht.",
+				"Die Promenade des Anglais wurde 1820 von englischen Wintergästen bezahlt."
+			]
+		}
+	},
+	"toulouse": {
+		"kind": "city",
+		"population": 847000,
+		"populationRank": 20,
+		"population1950": 269000,
+		"region": "Midi-Pyrénées",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Tolosa, a pre-Roman name of uncertain origin.",
+				"Called la ville rose for its pink brick, used because there was no building stone nearby.",
+				"Airbus assembles its largest aircraft here, and the city has been the centre of European aerospace since the 1920s airmail routes."
+			],
+			"it": [
+				"Il nome, Tolosa, è preromano e di origine incerta.",
+				"Detta la ville rose per i suoi mattoni rosa, usati perché nei dintorni mancava la pietra da costruzione.",
+				"Airbus vi assembla i suoi aerei più grandi, e la città è il centro dell’aerospazio europeo dai tempi delle rotte di posta aerea degli anni Venti."
+			],
+			"de": [
+				"Von Tolosa, einem vorrömischen Namen ungewisser Herkunft.",
+				"Sie wird wegen ihres rosa Backsteins la ville rose genannt; der Stein wurde verwendet, weil es in der Nähe keinen Baustein gab.",
+				"Airbus montiert hier seine größten Flugzeuge, und die Stadt ist seit den Luftpostlinien der 1920er-Jahre das Zentrum der europäischen Luft- und Raumfahrt."
+			]
+		}
+	},
+	"montpellier": {
+		"kind": "city",
+		"population": 327254,
+		"populationRank": 46,
+		"region": "Languedoc-Roussillon",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Possibly mons pessulanus, \"the hill of the bolt\", or a hill of spices — the derivation is contested.",
+				"Its medical school, founded around 1220, is the oldest still operating in the world.",
+				"Nostradamus and Rabelais both studied there, and its botanical garden of 1593 is France’s oldest."
+			],
+			"it": [
+				"Forse mons pessulanus, \"il colle del chiavistello\", oppure un colle delle spezie: l’etimologia è discussa.",
+				"La sua facoltà di medicina, fondata intorno al 1220, è la più antica al mondo ancora in attività.",
+				"Vi studiarono sia Nostradamus sia Rabelais, e il suo orto botanico del 1593 è il più antico di Francia."
+			],
+			"de": [
+				"Möglicherweise mons pessulanus, „der Hügel des Riegels“, oder ein Hügel der Gewürze – die Herleitung ist umstritten.",
+				"Ihre um 1220 gegründete medizinische Fakultät ist die älteste, die noch in Betrieb ist.",
+				"Nostradamus und Rabelais studierten beide dort, und ihr botanischer Garten von 1593 ist der älteste Frankreichs."
+			]
+		}
+	},
+	"marseille": {
+		"kind": "city",
+		"population": 1400000,
+		"populationRank": 9,
+		"population1950": 756000,
+		"region": "Provence-Alpes-Côte-d'Azur",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Greek Massalia, founded about 600 BC — the oldest city in France.",
+				"The Marseillaise was named for volunteers from the city who sang it marching to Paris in 1792.",
+				"Its Calanques are limestone inlets that form a national park within the city limits."
+			],
+			"it": [
+				"Dal greco Massalia, fondata intorno al 600 a.C.: la città più antica di Francia.",
+				"La Marsigliese prende il nome dai volontari della città che la cantavano marciando verso Parigi nel 1792.",
+				"Le sue Calanques sono insenature calcaree che formano un parco nazionale entro i confini comunali."
+			],
+			"de": [
+				"Vom griechischen Massalia, um 600 v. Chr. gegründet – die älteste Stadt Frankreichs.",
+				"Die Marseillaise wurde nach Freiwilligen aus der Stadt benannt, die sie 1792 auf dem Marsch nach Paris sangen.",
+				"Ihre Calanques sind Kalksteinbuchten, die innerhalb der Stadtgrenzen einen Nationalpark bilden."
+			]
+		}
+	},
+	"toulon": {
+		"kind": "city",
+		"population": 357693,
+		"populationRank": 43,
+		"region": "Provence-Alpes-Côte-d'Azur",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Telo Martius, a Roman dye works — murex purple was made here.",
+				"France’s main Mediterranean naval base since the 1600s.",
+				"The French fleet scuttled itself in this harbour in 1942 to keep 77 ships from the Germans."
+			],
+			"it": [
+				"Da Telo Martius, una tintoria romana: qui si produceva la porpora di murice.",
+				"Principale base navale francese sul Mediterraneo dal Seicento.",
+				"Nel 1942 la flotta francese si autoaffondò in questo porto per non lasciare 77 navi ai tedeschi."
+			],
+			"de": [
+				"Von Telo Martius, einer römischen Färberei – hier wurde Purpur aus Murex hergestellt.",
+				"Seit dem 17. Jahrhundert Frankreichs wichtigster Mittelmeer-Marinestützpunkt.",
+				"Die französische Flotte versenkte sich 1942 in diesem Hafen selbst, um 77 Schiffe den Deutschen vorzuenthalten."
+			]
+		}
+	}
+}

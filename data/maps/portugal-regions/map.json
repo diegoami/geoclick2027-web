@@ -1,0 +1,659 @@
+{
+	"id": "portugal-regions",
+	"name": "Portugal — Districts",
+	"country": "Portugal",
+	"attribution": "Natural Earth (public domain), https://www.naturalearthdata.com",
+	"tiles": "tiles.pmtiles",
+	"targets": [
+		{
+			"id": "viana-do-castelo",
+			"name": "Viana do Castelo",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-8.494150000000001,
+				41.8857
+			],
+			"bbox": [
+				-8.8803,
+				41.6178,
+				-8.108,
+				42.1536
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						-8.7823,
+						41.7278
+					],
+					[
+						-8.529,
+						41.8925
+					],
+					[
+						-8.2397,
+						42.021
+					]
+				],
+				"aspect": 1.64
+			}
+		},
+		{
+			"id": "braga",
+			"name": "Braga",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-8.316650000000001,
+				41.5705
+			],
+			"bbox": [
+				-8.8198,
+				41.325,
+				-7.8135,
+				41.816
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						-8.7212,
+						41.5158
+					],
+					[
+						-8.3663,
+						41.6305
+					],
+					[
+						-8.0114,
+						41.5336
+					]
+				],
+				"aspect": 1.49
+			}
+		},
+		{
+			"id": "vila-real",
+			"name": "Vila Real",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-7.633900000000001,
+				41.5292
+			],
+			"bbox": [
+				-8.0951,
+				41.1591,
+				-7.1727,
+				41.8993
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						-7.9196,
+						41.5203
+					],
+					[
+						-7.6052,
+						41.4394
+					],
+					[
+						-7.2908,
+						41.5845
+					]
+				],
+				"aspect": 0.75
+			}
+		},
+		{
+			"id": "braganca",
+			"name": "Bragança",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-6.8191,
+				41.517799999999994
+			],
+			"bbox": [
+				-7.4323,
+				41.0481,
+				-6.2059,
+				41.9875
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						-7.2763,
+						41.4245
+					],
+					[
+						-6.8583,
+						41.623
+					],
+					[
+						-6.4404,
+						41.5211
+					]
+				],
+				"aspect": 0.87
+			}
+		},
+		{
+			"id": "porto",
+			"name": "Porto",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-8.329649999999999,
+				41.242149999999995
+			],
+			"bbox": [
+				-8.7838,
+				41.0167,
+				-7.8755,
+				41.4676
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						-8.7,
+						41.2762
+					],
+					[
+						-8.3452,
+						41.1421
+					],
+					[
+						-7.9689,
+						41.256
+					]
+				],
+				"aspect": 1.8
+			}
+		},
+		{
+			"id": "viseu",
+			"name": "Viseu",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-7.82545,
+				40.768299999999996
+			],
+			"bbox": [
+				-8.3502,
+				40.3206,
+				-7.3007,
+				41.216
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						-8.1529,
+						40.4397
+					],
+					[
+						-7.9706,
+						40.8262
+					],
+					[
+						-7.5702,
+						41.0907
+					]
+				],
+				"aspect": 1.73
+			}
+		},
+		{
+			"id": "guarda",
+			"name": "Guarda",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-7.3095,
+				40.69815
+			],
+			"bbox": [
+				-7.8246,
+				40.232,
+				-6.7944,
+				41.1643
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						-7.6876,
+						40.4133
+					],
+					[
+						-7.2938,
+						40.8848
+					],
+					[
+						-6.9,
+						40.6397
+					]
+				],
+				"aspect": 0.9
+			}
+		},
+		{
+			"id": "aveiro",
+			"name": "Aveiro",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-8.44885,
+				40.68455
+			],
+			"bbox": [
+				-8.7879,
+				40.2857,
+				-8.1098,
+				41.0834
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						-8.5193,
+						40.4298
+					],
+					[
+						-8.5675,
+						40.7325
+					],
+					[
+						-8.3501,
+						40.9882
+					]
+				],
+				"aspect": 1.78
+			}
+		},
+		{
+			"id": "coimbra",
+			"name": "Coimbra",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-8.32425,
+				40.2221
+			],
+			"bbox": [
+				-8.9084,
+				39.9212,
+				-7.7401,
+				40.523
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						-8.7858,
+						40.2477
+					],
+					[
+						-8.3239,
+						40.082
+					],
+					[
+						-7.8602,
+						40.2499
+					]
+				],
+				"aspect": 1.69
+			}
+		},
+		{
+			"id": "castelo-branco",
+			"name": "Castelo Branco",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-7.5794,
+				39.98525
+			],
+			"bbox": [
+				-8.2791,
+				39.5571,
+				-6.8797,
+				40.4134
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						-7.9317,
+						39.8459
+					],
+					[
+						-7.4924,
+						40.0857
+					],
+					[
+						-7.053,
+						40.0024
+					]
+				],
+				"aspect": 1.12
+			}
+		},
+		{
+			"id": "leiria",
+			"name": "Leiria",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-8.730450000000001,
+				39.65375
+			],
+			"bbox": [
+				-9.3529,
+				39.2212,
+				-8.108,
+				40.0863
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						-9.1547,
+						39.37
+					],
+					[
+						-8.9147,
+						39.8451
+					],
+					[
+						-8.2808,
+						39.998
+					]
+				],
+				"aspect": 3.71
+			}
+		},
+		{
+			"id": "santarem",
+			"name": "Santarém",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-8.4017,
+				39.28575
+			],
+			"bbox": [
+				-8.9987,
+				38.7342,
+				-7.8047,
+				39.8373
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						-8.6453,
+						38.8795
+					],
+					[
+						-8.5732,
+						39.2892
+					],
+					[
+						-8.3077,
+						39.6292
+					]
+				],
+				"aspect": 1.4
+			}
+		},
+		{
+			"id": "portalegre",
+			"name": "Portalegre",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-7.65345,
+				39.22165
+			],
+			"bbox": [
+				-8.3336,
+				38.7661,
+				-6.9733,
+				39.6772
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						-8.1152,
+						39.2659
+					],
+					[
+						-7.6322,
+						39.3711
+					],
+					[
+						-7.1492,
+						39.1173
+					]
+				],
+				"aspect": 1.26
+			}
+		},
+		{
+			"id": "lisboa",
+			"name": "Lisboa",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-9.14115,
+				38.99365
+			],
+			"bbox": [
+				-9.4919,
+				38.6703,
+				-8.7904,
+				39.317
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						-9.3395,
+						38.7321
+					],
+					[
+						-9.2492,
+						39.0192
+					],
+					[
+						-8.994,
+						39.2425
+					]
+				],
+				"aspect": 1.89
+			}
+		},
+		{
+			"id": "evora",
+			"name": "Évora",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-7.8843499999999995,
+				38.602850000000004
+			],
+			"bbox": [
+				-8.6516,
+				38.1836,
+				-7.1171,
+				39.0221
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						-8.3666,
+						38.6842
+					],
+					[
+						-7.8841,
+						38.5831
+					],
+					[
+						-7.4015,
+						38.5844
+					]
+				],
+				"aspect": 1.13
+			}
+		},
+		{
+			"id": "setubal",
+			"name": "Setúbal",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-8.6939,
+				38.295950000000005
+			],
+			"bbox": [
+				-9.2527,
+				37.7575,
+				-8.1351,
+				38.8344
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						-8.8795,
+						38.6826
+					],
+					[
+						-8.458,
+						38.3893
+					],
+					[
+						-8.487,
+						37.9456
+					]
+				],
+				"aspect": 1.96
+			}
+		},
+		{
+			"id": "beja",
+			"name": "Beja",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-7.887,
+				37.82875
+			],
+			"bbox": [
+				-8.8265,
+				37.3267,
+				-6.9475,
+				38.3308
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						-8.6274,
+						37.5324
+					],
+					[
+						-7.939,
+						37.8037
+					],
+					[
+						-7.3034,
+						38.1472
+					]
+				],
+				"aspect": 2.16
+			}
+		},
+		{
+			"id": "faro",
+			"name": "Faro",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				-8.2,
+				37.265
+			],
+			"bbox": [
+				-8.9856,
+				37.0017,
+				-7.4144,
+				37.5283
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						-8.7871,
+						37.2555
+					],
+					[
+						-8.1508,
+						37.1567
+					],
+					[
+						-7.5372,
+						37.3135
+					]
+				],
+				"aspect": 2.97
+			}
+		}
+	],
+	"tourOrder": [
+		"viana-do-castelo",
+		"braga",
+		"vila-real",
+		"braganca",
+		"porto",
+		"viseu",
+		"guarda",
+		"aveiro",
+		"coimbra",
+		"castelo-branco",
+		"leiria",
+		"santarem",
+		"portalegre",
+		"lisboa",
+		"evora",
+		"setubal",
+		"beja",
+		"faro"
+	]
+}

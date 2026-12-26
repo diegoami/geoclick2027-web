@@ -1,0 +1,52 @@
+{
+	"_note": [
+		"Name-facts for Sudan (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"khartoum": {
+		"city": {
+			"en": [
+				"Its name is often read as \"elephant’s trunk\", for the strip of land where the two Niles meet.",
+				"General Charles Gordon was killed here in 1885, at the end of the Mahdist siege.",
+				"With Omdurman and Khartoum North, across the rivers, it forms one great city."
+			],
+			"it": [
+				"Il nome si legge spesso come \"proboscide dell’elefante\", per la lingua di terra dove si incontrano i due Nili.",
+				"Qui fu ucciso il generale Charles Gordon nel 1885, alla fine dell’assedio mahdista.",
+				"Con Omdurman e Khartum Nord, al di là dei fiumi, forma un’unica grande città."
+			],
+			"de": [
+				"Ihr Name wird oft als „Rüssel des Elefanten“ gedeutet, nach dem Landstreifen, wo die beiden Nile zusammentreffen.",
+				"General Charles Gordon wurde hier 1885 am Ende der Belagerung durch die Mahdisten getötet.",
+				"Mit Omdurman und Khartum-Nord auf der anderen Seite der Flüsse bildet sie eine große Stadt."
+			]
+		}
+	},
+	"port-sudan": {
+		"city": {
+			"en": [
+				"Its English name literally means Sudan's port.",
+				"It was built between 1905 and 1909 to replace the older port of Suakin.",
+				"An oil pipeline connected it with Khartoum in 1977."
+			],
+			"it": [
+				"Il suo nome inglese significa letteralmente porto del Sudan.",
+				"Fu costruita tra il 1905 e il 1909 per sostituire il vecchio porto di Suakin.",
+				"Un oleodotto la collegò a Khartoum nel 1977."
+			],
+			"de": [
+				"Ihr englischer Name bedeutet wörtlich Hafen des Sudan.",
+				"Sie wurde zwischen 1905 und 1909 als Ersatz für den älteren Hafen Suakin gebaut.",
+				"Eine Erdölleitung verband sie 1977 mit Khartum."
+			]
+		}
+	},
+	"_sources": {
+		"port-sudan": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Port_Sudan"
+			]
+		}
+	}
+}

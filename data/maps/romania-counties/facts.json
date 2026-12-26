@@ -1,0 +1,1506 @@
+{
+	"botosani": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Iași",
+			"Suceava"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Botoșani",
+			"nameDe": "Botoschan",
+			"nameIt": "Botoșani",
+			"population": 114783
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"Mihai Eminescu, Romania’s national poet, was born in Botoșani in 1850.",
+				"The composer George Enescu was born in 1881 in a village here that now bears his name."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Mihai Eminescu, il poeta nazionale romeno, nacque a Botoșani nel 1850.",
+				"Il compositore George Enescu nacque nel 1881 in un villaggio della contea che oggi porta il suo nome."
+			],
+			"de": [
+				"Nach seiner Stadt benannt, deren Name von ungewisser Herkunft ist.",
+				"Mihai Eminescu, Rumäniens Nationaldichter, wurde 1850 in Botoșani geboren.",
+				"Der Komponist George Enescu wurde 1881 in einem Dorf hier geboren, das heute seinen Namen trägt."
+			]
+		}
+	},
+	"satu-mare": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bihor",
+			"Maramureș",
+			"Sălaj"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Satu Mare",
+			"nameDe": "Sathmar",
+			"nameIt": "Satu Mare",
+			"population": 112490
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"The county takes its name from Satu Mare, whose medieval fortress was known as Castrum Zotmar.",
+				"In the eighteenth century the Károlyi counts brought German Catholic settlers to the area, the Satu Mare Swabians.",
+				"At Carei, the Károlyi residence began as a fortified house built in 1482."
+			],
+			"it": [
+				"La contea prende il nome da Satu Mare, la cui fortezza medievale era conosciuta come Castrum Zotmar.",
+				"Nel Settecento i conti Károlyi vi fecero arrivare coloni tedeschi cattolici, gli svevi di Satu Mare.",
+				"A Carei la residenza dei Károlyi ebbe origine da una casa fortificata costruita nel 1482."
+			],
+			"de": [
+				"Der Kreis ist nach Satu Mare benannt, dessen mittelalterliche Festung Castrum Zotmar hieß.",
+				"Im 18. Jahrhundert holten die Grafen Károlyi deutsche katholische Siedler in die Gegend, die Sathmarer Schwaben.",
+				"In Carei entstand die Residenz der Károlyi aus einem 1482 erbauten befestigten Haus."
+			]
+		}
+	},
+	"maramures": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bistrița-Năsăud",
+			"Cluj",
+			"Sălaj",
+			"Satu Mare",
+			"Suceava"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Baia Mare",
+			"nameDe": "Baia Mare",
+			"nameIt": "Baia Mare",
+			"population": 136553
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"The origin of the name is uncertain.",
+				"Its wooden churches, with their tall shingled spires, are a UNESCO site.",
+				"In the Merry Cemetery at Săpânța, painted wooden crosses tell the lives of the dead in funny verse."
+			],
+			"it": [
+				"L’origine del nome è incerta.",
+				"Le sue chiese di legno, con alti campanili coperti di scandole, sono un sito UNESCO.",
+				"Nel Cimitero allegro di Săpânța, croci di legno dipinte raccontano la vita dei defunti in versi scherzosi."
+			],
+			"de": [
+				"Die Herkunft des Namens ist ungewiss.",
+				"Seine Holzkirchen mit ihren hohen, schindelgedeckten Türmen sind eine UNESCO-Stätte.",
+				"Auf dem Lustigen Friedhof von Săpânța erzählen bemalte Holzkreuze in launigen Versen das Leben der Toten."
+			]
+		}
+	},
+	"suceava": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bistrița-Năsăud",
+			"Botoșani",
+			"Harghita",
+			"Iași",
+			"Maramureș",
+			"Mureș",
+			"Neamț"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Suceava",
+			"nameDe": "Suczawa",
+			"nameIt": "Suceava",
+			"population": 105796
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for its town, a name possibly from Hungarian szűcs, \"furrier\"; the derivation is uncertain.",
+				"The town was the capital of Moldavia from 1388 until 1565.",
+				"The painted monasteries of Bukovina, covered in frescoes outside as well as in, are a UNESCO site."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome forse dall’ungherese szűcs, \"pellicciaio\"; l’etimologia è incerta.",
+				"La città fu la capitale della Moldavia dal 1388 al 1565.",
+				"I monasteri dipinti della Bucovina, affrescati all’esterno oltre che all’interno, sono un sito UNESCO."
+			],
+			"de": [
+				"Nach seiner Stadt benannt, ein Name, der möglicherweise vom ungarischen szűcs, „Kürschner“, kommt; die Herleitung ist ungewiss.",
+				"Die Stadt war von 1388 bis 1565 die Hauptstadt der Moldau.",
+				"Die bemalten Klöster der Bukowina, außen wie innen mit Fresken bedeckt, sind eine UNESCO-Stätte."
+			]
+		}
+	},
+	"iasi": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Botoșani",
+			"Neamț",
+			"Suceava",
+			"Vaslui"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Iași",
+			"nameDe": "Iași",
+			"nameIt": "Iași",
+			"population": 325914
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Named for its city, a name sometimes traced to the Iazyges, a people of the steppe; the derivation is uncertain.",
+				"In the First World War, with Bucharest occupied, Iași served as Romania’s capital from 1916 to 1918.",
+				"The wines of Cotnari have been famous since the days of Stephen the Great."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome talvolta fatto risalire agli Iazigi, un popolo della steppa; l’etimologia è incerta.",
+				"Nella Prima guerra mondiale, con Bucarest occupata, Iași fece da capitale della Romania dal 1916 al 1918.",
+				"I vini di Cotnari sono famosi fin dai tempi di Stefano il Grande."
+			],
+			"de": [
+				"Nach seiner Stadt benannt, ein Name, der manchmal auf die Jazygen zurückgeführt wird, ein Steppenvolk; die Herleitung ist ungewiss.",
+				"Im Ersten Weltkrieg, als Bukarest besetzt war, diente Iași von 1916 bis 1918 als Hauptstadt Rumäniens.",
+				"Die Weine von Cotnari sind seit den Tagen Stefans des Großen berühmt."
+			]
+		}
+	},
+	"bistrita-nasaud": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Cluj",
+			"Maramureș",
+			"Mureș",
+			"Suceava"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Bistrița",
+			"nameDe": "Bistritz",
+			"nameIt": "Bistrița",
+			"population": 81318
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Bistrița is Slavic bystrica, \"the swift one\", a river name; the county adds the town of Năsăud.",
+				"Transylvanian Saxons settled the district in the 12th century, and called it Nösnerland.",
+				"In Bram Stoker’s Dracula, Jonathan Harker stops at Bistritz on his way to the Borgo Pass."
+			],
+			"it": [
+				"Bistrița è lo slavo bystrica, \"la veloce\", un nome di fiume; la contea aggiunge la città di Năsăud.",
+				"I Sassoni di Transilvania si stabilirono nel distretto nel XII secolo, e lo chiamarono Nösnerland.",
+				"Nel Dracula di Bram Stoker, Jonathan Harker fa tappa a Bistritz sulla strada per il passo di Borgo."
+			],
+			"de": [
+				"Bistrița kommt vom slawischen bystrica, „die Schnelle“, ein Flussname; der Kreis fügt die Stadt Năsăud hinzu.",
+				"Siebenbürger Sachsen siedelten im 12. Jahrhundert in der Gegend und nannten sie Nösnerland.",
+				"In Bram Stokers „Dracula“ hält Jonathan Harker auf dem Weg zum Borgo-Pass in Bistritz an."
+			]
+		}
+	},
+	"salaj": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bihor",
+			"Cluj",
+			"Maramureș",
+			"Satu Mare"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Zalău",
+			"nameDe": "Zillenmarkt",
+			"nameIt": "Zalău",
+			"population": 63232
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Sălaj is also known by the historical Hungarian name Szilágy.",
+				"Porolissum, near Zalău, was a Roman frontier town on the northern edge of Dacia.",
+				"The Roman fort at Buciumi guarded the natural passage along the Ragului valley."
+			],
+			"it": [
+				"Sălaj è conosciuto anche con il nome storico ungherese Szilágy.",
+				"Porolissum, vicino a Zalău, era una città di frontiera romana al margine settentrionale della Dacia.",
+				"Il forte romano di Buciumi sorvegliava il passaggio naturale lungo la valle del Ragului."
+			],
+			"de": [
+				"Sălaj ist auch unter dem historischen ungarischen Namen Szilágy bekannt.",
+				"Porolissum bei Zalău war eine römische Grenzstadt am nördlichen Rand Dakiens.",
+				"Das römische Kastell von Buciumi bewachte den natürlichen Durchgang durch das Ragului-Tal."
+			]
+		}
+	},
+	"bihor": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Alba",
+			"Arad",
+			"Cluj",
+			"Sălaj",
+			"Satu Mare"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Oradea",
+			"nameDe": "Oradea",
+			"nameIt": "Oradea",
+			"population": 213830
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for the old Hungarian county of Bihar, a name of uncertain origin.",
+				"The Bear Cave, found by quarrymen in 1975, holds the bones of cave bears that died there thousands of years ago.",
+				"A thermal lake near Băile Felix is the only home in Europe of a water lily left over from a warmer age."
+			],
+			"it": [
+				"Prende il nome dall’antica contea ungherese di Bihar, un nome di origine incerta.",
+				"La Grotta degli orsi, scoperta da cavatori nel 1975, conserva le ossa di orsi delle caverne morti lì migliaia di anni fa.",
+				"Un lago termale vicino a Băile Felix è l’unica dimora in Europa di una ninfea rimasta da un’epoca più calda."
+			],
+			"de": [
+				"Benannt nach dem alten ungarischen Komitat Bihar, einem Namen unsicherer Herkunft.",
+				"Die Bärenhöhle, 1975 von Steinbrucharbeitern entdeckt, birgt die Knochen von Höhlenbären, die dort vor Tausenden von Jahren starben.",
+				"Ein Thermalsee bei Băile Felix ist die einzige Heimat einer Seerose in Europa, die aus einer wärmeren Zeit übrig geblieben ist."
+			]
+		}
+	},
+	"neamt": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bacău",
+			"Harghita",
+			"Iași",
+			"Suceava",
+			"Vaslui"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Piatra-Neamt",
+			"nameDe": "Piatra Neamț",
+			"nameIt": "Piatra Neamț",
+			"population": 102688
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Slavic němĭcĭ, \"Germans\", probably for the Teutonic Knights or for German settlers.",
+				"The storyteller Ion Creangă was born at Humulești in 1837 and wrote about his boyhood there.",
+				"The dam at Bicaz, finished in 1960, made Lake Izvorul Muntelui, one of the largest artificial lakes in Romania."
+			],
+			"it": [
+				"Dallo slavo němĭcĭ, \"tedeschi\", probabilmente per i Cavalieri teutonici o per coloni tedeschi.",
+				"Il narratore Ion Creangă nacque a Humulești nel 1837 e scrisse della sua infanzia lì.",
+				"La diga di Bicaz, finita nel 1960, ha creato il lago Izvorul Muntelui, uno dei più grandi laghi artificiali della Romania."
+			],
+			"de": [
+				"Vom slawischen němĭcĭ, „Deutsche“, wahrscheinlich nach dem Deutschen Orden oder nach deutschen Siedlern.",
+				"Der Erzähler Ion Creangă wurde 1837 in Humulești geboren und schrieb dort über seine Kindheit.",
+				"Der 1960 fertiggestellte Damm bei Bicaz schuf den Izvorul Muntelui, einen der größten Stauseen Rumäniens."
+			]
+		}
+	},
+	"cluj": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Alba",
+			"Bihor",
+			"Bistrița-Năsăud",
+			"Maramureș",
+			"Mureș",
+			"Sălaj"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Cluj-Napoca",
+			"nameDe": "Klausenburg",
+			"nameIt": "Cluj-Napoca",
+			"population": 316748
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for Cluj-Napoca, Kolozsvár in Hungarian; the name is probably from Latin clusium, \"enclosed place\", but this is contested.",
+				"The old salt mine at Turda now has a Ferris wheel and a boating lake deep underground.",
+				"Bánffy Castle at Bonțida is called the Versailles of Transylvania."
+			],
+			"it": [
+				"Prende il nome da Cluj-Napoca, Kolozsvár in ungherese; il nome viene probabilmente dal latino clusium, \"luogo chiuso\", ma è discusso.",
+				"La vecchia miniera di sale di Turda oggi ha una ruota panoramica e un laghetto con le barche nelle profondità della terra.",
+				"Il castello Bánffy di Bonțida è chiamato la Versailles della Transilvania."
+			],
+			"de": [
+				"Benannt nach Cluj-Napoca, ungarisch Kolozsvár; der Name kommt wahrscheinlich vom lateinischen clusium, „umschlossener Ort“, doch das ist umstritten.",
+				"Das alte Salzbergwerk bei Turda hat heute tief unter der Erde ein Riesenrad und einen Bootssee.",
+				"Schloss Bánffy in Bonțida wird das Versailles Siebenbürgens genannt."
+			]
+		}
+	},
+	"harghita": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bacău",
+			"Brașov",
+			"Covasna",
+			"Mureș",
+			"Neamț",
+			"Suceava"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Miercurea Cuic",
+			"nameDe": "Szeklerburg",
+			"nameIt": "Miercurea Ciuc",
+			"population": 42029
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for the Harghita Mountains, a chain of extinct volcanoes; the name’s meaning is unknown.",
+				"Most of its people are Székely Hungarians.",
+				"Lake Saint Anne fills a volcanic crater, the only such lake in Romania."
+			],
+			"it": [
+				"Prende il nome dai monti Harghita, una catena di vulcani spenti; il significato del nome è sconosciuto.",
+				"La maggior parte dei suoi abitanti è costituita da Siculi ungheresi.",
+				"Il lago di Sant’Anna riempie un cratere vulcanico, l’unico lago di questo tipo in Romania."
+			],
+			"de": [
+				"Benannt nach dem Harghita-Gebirge, einer Kette erloschener Vulkane; die Bedeutung des Namens ist unbekannt.",
+				"Die meisten seiner Einwohner sind ungarische Szekler.",
+				"Der Sankt-Anna-See füllt einen Vulkankrater, der einzige derartige See in Rumänien."
+			]
+		}
+	},
+	"mures": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Alba",
+			"Bistrița-Năsăud",
+			"Brașov",
+			"Cluj",
+			"Harghita",
+			"Sibiu",
+			"Suceava"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Tirgu Mures",
+			"nameDe": "Neumarkt am Mieresch",
+			"nameIt": "Târgu Mureș",
+			"population": 149433
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for the river Mureș, the Marisus of the Romans.",
+				"The citadel of Sighișoara, a medieval town still lived in, is a UNESCO site.",
+				"By tradition Vlad the Impaler was born in Sighișoara, around 1431."
+			],
+			"it": [
+				"Prende il nome dal fiume Mureș, il Marisus dei Romani.",
+				"La cittadella di Sighișoara, una città medievale ancora abitata, è un sito UNESCO.",
+				"Secondo la tradizione Vlad l’Impalatore nacque a Sighișoara, intorno al 1431."
+			],
+			"de": [
+				"Benannt nach dem Fluss Mureș, dem Marisus der Römer.",
+				"Die Zitadelle von Sighișoara, einer mittelalterlichen Stadt, die noch bewohnt ist, ist eine UNESCO-Stätte.",
+				"Der Überlieferung nach wurde Vlad der Pfähler um 1431 in Sighișoara geboren."
+			]
+		}
+	},
+	"vaslui": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bacău",
+			"Galați",
+			"Iași",
+			"Neamț",
+			"Vrancea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Vaslui",
+			"nameDe": "Wassluy",
+			"nameIt": "Vaslui",
+			"population": 69225
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"The county is named for Vaslui, a town documented in 1375.",
+				"At Podul Înalt in 1475, Stephen the Great of Moldavia defeated a much larger Ottoman army.",
+				"An equestrian statue at Băcăoani was unveiled in 1975 to commemorate that victory."
+			],
+			"it": [
+				"La contea prende il nome da Vaslui, città attestata nel 1375.",
+				"A Podul Înalt, nel 1475, Stefano il Grande di Moldavia sconfisse un esercito ottomano molto più numeroso.",
+				"Una statua equestre a Băcăoani fu inaugurata nel 1975 per commemorare quella vittoria."
+			],
+			"de": [
+				"Der Kreis ist nach der 1375 urkundlich belegten Stadt Vaslui benannt.",
+				"Bei Podul Înalt besiegte Stefan der Große von der Moldau 1475 ein weit größeres osmanisches Heer.",
+				"Ein Reiterstandbild in Băcăoani wurde 1975 zur Erinnerung an diesen Sieg enthüllt."
+			]
+		}
+	},
+	"bacau": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Covasna",
+			"Harghita",
+			"Neamț",
+			"Vaslui",
+			"Vrancea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Bacău",
+			"nameDe": "Barchau",
+			"nameIt": "Bacău",
+			"population": 199668
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"The county takes its name from Bacău, a town attested in a trading charter of 1408.",
+				"Catholic Csángó communities in villages around Bacău preserve distinctive Hungarian dialects.",
+				"At Tescani, George Enescu completed his opera Oedip in the Rosetti-Tescanu family manor."
+			],
+			"it": [
+				"La contea prende il nome da Bacău, città attestata in un privilegio commerciale del 1408.",
+				"Le comunità cattoliche csángó dei villaggi intorno a Bacău conservano particolari dialetti ungheresi.",
+				"A Tescani George Enescu completò l’opera Oedip nella residenza della famiglia Rosetti-Tescanu."
+			],
+			"de": [
+				"Der Kreis ist nach Bacău benannt, einer in einer Handelsurkunde von 1408 belegten Stadt.",
+				"Katholische Tschango-Gemeinschaften in Dörfern um Bacău bewahren besondere ungarische Dialekte.",
+				"In Tescani vollendete George Enescu seine Oper Oedip im Herrenhaus der Familie Rosetti-Tescanu."
+			]
+		}
+	},
+	"arad": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Alba",
+			"Bihor",
+			"Hunedoara",
+			"Timiș"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Arad",
+			"nameDe": "Arad",
+			"nameIt": "Arad",
+			"population": 169065
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"The county’s name has medieval antecedents in the county recorded as Orod beside the Mureș.",
+				"Thirteen commanders of the Hungarian revolutionary army were executed at Arad on 6 October 1849.",
+				"Șiria’s Bohuș mansion houses a memorial collection devoted to the writer Ioan Slavici and the composer Emil Monția."
+			],
+			"it": [
+				"Il nome della contea ha precedenti medievali nel comitato attestato come Orod presso il Mureș.",
+				"Tredici comandanti dell’esercito rivoluzionario ungherese furono giustiziati ad Arad il 6 ottobre 1849.",
+				"La residenza Bohuș di Șiria ospita una collezione commemorativa dedicata allo scrittore Ioan Slavici e al compositore Emil Monția."
+			],
+			"de": [
+				"Der Kreisname hat mittelalterliche Vorläufer in der als Orod am Mureș belegten Grafschaft.",
+				"Dreizehn Befehlshaber der ungarischen Revolutionsarmee wurden am 6. Oktober 1849 in Arad hingerichtet.",
+				"Das Herrenhaus Bohuș in Șiria beherbergt eine Gedenksammlung zum Schriftsteller Ioan Slavici und zum Komponisten Emil Monția."
+			]
+		}
+	},
+	"alba": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Arad",
+			"Bihor",
+			"Cluj",
+			"Hunedoara",
+			"Mureș",
+			"Sibiu",
+			"Vâlcea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Alba Lulia",
+			"nameDe": "Alba Iulia",
+			"nameIt": "Alba Iulia",
+			"population": 66085
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for Alba Iulia, the \"white castle\" of Gyula, a Hungarian chieftain; the Romans called the place Apulum.",
+				"The union of Transylvania with Romania was proclaimed at Alba Iulia on 1 December 1918, now Romania’s national day.",
+				"The Roman gold mines of Roșia Montană, with galleries cut by hand, became a UNESCO site in 2021."
+			],
+			"it": [
+				"Prende il nome da Alba Iulia, il \"castello bianco\" di Gyula, un capo ungherese; i Romani chiamavano il luogo Apulum.",
+				"L’unione della Transilvania alla Romania fu proclamata ad Alba Iulia il 1º dicembre 1918, oggi festa nazionale romena.",
+				"Le miniere d’oro romane di Roșia Montană, con gallerie scavate a mano, sono diventate un sito UNESCO nel 2021."
+			],
+			"de": [
+				"Benannt nach Alba Iulia, der „weißen Burg“ des Gyula, eines ungarischen Häuptlings; die Römer nannten den Ort Apulum.",
+				"Die Vereinigung Siebenbürgens mit Rumänien wurde am 1. Dezember 1918 in Alba Iulia ausgerufen, heute Rumäniens Nationalfeiertag.",
+				"Die römischen Goldminen von Roșia Montană, mit von Hand gehauenen Stollen, wurden 2021 zur UNESCO-Stätte."
+			]
+		}
+	},
+	"covasna": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bacău",
+			"Brașov",
+			"Buzău",
+			"Harghita",
+			"Vrancea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sfintu-Gheorghe",
+			"nameDe": "Sankt Georgen",
+			"nameIt": "Sfântu Gheorghe",
+			"population": 60677
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for its spa town, a name probably from Slavic kvas, \"sour\", for its mineral waters.",
+				"Most of its people are Székely Hungarians.",
+				"Its mofettes, vents of natural carbon dioxide, are used in spa treatments."
+			],
+			"it": [
+				"Prende il nome dalla sua città termale, un nome che viene probabilmente dallo slavo kvas, \"acido\", per le sue acque minerali.",
+				"La maggior parte dei suoi abitanti è costituita da Siculi ungheresi.",
+				"Le sue mofete, esalazioni naturali di anidride carbonica, si usano nelle cure termali."
+			],
+			"de": [
+				"Nach seinem Kurort benannt, dessen Name wahrscheinlich vom slawischen kvas, „sauer“, kommt, was auf seine Mineralwässer zurückgeht.",
+				"Die meisten seiner Einwohner sind ungarische Szekler.",
+				"Seine Mofetten, Austrittsstellen von natürlichem Kohlendioxid, werden in Kurbehandlungen verwendet."
+			]
+		}
+	},
+	"sibiu": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Alba",
+			"Argeș",
+			"Brașov",
+			"Mureș",
+			"Vâlcea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sibiu",
+			"nameDe": "Hermannstadt",
+			"nameIt": "Sibiu",
+			"population": 155565
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Latin Cibinium, for the river Cibin; in German the town is Hermannstadt.",
+				"The Brukenthal Museum in Sibiu, opened in 1817, is one of the oldest museums in Europe.",
+				"In 2007 the town was a European Capital of Culture."
+			],
+			"it": [
+				"Dal latino Cibinium, per il fiume Cibin; in tedesco la città si chiama Hermannstadt.",
+				"Il Museo Brukenthal di Sibiu, aperto nel 1817, è uno dei più antichi musei d’Europa.",
+				"Nel 2007 la città fu Capitale europea della cultura."
+			],
+			"de": [
+				"Vom lateinischen Cibinium, nach dem Fluss Cibin; auf Deutsch heißt die Stadt Hermannstadt.",
+				"Das 1817 eröffnete Brukenthal-Museum in Sibiu ist eines der ältesten Museen Europas.",
+				"2007 war die Stadt Europäische Kulturhauptstadt."
+			]
+		}
+	},
+	"hunedoara": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Alba",
+			"Arad",
+			"Caraș-Severin",
+			"Gorj",
+			"Timiș",
+			"Vâlcea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Deva",
+			"nameDe": "Deva",
+			"nameIt": "Deva",
+			"population": 67802
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for Hunedoara, Hunyad in Hungarian, the town of the Hunyadi family.",
+				"Corvin Castle, rebuilt by John Hunyadi in the 15th century, is one of the largest Gothic castles in Europe.",
+				"Sarmizegetusa Regia, in the Orăștie Mountains, was the capital of the Dacians before the Roman conquest."
+			],
+			"it": [
+				"Prende il nome da Hunedoara, Hunyad in ungherese, la città della famiglia Hunyadi.",
+				"Il castello dei Corvino, ricostruito da Giovanni Hunyadi nel Quattrocento, è uno dei più grandi castelli gotici d’Europa.",
+				"Sarmizegetusa Regia, sui monti di Orăștie, era la capitale dei Daci prima della conquista romana."
+			],
+			"de": [
+				"Benannt nach Hunedoara, ungarisch Hunyad, der Stadt der Familie Hunyadi.",
+				"Schloss Corvin, im 15. Jahrhundert von Johann Hunyadi umgebaut, ist eine der größten gotischen Burgen Europas.",
+				"Sarmizegetusa Regia in den Orăștie-Bergen war die Hauptstadt der Daker vor der römischen Eroberung."
+			]
+		}
+	},
+	"brasov": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Argeș",
+			"Buzău",
+			"Covasna",
+			"Dâmbovița",
+			"Harghita",
+			"Mureș",
+			"Prahova",
+			"Sibiu"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Brașov",
+			"nameDe": "Brașov",
+			"nameIt": "Brașov",
+			"population": 311044
+		},
+		"peak": {
+			"name": "Moldoveanu",
+			"elevation": 2543
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for its city, a name whose origin is disputed.",
+				"Bran Castle is sold to visitors as Dracula’s castle, though there is no evidence that Vlad the Impaler ever lived there.",
+				"The Saxon villages of Prejmer and Viscri are UNESCO sites for their fortified churches; King Charles III owns a house in Viscri."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine discussa.",
+				"Il castello di Bran è presentato ai visitatori come il castello di Dracula, anche se non ci sono prove che Vlad l’Impalatore vi abbia mai abitato.",
+				"I villaggi sassoni di Prejmer e Viscri sono siti UNESCO per le loro chiese fortificate; re Carlo III possiede una casa a Viscri."
+			],
+			"de": [
+				"Nach seiner Stadt benannt, deren Name von umstrittener Herkunft ist.",
+				"Schloss Bran wird Besuchern als Draculas Schloss verkauft, obwohl es keinen Beleg dafür gibt, dass Vlad der Pfähler je dort lebte.",
+				"Die sächsischen Dörfer Prejmer und Viscri sind wegen ihrer Kirchenburgen UNESCO-Stätten; König Charles III. besitzt ein Haus in Viscri."
+			]
+		}
+	},
+	"vrancea": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bacău",
+			"Brăila",
+			"Buzău",
+			"Covasna",
+			"Galați",
+			"Vaslui"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Focșani",
+			"nameDe": "Fokschan",
+			"nameIt": "Focșani",
+			"population": 105112
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for the Vrancea Mountains, a name of uncertain origin.",
+				"Deep under its mountains lies the source of Romania’s strongest earthquakes, including the one of 1977.",
+				"At Mărășești, in 1917, the Romanian army stopped the German advance."
+			],
+			"it": [
+				"Prende il nome dai monti Vrancea, un nome di origine incerta.",
+				"Nelle profondità dei suoi monti si trova l’origine dei terremoti più forti della Romania, compreso quello del 1977.",
+				"A Mărășești, nel 1917, l’esercito romeno fermò l’avanzata tedesca."
+			],
+			"de": [
+				"Benannt nach dem Vrancea-Gebirge, einem Namen unsicherer Herkunft.",
+				"Tief unter seinen Bergen liegt der Ursprung der stärksten Erdbeben Rumäniens, darunter das von 1977.",
+				"Bei Mărășești hielt die rumänische Armee 1917 den deutschen Vormarsch auf."
+			]
+		}
+	},
+	"galati": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Brăila",
+			"Tulcea",
+			"Vaslui",
+			"Vrancea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Galați",
+			"nameDe": "Galatz",
+			"nameIt": "Galați",
+			"population": 311156
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"The county takes its name from Galați, also historically known in German as Galatz.",
+				"From 1856 the European Commission of the Danube, which regulated navigation on the lower river, had its headquarters at Galați.",
+				"Tecuci’s Teodor Cincu History Museum was founded in 1935."
+			],
+			"it": [
+				"La contea prende il nome da Galați, conosciuta storicamente anche con il nome tedesco Galatz.",
+				"Dal 1856 la Commissione europea del Danubio, che regolava la navigazione sul basso corso del fiume, ebbe sede a Galați.",
+				"Il Museo di storia Teodor Cincu di Tecuci fu fondato nel 1935."
+			],
+			"de": [
+				"Der Kreis ist nach Galați benannt, historisch auch unter dem deutschen Namen Galatz bekannt.",
+				"Ab 1856 hatte die Europäische Donaukommission, die die Schifffahrt auf dem unteren Fluss regelte, ihren Sitz in Galați.",
+				"Das Geschichtsmuseum Teodor Cincu in Tecuci wurde 1935 gegründet."
+			]
+		}
+	},
+	"timis": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Arad",
+			"Caraș-Severin",
+			"Hunedoara"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Timișoara",
+			"nameDe": "Timisoara",
+			"nameIt": "Timișoara",
+			"population": 315053
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for the river Timiș, the Tibiscus of the Romans.",
+				"Johnny Weissmuller, Olympic swimmer and screen Tarzan, was born in 1904 at Freidorf, now part of Timișoara.",
+				"Herta Müller, who won the Nobel Prize for Literature in 2009, was born in the village of Nițchidorf in 1953."
+			],
+			"it": [
+				"Prende il nome dal fiume Timiș, il Tibiscus dei Romani.",
+				"Johnny Weissmuller, nuotatore olimpico e Tarzan del cinema, nacque nel 1904 a Freidorf, oggi parte di Timișoara.",
+				"Herta Müller, premio Nobel per la letteratura nel 2009, nacque nel villaggio di Nițchidorf nel 1953."
+			],
+			"de": [
+				"Benannt nach dem Fluss Timiș, dem Tibiscus der Römer.",
+				"Johnny Weissmuller, Olympia-Schwimmer und Film-Tarzan, wurde 1904 in Freidorf geboren, das heute zu Timișoara gehört.",
+				"Herta Müller, die 2009 den Nobelpreis für Literatur erhielt, wurde 1953 im Dorf Nițchidorf geboren."
+			]
+		}
+	},
+	"buzau": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Brăila",
+			"Brașov",
+			"Covasna",
+			"Ialomița",
+			"Prahova",
+			"Vrancea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Buzău",
+			"nameDe": "Buzau",
+			"nameIt": "Buzău",
+			"population": 130954
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for the river Buzău, a name probably older than Romanian.",
+				"At Berca, small mud volcanoes bubble out of a bare grey landscape.",
+				"Amber is found around Colți, where a museum shows it."
+			],
+			"it": [
+				"Prende il nome dal fiume Buzău, un nome probabilmente più antico del romeno.",
+				"A Berca piccoli vulcani di fango gorgogliano in un paesaggio grigio e spoglio.",
+				"Intorno a Colți si trova l’ambra, che un museo del paese espone."
+			],
+			"de": [
+				"Benannt nach dem Fluss Buzău, einem Namen, der wahrscheinlich älter ist als das Rumänische.",
+				"Bei Berca blubbern kleine Schlammvulkane aus einer kahlen grauen Landschaft.",
+				"Bernstein wird um Colți gefunden, wo ein Museum ihn zeigt."
+			]
+		}
+	},
+	"braila": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Buzău",
+			"Constanța",
+			"Galați",
+			"Ialomița",
+			"Tulcea",
+			"Vrancea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Brăila",
+			"nameDe": "Brăila",
+			"nameIt": "Brăila",
+			"population": 213569
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The county takes its name from Brăila, known in Ottoman usage as İbrâil.",
+				"The Small Island of Brăila preserves Danube floodplain wetlands and is recognised as a Ramsar site.",
+				"Măxineni Monastery was founded by Matei Basarab in the 1630s as a strategically placed religious foundation."
+			],
+			"it": [
+				"La contea prende il nome da Brăila, chiamata İbrâil nell’uso ottomano.",
+				"La Piccola isola di Brăila conserva zone umide della pianura alluvionale del Danubio ed è riconosciuta come sito Ramsar.",
+				"Il monastero di Măxineni fu fondato da Matei Basarab negli anni Trenta del Seicento in una posizione strategica."
+			],
+			"de": [
+				"Der Kreis ist nach Brăila benannt, das im osmanischen Sprachgebrauch İbrâil hieß.",
+				"Die Kleine Insel von Brăila bewahrt Feuchtgebiete der Donauaue und ist als Ramsar-Gebiet anerkannt.",
+				"Das Kloster Măxineni wurde in den 1630er-Jahren von Matei Basarab an einem strategisch wichtigen Ort gegründet."
+			]
+		}
+	},
+	"caras-severin": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Gorj",
+			"Hunedoara",
+			"Mehedinți",
+			"Timiș"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Reșița",
+			"nameDe": "Reschitz",
+			"nameIt": "Reșița",
+			"population": 83324
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Named for the river Caraș and for Severin, an old Hungarian border province.",
+				"The ironworks of Reșița date from 1771, and in 1872 built the first steam locomotive made in what is now Romania.",
+				"The spa of Băile Herculane has been used since Roman times, and is named for Hercules."
+			],
+			"it": [
+				"Prende il nome dal fiume Caraș e da Severin, un’antica provincia di confine ungherese.",
+				"Le ferriere di Reșița risalgono al 1771, e nel 1872 vi fu costruita la prima locomotiva a vapore dell’attuale Romania.",
+				"Le terme di Băile Herculane sono in uso dall’epoca romana, e prendono il nome da Ercole."
+			],
+			"de": [
+				"Benannt nach dem Fluss Caraș und nach Severin, einer alten ungarischen Grenzprovinz.",
+				"Die Eisenwerke von Reșița stammen von 1771 und bauten 1872 die erste Dampflokomotive, die im heutigen Rumänien gebaut wurde.",
+				"Das Heilbad Băile Herculane wird seit der Römerzeit genutzt und ist nach Herkules benannt."
+			]
+		}
+	},
+	"prahova": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Brașov",
+			"Buzău",
+			"Dâmbovița",
+			"Ialomița",
+			"Ilfov"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ploiești",
+			"nameDe": "Ploiești",
+			"nameIt": "Ploiești",
+			"population": 232542
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for the river Prahova, a name probably Slavic.",
+				"Peleș Castle at Sinaia, built for King Carol I from 1873, was one of the first castles in Europe with electric light.",
+				"Sinaia is named for its monastery, founded in 1695 by a nobleman who had made the pilgrimage to Mount Sinai."
+			],
+			"it": [
+				"Prende il nome dal fiume Prahova, un nome probabilmente slavo.",
+				"Il castello di Peleș a Sinaia, costruito per re Carol I dal 1873, fu uno dei primi castelli d’Europa con la luce elettrica.",
+				"Sinaia prende il nome dal suo monastero, fondato nel 1695 da un nobile che era stato in pellegrinaggio sul monte Sinai."
+			],
+			"de": [
+				"Benannt nach dem Fluss Prahova, einem wahrscheinlich slawischen Namen.",
+				"Schloss Peleș in Sinaia, ab 1873 für König Karl I. gebaut, war eines der ersten Schlösser Europas mit elektrischem Licht.",
+				"Sinaia ist nach seinem Kloster benannt, 1695 von einem Adligen gegründet, der die Pilgerfahrt zum Berg Sinai unternommen hatte."
+			]
+		}
+	},
+	"tulcea": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Brăila",
+			"Constanța",
+			"Galați"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tulcea",
+			"nameDe": "Tulcea",
+			"nameIt": "Tulcea",
+			"population": 92475
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The town was the Roman Aegyssus; the origin of its modern name is uncertain.",
+				"The Danube Delta, most of which lies here, is a UNESCO site and one of the largest reed beds in the world.",
+				"The Lipovans, Russian Old Believers who fled persecution in the 18th century, still fish in the delta."
+			],
+			"it": [
+				"La città era la romana Aegyssus; l’origine del nome moderno è incerta.",
+				"Il delta del Danubio, che si trova in gran parte qui, è un sito UNESCO e uno dei più vasti canneti del mondo.",
+				"I Lipoveni, Vecchi credenti russi fuggiti dalle persecuzioni nel Settecento, pescano ancora nel delta."
+			],
+			"de": [
+				"Die Stadt war das römische Aegyssus; die Herkunft ihres heutigen Namens ist ungewiss.",
+				"Das Donaudelta, das größtenteils hier liegt, ist eine UNESCO-Stätte und eines der größten Schilfgebiete der Welt.",
+				"Die Lipowaner, russische Altgläubige, die im 18. Jahrhundert vor Verfolgung flohen, fischen noch heute im Delta."
+			]
+		}
+	},
+	"valcea": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Alba",
+			"Argeș",
+			"Dolj",
+			"Gorj",
+			"Hunedoara",
+			"Olt",
+			"Sibiu"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Rimnicu Vilcea",
+			"nameDe": "Râmnicu Vâlcea",
+			"nameIt": "Râmnicu Vâlcea",
+			"population": 107558
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"The origin of the name is uncertain.",
+				"Horezu Monastery is a UNESCO site, and the pottery of Horezu is on UNESCO’s list of intangible heritage.",
+				"Mircea the Elder, prince of Wallachia, was buried in 1418 at Cozia Monastery, which he had founded."
+			],
+			"it": [
+				"L’origine del nome è incerta.",
+				"Il monastero di Horezu è un sito UNESCO, e la ceramica di Horezu è nella lista UNESCO del patrimonio immateriale.",
+				"Mircea il Vecchio, principe di Valacchia, fu sepolto nel 1418 nel monastero di Cozia, da lui fondato."
+			],
+			"de": [
+				"Die Herkunft des Namens ist ungewiss.",
+				"Das Kloster Horezu ist eine UNESCO-Stätte, und die Töpferei von Horezu steht auf der UNESCO-Liste des immateriellen Erbes.",
+				"Mircea der Alte, Fürst der Walachei, wurde 1418 im Kloster Cozia begraben, das er gegründet hatte."
+			]
+		}
+	},
+	"arges": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Brașov",
+			"Dâmbovița",
+			"Olt",
+			"Sibiu",
+			"Teleorman",
+			"Vâlcea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Pitești",
+			"nameDe": "Pitești",
+			"nameIt": "Pitești",
+			"population": 171021
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for the river Argeș, perhaps the Ordessos of Herodotus.",
+				"By legend Master Manole, builder of the cathedral at Curtea de Argeș, walled his own wife into it so that it would stand.",
+				"Poienari, a fortress of Vlad the Impaler, is reached by some 1,480 steps."
+			],
+			"it": [
+				"Prende il nome dal fiume Argeș, forse l’Ordessos di Erodoto.",
+				"Secondo la leggenda Mastro Manole, costruttore della cattedrale di Curtea de Argeș, vi murò la propria moglie perché reggesse.",
+				"Poienari, una fortezza di Vlad l’Impalatore, si raggiunge con circa 1.480 gradini."
+			],
+			"de": [
+				"Benannt nach dem Fluss Argeș, vielleicht dem Ordessos des Herodot.",
+				"Der Legende nach mauerte Meister Manole, der Baumeister der Kathedrale von Curtea de Argeș, seine eigene Frau darin ein, damit sie stehen bleibe.",
+				"Zu Poienari, einer Festung Vlads des Pfählers, führen rund 1.480 Stufen."
+			]
+		}
+	},
+	"gorj": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Caraș-Severin",
+			"Dolj",
+			"Hunedoara",
+			"Mehedinți",
+			"Vâlcea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Târgu Jiu",
+			"nameDe": "Tergoschwyl",
+			"nameIt": "Târgu Jiu",
+			"population": 97179
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Probably \"the upper Jiu\", from a Slavic word for mountain, as Dolj is the lower.",
+				"Brâncuși’s Endless Column, Table of Silence and Gate of the Kiss, finished in 1938, stand in Târgu Jiu.",
+				"Tudor Vladimirescu, who led the rising of 1821 in Wallachia, was born in the village of Vladimir."
+			],
+			"it": [
+				"Probabilmente \"il Jiu alto\", da una parola slava per \"monte\", come il Dolj è quello basso.",
+				"La Colonna senza fine, la Tavola del silenzio e la Porta del bacio di Brâncuși, finite nel 1938, si trovano a Târgu Jiu.",
+				"Tudor Vladimirescu, che guidò la rivolta del 1821 in Valacchia, nacque nel villaggio di Vladimir."
+			],
+			"de": [
+				"Wahrscheinlich „der obere Jiu“, von einem slawischen Wort für Berg, wie Dolj der untere ist.",
+				"Brâncușis Endlose Säule, Tisch des Schweigens und Tor des Kusses, 1938 fertiggestellt, stehen in Târgu Jiu.",
+				"Tudor Vladimirescu, der den Aufstand von 1821 in der Walachei anführte, wurde im Dorf Vladimir geboren."
+			]
+		}
+	},
+	"dambovita": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Argeș",
+			"Brașov",
+			"Giurgiu",
+			"Ilfov",
+			"Prahova",
+			"Teleorman"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Târgoviște",
+			"nameDe": "Tergowisch",
+			"nameIt": "Târgoviște",
+			"population": 88435
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for the river Dâmbovița, probably from a Slavic word for oak.",
+				"Târgoviște was the capital of Wallachia for much of the 15th to 17th centuries.",
+				"Nicolae and Elena Ceaușescu were tried and shot at Târgoviște on 25 December 1989."
+			],
+			"it": [
+				"Prende il nome dal fiume Dâmbovița, probabilmente da una parola slava per \"quercia\".",
+				"Târgoviște fu la capitale della Valacchia per buona parte dei secoli dal XV al XVII.",
+				"Nicolae ed Elena Ceaușescu furono processati e fucilati a Târgoviște il 25 dicembre 1989."
+			],
+			"de": [
+				"Benannt nach dem Fluss Dâmbovița, wahrscheinlich von einem slawischen Wort für Eiche.",
+				"Târgoviște war vom 15. bis zum 17. Jahrhundert über weite Strecken die Hauptstadt der Walachei.",
+				"Nicolae und Elena Ceaușescu wurden am 25. Dezember 1989 in Târgoviște vor Gericht gestellt und erschossen."
+			]
+		}
+	},
+	"ialomita": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Brăila",
+			"Buzău",
+			"Călărași",
+			"Constanța",
+			"Ilfov",
+			"Prahova"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Slobozia",
+			"nameDe": "Slobozia",
+			"nameIt": "Slobozia",
+			"population": 52693
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The county is named after the Ialomița River, whose name is recorded in the older form Ialovnița.",
+				"In 1951 the communist regime deported tens of thousands of people from Romania’s western borderlands to the Bărăgan, including settlements in this county.",
+				"The National Museum of Agriculture at Slobozia preserves the history of farming and rural life."
+			],
+			"it": [
+				"La contea prende il nome dal fiume Ialomița, il cui nome è attestato nella forma antica Ialovnița.",
+				"Nel 1951 il regime comunista deportò decine di migliaia di persone dalle zone di frontiera occidentali della Romania nel Bărăgan, anche in insediamenti di questa contea.",
+				"Il Museo nazionale dell’agricoltura di Slobozia conserva la storia delle attività agricole e della vita rurale."
+			],
+			"de": [
+				"Der Kreis ist nach dem Fluss Ialomița benannt, dessen Name in der älteren Form Ialovnița belegt ist.",
+				"1951 deportierte das kommunistische Regime Zehntausende Menschen aus Rumäniens westlichen Grenzgebieten in den Bărăgan, auch in Siedlungen dieses Kreises.",
+				"Das Nationale Landwirtschaftsmuseum in Slobozia bewahrt die Geschichte des Ackerbaus und des ländlichen Lebens."
+			]
+		}
+	},
+	"mehedinti": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Caraș-Severin",
+			"Dolj",
+			"Gorj"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Drobeta-Turnu Severin",
+			"nameDe": "Turm Severin",
+			"nameIt": "Drobeta-Turnu Severin",
+			"population": 106578
+		},
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Probably named for Mehadia, an old fortress in the hills.",
+				"The Iron Gates dam, finished in 1972, drowned the island of Ada Kaleh and its Turkish town.",
+				"The face of Decebalus, the last Dacian king, was carved in the rock above the Danube between 1994 and 2004."
+			],
+			"it": [
+				"Probabilmente prende il nome da Mehadia, un’antica fortezza sulle colline.",
+				"La diga delle Porte di Ferro, terminata nel 1972, sommerse l’isola di Ada Kaleh e la sua cittadina turca.",
+				"Il volto di Decebalo, l’ultimo re dei Daci, fu scolpito nella roccia sopra il Danubio tra il 1994 e il 2004."
+			],
+			"de": [
+				"Wahrscheinlich nach Mehadia benannt, einer alten Festung in den Hügeln.",
+				"Der 1972 fertiggestellte Eisernes-Tor-Damm versenkte die Insel Ada Kaleh und ihre türkische Stadt.",
+				"Das Gesicht des Decebalus, des letzten Dakerkönigs, wurde zwischen 1994 und 2004 in den Fels über der Donau gemeißelt."
+			]
+		}
+	},
+	"ilfov": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bucharest",
+			"Călărași",
+			"Dâmbovița",
+			"Giurgiu",
+			"Ialomița",
+			"Prahova"
+		],
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for the small river Ilfov.",
+				"By tradition Vlad the Impaler is buried in the monastery on the island of Snagov.",
+				"Mogoșoaia Palace, built in 1702 for Prince Constantin Brâncoveanu, is a model of the style named after him."
+			],
+			"it": [
+				"Prende il nome dal piccolo fiume Ilfov.",
+				"Secondo la tradizione Vlad l’Impalatore è sepolto nel monastero sull’isola di Snagov.",
+				"Il palazzo di Mogoșoaia, costruito per il principe Constantin Brâncoveanu nel 1702, è un esempio dello stile che porta il suo nome."
+			],
+			"de": [
+				"Benannt nach dem kleinen Fluss Ilfov.",
+				"Der Überlieferung nach ist Vlad der Pfähler im Kloster auf der Insel Snagov begraben.",
+				"Der Palast von Mogoșoaia, 1702 für Fürst Constantin Brâncoveanu gebaut, ist ein Musterbeispiel des nach ihm benannten Stils."
+			]
+		}
+	},
+	"bucharest": {
+		"kind": "region",
+		"type": "City",
+		"borders": [
+			"Ilfov"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Bucharest",
+			"nameDe": "Bukarest",
+			"nameIt": "Bucarest",
+			"population": 1942000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Its name is linked by legend to a shepherd, Bucur, and by others to bucurie, \"joy\".",
+				"The capital is a municipality with the rank of a county, divided into six numbered sectors.",
+				"The Palace of the Parliament, begun under Ceaușescu in 1984, is one of the largest buildings in the world."
+			],
+			"it": [
+				"Il suo nome è legato dalla leggenda a un pastore, Bucur, e da altri a bucurie, \"gioia\".",
+				"La capitale è un municipio con rango di contea, diviso in sei settori numerati.",
+				"Il Palazzo del Parlamento, iniziato sotto Ceaușescu nel 1984, è uno degli edifici più grandi del mondo."
+			],
+			"de": [
+				"Sein Name wird der Legende nach mit einem Hirten, Bucur, in Verbindung gebracht, von anderen mit bucurie, „Freude“.",
+				"Die Hauptstadt ist eine Gemeinde mit dem Rang eines Kreises, gegliedert in sechs nummerierte Sektoren.",
+				"Der Parlamentspalast, unter Ceaușescu 1984 begonnen, ist eines der größten Gebäude der Welt."
+			]
+		}
+	},
+	"olt": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Argeș",
+			"Dolj",
+			"Teleorman",
+			"Vâlcea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Slatina",
+			"nameDe": "Slatina",
+			"nameIt": "Slatina",
+			"population": 78988
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"The county is named for the Olt River, known in antiquity as Alutus.",
+				"The Roman town of Romula lies beneath and around today’s village of Reșca, where archaeologists have investigated pottery workshops.",
+				"Constantin Brâncoveanu rebuilt the main church of Brâncoveni Monastery in 1699 as a burial place for his ancestors."
+			],
+			"it": [
+				"La contea prende il nome dal fiume Olt, conosciuto nell’antichità come Alutus.",
+				"La città romana di Romula si trova sotto e intorno all’odierno villaggio di Reșca, dove gli archeologi hanno studiato laboratori di ceramica.",
+				"Constantin Brâncoveanu ricostruì nel 1699 la chiesa principale del monastero di Brâncoveni come luogo di sepoltura per i suoi antenati."
+			],
+			"de": [
+				"Der Kreis ist nach dem Fluss Olt benannt, der in der Antike Alutus hieß.",
+				"Die römische Stadt Romula liegt unter und um das heutige Dorf Reșca, wo Archäologen Keramikwerkstätten untersucht haben.",
+				"Constantin Brâncoveanu ließ 1699 die Hauptkirche des Klosters Brâncoveni als Grablege für seine Vorfahren neu errichten."
+			]
+		}
+	},
+	"calarasi": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Constanța",
+			"Giurgiu",
+			"Ialomița",
+			"Ilfov"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Călărași",
+			"nameDe": "Călărași",
+			"nameIt": "Călărași",
+			"population": 73224
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The county takes its name from Călărași, a town named after mounted couriers once stationed there.",
+				"The Copper Age Gumelnița culture is named after a settlement mound near Oltenița.",
+				"Gumelnița potters made graphite-painted vessels, represented in Oltenița’s museum."
+			],
+			"it": [
+				"La contea prende il nome da Călărași, città chiamata così per i corrieri a cavallo un tempo di stanza sul posto.",
+				"La cultura di Gumelnița dell’età del rame prende il nome da un tumulo abitativo vicino a Oltenița.",
+				"I ceramisti della cultura Gumelnița produssero vasi dipinti a grafite, rappresentati nel museo di Oltenița."
+			],
+			"de": [
+				"Der Kreis ist nach Călărași benannt, dessen Name auf einst dort stationierte berittene Boten zurückgeht.",
+				"Die Gumelnița-Kultur der Kupferzeit ist nach einem Siedlungshügel bei Oltenița benannt.",
+				"Die Töpfer der Gumelnița-Kultur stellten graphitbemalte Gefäße her, die im Museum von Oltenița vertreten sind."
+			]
+		}
+	},
+	"constanta": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Brăila",
+			"Călărași",
+			"Ialomița",
+			"Tulcea"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Constanța",
+			"nameDe": "Konstanza",
+			"nameIt": "Costanza",
+			"population": 303399
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Most of Romania’s share of Dobruja, a name that comes from Dobrotitsa, a 14th-century ruler.",
+				"Histria, founded by Greek settlers around 630 BC, is the oldest town in Romania.",
+				"The Tropaeum Traiani at Adamclisi celebrates Trajan’s victory over the Dacians, in 109."
+			],
+			"it": [
+				"La maggior parte della Dobrugia romena, un nome che viene da Dobrotica, un signore del Trecento.",
+				"Histria, fondata da coloni greci intorno al 630 a.C., è la città più antica della Romania.",
+				"Il Tropaeum Traiani di Adamclisi celebra la vittoria di Traiano sui Daci, nel 109."
+			],
+			"de": [
+				"Der größte Teil von Rumäniens Anteil an der Dobrudscha, ein Name, der von Dobrotitsa, einem Herrscher des 14. Jahrhunderts, stammt.",
+				"Histria, um 630 v. Chr. von griechischen Siedlern gegründet, ist die älteste Stadt Rumäniens.",
+				"Das Tropaeum Traiani bei Adamclisi feiert Trajans Sieg über die Daker im Jahr 109."
+			]
+		}
+	},
+	"dolj": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Gorj",
+			"Mehedinți",
+			"Olt",
+			"Vâlcea"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Craiova",
+			"nameDe": "Krajowa",
+			"nameIt": "Craiova",
+			"population": 304142
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Dolj means the lower Jiu, a name formed from a Slavic word for lower and the river’s name.",
+				"Craiova was for centuries the seat of the Great Ban, who governed Oltenia for the princes of Wallachia.",
+				"The art museum in Craiova’s Jean Mihail Palace displays sculptures by Constantin Brâncuși."
+			],
+			"it": [
+				"Dolj significa il basso Jiu, nome formato da una parola slava per basso e dal nome del fiume.",
+				"Craiova fu per secoli la sede del Gran Bano, che governava l’Oltenia per i principi di Valacchia.",
+				"Il museo d’arte nel Palazzo Jean Mihail di Craiova espone sculture di Constantin Brâncuși."
+			],
+			"de": [
+				"Dolj bedeutet unterer Jiu und verbindet ein slawisches Wort für unten mit dem Flussnamen.",
+				"Craiova war jahrhundertelang der Sitz des Großbans, der Oltenien für die Fürsten der Walachei verwaltete.",
+				"Das Kunstmuseum im Jean-Mihail-Palast in Craiova zeigt Skulpturen von Constantin Brâncuși."
+			]
+		}
+	},
+	"giurgiu": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Călărași",
+			"Dâmbovița",
+			"Ilfov",
+			"Teleorman"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Giurgiu",
+			"nameDe": "Giurgiu",
+			"nameIt": "Giurgiu",
+			"population": 69067
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"The county takes its name from Giurgiu, a name recorded in Mircea the Elder’s alliance treaty with Poland in 1403.",
+				"The first railway built within the Romanian state’s borders at the time linked Bucharest with Giurgiu in 1869.",
+				"Comana Monastery was founded by Vlad the Impaler in 1461 on an island surrounded by marshes."
+			],
+			"it": [
+				"La contea prende il nome da Giurgiu, nome attestato nel trattato di alleanza concluso da Mircea il Vecchio con la Polonia nel 1403.",
+				"La prima ferrovia costruita entro i confini dello stato romeno dell’epoca collegò Bucarest a Giurgiu nel 1869.",
+				"Il monastero di Comana fu fondato da Vlad l’Impalatore nel 1461 su un’isola circondata da paludi."
+			],
+			"de": [
+				"Der Kreis ist nach Giurgiu benannt, einem im Bündnisvertrag Mirceas des Alten mit Polen von 1403 belegten Namen.",
+				"Die erste Eisenbahn innerhalb der damaligen Grenzen des rumänischen Staates verband 1869 Bukarest mit Giurgiu.",
+				"Das Kloster Comana wurde 1461 von Vlad dem Pfähler auf einer von Sümpfen umgebenen Insel gegründet."
+			]
+		}
+	},
+	"teleorman": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Argeș",
+			"Dâmbovița",
+			"Giurgiu",
+			"Olt"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Alexandria",
+			"nameDe": "Alexandria",
+			"nameIt": "Alexandria",
+			"population": 49346
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Turkic deli orman, \"mad forest\", for the dense woods that once covered it.",
+				"Its county town, Alexandria, was founded in 1834 and named for Prince Alexandru Ghica.",
+				"In 1877 the Russian army crossed the Danube at Zimnicea to fight the Ottomans."
+			],
+			"it": [
+				"Dal turco deli orman, \"foresta pazza\", per i fitti boschi che un tempo la coprivano.",
+				"Il suo capoluogo, Alexandria, fu fondato nel 1834 e prende il nome dal principe Alexandru Ghica.",
+				"Nel 1877 l’esercito russo attraversò il Danubio a Zimnicea per combattere gli Ottomani."
+			],
+			"de": [
+				"Vom türkischen deli orman, „verrückter Wald“, nach den dichten Wäldern, die es einst bedeckten.",
+				"Seine Kreisstadt Alexandria wurde 1834 gegründet und nach Fürst Alexandru Ghica benannt.",
+				"1877 überquerte die russische Armee bei Zimnicea die Donau, um gegen die Osmanen zu kämpfen."
+			]
+		}
+	}
+}

@@ -1,0 +1,250 @@
+{
+	"antwerpen": {
+		"kind": "city",
+		"population": 920000,
+		"populationRank": 2,
+		"population1950": 759000,
+		"region": "Antwerp",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Legend says the name means \"hand-throwing\", for a giant’s cut-off hand; it more probably means \"at the wharf\".",
+				"Most of the world’s rough diamonds pass through its trade.",
+				"Rubens lived and painted here."
+			],
+			"it": [
+				"La leggenda dice che il nome significhi \"lancio della mano\", per la mano mozzata di un gigante; più probabilmente vuol dire \"presso l’approdo\".",
+				"La maggior parte dei diamanti grezzi del mondo passa per il suo mercato.",
+				"Qui visse e dipinse Rubens."
+			],
+			"de": [
+				"Der Legende nach bedeutet der Name „Handwerfen“, nach der abgeschlagenen Hand eines Riesen; wahrscheinlicher heißt er „am Kai“.",
+				"Der größte Teil der Rohdiamanten der Welt läuft durch ihren Handel.",
+				"Rubens lebte und malte hier."
+			]
+		}
+	},
+	"brugge": {
+		"kind": "city",
+		"population": 146469,
+		"populationRank": 6,
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from an old Norse word for a landing stage.",
+				"In the 15th century one of the richest trading towns of northern Europe, until its channel to the sea silted up.",
+				"Its medieval centre is a UNESCO site."
+			],
+			"it": [
+				"Probabilmente da un’antica parola norrena per un approdo.",
+				"Nel Quattrocento una delle città mercantili più ricche del nord Europa, finché il suo canale verso il mare non si insabbiò.",
+				"Il suo centro medievale è un sito UNESCO."
+			],
+			"de": [
+				"Wahrscheinlich von einem altnordischen Wort für eine Landungsbrücke.",
+				"Im 15. Jahrhundert eine der reichsten Handelsstädte Nordeuropas, bis ihr Kanal zum Meer versandete.",
+				"Ihr mittelalterliches Zentrum ist UNESCO-Welterbe."
+			]
+		}
+	},
+	"gent": {
+		"kind": "city",
+		"population": 444336,
+		"populationRank": 4,
+		"region": "East Flanders",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From a Celtic word for a meeting of rivers, here the Scheldt and the Lys.",
+				"The emperor Charles V was born here in 1500.",
+				"The Ghent Altarpiece of the Van Eyck brothers, finished in 1432, is in its cathedral."
+			],
+			"it": [
+				"Da una parola celtica per la confluenza di due fiumi, qui la Schelda e la Lys.",
+				"Qui nacque l’imperatore Carlo V, nel 1500.",
+				"Il Polittico di Gand dei fratelli Van Eyck, terminato nel 1432, è nella sua cattedrale."
+			],
+			"de": [
+				"Von einem keltischen Wort für einen Zusammenfluss, hier von Schelde und Leie.",
+				"Kaiser Karl V. wurde hier 1500 geboren.",
+				"Der Genter Altar der Brüder van Eyck, 1432 vollendet, steht in ihrer Kathedrale."
+			]
+		}
+	},
+	"hasselt": {
+		"kind": "city",
+		"population": 69222,
+		"populationRank": 9,
+		"region": "Limburg",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Hasselt’s name comes from a word for hazel trees and refers to a place where they grow.",
+				"Hasselt’s Japanese Garden was created through the city’s friendship with Itami in Japan and opened in 1992.",
+				"Hasselt’s Jenever Museum occupies a former distillery and preserves working nineteenth-century distilling equipment."
+			],
+			"it": [
+				"Il nome Hasselt deriva da una parola che indica i noccioli e si riferisce a un luogo in cui crescono.",
+				"Il giardino giapponese di Hasselt nacque dall’amicizia della città con Itami, in Giappone, e aprì nel 1992.",
+				"Il Museo del jenever di Hasselt occupa un’ex distilleria e conserva attrezzature ottocentesche per la distillazione ancora funzionanti."
+			],
+			"de": [
+				"Hasselts Name geht auf ein Wort für Haselsträucher zurück und bezeichnet einen Ort, an dem sie wachsen.",
+				"Der Japanische Garten in Hasselt entstand durch die Freundschaft der Stadt mit Itami in Japan und wurde 1992 eröffnet.",
+				"Das Jenevermuseum in Hasselt befindet sich in einer ehemaligen Brennerei und bewahrt funktionsfähige Destillationsgeräte aus dem 19. Jahrhundert."
+			]
+		}
+	},
+	"brussels": {
+		"kind": "city",
+		"population": 1743000,
+		"populationRank": 1,
+		"population1950": 1415000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From Bruocsella, \"settlement in the marsh\".",
+				"The main institutions of the European Union and the headquarters of NATO are here.",
+				"The Manneken Pis, a fountain statue of a small boy, has more than a thousand costumes."
+			],
+			"it": [
+				"Da Bruocsella, \"insediamento nella palude\".",
+				"Qui hanno sede le principali istituzioni dell’Unione europea e il quartier generale della NATO.",
+				"Il Manneken Pis, la statua di una fontana a forma di bambino, ha più di mille costumi."
+			],
+			"de": [
+				"Von Bruocsella, „Siedlung im Sumpf“.",
+				"Die wichtigsten Institutionen der Europäischen Union und das Hauptquartier der NATO sind hier.",
+				"Das Manneken Pis, eine Brunnenfigur eines kleinen Jungen, besitzt mehr als tausend Kostüme."
+			]
+		}
+	},
+	"liege": {
+		"kind": "city",
+		"population": 749110,
+		"populationRank": 3,
+		"region": "Liege",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Liège appears under the Latin name Leodium on historical city views.",
+				"Liège was the capital of a prince-bishopric founded in 980 that lasted for more than eight centuries.",
+				"Georges Simenon, the creator of Maigret, was born in Liège in 1903."
+			],
+			"it": [
+				"Liège compare con il nome latino Leodium nelle vedute storiche della città.",
+				"Liège fu la capitale di un principato vescovile fondato nel 980 e durato oltre otto secoli.",
+				"Georges Simenon, il creatore di Maigret, nacque a Liège nel 1903."
+			],
+			"de": [
+				"Liège erscheint auf historischen Stadtansichten unter dem lateinischen Namen Leodium.",
+				"Liège war die Hauptstadt eines 980 gegründeten Fürstbistums, das mehr als acht Jahrhunderte bestand.",
+				"Georges Simenon, der Schöpfer von Maigret, wurde 1903 in Liège geboren."
+			]
+		}
+	},
+	"namur": {
+		"kind": "city",
+		"population": 106284,
+		"populationRank": 7,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Namur was also written Namurcum in historical Latin texts.",
+				"Vauban strengthened Namur’s citadel during the French occupation following the siege of 1692.",
+				"Namur’s Félicien Rops Museum presents the artist’s caricatures, prints and connections with the literary world."
+			],
+			"it": [
+				"Nei testi latini storici Namur era indicata anche come Namurcum.",
+				"Vauban rafforzò la cittadella di Namur durante l’occupazione francese seguita all’assedio del 1692.",
+				"Il Museo Félicien Rops di Namur presenta le caricature e le stampe dell’artista e i suoi legami con il mondo letterario."
+			],
+			"de": [
+				"In historischen lateinischen Texten wurde Namur auch Namurcum geschrieben.",
+				"Vauban verstärkte die Zitadelle von Namur während der französischen Besetzung nach der Belagerung von 1692.",
+				"Das Félicien-Rops-Museum in Namur zeigt Karikaturen und Druckgrafiken des Künstlers sowie seine Verbindungen zur Literatur."
+			]
+		}
+	},
+	"mons": {
+		"kind": "city",
+		"population": 91277,
+		"populationRank": 8,
+		"region": "Hainaut",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Mons takes its name from the Latin word for a hill.",
+				"Mons’s Baroque belfry was included in the UNESCO World Heritage listing of belfries in 1999.",
+				"Mons’s Doudou festivities include the Lumeçon, a dramatic combat between Saint George and a dragon."
+			],
+			"it": [
+				"Mons prende il nome dalla parola latina che indica una collina.",
+				"Il campanile civico barocco di Mons fu incluso nel patrimonio mondiale UNESCO dei campanili civici nel 1999.",
+				"I festeggiamenti del Doudou di Mons comprendono il Lumeçon, una rappresentazione del combattimento fra san Giorgio e un drago."
+			],
+			"de": [
+				"Mons ist nach dem lateinischen Wort für einen Hügel benannt.",
+				"Der barocke Belfried von Mons wurde 1999 in die UNESCO-Welterbeliste der Belfriede aufgenommen.",
+				"Zu den Doudou-Feierlichkeiten in Mons gehört der Lumeçon, ein inszenierter Kampf zwischen dem heiligen Georg und einem Drachen."
+			]
+		}
+	},
+	"charleroi": {
+		"kind": "city",
+		"population": 345367,
+		"populationRank": 5,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Charleroi was named in 1666 for King Charles II of Spain.",
+				"The comic magazine Spirou was launched by Jean Dupuis in Marcinelle, now part of Charleroi, in 1938.",
+				"The 1956 fire at Charleroi’s Bois du Cazier coal mine killed 262 miners of twelve nationalities."
+			],
+			"it": [
+				"Charleroi fu chiamata così nel 1666 in onore del re Carlo II di Spagna.",
+				"La rivista di fumetti Spirou fu lanciata da Jean Dupuis nel 1938 a Marcinelle, oggi parte di Charleroi.",
+				"L’incendio del 1956 nella miniera di carbone Bois du Cazier di Charleroi causò la morte di 262 minatori di dodici nazionalità."
+			],
+			"de": [
+				"Charleroi wurde 1666 nach König Karl II. von Spanien benannt.",
+				"Das Comicmagazin Spirou wurde 1938 von Jean Dupuis in Marcinelle gegründet, das heute zu Charleroi gehört.",
+				"Beim Brand im Kohlebergwerk Bois du Cazier in Charleroi starben 1956 insgesamt 262 Bergleute aus zwölf Nationen."
+			]
+		}
+	},
+	"arlon": {
+		"kind": "city",
+		"population": 26179,
+		"populationRank": 10,
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Arlon was known in Roman times as Orolaunum.",
+				"Arlon’s Archaeological Museum preserves carved stones from Roman funerary monuments and civic buildings.",
+				"Archaeologists discovered part of Arlon’s Roman defensive wall in 2009 and identified an image of Jupiter in its tower foundations in 2010."
+			],
+			"it": [
+				"In epoca romana Arlon era conosciuta come Orolaunum.",
+				"Il Museo archeologico di Arlon conserva pietre scolpite provenienti da monumenti funerari ed edifici civili romani.",
+				"Nel 2009 gli archeologi scoprirono parte delle mura difensive romane di Arlon e nel 2010 identificarono un’immagine di Giove nelle fondamenta di una torre."
+			],
+			"de": [
+				"In römischer Zeit war Arlon als Orolaunum bekannt.",
+				"Das Archäologische Museum von Arlon bewahrt bearbeitete Steine römischer Grabmäler und öffentlicher Gebäude.",
+				"Archäologen entdeckten 2009 einen Teil der römischen Stadtmauer von Arlon und identifizierten 2010 ein Jupiterbild im Fundament eines Turms."
+			]
+		}
+	}
+}

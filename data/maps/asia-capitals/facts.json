@@ -1,0 +1,1230 @@
+{
+	"astana": {
+		"kind": "city",
+		"population": 345604,
+		"populationRank": 41,
+		"region": "Aqmola",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Capital\" in Kazakh; it replaced Almaty in 1997 and has changed its name four times since the Soviet era.",
+				"Its Bayterek tower is meant to be a tree holding a golden egg.",
+				"It is one of the coldest capitals in the world."
+			],
+			"it": [
+				"\"Capitale\" in kazako; prese il posto di Almaty nel 1997 e dall’epoca sovietica ha cambiato nome quattro volte.",
+				"La sua torre Bayterek vuole essere un albero che regge un uovo d’oro.",
+				"È una delle capitali più fredde del mondo."
+			],
+			"de": [
+				"„Hauptstadt“ auf Kasachisch; sie löste 1997 Almaty ab und hat seit der Sowjetzeit viermal ihren Namen gewechselt.",
+				"Ihr Turm Baiterek soll einen Baum darstellen, der ein goldenes Ei hält.",
+				"Sie ist eine der kältesten Hauptstädte der Welt."
+			]
+		}
+	},
+	"ulaanbaatar": {
+		"kind": "city",
+		"population": 885000,
+		"populationRank": 33,
+		"population1950": 70000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Red hero\", a name given in 1924.",
+				"The coldest national capital in the world, by average temperature.",
+				"It began as a moving monastery town, and settled here only in 1778."
+			],
+			"it": [
+				"\"Eroe rosso\", un nome dato nel 1924.",
+				"La capitale nazionale più fredda del mondo, per temperatura media.",
+				"Nacque come città-monastero itinerante, e si stabilì qui solo nel 1778."
+			],
+			"de": [
+				"„Roter Held“, ein 1924 vergebener Name.",
+				"Die kälteste Hauptstadt der Welt, gemessen an der Durchschnittstemperatur.",
+				"Sie entstand als wandernde Klosterstadt und ließ sich erst 1778 hier nieder."
+			]
+		}
+	},
+	"bishkek": {
+		"kind": "city",
+		"population": 837000,
+		"populationRank": 34,
+		"population1950": 150000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"In Soviet times, from 1926 to 1991, it was called Frunze, after a Red Army commander born here.",
+				"The Tian Shan mountains rise to the south, in sight of the city.",
+				"A statue of Manas, hero of the Kyrgyz epic, stands on its main square."
+			],
+			"it": [
+				"In epoca sovietica, dal 1926 al 1991, si chiamava Frunze, da un comandante dell’Armata rossa nato qui.",
+				"A sud si alzano i monti del Tian Shan, in vista della città.",
+				"Nella sua piazza principale c’è una statua di Manas, l’eroe dell’epopea kirghisa."
+			],
+			"de": [
+				"In sowjetischer Zeit, von 1926 bis 1991, hieß sie Frunse, nach einem hier geborenen Kommandeur der Roten Armee.",
+				"Das Tian-Shan-Gebirge erhebt sich im Süden, in Sichtweite der Stadt.",
+				"Eine Statue des Manas, des Helden des kirgisischen Epos, steht auf ihrem Hauptplatz."
+			]
+		}
+	},
+	"tbilisi": {
+		"kind": "city",
+		"population": 1100000,
+		"populationRank": 27,
+		"population1950": 612000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From tbili, \"warm\", for its sulphur springs.",
+				"By legend King Vakhtang founded it after his falcon fell into a hot spring while hunting.",
+				"Its old town mixes Georgian churches, a mosque and Persian-style bathhouses."
+			],
+			"it": [
+				"Da tbili, \"caldo\", per le sue sorgenti sulfuree.",
+				"Secondo la leggenda il re Vakhtang la fondò dopo che il suo falco cadde in una sorgente calda durante una caccia.",
+				"La sua città vecchia mescola chiese georgiane, una moschea e bagni in stile persiano."
+			],
+			"de": [
+				"Von tbili, „warm“, nach ihren Schwefelquellen.",
+				"Der Legende nach gründete sie König Wachtang, nachdem sein Falke auf der Jagd in eine heiße Quelle gefallen war.",
+				"Ihre Altstadt vereint georgische Kirchen, eine Moschee und Badehäuser im persischen Stil."
+			]
+		}
+	},
+	"tashkent": {
+		"kind": "city",
+		"population": 2184000,
+		"populationRank": 18,
+		"population1950": 755000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Stone city\".",
+				"Much of it was rebuilt after an earthquake in 1966.",
+				"Its metro, opened in 1977, was the first in Central Asia."
+			],
+			"it": [
+				"\"Città di pietra\".",
+				"Gran parte fu ricostruita dopo un terremoto nel 1966.",
+				"La sua metropolitana, aperta nel 1977, fu la prima dell’Asia centrale."
+			],
+			"de": [
+				"„Steinstadt“.",
+				"Ein großer Teil der Stadt wurde nach einem Erdbeben 1966 wiederaufgebaut.",
+				"Ihre 1977 eröffnete U-Bahn war die erste Zentralasiens."
+			]
+		}
+	},
+	"baku": {
+		"kind": "city",
+		"population": 2122300,
+		"populationRank": 19,
+		"population1950": 897000,
+		"region": "Baki",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"The name may come from a Persian phrase for \"wind-pounded city\".",
+				"Its walled old city, with the Maiden Tower, is a UNESCO site.",
+				"At about 28 m below sea level, it is the lowest capital in the world."
+			],
+			"it": [
+				"Il nome potrebbe venire da un’espressione persiana per \"città battuta dal vento\".",
+				"La sua città vecchia fortificata, con la Torre della Vergine, è un sito UNESCO.",
+				"A circa 28 m sotto il livello del mare è la capitale più bassa del mondo."
+			],
+			"de": [
+				"Der Name kommt möglicherweise von einer persischen Wendung für „vom Wind gepeitschte Stadt“.",
+				"Die ummauerte Altstadt mit dem Jungfrauenturm ist ein UNESCO-Welterbe.",
+				"Mit etwa 28 m unter dem Meeresspiegel ist Baku die tiefstgelegene Hauptstadt der Welt."
+			]
+		}
+	},
+	"yerevan": {
+		"kind": "city",
+		"population": 1102000,
+		"populationRank": 26,
+		"population1950": 341000,
+		"region": "Erevan",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"It began as the fortress of Erebuni in 782 BC, 29 years before Rome by the traditional date.",
+				"Much of it is built of pink volcanic stone, which is why it is called the pink city.",
+				"Its Matenadaran keeps one of the richest collections of medieval manuscripts in the world."
+			],
+			"it": [
+				"Nacque come fortezza di Erebuni nel 782 a.C., 29 anni prima di Roma secondo la data tradizionale.",
+				"Gran parte è costruita in pietra vulcanica rosa, per questo è chiamata la città rosa.",
+				"Il suo Matenadaran custodisce una delle raccolte di manoscritti medievali più ricche del mondo."
+			],
+			"de": [
+				"Jerewan entstand 782 v. Chr. als Festung Erebuni, 29 Jahre vor Rom nach dem traditionellen Datum.",
+				"Ein großer Teil der Stadt ist aus rosa Vulkanstein gebaut, weshalb sie die rosa Stadt genannt wird.",
+				"Das Matenadaran bewahrt eine der reichsten Sammlungen mittelalterlicher Handschriften der Welt."
+			]
+		}
+	},
+	"ankara": {
+		"kind": "city",
+		"population": 3716000,
+		"populationRank": 14,
+		"population1950": 281000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Ancyra, Greek for \"anchor\" — the Galatians or the Phrygians are said to have found one here, far from any sea.",
+				"Atatürk made it the capital in 1923 over Istanbul, deliberately choosing a small Anatolian town of 30,000 people.",
+				"The Angora goat, cat and rabbit are all named after it, and its mohair was a protected Ottoman export."
+			],
+			"it": [
+				"Da Ancyra, che in greco vuol dire \"àncora\": si dice che i Galati o i Frigi ne avessero trovata una qui, lontano da ogni mare.",
+				"Atatürk ne fece la capitale nel 1923 al posto di Istanbul, scegliendo di proposito una piccola città anatolica di 30.000 abitanti.",
+				"La capra, il gatto e il coniglio d’Angora prendono tutti il nome da qui, e il suo mohair era un’esportazione ottomana protetta."
+			],
+			"de": [
+				"Von Ancyra, griechisch für „Anker“ – die Galater oder die Phryger sollen hier einen gefunden haben, weit von jedem Meer.",
+				"Atatürk machte sie 1923 gegenüber Istanbul zur Hauptstadt und wählte bewusst eine kleine anatolische Stadt mit 30.000 Einwohnern.",
+				"Die Angoraziege, -katze und das Angorakaninchen sind alle nach ihr benannt, und ihr Mohair war ein geschützter osmanischer Exportartikel."
+			]
+		}
+	},
+	"beijing": {
+		"kind": "city",
+		"population": 11106000,
+		"populationRank": 3,
+		"population1950": 4331000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Northern capital\" — bei north, jing capital. Nanjing is the southern one, with the same second character.",
+				"It has been the capital, on and off, since Kublai Khan made it one in 1272.",
+				"The Forbidden City has 980 buildings and was closed to ordinary people for nearly 500 years."
+			],
+			"it": [
+				"\"Capitale del nord\": bei nord, jing capitale. Nanchino è quella del sud, con lo stesso secondo carattere.",
+				"È capitale, a fasi alterne, da quando Kublai Khan la rese tale nel 1272.",
+				"La Città Proibita conta 980 edifici e per quasi 500 anni restò chiusa alla gente comune."
+			],
+			"de": [
+				"„Nördliche Hauptstadt“ – bei Norden, jing Hauptstadt. Nanjing ist die südliche, mit demselben zweiten Zeichen.",
+				"Sie ist, mit Unterbrechungen, seit 1272 die Hauptstadt, als Kublai Khan sie dazu machte.",
+				"Die Verbotene Stadt hat 980 Gebäude und war für gewöhnliche Menschen fast 500 Jahre lang gesperrt."
+			]
+		}
+	},
+	"pyongyang": {
+		"kind": "city",
+		"population": 3300000,
+		"populationRank": 15,
+		"population1950": 516000,
+		"region": "P'yongyang",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Flat land\", on the plain of the Taedong river.",
+				"Its Juche Tower, 170 m high, was finished in 1982.",
+				"Only people approved by the state are allowed to live in it."
+			],
+			"it": [
+				"\"Terra piatta\", sulla pianura del fiume Taedong.",
+				"La sua Torre del Juche, alta 170 m, fu terminata nel 1982.",
+				"Solo le persone approvate dallo Stato possono viverci."
+			],
+			"de": [
+				"„Flaches Land“, auf der Ebene des Flusses Taedong.",
+				"Ihr Juche-Turm, 170 m hoch, wurde 1982 fertiggestellt.",
+				"Nur vom Staat zugelassene Menschen dürfen dort wohnen."
+			]
+		}
+	},
+	"dushanbe": {
+		"kind": "city",
+		"population": 1086244,
+		"populationRank": 28,
+		"region": "Tadzhikistan Territories",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Monday\" in Tajik, for the market held here on that day.",
+				"A village until 1924, it grew as the capital of Soviet Tajikistan.",
+				"Its flagpole, 165 m high, was for a time the tallest in the world."
+			],
+			"it": [
+				"\"Lunedì\" in tagico, per il mercato che si teneva qui quel giorno.",
+				"Un villaggio fino al 1924, crebbe come capitale del Tagikistan sovietico.",
+				"Il suo pennone, alto 165 m, fu per un periodo il più alto del mondo."
+			],
+			"de": [
+				"„Montag“ auf Tadschikisch, nach dem Markt, der hier an diesem Tag stattfand.",
+				"Bis 1924 ein Dorf, wuchs sie als Hauptstadt des sowjetischen Tadschikistan.",
+				"Ihr Fahnenmast, 165 m hoch, war zeitweise der höchste der Welt."
+			]
+		}
+	},
+	"ashgabat": {
+		"kind": "city",
+		"population": 727700,
+		"populationRank": 38,
+		"region": "Ahal",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"An earthquake flattened it in 1948, killing a large part of its people.",
+				"It lies at the edge of the Karakum desert, below the Kopet Dag mountains.",
+				"Its name is usually read as \"city of love\", from Persian."
+			],
+			"it": [
+				"Un terremoto la rase al suolo nel 1948, uccidendo gran parte dei suoi abitanti.",
+				"Si trova ai margini del deserto del Karakum, sotto i monti Kopet Dag.",
+				"Il nome si legge di solito come \"città dell’amore\", dal persiano."
+			],
+			"de": [
+				"Ein Erdbeben machte sie 1948 dem Erdboden gleich und tötete einen großen Teil ihrer Bewohner.",
+				"Sie liegt am Rand der Wüste Karakum, unterhalb des Gebirges Kopet Dag.",
+				"Ihr Name wird meist als „Stadt der Liebe“ gedeutet, aus dem Persischen."
+			]
+		}
+	},
+	"seoul": {
+		"kind": "city",
+		"population": 9796000,
+		"populationRank": 5,
+		"population1950": 1021000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Unusual among Korean place names in being pure native Korean rather than Sino-Korean: seoul simply means \"capital\", so the city is called Capital.",
+				"It has been the capital since 1394, and about half of all South Koreans live in it or its surrounding region.",
+				"Its subway is one of the busiest and longest in the world, and the city was almost entirely rebuilt after the Korean War flattened it."
+			],
+			"it": [
+				"Caso raro tra i toponimi coreani, è un nome puramente coreano e non sino-coreano: seoul significa semplicemente \"capitale\", e la città si chiama quindi Capitale.",
+				"È la capitale dal 1394, e circa metà dei sudcoreani vive in città o nell’area che la circonda.",
+				"La sua metropolitana è tra le più trafficate e le più estese al mondo, e la città fu ricostruita quasi per intero dopo che la guerra di Corea l’aveva rasa al suolo."
+			],
+			"de": [
+				"Unter den koreanischen Ortsnamen ungewöhnlich, weil rein koreanischen und nicht sinokoreanischen Ursprungs: seoul bedeutet einfach „Hauptstadt“, die Stadt heißt also „Hauptstadt“.",
+				"Sie ist seit 1394 die Hauptstadt, und etwa die Hälfte aller Südkoreaner lebt in ihr oder in ihrem Umland.",
+				"Ihre U-Bahn gehört zu den meistgenutzten und längsten der Welt, und die Stadt wurde fast vollständig neu aufgebaut, nachdem der Koreakrieg sie dem Erdboden gleichgemacht hatte."
+			]
+		}
+	},
+	"tokyo": {
+		"kind": "city",
+		"population": 35676000,
+		"populationRank": 1,
+		"population1950": 11275000,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Eastern capital\" — renamed from Edo in 1868 when the emperor moved here from Kyōto, the old capital in the west.",
+				"Greater Tokyo is the largest metropolitan area in the world, about 37 million people.",
+				"Edo was already the world's largest city by 1720, with over a million people, and its fire brigades were organised by neighbourhood."
+			],
+			"it": [
+				"\"Capitale dell’est\": così fu ribattezzata Edo nel 1868, quando l’imperatore vi si trasferì da Kyoto, l’antica capitale a ovest.",
+				"La Grande Tokyo è l’area metropolitana più grande del mondo, con circa 37 milioni di abitanti.",
+				"Già nel 1720 Edo era la città più grande del mondo, con oltre un milione di abitanti, e i suoi pompieri erano organizzati per quartiere."
+			],
+			"de": [
+				"„Östliche Hauptstadt“ – 1868 erhielt Edo diesen Namen, als der Kaiser von Kyoto, der alten Hauptstadt im Westen, hierherzog.",
+				"Groß-Tokio ist der größte Ballungsraum der Welt, mit etwa 37 Millionen Einwohnern.",
+				"Edo war schon 1720 die größte Stadt der Welt mit über einer Million Einwohnern, und seine Feuerwehren waren nach Stadtvierteln organisiert."
+			]
+		}
+	},
+	"tehran": {
+		"kind": "city",
+		"population": 7873000,
+		"populationRank": 7,
+		"population1950": 1041000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"The capital since 1786, under the Qajar dynasty.",
+				"The Alborz mountains rise over its north, with ski slopes within an hour of the city.",
+				"The Azadi Tower, built in 1971, is the symbol of the city."
+			],
+			"it": [
+				"La capitale dal 1786, sotto la dinastia Qajar.",
+				"I monti Elburz si alzano sopra la sua parte nord, con piste da sci a un’ora dalla città.",
+				"La torre Azadi, costruita nel 1971, è il simbolo della città."
+			],
+			"de": [
+				"Die Hauptstadt seit 1786, unter der Kadscharen-Dynastie.",
+				"Im Norden der Stadt erhebt sich das Alborz-Gebirge, mit Skipisten keine Stunde von der Stadt entfernt.",
+				"Der Azadi-Turm, 1971 erbaut, ist das Wahrzeichen der Stadt."
+			]
+		}
+	},
+	"nicosia": {
+		"kind": "city",
+		"population": 224300,
+		"populationRank": 45,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Its Venetian walls of the 16th century form a star with eleven bastions.",
+				"It is the largest city on the island.",
+				"Since 2008 Ledra Street, in its old town, has been a crossing point between the two sides."
+			],
+			"it": [
+				"Le sue mura veneziane del Cinquecento formano una stella con undici bastioni.",
+				"È la città più grande dell’isola.",
+				"Dal 2008 via Ledra, nella città vecchia, è un punto di passaggio tra le due parti."
+			],
+			"de": [
+				"Ihre venezianischen Mauern aus dem 16. Jahrhundert bilden einen Stern mit elf Bastionen.",
+				"Sie ist die größte Stadt der Insel.",
+				"Seit 2008 ist die Ledra Street in ihrer Altstadt ein Grenzübergang zwischen den beiden Seiten."
+			]
+		}
+	},
+	"kabul": {
+		"kind": "city",
+		"population": 3277000,
+		"populationRank": 16,
+		"population1950": 129000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Babur, the founder of the Mughal empire, asked to be buried here, and his garden tomb still stands.",
+				"At about 1,800 m, it is one of the highest capitals in the world.",
+				"It lies in a valley among the mountains of the Hindu Kush."
+			],
+			"it": [
+				"Babur, il fondatore dell’impero Moghul, chiese di essere sepolto qui, e il suo giardino con la tomba esiste ancora.",
+				"A circa 1.800 m è una delle capitali più alte del mondo.",
+				"Si trova in una valle tra le montagne dell’Hindu Kush."
+			],
+			"de": [
+				"Babur, der Gründer des Mogulreiches, wünschte, hier begraben zu werden, und sein Gartengrab steht noch.",
+				"Auf etwa 1.800 m Höhe ist Kabul eine der höchstgelegenen Hauptstädte der Welt.",
+				"Es liegt in einem Tal zwischen den Bergen des Hindukusch."
+			]
+		}
+	},
+	"beirut": {
+		"kind": "city",
+		"population": 1846000,
+		"populationRank": 22,
+		"population1950": 322000,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From an old word for \"wells\".",
+				"Its Roman school of law was one of the most famous of the empire.",
+				"Rebuilt after the civil war of 1975 to 1990, it lost much of its port area to an explosion in 2020."
+			],
+			"it": [
+				"Da un’antica parola per \"pozzi\".",
+				"La sua scuola romana di diritto fu una delle più famose dell’impero.",
+				"Ricostruita dopo la guerra civile del 1975-1990, perse gran parte della zona del porto in un’esplosione nel 2020."
+			],
+			"de": [
+				"Von einem alten Wort für „Brunnen“.",
+				"Ihre römische Rechtsschule war eine der berühmtesten des Reiches.",
+				"Nach dem Bürgerkrieg von 1975 bis 1990 wiederaufgebaut, verlor sie 2020 durch eine Explosion einen großen Teil ihres Hafenviertels."
+			]
+		}
+	},
+	"islamabad": {
+		"kind": "city",
+		"population": 780000,
+		"populationRank": 35,
+		"population1950": 36000,
+		"region": "F.C.T.",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Built in the 1960s as a new capital at the foot of the Margalla Hills.",
+				"Its Faisal Mosque, shaped like a desert tent, was for years the largest in the world.",
+				"Rawalpindi, its twin city, lies right next to it."
+			],
+			"it": [
+				"Costruita negli anni Sessanta come nuova capitale ai piedi delle colline Margalla.",
+				"La sua moschea Faisal, a forma di tenda del deserto, fu per anni la più grande del mondo.",
+				"Rawalpindi, la sua città gemella, è proprio accanto."
+			],
+			"de": [
+				"In den 1960er-Jahren als neue Hauptstadt am Fuß der Margalla-Hügel gebaut.",
+				"Ihre Faisal-Moschee, die wie ein Wüstenzelt geformt ist, war jahrelang die größte der Welt.",
+				"Rawalpindi, ihre Zwillingsstadt, liegt unmittelbar neben ihr."
+			]
+		}
+	},
+	"damascus": {
+		"kind": "city",
+		"population": 2466000,
+		"populationRank": 17,
+		"population1950": 367000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"The Umayyad Mosque, built in the early 8th century, is one of the oldest great mosques in the world.",
+				"The Straight Street of the Acts of the Apostles still crosses its old city.",
+				"By tradition Saint Paul escaped from it by being let down from its walls in a basket."
+			],
+			"it": [
+				"La moschea degli Omayyadi, costruita all’inizio dell’VIII secolo, è una delle più antiche grandi moschee del mondo.",
+				"La Via Recta degli Atti degli Apostoli attraversa ancora la sua città vecchia.",
+				"Per tradizione san Paolo ne fuggì calato dalle mura in una cesta."
+			],
+			"de": [
+				"Die Umayyaden-Moschee, im frühen 8. Jahrhundert erbaut, ist eine der ältesten Großmoscheen der Welt.",
+				"Die Gerade Straße der Apostelgeschichte durchquert noch immer ihre Altstadt.",
+				"Der Überlieferung nach entkam der heilige Paulus aus ihr, indem er in einem Korb von ihren Mauern herabgelassen wurde."
+			]
+		}
+	},
+	"baghdad": {
+		"kind": "city",
+		"population": 5054000,
+		"populationRank": 11,
+		"population1950": 579000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Founded in 762 by the caliph al-Mansur as a round city.",
+				"Its House of Wisdom was a great centre of learning in the Islamic golden age.",
+				"The Tigris flows through its centre."
+			],
+			"it": [
+				"Fondata nel 762 dal califfo al-Mansur come città rotonda.",
+				"La sua Casa della sapienza fu un grande centro di studi nell’età d’oro islamica.",
+				"Il Tigri scorre nel suo centro."
+			],
+			"de": [
+				"762 vom Kalifen al-Mansur als runde Stadt gegründet.",
+				"Ihr Haus der Weisheit war im goldenen Zeitalter des Islam ein großes Zentrum der Gelehrsamkeit.",
+				"Der Tigris fließt durch ihr Zentrum."
+			]
+		}
+	},
+	"amman": {
+		"kind": "city",
+		"population": 1060000,
+		"populationRank": 29,
+		"population1950": 90000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"The Rabbath Ammon of the Bible; the Greeks called it Philadelphia.",
+				"A Roman theatre for some 6,000 people is cut into a hill in its centre.",
+				"A small town until the 1920s, it grew once it became the capital of Transjordan."
+			],
+			"it": [
+				"La Rabbat Ammon della Bibbia; i Greci la chiamavano Filadelfia.",
+				"Un teatro romano per circa 6.000 persone è scavato in una collina in pieno centro.",
+				"Piccolo centro fino agli anni Venti, crebbe quando divenne la capitale della Transgiordania."
+			],
+			"de": [
+				"Das Rabbat Ammon der Bibel; die Griechen nannten es Philadelphia.",
+				"Ein römisches Theater für etwa 6.000 Menschen ist in einen Hügel in seinem Zentrum gehauen.",
+				"Bis in die 1920er-Jahre eine Kleinstadt, wuchs Amman erst, als es Hauptstadt von Transjordanien wurde."
+			]
+		}
+	},
+	"jerusalem": {
+		"kind": "city",
+		"population": 1029300,
+		"populationRank": 30,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"A city holy to Judaism, Christianity and Islam.",
+				"The walls of its Old City were built by the Ottoman sultan Suleiman the Magnificent in the 1530s.",
+				"Its status is one of the most disputed questions in the world."
+			],
+			"it": [
+				"Una città santa per l’ebraismo, il cristianesimo e l’islam.",
+				"Le mura della sua città vecchia furono costruite dal sultano ottomano Solimano il Magnifico negli anni Trenta del Cinquecento.",
+				"Il suo status è una delle questioni più contese del mondo."
+			],
+			"de": [
+				"Eine Stadt, die dem Judentum, dem Christentum und dem Islam heilig ist.",
+				"Die Mauern ihrer Altstadt ließ der osmanische Sultan Süleyman der Prächtige in den 1530er-Jahren bauen.",
+				"Ihr Status ist eine der umstrittensten Fragen der Welt."
+			]
+		}
+	},
+	"kuwait-city": {
+		"kind": "city",
+		"population": 2063000,
+		"populationRank": 20,
+		"population1950": 63000,
+		"region": "Al Kuwayt",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Its Kuwait Towers, opened in 1979, have become the country’s emblem.",
+				"Its Grand Mosque is the largest in the country.",
+				"Most of Kuwait’s people live in and around it."
+			],
+			"it": [
+				"Le sue Kuwait Towers, inaugurate nel 1979, sono diventate l’emblema del paese.",
+				"La sua Grande moschea è la più grande del paese.",
+				"La maggior parte degli abitanti del Kuwait vive in città e dintorni."
+			],
+			"de": [
+				"Ihre 1979 eröffneten Kuwait Towers sind zum Wahrzeichen des Landes geworden.",
+				"Ihre Große Moschee ist die größte des Landes.",
+				"Die meisten Einwohner Kuwaits leben in der Stadt und um sie herum."
+			]
+		}
+	},
+	"new-delhi": {
+		"kind": "city",
+		"population": 317797,
+		"populationRank": 42,
+		"region": "Delhi",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Planned by the architects Edwin Lutyens and Herbert Baker, and inaugurated in 1931.",
+				"India Gate remembers the Indian soldiers who died in the First World War.",
+				"The Rashtrapati Bhavan, the president’s palace, has some 340 rooms."
+			],
+			"it": [
+				"Progettata dagli architetti Edwin Lutyens e Herbert Baker, e inaugurata nel 1931.",
+				"L’India Gate ricorda i soldati indiani morti nella Prima guerra mondiale.",
+				"Il Rashtrapati Bhavan, il palazzo del presidente, ha circa 340 stanze."
+			],
+			"de": [
+				"Von den Architekten Edwin Lutyens und Herbert Baker geplant und 1931 eingeweiht.",
+				"Das India Gate erinnert an die indischen Soldaten, die im Ersten Weltkrieg starben.",
+				"Das Rashtrapati Bhavan, der Palast des Präsidenten, hat etwa 340 Räume."
+			]
+		}
+	},
+	"kathmandu": {
+		"kind": "city",
+		"population": 895000,
+		"populationRank": 32,
+		"population1950": 104000,
+		"region": "Bhaktapur",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Kasthamandap, a temple said to have been built from the wood of a single tree.",
+				"Its Durbar Square belongs to the valley’s UNESCO site.",
+				"Its Swayambhunath stupa, on a hill, is also called the monkey temple."
+			],
+			"it": [
+				"Da Kasthamandap, un tempio che si dice fosse costruito con il legno di un solo albero.",
+				"La sua piazza Durbar fa parte del sito UNESCO della valle.",
+				"Lo stupa di Swayambhunath, su una collina, è chiamato anche il tempio delle scimmie."
+			],
+			"de": [
+				"Von Kasthamandap, einem Tempel, der aus dem Holz eines einzigen Baumes gebaut worden sein soll.",
+				"Ihr Durbar-Platz gehört zur UNESCO-Stätte des Tals.",
+				"Ihr Stupa Swayambhunath auf einem Hügel wird auch Affentempel genannt."
+			]
+		}
+	},
+	"thimphu": {
+		"kind": "city",
+		"population": 98676,
+		"populationRank": 47,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"A capital without traffic lights: police officers direct the traffic by hand.",
+				"It became the capital in 1961.",
+				"Buddha Dordenma, a statue 51 m high, looks over the valley."
+			],
+			"it": [
+				"Una capitale senza semafori: sono i vigili a dirigere il traffico a mano.",
+				"Divenne la capitale nel 1961.",
+				"Il Buddha Dordenma, una statua alta 51 m, domina la valle."
+			],
+			"de": [
+				"Eine Hauptstadt ohne Ampeln: Polizisten regeln den Verkehr von Hand.",
+				"Sie wurde 1961 Hauptstadt.",
+				"Buddha Dordenma, eine 51 m hohe Statue, blickt über das Tal."
+			]
+		}
+	},
+	"manama": {
+		"kind": "city",
+		"population": 563920,
+		"populationRank": 40,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Place of rest\".",
+				"Qal’at al-Bahrain, nearby, was the seat of ancient Dilmun and is a UNESCO site.",
+				"The Bahrain World Trade Center has three wind turbines between its two towers."
+			],
+			"it": [
+				"\"Luogo di riposo\".",
+				"Qal’at al-Bahrain, qui vicino, fu sede dell’antica Dilmun ed è un sito UNESCO.",
+				"Il Bahrain World Trade Center ha tre turbine eoliche tra le sue due torri."
+			],
+			"de": [
+				"„Ort der Ruhe“.",
+				"Qal’at al-Bahrain in der Nähe war der Sitz des antiken Dilmun und ist ein UNESCO-Welterbe.",
+				"Das Bahrain World Trade Center hat drei Windturbinen zwischen seinen beiden Türmen."
+			]
+		}
+	},
+	"doha": {
+		"kind": "city",
+		"population": 1450000,
+		"populationRank": 24,
+		"region": "Ad Dawhah",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"A village of pearl divers that grew rich on oil and gas.",
+				"Its Museum of Islamic Art was designed by I. M. Pei.",
+				"Its corniche runs for about 7 km around the bay."
+			],
+			"it": [
+				"Un villaggio di pescatori di perle arricchito dal petrolio e dal gas.",
+				"Il suo Museo di arte islamica è stato progettato da I. M. Pei.",
+				"Il suo lungomare corre per circa 7 km intorno alla baia."
+			],
+			"de": [
+				"Ein Dorf von Perlentauchern, das mit Öl und Gas reich wurde.",
+				"Ihr Museum für Islamische Kunst wurde von I. M. Pei entworfen.",
+				"Ihre Corniche verläuft über etwa 7 km um die Bucht."
+			]
+		}
+	},
+	"taipei": {
+		"kind": "city",
+		"population": 6900273,
+		"populationRank": 8,
+		"population1950": 604000,
+		"region": "Taipei City",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"\"North Taiwan\".",
+				"Its National Palace Museum holds treasures that came from the imperial collections of Beijing.",
+				"Its night markets are among the busiest in Asia."
+			],
+			"it": [
+				"\"Taiwan del nord\".",
+				"Il suo Museo nazionale del palazzo custodisce tesori provenienti dalle collezioni imperiali di Pechino.",
+				"I suoi mercati notturni sono tra i più affollati dell’Asia."
+			],
+			"de": [
+				"„Nord-Taiwan“.",
+				"Ihr Nationales Palastmuseum birgt Schätze, die aus den kaiserlichen Sammlungen Pekings stammen.",
+				"Ihre Nachtmärkte gehören zu den belebtesten Asiens."
+			]
+		}
+	},
+	"riyadh": {
+		"kind": "city",
+		"population": 4465000,
+		"populationRank": 12,
+		"population1950": 111000,
+		"region": "Ar Riyad",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"The gardens\", for the oases where it grew.",
+				"The Masmak fortress, taken by Ibn Saud in 1902, marks the start of the modern kingdom.",
+				"The Kingdom Centre tower has a sky bridge near its top."
+			],
+			"it": [
+				"\"I giardini\", per le oasi dove nacque.",
+				"La fortezza di Masmak, presa da Ibn Saud nel 1902, segna l’inizio del regno moderno.",
+				"La torre del Kingdom Centre ha una passerella sospesa vicino alla cima."
+			],
+			"de": [
+				"„Die Gärten“, nach den Oasen, aus denen sie wuchs.",
+				"Die Festung Masmak, 1902 von Ibn Saud eingenommen, markiert den Beginn des modernen Königreichs.",
+				"Der Turm Kingdom Centre hat nahe seiner Spitze eine Aussichtsbrücke."
+			]
+		}
+	},
+	"abu-dhabi": {
+		"kind": "city",
+		"population": 603492,
+		"populationRank": 39,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Father of the gazelle\".",
+				"The Louvre Abu Dhabi opened in 2017 under a dome of latticed steel.",
+				"The Sheikh Zayed Grand Mosque has one of the largest carpets in the world."
+			],
+			"it": [
+				"\"Padre della gazzella\".",
+				"Il Louvre Abu Dhabi ha aperto nel 2017 sotto una cupola di acciaio traforato.",
+				"La Grande moschea dello sceicco Zayed ha uno dei tappeti più grandi del mondo."
+			],
+			"de": [
+				"„Vater der Gazelle“.",
+				"Der Louvre Abu Dhabi wurde 2017 unter einer Kuppel aus Stahlgitter eröffnet.",
+				"Die Scheich-Zayid-Moschee hat einen der größten Teppiche der Welt."
+			]
+		}
+	},
+	"dhaka": {
+		"kind": "city",
+		"population": 12797394,
+		"populationRank": 2,
+		"population1950": 336000,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Often called the rickshaw capital of the world.",
+				"Its parliament building, by the American architect Louis Kahn, was finished in 1982.",
+				"It is one of the most densely populated cities in the world."
+			],
+			"it": [
+				"Spesso chiamata la capitale mondiale dei risciò.",
+				"Il suo parlamento, dell’architetto americano Louis Kahn, fu terminato nel 1982.",
+				"È una delle città più densamente popolate del mondo."
+			],
+			"de": [
+				"Oft die Rikscha-Hauptstadt der Welt genannt.",
+				"Sein Parlamentsgebäude des amerikanischen Architekten Louis Kahn wurde 1982 fertiggestellt.",
+				"Dhaka ist eine der am dichtesten besiedelten Städte der Welt."
+			]
+		}
+	},
+	"muscat": {
+		"kind": "city",
+		"population": 734697,
+		"populationRank": 37,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Two Portuguese forts of the 16th century, Jalali and Mirani, guard its old harbour.",
+				"Its Sultan Qaboos Grand Mosque was finished in 2001.",
+				"Its Royal Opera House, opened in 2011, was the first in the Gulf."
+			],
+			"it": [
+				"Due forti portoghesi del Cinquecento, Jalali e Mirani, sorvegliano il suo vecchio porto.",
+				"La sua Grande moschea del sultano Qabus fu terminata nel 2001.",
+				"La sua Royal Opera House, aperta nel 2011, fu la prima del Golfo."
+			],
+			"de": [
+				"Zwei portugiesische Forts des 16. Jahrhunderts, Jalali und Mirani, bewachen ihren alten Hafen.",
+				"Ihre Sultan-Qabus-Moschee wurde 2001 fertiggestellt.",
+				"Ihr Royal Opera House, 2011 eröffnet, war das erste am Golf."
+			]
+		}
+	},
+	"ha-noi": {
+		"kind": "city",
+		"population": 4378000,
+		"populationRank": 13,
+		"population1950": 280000,
+		"region": "Thái Nguyên",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"\"Inside the rivers\" — ha river, noi inside: the city sits in the bend of the Red River.",
+				"It has been a capital on and off since 1010, when a king saw a dragon rise and named it Thang Long, ascending dragon.",
+				"Its Temple of Literature, founded in 1070, was Vietnam's first university, and the names of its doctoral graduates are carved on stone tortoises."
+			],
+			"it": [
+				"\"Dentro i fiumi\" (ha fiume, noi dentro): la città sorge nell’ansa del fiume Rosso.",
+				"È stata capitale a fasi alterne dal 1010, quando un re vide levarsi un drago e la chiamò Thang Long, \"drago che si innalza\".",
+				"Il suo Tempio della Letteratura, fondato nel 1070, fu la prima università del Vietnam, e i nomi dei suoi dottori sono incisi su tartarughe di pietra."
+			],
+			"de": [
+				"„Innerhalb der Flüsse“ – ha Fluss, noi innerhalb: Die Stadt liegt in der Biegung des Roten Flusses.",
+				"Seit 1010 ist sie mit Unterbrechungen Hauptstadt; damals sah ein König einen Drachen aufsteigen und nannte sie Thang Long, aufsteigender Drache.",
+				"Ihr 1070 gegründeter Literaturtempel war Vietnams erste Universität, und die Namen seiner Doktorabsolventen sind in steinerne Schildkröten gemeißelt."
+			]
+		}
+	},
+	"naypyidaw": {
+		"kind": "city",
+		"population": 930000,
+		"populationRank": 31,
+		"region": "Mandalay",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Built from nothing and made the capital in 2005, it has motorways of up to twenty lanes that are almost empty.",
+				"Its name means \"abode of kings\".",
+				"Its Uppatasanti Pagoda is a copy of Yangon’s Shwedagon, only slightly lower."
+			],
+			"it": [
+				"Costruita dal nulla e fatta capitale nel 2005, ha autostrade fino a venti corsie quasi vuote.",
+				"Il suo nome significa \"dimora dei re\".",
+				"La sua pagoda Uppatasanti è una copia della Shwedagon di Yangon, solo un po’ più bassa."
+			],
+			"de": [
+				"Aus dem Nichts gebaut und 2005 zur Hauptstadt gemacht, hat sie Schnellstraßen mit bis zu zwanzig Spuren, die fast leer sind.",
+				"Ihr Name bedeutet „Wohnsitz der Könige“.",
+				"Ihre Uppatasanti-Pagode ist eine Kopie der Shwedagon in Yangon, nur etwas niedriger."
+			]
+		}
+	},
+	"vientiane": {
+		"kind": "city",
+		"population": 754000,
+		"populationRank": 36,
+		"region": "Vientiane [prefecture]",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Often read as \"city of sandalwood\".",
+				"Pha That Luang, a golden stupa, is the national symbol.",
+				"It lies on the Mekong, facing Thailand across the river."
+			],
+			"it": [
+				"Si legge spesso come \"città del sandalo\".",
+				"Pha That Luang, uno stupa dorato, è il simbolo nazionale.",
+				"Si trova sul Mekong, di fronte alla Thailandia oltre il fiume."
+			],
+			"de": [
+				"Oft als „Stadt des Sandelholzes“ gedeutet.",
+				"Pha That Luang, ein goldener Stupa, ist das Nationalsymbol.",
+				"Sie liegt am Mekong, gegenüber von Thailand auf der anderen Flussseite."
+			]
+		}
+	},
+	"sanaa": {
+		"kind": "city",
+		"population": 2008000,
+		"populationRank": 21,
+		"population1950": 46000,
+		"region": "Amanat Al Asimah",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"By tradition it was founded by Shem, a son of Noah.",
+				"At about 2,250 m, it is one of the highest capitals in the world.",
+				"Its Great Mosque is one of the oldest in the Islamic world."
+			],
+			"it": [
+				"Per tradizione fu fondata da Sem, uno dei figli di Noè.",
+				"A circa 2.250 m è una delle capitali più alte del mondo.",
+				"La sua Grande moschea è una delle più antiche del mondo islamico."
+			],
+			"de": [
+				"Der Überlieferung nach wurde sie von Sem gegründet, einem Sohn Noahs.",
+				"Auf etwa 2.250 m Höhe ist Sanaa eine der höchstgelegenen Hauptstädte der Welt.",
+				"Ihre Große Moschee ist eine der ältesten der islamischen Welt."
+			]
+		}
+	},
+	"manila": {
+		"kind": "city",
+		"population": 11100000,
+		"populationRank": 4,
+		"population1950": 1544000,
+		"region": "Metropolitan Manila",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From may-nilad, \"where the nilad grows\", a shrub of its shores.",
+				"Intramuros, the walled city the Spanish built, is at its heart.",
+				"It is one of the most densely populated cities in the world."
+			],
+			"it": [
+				"Da may-nilad, \"dove cresce il nilad\", un arbusto delle sue rive.",
+				"Intramuros, la città murata costruita dagli spagnoli, è nel suo cuore.",
+				"È una delle città più densamente popolate del mondo."
+			],
+			"de": [
+				"Von may-nilad, „wo der Nilad wächst“, einem Strauch an ihren Ufern.",
+				"Intramuros, die ummauerte Stadt, die die Spanier bauten, liegt in ihrem Herzen.",
+				"Sie ist eine der am dichtesten besiedelten Städte der Welt."
+			]
+		}
+	},
+	"bangkok": {
+		"kind": "city",
+		"population": 6704000,
+		"populationRank": 9,
+		"population1950": 1360000,
+		"region": "Bangkok Metropolis",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Thais call it Krung Thep, \"city of angels\".",
+				"The reclining Buddha of Wat Pho is 46 m long.",
+				"Its canals once led foreigners to call it the Venice of the East."
+			],
+			"it": [
+				"I thailandesi la chiamano Krung Thep, \"città degli angeli\".",
+				"Il Buddha sdraiato del Wat Pho è lungo 46 m.",
+				"I suoi canali portarono un tempo gli stranieri a chiamarla la Venezia d’Oriente."
+			],
+			"de": [
+				"Die Thai nennen es Krung Thep, „Stadt der Engel“.",
+				"Der liegende Buddha von Wat Pho ist 46 m lang.",
+				"Seine Kanäle brachten Ausländer einst dazu, es das Venedig des Ostens zu nennen."
+			]
+		}
+	},
+	"phnom-penh": {
+		"kind": "city",
+		"population": 1466000,
+		"populationRank": 23,
+		"population1950": 364000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"\"Penh’s hill\", for a woman, Daun Penh, who by legend found statues of the Buddha in the river.",
+				"It stands where the Tonlé Sap river meets the Mekong.",
+				"The Khmer Rouge emptied it in 1975, driving its people into the countryside."
+			],
+			"it": [
+				"\"La collina di Penh\", da una donna, Daun Penh, che secondo la leggenda trovò statue del Buddha nel fiume.",
+				"Sorge dove il fiume Tonlé Sap incontra il Mekong.",
+				"I Khmer rossi la svuotarono nel 1975, cacciandone gli abitanti nelle campagne."
+			],
+			"de": [
+				"„Penhs Hügel“, nach einer Frau, Daun Penh, die der Legende nach im Fluss Buddha-Statuen fand.",
+				"Sie liegt dort, wo der Fluss Tonle Sap auf den Mekong trifft.",
+				"Die Roten Khmer räumten die Stadt 1975 und trieben ihre Bewohner aufs Land."
+			]
+		}
+	},
+	"colombo": {
+		"kind": "city",
+		"population": 217000,
+		"populationRank": 46,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Its commercial capital; the official capital is Sri Jayawardenepura Kotte, on its edge.",
+				"Its seaside park, Galle Face Green, dates from 1859.",
+				"Arab traders knew its harbour centuries before the Portuguese arrived in 1505."
+			],
+			"it": [
+				"La capitale commerciale; quella ufficiale è Sri Jayawardenepura Kotte, alle sue porte.",
+				"Il suo parco sul mare, Galle Face Green, risale al 1859.",
+				"I mercanti arabi conoscevano il suo porto secoli prima che arrivassero i portoghesi, nel 1505."
+			],
+			"de": [
+				"Die Handelshauptstadt Sri Lankas; die amtliche Hauptstadt ist Sri Jayawardenepura Kotte an ihrem Rand.",
+				"Ihr Park am Meer, Galle Face Green, stammt von 1859.",
+				"Arabische Händler kannten ihren Hafen Jahrhunderte, bevor die Portugiesen 1505 eintrafen."
+			]
+		}
+	},
+	"bandar-seri-begawan": {
+		"kind": "city",
+		"population": 296500,
+		"populationRank": 43,
+		"region": "Brunei and Muara",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Named in 1970 in honour of the sultan’s father.",
+				"The gold-domed Omar Ali Saifuddien Mosque rises over a lagoon.",
+				"It stands on the Brunei river, facing the water village of Kampong Ayer."
+			],
+			"it": [
+				"Ha preso il nome nel 1970 in onore del padre del sultano.",
+				"La moschea Omar Ali Saifuddien, con la cupola d’oro, si alza su una laguna.",
+				"Sorge sul fiume Brunei, di fronte al villaggio sull’acqua di Kampong Ayer."
+			],
+			"de": [
+				"1970 zu Ehren des Vaters des Sultans benannt.",
+				"Die goldkuppelige Omar-Ali-Saifuddien-Moschee erhebt sich über einer Lagune.",
+				"Sie liegt am Brunei-Fluss, gegenüber dem Wasserdorf Kampong Ayer."
+			]
+		}
+	},
+	"kuala-lumpur": {
+		"kind": "city",
+		"population": 1448000,
+		"populationRank": 25,
+		"population1950": 208000,
+		"region": "Selangor",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Muddy confluence\", where two rivers meet.",
+				"It grew from a tin-mining camp of the 1850s.",
+				"The Batu Caves, just outside it, hold a Hindu shrine reached by 272 steps."
+			],
+			"it": [
+				"\"Confluenza fangosa\", dove si incontrano due fiumi.",
+				"Crebbe da un campo di minatori di stagno degli anni Cinquanta dell’Ottocento.",
+				"Le grotte di Batu, appena fuori città, ospitano un santuario indù raggiungibile con 272 gradini."
+			],
+			"de": [
+				"„Schlammiger Zusammenfluss“, wo zwei Flüsse zusammentreffen.",
+				"Sie ging aus einem Zinnbergbaulager der 1850er-Jahre hervor.",
+				"Die Batu-Höhlen, unmittelbar außerhalb der Stadt, bergen einen hinduistischen Schrein, der über 272 Stufen erreicht wird."
+			]
+		}
+	},
+	"singapore": {
+		"kind": "city",
+		"population": 5183700,
+		"populationRank": 10,
+		"population1950": 1016000,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Sanskrit Singapura, \"lion city\", though no lions are known to have lived there.",
+				"Stamford Raffles founded a British trading post here in 1819.",
+				"It became independent in 1965, when it was expelled from Malaysia."
+			],
+			"it": [
+				"Dal sanscrito Singapura, \"città del leone\", anche se non risulta che vi abbiano mai vissuto leoni.",
+				"Stamford Raffles vi fondò un emporio britannico nel 1819.",
+				"Divenne indipendente nel 1965, quando fu espulsa dalla Malaysia."
+			],
+			"de": [
+				"Vom Sanskrit Singapura, „Löwenstadt“, obwohl nicht bekannt ist, dass dort je Löwen lebten.",
+				"Stamford Raffles gründete hier 1819 einen britischen Handelsposten.",
+				"Sie wurde 1965 unabhängig, als sie aus Malaysia ausgeschlossen wurde."
+			]
+		}
+	},
+	"jakarta": {
+		"kind": "city",
+		"population": 9125000,
+		"populationRank": 6,
+		"population1950": 1452000,
+		"region": "Jakarta Raya",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Jayakarta, \"complete victory\", given in 1527; the Dutch renamed it Batavia, and the name came back under the Japanese occupation in 1942.",
+				"It is sinking up to 25 cm a year in the north, faster than almost any other city.",
+				"That is why the capital is being moved to Borneo, a decision taken in 2019."
+			],
+			"it": [
+				"Da Jayakarta, \"vittoria completa\", nome dato nel 1527; gli olandesi la ribattezzarono Batavia, e il nome tornò con l’occupazione giapponese del 1942.",
+				"Nella parte nord sprofonda fino a 25 cm l’anno, più in fretta di quasi ogni altra città.",
+				"Per questo la capitale si sta trasferendo nel Borneo, una decisione presa nel 2019."
+			],
+			"de": [
+				"Von Jayakarta, „vollständiger Sieg“, 1527 vergeben; die Niederländer nannten sie Batavia, und der Name kehrte 1942 unter der japanischen Besatzung zurück.",
+				"Sie sinkt im Norden um bis zu 25 cm pro Jahr, schneller als fast jede andere Stadt.",
+				"Deshalb wird die Hauptstadt nach Borneo verlegt, eine Entscheidung von 2019."
+			]
+		}
+	},
+	"dili": {
+		"kind": "city",
+		"population": 234331,
+		"populationRank": 44,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Its statue of Cristo Rei, 27 m high, stands on a headland east of the town.",
+				"It was the capital of Portuguese Timor from 1769.",
+				"It lies on the north coast, facing the island of Atauro."
+			],
+			"it": [
+				"La sua statua del Cristo Rei, alta 27 m, sorge su un promontorio a est della città.",
+				"Fu la capitale di Timor portoghese dal 1769.",
+				"Si trova sulla costa nord, di fronte all’isola di Atauro."
+			],
+			"de": [
+				"Ihre Statue Cristo Rei, 27 m hoch, steht auf einer Landzunge östlich der Stadt.",
+				"Sie war ab 1769 die Hauptstadt von Portugiesisch-Timor.",
+				"Sie liegt an der Nordküste, gegenüber der Insel Atauro."
+			]
+		}
+	}
+}

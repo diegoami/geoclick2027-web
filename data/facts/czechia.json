@@ -1,0 +1,556 @@
+{
+	"_note": [
+		"Name-facts for Czechia (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"FT-73 added the fourteen regions (kraje), each as a \"region\" entry; Praha the region is a separate id from prague the town.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"brno": {
+		"city": {
+			"en": [
+				"Gregor Mendel worked out the laws of heredity in the garden of its abbey in the 1860s.",
+				"The Villa Tugendhat, built by Mies van der Rohe in 1930, is a UNESCO site.",
+				"The Bren gun takes the \"Br\" of its name from Brno."
+			],
+			"it": [
+				"Gregor Mendel scoprì le leggi dell’ereditarietà nel giardino della sua abbazia, negli anni Sessanta dell’Ottocento.",
+				"Villa Tugendhat, costruita da Mies van der Rohe nel 1930, è un sito UNESCO.",
+				"Il fucile mitragliatore Bren prende il \"Br\" del suo nome da Brno."
+			],
+			"de": [
+				"Gregor Mendel entdeckte in den 1860er-Jahren im Garten seines Klosters die Gesetze der Vererbung.",
+				"Die Villa Tugendhat, 1930 von Mies van der Rohe gebaut, ist UNESCO-Welterbe.",
+				"Das „Br“ im Namen des Bren-Maschinengewehrs stammt von Brno."
+			]
+		}
+	},
+	"jihocesky": {
+		"region": {
+			"en": [
+				"South Bohemia; its capital, České Budějovice, is Budweis in German, the town that gave Budweiser its name.",
+				"Český Krumlov, a castle town in a loop of the Vltava, has been a UNESCO site since 1992.",
+				"Around Třeboň, fishponds dug in the 16th century still raise the carp that Czechs eat at Christmas."
+			],
+			"it": [
+				"Boemia meridionale; il suo capoluogo, České Budějovice, in tedesco si chiama Budweis, la città che ha dato il nome alla Budweiser.",
+				"Český Krumlov, una città con castello in un’ansa della Moldava, è un sito UNESCO dal 1992.",
+				"Intorno a Třeboň, gli stagni per i pesci scavati nel Cinquecento allevano ancora le carpe che i cechi mangiano a Natale."
+			],
+			"de": [
+				"Südböhmen; seine Hauptstadt, České Budějovice, heißt auf Deutsch Budweis, die Stadt, die Budweiser den Namen gab.",
+				"Český Krumlov (Krumau), eine Burgstadt in einer Schleife der Moldau, ist seit 1992 UNESCO-Welterbe.",
+				"Um Třeboň (Wittingau) ziehen im 16. Jahrhundert angelegte Fischteiche noch heute die Karpfen auf, die die Tschechen an Weihnachten essen."
+			]
+		}
+	},
+	"jihomoravsky": {
+		"region": {
+			"en": [
+				"South Moravia; Moravia takes its name from the river Morava, a name probably from an old word for water or marsh.",
+				"At Austerlitz, now Slavkov u Brna, Napoleon beat the Russian and Austrian emperors in 1805, in the Battle of the Three Emperors.",
+				"The Liechtensteins’ estate of Lednice and Valtice, some 280 km² of parks and follies, is a UNESCO site."
+			],
+			"it": [
+				"Moravia meridionale; la Moravia prende il nome dal fiume Morava, un nome che viene probabilmente da un’antica parola per l’acqua o la palude.",
+				"Ad Austerlitz, oggi Slavkov u Brna, Napoleone sconfisse gli imperatori di Russia e d’Austria nel 1805, nella battaglia dei tre imperatori.",
+				"La tenuta dei Liechtenstein a Lednice e Valtice, circa 280 km² di parchi e padiglioni, è un sito UNESCO."
+			],
+			"de": [
+				"Südmähren; Mähren hat seinen Namen vom Fluss Morava, einem Namen, der wahrscheinlich von einem alten Wort für Wasser oder Sumpf stammt.",
+				"Bei Austerlitz, heute Slavkov u Brna, schlug Napoleon 1805 die Kaiser von Russland und Österreich, in der Dreikaiserschlacht.",
+				"Der Besitz der Liechtensteins in Lednice und Valtice (Eisgrub und Feldsberg), rund 280 km² Parks und Zierbauten, ist UNESCO-Welterbe."
+			]
+		}
+	},
+	"karlovarsky": {
+		"region": {
+			"en": [
+				"Named for Karlovy Vary, \"Charles’s hot springs\": by legend the emperor Charles IV found them while hunting, in the 14th century.",
+				"Karlovy Vary, Mariánské Lázně and Františkovy Lázně are on UNESCO’s list of the Great Spa Towns of Europe.",
+				"The silver coins struck at Jáchymov, Joachimsthalers, gave the thaler its name, and through it the dollar."
+			],
+			"it": [
+				"Prende il nome da Karlovy Vary, \"le terme di Carlo\": secondo la leggenda l’imperatore Carlo IV le scoprì durante una caccia, nel Trecento.",
+				"Karlovy Vary, Mariánské Lázně e Františkovy Lázně sono nella lista UNESCO delle grandi città termali d’Europa.",
+				"Le monete d’argento coniate a Jáchymov, i Joachimsthaler, diedero il nome al tallero, e attraverso questo al dollaro."
+			],
+			"de": [
+				"Benannt nach Karlovy Vary, deutsch Karlsbad – „Karls Bad“: Der Legende nach fand Kaiser Karl IV. die heißen Quellen im 14. Jahrhundert auf der Jagd.",
+				"Karlsbad, Marienbad und Franzensbad stehen auf der UNESCO-Liste der bedeutenden Kurstädte Europas.",
+				"Die in Jáchymov (Sankt Joachimsthal) geprägten Silbermünzen, die Joachimstaler, gaben dem Taler seinen Namen und über ihn dem Dollar."
+			]
+		}
+	},
+	"kralovehradecky": {
+		"region": {
+			"en": [
+				"Named for Hradec Králové, \"the queen’s castle\", a town that from the 14th century belonged to the widowed queens of Bohemia.",
+				"At Königgrätz, near the town, Prussia defeated Austria in 1866 and took the lead in uniting Germany.",
+				"Karel Čapek, whose play R.U.R. gave the world the word robot, was born at Malé Svatoňovice in 1890."
+			],
+			"it": [
+				"Prende il nome da Hradec Králové, \"il castello della regina\", una città che dal Trecento apparteneva alle regine vedove di Boemia.",
+				"A Sadowa, vicino alla città, la Prussia sconfisse l’Austria nel 1866 e prese la guida dell’unificazione tedesca.",
+				"Karel Čapek, il cui dramma R.U.R. diede al mondo la parola robot, nacque a Malé Svatoňovice nel 1890."
+			],
+			"de": [
+				"Benannt nach Hradec Králové, deutsch Königgrätz, „Burg der Königin“, einer Stadt, die ab dem 14. Jahrhundert den Witwen der böhmischen Könige gehörte.",
+				"Bei Königgrätz, nahe der Stadt, besiegte Preußen 1866 Österreich und übernahm die Führung bei der Einigung Deutschlands.",
+				"Karel Čapek, dessen Stück „R.U.R.“ der Welt das Wort Roboter schenkte, wurde 1890 in Malé Svatoňovice geboren."
+			]
+		}
+	},
+	"liberec": {
+		"city": {
+			"en": [
+				"Liberec, historically called Reichenberg in German, developed a major textile industry.",
+				"The hotel and television transmitter on Ještěd above Liberec opened in 1973.",
+				"Liberec’s Neo-Renaissance town hall was completed in 1893 to designs by Franz Neumann."
+			],
+			"it": [
+				"Liberec, storicamente chiamata Reichenberg in tedesco, sviluppò un’importante industria tessile.",
+				"L’albergo e trasmettitore televisivo sul Ještěd, sopra Liberec, aprì nel 1973.",
+				"Il municipio neorinascimentale di Liberec fu completato nel 1893 su progetto di Franz Neumann."
+			],
+			"de": [
+				"Liberec, auf Deutsch historisch Reichenberg genannt, entwickelte eine bedeutende Textilindustrie.",
+				"Das Hotel mit Fernsehsender auf dem Ještěd oberhalb von Liberec wurde 1973 eröffnet.",
+				"Das Rathaus von Liberec im Stil der Neorenaissance wurde 1893 nach Plänen von Franz Neumann fertiggestellt."
+			]
+		}
+	},
+	"liberecky": {
+		"region": {
+			"en": [
+				"Named for Liberec, whose Czech name probably grew out of the German one, Reichenberg.",
+				"Much of the Bohemian Paradise, a landscape of sandstone rock towns, lies here; in 1955 it became the country’s first protected landscape.",
+				"Jablonec nad Nisou has made glass beads and costume jewellery for export since the 19th century."
+			],
+			"it": [
+				"Prende il nome da Liberec, il cui nome ceco nacque probabilmente da quello tedesco, Reichenberg.",
+				"Qui si trova gran parte del Paradiso boemo, un paesaggio di città di roccia arenaria; nel 1955 fu la prima area paesaggistica protetta del paese.",
+				"Jablonec nad Nisou produce perle di vetro e bigiotteria per l’esportazione dall’Ottocento."
+			],
+			"de": [
+				"Benannt nach Liberec, dessen tschechischer Name wahrscheinlich aus dem deutschen, Reichenberg, hervorgegangen ist.",
+				"Ein großer Teil des Böhmischen Paradieses, einer Landschaft aus Sandsteinfelsenstädten, liegt hier; 1955 wurde es das erste Landschaftsschutzgebiet des Landes.",
+				"Jablonec nad Nisou (Gablonz an der Neiße) stellt seit dem 19. Jahrhundert Glasperlen und Modeschmuck für den Export her."
+			]
+		}
+	},
+	"moravskoslezsky": {
+		"region": {
+			"en": [
+				"Its name joins two lands: Moravia, named for the river Morava, and the Czech corner of Silesia.",
+				"Sigmund Freud was born in 1856 in Příbor, then called Freiberg.",
+				"At Kopřivnice, the works that became Tatra built one of central Europe’s first cars, the Präsident, in 1897."
+			],
+			"it": [
+				"Il suo nome unisce due terre: la Moravia, che prende il nome dal fiume Morava, e l’angolo ceco della Slesia.",
+				"Sigmund Freud nacque nel 1856 a Příbor, che allora si chiamava Freiberg.",
+				"A Kopřivnice, le officine che sarebbero diventate la Tatra costruirono nel 1897 una delle prime automobili dell’Europa centrale, la Präsident."
+			],
+			"de": [
+				"Sein Name verbindet zwei Länder: Mähren, benannt nach dem Fluss Morava, und die tschechische Ecke Schlesiens.",
+				"Sigmund Freud wurde 1856 in Příbor geboren, damals Freiberg genannt.",
+				"In Kopřivnice baute das Werk, aus dem Tatra wurde, 1897 eines der ersten Autos Mitteleuropas, den Präsident."
+			]
+		}
+	},
+	"olomouc": {
+		"city": {
+			"en": [
+				"Olomouc was historically called Olmütz in German.",
+				"Olomouc’s Holy Trinity Column was completed in 1754 and entered the UNESCO World Heritage List in 2000.",
+				"The eleven-year-old Mozart composed his Sixth Symphony in F major in Olomouc in 1767."
+			],
+			"it": [
+				"Olomouc era storicamente chiamata Olmütz in tedesco.",
+				"La Colonna della Santissima Trinità di Olomouc fu completata nel 1754 e iscritta nella Lista del Patrimonio Mondiale dell’UNESCO nel 2000.",
+				"Mozart, undicenne, compose a Olomouc la sua Sesta Sinfonia in fa maggiore nel 1767."
+			],
+			"de": [
+				"Olomouc hieß auf Deutsch historisch Olmütz.",
+				"Die Dreifaltigkeitssäule in Olomouc wurde 1754 fertiggestellt und 2000 in die UNESCO-Welterbeliste aufgenommen.",
+				"Der elfjährige Mozart komponierte 1767 in Olomouc seine Sechste Sinfonie in F-Dur."
+			]
+		}
+	},
+	"olomoucky": {
+		"region": {
+			"en": [
+				"Named for Olomouc, which a Renaissance legend said Julius Caesar had founded; the name is Slavic, and its meaning uncertain.",
+				"Olomoucké tvarůžky, a small and famously pungent ripened cheese, are made at Loštice.",
+				"At Gräfenberg, now Lázně Jeseník, Vincenz Priessnitz founded one of the first water-cure spas in the 1820s."
+			],
+			"it": [
+				"Prende il nome da Olomouc, che una leggenda rinascimentale diceva fondata da Giulio Cesare; il nome è slavo, e il suo significato incerto.",
+				"Gli Olomoucké tvarůžky, piccoli formaggi stagionati dall’odore famoso per la sua forza, si fanno a Loštice.",
+				"A Gräfenberg, oggi Lázně Jeseník, Vincenz Priessnitz fondò negli anni Venti dell’Ottocento uno dei primi centri di cura con l’acqua."
+			],
+			"de": [
+				"Benannt nach Olomouc (Olmütz), von dem eine Renaissance-Legende sagte, Julius Caesar habe es gegründet; der Name ist slawisch, seine Bedeutung ungewiss.",
+				"Olomoucké tvarůžky, ein kleiner, berüchtigt scharf riechender Reifekäse, werden in Loštice hergestellt.",
+				"In Gräfenberg, heute Lázně Jeseník, gründete Vincenz Priessnitz in den 1820er-Jahren einen der ersten Kurorte für Wasserkuren."
+			]
+		}
+	},
+	"ostrava": {
+		"city": {
+			"en": [
+				"Ostrava takes its name from the Ostravice River.",
+				"The former ironworks at Dolní Vítkovice in Ostrava now host cultural and educational venues.",
+				"The last coal from Ostrava’s mines was brought up at the Odra mine in Přívoz on 30 June 1994."
+			],
+			"it": [
+				"Ostrava prende il nome dal fiume Ostravice.",
+				"Gli ex impianti siderurgici di Dolní Vítkovice a Ostrava ospitano oggi spazi culturali ed educativi.",
+				"L’ultimo carbone delle miniere di Ostrava fu estratto nella miniera Odra di Přívoz il 30 giugno 1994."
+			],
+			"de": [
+				"Ostrava hat seinen Namen vom Fluss Ostravice.",
+				"Das ehemalige Eisenwerk Dolní Vítkovice in Ostrava beherbergt heute Kultur- und Bildungseinrichtungen.",
+				"Die letzte Kohle aus Ostravas Bergwerken wurde am 30. Juni 1994 in der Grube Odra in Přívoz gefördert."
+			]
+		}
+	},
+	"pardubice": {
+		"city": {
+			"en": [
+				"The name Pardubice became established in the fifteenth century after older forms such as Pordobitz.",
+				"The Velká pardubická steeplechase in Pardubice was first held in 1874.",
+				"Semtex was developed at the chemical works in Semtín, now part of Pardubice, in the mid-twentieth century."
+			],
+			"it": [
+				"Il nome Pardubice si affermò nel XV secolo dopo forme più antiche come Pordobitz.",
+				"La corsa a ostacoli Velká pardubická di Pardubice si disputò per la prima volta nel 1874.",
+				"Il Semtex fu sviluppato negli stabilimenti chimici di Semtín, oggi parte di Pardubice, a metà del XX secolo."
+			],
+			"de": [
+				"Der Name Pardubice setzte sich im 15. Jahrhundert nach älteren Formen wie Pordobitz durch.",
+				"Das Hindernisrennen Velká pardubická in Pardubice fand erstmals 1874 statt.",
+				"Semtex wurde Mitte des 20. Jahrhunderts in den Chemiewerken von Semtín entwickelt, das heute zu Pardubice gehört."
+			]
+		}
+	},
+	"pardubicky": {
+		"region": {
+			"en": [
+				"Named for its capital, Pardubice, a town known across the country for its gingerbread; the origin of its name is uncertain.",
+				"The composer Bohuslav Martinů was born in 1890 in the tower of Polička’s church, where his father was the watchman.",
+				"At Kladruby nad Labem, horses have been bred for the imperial court since 1579; the stud is a UNESCO site."
+			],
+			"it": [
+				"Prende il nome dal capoluogo, Pardubice, una città famosa in tutto il paese per il suo pan di zenzero; l’origine del nome è incerta.",
+				"Il compositore Bohuslav Martinů nacque nel 1890 nella torre della chiesa di Polička, dove il padre faceva il guardiano.",
+				"A Kladruby nad Labem si allevano cavalli per la corte imperiale dal 1579; la scuderia è un sito UNESCO."
+			],
+			"de": [
+				"Benannt nach seiner Hauptstadt Pardubice, einer Stadt, die im ganzen Land für ihren Lebkuchen bekannt ist; die Herkunft ihres Namens ist ungewiss.",
+				"Der Komponist Bohuslav Martinů wurde 1890 im Turm der Kirche von Polička geboren, wo sein Vater Türmer war.",
+				"In Kladruby nad Labem werden seit 1579 Pferde für den kaiserlichen Hof gezüchtet; das Gestüt ist UNESCO-Welterbe."
+			]
+		}
+	},
+	"plzen": {
+		"city": {
+			"en": [
+				"Plzeň is historically known in German as Pilsen.",
+				"Josef Groll brewed the beer that became Pilsner Urquell in Plzeň in 1842.",
+				"Plzeň’s Škoda engineering works developed from a nineteenth-century factory producing equipment for industries such as brewing and sugar refining."
+			],
+			"it": [
+				"Plzeň è storicamente conosciuta in tedesco come Pilsen.",
+				"Josef Groll produsse a Plzeň nel 1842 la birra che sarebbe diventata la Pilsner Urquell.",
+				"Gli stabilimenti meccanici Škoda di Plzeň si svilupparono da una fabbrica ottocentesca che produceva impianti per settori come la birrificazione e la raffinazione dello zucchero."
+			],
+			"de": [
+				"Plzeň ist auf Deutsch historisch als Pilsen bekannt.",
+				"Josef Groll braute 1842 in Plzeň das Bier, aus dem Pilsner Urquell hervorging.",
+				"Die Škoda-Maschinenwerke in Plzeň entstanden aus einer Fabrik des 19. Jahrhunderts, die Anlagen etwa für Brauereien und Zuckerraffinerien herstellte."
+			]
+		}
+	},
+	"plzensky": {
+		"region": {
+			"en": [
+				"Named for Plzeň, whose German name, Pilsen, gave the world the word pilsner.",
+				"The Chods, around Domažlice, guarded Bohemia’s western border for centuries in return for royal privileges.",
+				"Saint John of Nepomuk, thrown from Prague’s Charles Bridge in 1393 and now the patron of bridges, was born in Nepomuk."
+			],
+			"it": [
+				"Prende il nome da Plzeň, il cui nome tedesco, Pilsen, ha dato al mondo la parola pils.",
+				"I Chodi, intorno a Domažlice, sorvegliarono per secoli il confine occidentale della Boemia in cambio di privilegi reali.",
+				"San Giovanni Nepomuceno, gettato dal ponte Carlo di Praga nel 1393 e oggi patrono dei ponti, nacque a Nepomuk."
+			],
+			"de": [
+				"Benannt nach Plzeň, dessen deutscher Name Pilsen der Welt das Wort Pils gab.",
+				"Die Choden um Domažlice bewachten Böhmens Westgrenze jahrhundertelang im Austausch für königliche Privilegien.",
+				"Der heilige Johannes Nepomuk, 1393 von der Prager Karlsbrücke gestürzt und heute Patron der Brücken, wurde in Nepomuk geboren."
+			]
+		}
+	},
+	"prague": {
+		"city": {
+			"en": [
+				"Praha probably comes from an old word for a threshold, or a ford across the Vltava.",
+				"Its castle is often called the largest ancient castle complex in the world.",
+				"Its astronomical clock, of 1410, is one of the oldest still working."
+			],
+			"it": [
+				"Praha viene probabilmente da un’antica parola per soglia, o per un guado della Moldava.",
+				"Il suo castello è spesso definito il più grande complesso di castelli antichi del mondo.",
+				"Il suo orologio astronomico, del 1410, è uno dei più antichi ancora in funzione."
+			],
+			"de": [
+				"Praha (Prag) kommt wahrscheinlich von einem alten Wort für eine Schwelle oder eine Furt durch die Moldau.",
+				"Ihre Burg wird oft die größte alte Burganlage der Welt genannt.",
+				"Ihre astronomische Uhr von 1410 ist eine der ältesten, die noch funktionieren."
+			]
+		}
+	},
+	"praha": {
+		"region": {
+			"en": [
+				"The name probably comes from práh, \"threshold\", perhaps for a ford or rapids on the Vltava; the derivation is not certain.",
+				"A city and a region at once, whose mayor also does the job of a regional governor.",
+				"Its first defenestration, in 1419, set off the Hussite Wars; its second, in 1618, led to the Thirty Years’ War."
+			],
+			"it": [
+				"Il nome viene probabilmente da práh, \"soglia\", forse per un guado o delle rapide sulla Moldava; l’etimologia non è certa.",
+				"Una città e una regione allo stesso tempo, il cui sindaco fa anche da presidente della regione.",
+				"La sua prima defenestrazione, nel 1419, scatenò le guerre hussite; la seconda, nel 1618, portò alla guerra dei Trent’anni."
+			],
+			"de": [
+				"Der Name kommt wahrscheinlich von práh, „Schwelle“, vielleicht für eine Furt oder Stromschnellen der Moldau; die Herleitung ist nicht sicher.",
+				"Eine Stadt und eine Region zugleich, deren Oberbürgermeister auch die Aufgabe eines Regionalhauptmanns erfüllt.",
+				"Ihr erster Fenstersturz 1419 löste die Hussitenkriege aus, ihr zweiter 1618 den Dreißigjährigen Krieg."
+			]
+		}
+	},
+	"stredocesky": {
+		"region": {
+			"en": [
+				"Central Bohemia; Bohemia is Latin Boiohaemum, \"home of the Boii\", a Celtic people who lived here before the Slavs.",
+				"Its regional offices are in Prague, although Prague is a region of its own and not part of it.",
+				"Karlštejn castle was built by the emperor Charles IV from 1348 to keep the crown jewels and the relics he collected."
+			],
+			"it": [
+				"Boemia centrale; Boemia è il latino Boiohaemum, \"patria dei Boi\", un popolo celtico che viveva qui prima degli Slavi.",
+				"I suoi uffici regionali sono a Praga, anche se Praga è una regione a sé e non ne fa parte.",
+				"Il castello di Karlštejn fu costruito dall’imperatore Carlo IV dal 1348 per custodire i gioielli della corona e le reliquie che collezionava."
+			],
+			"de": [
+				"Mittelböhmen; Böhmen ist lateinisch Boiohaemum, „Heimat der Boier“, eines keltischen Volkes, das vor den Slawen hier lebte.",
+				"Seine Regionalbehörden sitzen in Prag, obwohl Prag eine eigene Region und kein Teil davon ist.",
+				"Burg Karlštejn (Karlstein) ließ Kaiser Karl IV. ab 1348 bauen, um den Kronschatz und die von ihm gesammelten Reliquien aufzubewahren."
+			]
+		}
+	},
+	"ustecky": {
+		"region": {
+			"en": [
+				"Named for Ústí nad Labem: ústí is a river mouth, here where the Bílina flows into the Elbe.",
+				"The old town of Most was pulled down in the 1970s for the coal beneath it; its Gothic church was moved 841 m on rails in 1975.",
+				"Pravčická brána, in Bohemian Switzerland, is the largest natural sandstone arch in Europe."
+			],
+			"it": [
+				"Prende il nome da Ústí nad Labem: ústí è la foce di un fiume, qui quella della Bílina nell’Elba.",
+				"Il centro storico di Most fu demolito negli anni Settanta per il carbone che c’era sotto; nel 1975 la sua chiesa gotica fu spostata di 841 m su rotaie.",
+				"La Pravčická brána, nella Svizzera boema, è il più grande arco naturale di arenaria d’Europa."
+			],
+			"de": [
+				"Benannt nach Ústí nad Labem (Aussig): ústí ist eine Flussmündung, hier, wo die Bílina in die Elbe fließt.",
+				"Die Altstadt von Most (Brüx) wurde in den 1970er-Jahren wegen der Kohle darunter abgerissen; ihre gotische Kirche wurde 1975 auf Schienen 841 m weit verschoben.",
+				"Das Prebischtor in der Böhmischen Schweiz ist der größte natürliche Sandsteinbogen Europas."
+			]
+		}
+	},
+	"vysocina": {
+		"region": {
+			"en": [
+				"\"The highlands\", for the Bohemian-Moravian Highlands; it was called the Jihlava region until 2001.",
+				"It has three UNESCO sites: the square of Telč, the Jewish quarter of Třebíč and Santini’s star-shaped church at Zelená Hora.",
+				"Gustav Mahler grew up in Jihlava, where his father ran a distillery."
+			],
+			"it": [
+				"\"Gli altipiani\", per l’Altopiano boemo-moravo; fino al 2001 si chiamava regione di Jihlava.",
+				"Ha tre siti UNESCO: la piazza di Telč, il quartiere ebraico di Třebíč e la chiesa a forma di stella di Santini a Zelená Hora.",
+				"Gustav Mahler crebbe a Jihlava, dove il padre gestiva una distilleria."
+			],
+			"de": [
+				"„Das Hochland“, nach der Böhmisch-Mährischen Höhe; bis 2001 hieß es Region Jihlava (Iglau).",
+				"Es hat drei UNESCO-Stätten: den Marktplatz von Telč (Teltsch), das jüdische Viertel von Třebíč (Trebitsch) und Santinis sternförmige Kirche in Zelená Hora.",
+				"Gustav Mahler wuchs in Jihlava (Iglau) auf, wo sein Vater eine Brennerei betrieb."
+			]
+		}
+	},
+	"zlin": {
+		"city": {
+			"en": [
+				"Zlín was renamed Gottwaldov in 1949 and recovered its earlier name in 1990.",
+				"The Baťa shoe company transformed Zlín during the 1920s and 1930s with factories, public buildings and planned workers’ housing.",
+				"The Baťa administration building numbered 21 in Zlín contains an office built inside a lift."
+			],
+			"it": [
+				"Zlín fu ribattezzata Gottwaldov nel 1949 e recuperò il nome precedente nel 1990.",
+				"L’azienda calzaturiera Baťa trasformò Zlín negli anni Venti e Trenta con fabbriche, edifici pubblici e quartieri pianificati per gli operai.",
+				"L’edificio amministrativo Baťa numero 21 di Zlín contiene un ufficio costruito dentro un ascensore."
+			],
+			"de": [
+				"Zlín wurde 1949 in Gottwaldov umbenannt und erhielt 1990 seinen früheren Namen zurück.",
+				"Die Schuhfirma Baťa verwandelte Zlín in den 1920er und 1930er Jahren mit Fabriken, öffentlichen Gebäuden und geplanten Arbeitersiedlungen.",
+				"Das Baťa-Verwaltungsgebäude Nummer 21 in Zlín enthält ein Büro in einem Aufzug."
+			]
+		}
+	},
+	"zlinsky": {
+		"region": {
+			"en": [
+				"Named for Zlín; its east is Moravian Wallachia, named not for Romania’s Wallachia but for the Vlach shepherds who settled its hills.",
+				"The archbishops’ palace and gardens at Kroměříž are a UNESCO site.",
+				"The open-air museum at Rožnov pod Radhoštěm, opened in 1925, is one of the oldest in central Europe."
+			],
+			"it": [
+				"Prende il nome da Zlín; la sua parte orientale è la Valacchia morava, che non deve il nome alla Valacchia romena ma ai pastori valacchi che ne popolarono le colline.",
+				"Il palazzo e i giardini degli arcivescovi a Kroměříž sono un sito UNESCO.",
+				"Il museo all’aperto di Rožnov pod Radhoštěm, aperto nel 1925, è uno dei più antichi dell’Europa centrale."
+			],
+			"de": [
+				"Benannt nach Zlín; sein Osten ist die Mährische Walachei, nicht nach der rumänischen Walachei benannt, sondern nach den walachischen Hirten, die sich in seinen Hügeln ansiedelten.",
+				"Der Erzbischöfliche Palast und die Gärten in Kroměříž (Kremsier) sind UNESCO-Welterbe.",
+				"Das Freilichtmuseum in Rožnov pod Radhoštěm, 1925 eröffnet, ist eines der ältesten in Mitteleuropa."
+			]
+		}
+	},
+	"_sources": {
+		"liberec:city": [
+			"https://www.visitczechia.com/en-us/news/2020/05/textile-empire",
+			"https://www.jested.cz/cs/historie",
+			"https://www.visitliberec.eu/en/turisticke-cile/historicke-stavby/?cat=zajimavosti_a_cile&detail=826&view=tab"
+		],
+		"usti-nad-labem:city": [
+			"https://archiv.usti.cz/digitalni-archiv/adresare-telefonni-seznamy-ulicnice.html",
+			"https://sikmavez.cz/en/about-the-church-with-a-leaning-tower/",
+			"https://www.usti.cz/en/tourists/sights/castles-chateaux/strekov-castle.html"
+		],
+		"hradec-kralove:city": [
+			"https://english.radio.cz/hradec-kralove-city-where-history-meets-modernity-8811799",
+			"https://www.muzeumhk.cz/detektory/obsah/muzeum.html",
+			"https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-hradec-kralove"
+		],
+		"pardubice:city": [
+			"https://regiony.rozhlas.cz/pardubice-raj-perniku-mekka-sportu-a-dostihovych-zavodu-velka-pardubicka-vznikla-8998899",
+			"https://zavodistepardubice.cz/v-roce-1874-se-velka-pardubicka-bezela-poprve/",
+			"https://explosia.cz/app/uploads/2019/06/65VUPCH-p1ENk.pdf",
+			"https://www.parpedie.cz/cti-zaznam.php?id=Explosia_Semtin"
+		],
+		"ostrava:city": [
+			"https://ostrava.cz/en/o-meste/historie-mesta/copy_of_historie-en-en",
+			"https://www.dolnivitkovice.cz/en/about-dolni-vitkovice/"
+		],
+		"plzen:city": [
+			"https://pilsen.eu/Files/MestoPlzen_EN/about_the_city/vision_of_city/170605_Plzen_profil_mesta_ENG.pdf",
+			"https://www.prazdroj.cz/nas-pribeh",
+			"https://www.skodagroup.com/page/history-of-the-skoda-brand"
+		],
+		"olomouc:city": [
+			"https://portal.nacr.cz/campublic/entities/28498",
+			"https://www.npu.cz/en/heritage-conservation/the-heritage-fund/monuments-with-international-status/olomouc",
+			"https://tourism.olomouc.eu/en/osobnosti/wolfgang-amadeus-mozart/"
+		],
+		"jihlava:city": [
+			"https://www.mahler.cz/de/stale-expozice/geschichte",
+			"https://mvji.cz/pobocky/dolovani-a-mincovani",
+			"https://www.mahler.cz/en/about-gustav-mahler/born-musician"
+		],
+		"zlin:city": [
+			"https://www.zlin.eu/historicka-data",
+			"https://www.zlin.eu/en/city-architecture",
+			"https://visitzlin.eu/en/bata-houses",
+			"https://www.zlin.eu/spravni-budova-firmy-baa-c-21-1937-38-0"
+		],
+		"ceske-budejovice:city": [
+			"https://www.encyklopedie.c-budejovice.cz/clanek/jmeno-mesta",
+			"https://www.budejce.cz/o-meste/historie-a-soucasnost",
+			"https://www.jiznicechy.cz/en/targets/47-muzeum-konesprezky-v-ceskych-budejovicich"
+		]
+	},
+	"usti-nad-labem": {
+		"city": {
+			"en": [
+				"Ústí nad Labem was historically known in German as Aussig.",
+				"The tower of Ústí’s Church of the Assumption of the Virgin Mary leans because of damage from bombing in 1945.",
+				"Střekov Castle in Ústí nad Labem was founded in the fourteenth century to protect a trading route."
+			],
+			"it": [
+				"Ústí nad Labem era storicamente conosciuta in tedesco come Aussig.",
+				"La torre della chiesa dell’Assunzione della Vergine Maria di Ústí è inclinata a causa dei danni dei bombardamenti del 1945.",
+				"Il castello di Střekov a Ústí nad Labem fu fondato nel XIV secolo per proteggere una via commerciale."
+			],
+			"de": [
+				"Ústí nad Labem war auf Deutsch historisch als Aussig bekannt.",
+				"Der Turm der Mariä-Himmelfahrt-Kirche in Ústí steht wegen der Bombenschäden von 1945 schief.",
+				"Die Burg Střekov in Ústí nad Labem wurde im 14. Jahrhundert zum Schutz eines Handelswegs gegründet."
+			]
+		}
+	},
+	"hradec-kralove": {
+		"city": {
+			"en": [
+				"Hradec Králové means ‘the queen’s castle’, recalling its history as a royal dowry town.",
+				"The Museum of Eastern Bohemia in Hradec Králové was built in 1909–1912 to designs by Jan Kotěra.",
+				"Construction of Hradec Králové’s White Tower began in 1574 with funding from townspeople."
+			],
+			"it": [
+				"Hradec Králové significa «castello della regina» e ricorda la sua storia di città assegnata in dote alle regine.",
+				"Il Museo della Boemia orientale di Hradec Králové fu costruito nel 1909–1912 su progetto di Jan Kotěra.",
+				"La costruzione della Torre Bianca di Hradec Králové iniziò nel 1574 con finanziamenti dei cittadini."
+			],
+			"de": [
+				"Hradec Králové bedeutet „Burg der Königin“ und erinnert an seine Geschichte als königliche Leibgedingstadt.",
+				"Das Ostböhmische Museum in Hradec Králové wurde 1909–1912 nach Plänen von Jan Kotěra erbaut.",
+				"Der Bau des Weißen Turms von Hradec Králové begann 1574 mit Geld der Stadtbewohner."
+			]
+		}
+	},
+	"jihlava": {
+		"city": {
+			"en": [
+				"Jihlava was historically known in German as Iglau.",
+				"Jihlava’s medieval growth was closely connected with silver mining and the minting of silver coins.",
+				"Gustav Mahler grew up in Jihlava and gave his first public piano recital at the municipal theatre in 1870."
+			],
+			"it": [
+				"Jihlava era storicamente conosciuta in tedesco come Iglau.",
+				"Lo sviluppo medievale di Jihlava fu strettamente legato all’estrazione dell’argento e alla coniazione di monete d’argento.",
+				"Gustav Mahler crebbe a Jihlava e tenne il suo primo recital pianistico pubblico al teatro municipale nel 1870."
+			],
+			"de": [
+				"Jihlava war auf Deutsch historisch als Iglau bekannt.",
+				"Jihlavas mittelalterlicher Aufschwung war eng mit dem Silberbergbau und der Prägung von Silbermünzen verbunden.",
+				"Gustav Mahler wuchs in Jihlava auf und gab 1870 im Stadttheater seinen ersten öffentlichen Klavierabend."
+			]
+		}
+	},
+	"ceske-budejovice": {
+		"city": {
+			"en": [
+				"České Budějovice was historically known in German as Budweis.",
+				"King Přemysl Otakar II founded České Budějovice as a royal town in 1265.",
+				"A horse-drawn railway linked České Budějovice with Linz in 1832."
+			],
+			"it": [
+				"České Budějovice era storicamente conosciuta in tedesco come Budweis.",
+				"Il re Přemysl Otakar II fondò České Budějovice come città regia nel 1265.",
+				"Una ferrovia a trazione equina collegò České Budějovice a Linz nel 1832."
+			],
+			"de": [
+				"České Budějovice war auf Deutsch historisch als Budweis bekannt.",
+				"König Přemysl Otakar II. gründete České Budějovice 1265 als königliche Stadt.",
+				"Eine Pferdeeisenbahn verband České Budějovice 1832 mit Linz."
+			]
+		}
+	}
+}

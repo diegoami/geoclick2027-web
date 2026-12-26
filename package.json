@@ -1,0 +1,33 @@
+{
+	"name": "geoclick2027-web",
+	"author": "Diego Amicabile",
+	"private": true,
+	"version": "1.4.4",
+	"type": "module",
+	"workspaces": [
+		"app",
+		"packages/*"
+	],
+	"scripts": {
+		"dev": "npm run dev --workspace=app",
+		"build": "npm run build:public --workspace=app",
+		"build:public": "npm run build:public --workspace=app",
+		"preview": "node app/scripts/serve-public.mjs",
+		"test": "npm run test --workspaces --if-present",
+		"check": "npm run check --workspaces --if-present && tsc -p data/tsconfig.json",
+		"lint": "npm run lint --workspace=app && prettier --config app/prettier.config.js --check data/scripts && eslint --config app/eslint.config.js data/scripts"
+	},
+	"devDependencies": {
+		"@mapbox/vector-tile": "^3.0.0",
+		"@types/node": "^24",
+		"eslint": "^10.4.1",
+		"mapshaper": "^0.6.115",
+		"pbf": "^5.1.2",
+		"playwright": "^1.63.0",
+		"pmtiles": "^4.5.0",
+		"prettier": "^3.8.3",
+		"tsx": "^4.20.6",
+		"typescript": "^6.0.3",
+		"yaml": "^2.9.1"
+	}
+}

@@ -1,0 +1,452 @@
+{
+	"venezuela": {
+		"kind": "region",
+		"borders": [
+			"Brazil",
+			"Colombia",
+			"Guyana"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Caracas",
+			"nameDe": "Caracas",
+			"nameIt": "Caracas",
+			"population": 2985000
+		},
+		"peak": {
+			"name": "Pico Bolívar",
+			"elevation": 4980
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Little Venice\", for the houses on stilts the first explorers saw on Lake Maracaibo.",
+				"Angel Falls, the highest waterfall in the world, drops 979 m.",
+				"It has the largest proven oil reserves in the world."
+			],
+			"it": [
+				"\"Piccola Venezia\", per le case su palafitte che i primi esploratori videro sul lago di Maracaibo.",
+				"Il Salto Angel, la cascata più alta del mondo, cade da 979 m.",
+				"Ha le più grandi riserve accertate di petrolio del mondo."
+			],
+			"de": [
+				"„Klein-Venedig“, nach den Pfahlhäusern, die die ersten Entdecker am Maracaibo-See sahen.",
+				"Der Salto Ángel, der höchste Wasserfall der Welt, stürzt 979 m tief.",
+				"Es hat die größten nachgewiesenen Ölreserven der Welt."
+			]
+		}
+	},
+	"guyana": {
+		"kind": "region",
+		"borders": [
+			"Brazil",
+			"Suriname",
+			"Venezuela"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Georgetown",
+			"nameDe": "Georgetown",
+			"nameIt": "Georgetown",
+			"population": 264350
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From an Amerindian word often read as \"land of many waters\".",
+				"The only country in South America whose official language is English.",
+				"Kaieteur Falls drops more than four times as far as Niagara, in a single fall."
+			],
+			"it": [
+				"Da una parola amerindia spesso letta come \"terra di molte acque\".",
+				"L’unico paese del Sudamerica che ha l’inglese come lingua ufficiale.",
+				"Le cascate Kaieteur cadono da un’altezza più di quattro volte quella del Niagara, in un solo salto."
+			],
+			"de": [
+				"Von einem indianischen Wort, oft als „Land der vielen Wasser“ gedeutet.",
+				"Das einzige Land Südamerikas, dessen Amtssprache Englisch ist.",
+				"Die Kaieteur-Fälle stürzen in einer einzigen Stufe mehr als viermal so tief wie die Niagarafälle."
+			]
+		}
+	},
+	"colombia": {
+		"kind": "region",
+		"borders": [
+			"Brazil",
+			"Ecuador",
+			"Peru",
+			"Venezuela"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Bogota",
+			"nameDe": "Bogotá",
+			"nameIt": "Bogotà",
+			"population": 7772000
+		},
+		"peak": {
+			"name": "Pico Cristóbal Colón",
+			"elevation": 5775
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for Christopher Columbus, who never set foot there.",
+				"It has more species of birds than any other country.",
+				"Gabriel García Márquez set One Hundred Years of Solitude in a town modelled on his native Aracataca."
+			],
+			"it": [
+				"Prende il nome da Cristoforo Colombo, che non vi mise mai piede.",
+				"Ha più specie di uccelli di qualunque altro paese.",
+				"Gabriel García Márquez ambientò Cent’anni di solitudine in un paese modellato sulla sua Aracataca."
+			],
+			"de": [
+				"Nach Christoph Kolumbus benannt, der es nie betreten hat.",
+				"Es hat mehr Vogelarten als jedes andere Land.",
+				"Gabriel García Márquez siedelte „Hundert Jahre Einsamkeit“ in einer Stadt an, die seinem Geburtsort Aracataca nachempfunden war."
+			]
+		}
+	},
+	"suriname": {
+		"kind": "region",
+		"borders": [
+			"Brazil",
+			"Guyana"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Paramaribo",
+			"nameDe": "Paramaribo",
+			"nameIt": "Paramaribo",
+			"population": 254169
+		},
+		"peak": {
+			"name": "Julianatop",
+			"elevation": 1230
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for the Suriname river, perhaps after the Surinen, its early inhabitants.",
+				"In 1667 the Dutch kept it in a peace with England that left England New Amsterdam, now New York.",
+				"Forest covers more than nine tenths of it, one of the highest shares in the world."
+			],
+			"it": [
+				"Prende il nome dal fiume Suriname, forse dai Surinen, i suoi primi abitanti.",
+				"Nel 1667 gli olandesi lo tennero in una pace con l’Inghilterra che lasciò agli inglesi Nuova Amsterdam, oggi New York.",
+				"La foresta ne copre più di nove decimi, una delle quote più alte del mondo."
+			],
+			"de": [
+				"Nach dem Fluss Suriname benannt, vielleicht nach den Surinen, seinen frühen Bewohnern.",
+				"1667 behielten die Niederländer es in einem Frieden mit England, der den Engländern Neu-Amsterdam überließ, das heutige New York.",
+				"Wald bedeckt mehr als neun Zehntel des Landes – einer der höchsten Anteile der Welt."
+			]
+		}
+	},
+	"ecuador": {
+		"kind": "region",
+		"borders": [
+			"Colombia",
+			"Peru"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Guayaquil",
+			"nameDe": "Guayaquil",
+			"nameIt": "Guayaquil",
+			"population": 2514000
+		},
+		"peak": {
+			"name": "Chimborazo",
+			"elevation": 6267
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Spanish for \"equator\", which crosses it just north of Quito.",
+				"Its Galápagos Islands, visited by Darwin in 1835, helped him to his theory of evolution.",
+				"Because the earth bulges at the equator, the summit of Chimborazo is the point on its surface farthest from its centre."
+			],
+			"it": [
+				"In spagnolo \"equatore\", che lo attraversa appena a nord di Quito.",
+				"Le sue isole Galápagos, visitate da Darwin nel 1835, lo aiutarono ad arrivare alla teoria dell’evoluzione.",
+				"Poiché la Terra è rigonfia all’equatore, la cima del Chimborazo è il punto della sua superficie più lontano dal centro."
+			],
+			"de": [
+				"Spanisch für „Äquator“, der es knapp nördlich von Quito durchquert.",
+				"Seine Galápagos-Inseln, die Darwin 1835 besuchte, halfen ihm zu seiner Evolutionstheorie.",
+				"Weil sich die Erde am Äquator wölbt, ist der Gipfel des Chimborazo der Punkt auf ihrer Oberfläche, der vom Erdmittelpunkt am weitesten entfernt ist."
+			]
+		}
+	},
+	"peru": {
+		"kind": "region",
+		"borders": [
+			"Bolivia",
+			"Brazil",
+			"Chile",
+			"Colombia",
+			"Ecuador"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Lima",
+			"nameDe": "Lima",
+			"nameIt": "Lima",
+			"population": 8012000
+		},
+		"peak": {
+			"name": "Nevado Huascarán",
+			"elevation": 6768
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Perhaps from Birú, the name of a chief or a river the Spanish came across on the coast further north.",
+				"Machu Picchu, the Inca city of the 15th century, was hardly known outside the region until 1911.",
+				"The potato was first grown in these Andes, and thousands of varieties are still grown here."
+			],
+			"it": [
+				"Forse da Birú, il nome di un capo o di un fiume che gli spagnoli incontrarono sulla costa più a nord.",
+				"Machu Picchu, la città inca del XV secolo, era quasi sconosciuta fuori dalla regione fino al 1911.",
+				"La patata fu coltivata per la prima volta su queste Ande, e qui se ne coltivano ancora migliaia di varietà."
+			],
+			"de": [
+				"Vielleicht von Birú, dem Namen eines Häuptlings oder eines Flusses, auf den die Spanier weiter nördlich an der Küste stießen.",
+				"Machu Picchu, die Inkastadt des 15. Jahrhunderts, war außerhalb der Region bis 1911 kaum bekannt.",
+				"Die Kartoffel wurde zuerst in diesen Anden angebaut, und Tausende von Sorten wachsen hier noch."
+			]
+		}
+	},
+	"brazil": {
+		"kind": "region",
+		"borders": [
+			"Argentina",
+			"Bolivia",
+			"Colombia",
+			"Guyana",
+			"Paraguay",
+			"Peru",
+			"Suriname",
+			"Uruguay",
+			"Venezuela"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "São Paulo",
+			"nameDe": "São Paulo",
+			"nameIt": "San Paolo",
+			"population": 18845000
+		},
+		"peak": {
+			"name": "Pico da Bandeira",
+			"elevation": 2890
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From brazilwood, a tree whose red dye the Portuguese traded; its own name comes from brasa, \"ember\".",
+				"The only country in the Americas whose main language is Portuguese.",
+				"The Amazon carries about a fifth of all the river water that reaches the oceans."
+			],
+			"it": [
+				"Dal legno brasile, un albero la cui tintura rossa i portoghesi commerciavano; il suo nome viene da brasa, \"brace\".",
+				"L’unico paese delle Americhe in cui la lingua principale è il portoghese.",
+				"Il Rio delle Amazzoni porta circa un quinto di tutta l’acqua fluviale che arriva agli oceani."
+			],
+			"de": [
+				"Vom Brasilholz, einem Baum, dessen roten Farbstoff die Portugiesen handelten; sein eigener Name kommt von brasa, „Glut“.",
+				"Das einzige Land Amerikas, dessen Hauptsprache Portugiesisch ist.",
+				"Der Amazonas führt etwa ein Fünftel des gesamten Flusswassers, das die Ozeane erreicht."
+			]
+		}
+	},
+	"bolivia": {
+		"kind": "region",
+		"borders": [
+			"Argentina",
+			"Brazil",
+			"Chile",
+			"Paraguay",
+			"Peru"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Santa Cruz",
+			"nameDe": "Santa Cruz de la Sierra",
+			"nameIt": "Santa Cruz de la Sierra",
+			"population": 2102998
+		},
+		"peak": {
+			"name": "Nevado Sajama",
+			"elevation": 6542
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for Simón Bolívar, who led its independence from Spain.",
+				"La Paz, the seat of government, is the highest capital in the world; Sucre is the constitutional one.",
+				"The Salar de Uyuni is the largest salt flat in the world."
+			],
+			"it": [
+				"Prende il nome da Simón Bolívar, che guidò la sua indipendenza dalla Spagna.",
+				"La Paz, sede del governo, è la capitale più alta del mondo; Sucre è quella costituzionale.",
+				"Il Salar de Uyuni è la più grande distesa di sale del mondo."
+			],
+			"de": [
+				"Nach Simón Bolívar benannt, der seine Unabhängigkeit von Spanien anführte.",
+				"La Paz, der Regierungssitz, ist die höchstgelegene Hauptstadt der Welt; Sucre ist die verfassungsmäßige.",
+				"Der Salar de Uyuni ist die größte Salzfläche der Welt."
+			]
+		}
+	},
+	"paraguay": {
+		"kind": "region",
+		"borders": [
+			"Argentina",
+			"Bolivia",
+			"Brazil"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Asunción",
+			"nameDe": "Asunción",
+			"nameIt": "Asunción",
+			"population": 1870000
+		},
+		"peak": {
+			"name": "Cerro Tres Kandú",
+			"elevation": 842
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for the Paraguay river, a Guaraní name whose meaning is disputed.",
+				"Most of its people speak Guaraní as well as Spanish, and both are official.",
+				"The Itaipú dam, on its border with Brazil, is one of the largest hydroelectric plants in the world."
+			],
+			"it": [
+				"Prende il nome dal fiume Paraguay, un nome guaraní di significato discusso.",
+				"La maggior parte dei suoi abitanti parla il guaraní oltre allo spagnolo, e sono ufficiali entrambi.",
+				"La diga di Itaipú, al confine con il Brasile, è una delle più grandi centrali idroelettriche del mondo."
+			],
+			"de": [
+				"Nach dem Fluss Paraguay benannt, dessen Guaraní-Name eine umstrittene Bedeutung hat.",
+				"Die meisten seiner Einwohner sprechen neben Spanisch auch Guaraní, und beide sind Amtssprachen.",
+				"Der Itaipú-Damm an der Grenze zu Brasilien ist eines der größten Wasserkraftwerke der Welt."
+			]
+		}
+	},
+	"uruguay": {
+		"kind": "region",
+		"borders": [
+			"Argentina",
+			"Brazil"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Montevideo",
+			"nameDe": "Montevideo",
+			"nameIt": "Montevideo",
+			"population": 1513000
+		},
+		"peak": {
+			"name": "Cerro Catedral",
+			"elevation": 514
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for the Uruguay river, a Guaraní name whose meaning is disputed.",
+				"It hosted and won the first football World Cup, in 1930.",
+				"In 2013 it became the first country to make cannabis fully legal."
+			],
+			"it": [
+				"Prende il nome dal fiume Uruguay, un nome guaraní di significato discusso.",
+				"Ospitò e vinse i primi Mondiali di calcio, nel 1930.",
+				"Nel 2013 fu il primo paese a legalizzare del tutto la cannabis."
+			],
+			"de": [
+				"Nach dem Fluss Uruguay benannt, dessen Guaraní-Name eine umstrittene Bedeutung hat.",
+				"Es war Gastgeber und Sieger der ersten Fußballweltmeisterschaft, 1930.",
+				"2013 wurde es das erste Land, das Cannabis vollständig legalisierte."
+			]
+		}
+	},
+	"chile": {
+		"kind": "region",
+		"borders": [
+			"Argentina",
+			"Bolivia",
+			"Peru"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Santiago",
+			"nameDe": "Santiago de Chile",
+			"nameIt": "Santiago del Cile",
+			"population": 5720000
+		},
+		"peak": {
+			"name": "Aucanquilcha",
+			"elevation": 6176
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Where the name comes from is uncertain; one reading, from a native language, is \"where the land ends\".",
+				"About 4,300 km long and on average less than 200 km wide.",
+				"The Atacama, in its north, is the driest desert in the world outside the poles."
+			],
+			"it": [
+				"Da dove venga il nome è incerto; una lettura, da una lingua indigena, è \"dove finisce la terra\".",
+				"Lungo circa 4.300 km e largo in media meno di 200 km.",
+				"L’Atacama, al nord, è il deserto più arido del mondo fuori dai poli."
+			],
+			"de": [
+				"Woher der Name kommt, ist ungewiss; eine Lesart aus einer einheimischen Sprache lautet „wo das Land endet“.",
+				"Etwa 4.300 km lang und im Durchschnitt weniger als 200 km breit.",
+				"Die Atacama im Norden ist die trockenste Wüste der Welt außerhalb der Polargebiete."
+			]
+		}
+	},
+	"argentina": {
+		"kind": "region",
+		"borders": [
+			"Bolivia",
+			"Brazil",
+			"Chile",
+			"Paraguay",
+			"Uruguay"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Buenos Aires",
+			"nameDe": "Buenos Aires",
+			"nameIt": "Buenos Aires",
+			"population": 12795000
+		},
+		"peak": {
+			"name": "Cerro Aconcagua",
+			"elevation": 6959
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Latin argentum, \"silver\", for the silver the Spanish hoped to find up the Río de la Plata.",
+				"Ushuaia, on Tierra del Fuego, calls itself the southernmost city in the world.",
+				"The tango was born in the port districts of Buenos Aires and Montevideo in the late 19th century."
+			],
+			"it": [
+				"Dal latino argentum, \"argento\", per l’argento che gli spagnoli speravano di trovare risalendo il Río de la Plata.",
+				"Ushuaia, nella Terra del Fuoco, si definisce la città più a sud del mondo.",
+				"Il tango nacque nei quartieri del porto di Buenos Aires e Montevideo alla fine dell’Ottocento."
+			],
+			"de": [
+				"Vom lateinischen argentum, „Silber“, nach dem Silber, das die Spanier den Río de la Plata hinauf zu finden hofften.",
+				"Ushuaia auf Feuerland nennt sich die südlichste Stadt der Welt.",
+				"Der Tango entstand im späten 19. Jahrhundert in den Hafenvierteln von Buenos Aires und Montevideo."
+			]
+		}
+	}
+}

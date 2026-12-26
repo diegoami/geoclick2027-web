@@ -1,0 +1,665 @@
+{
+	"me-imurska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Koprivničko-križevačka",
+			"Varaždinska"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"The name means \"between the Mura\", for the land between the Mura and the Drava.",
+				"It is the most densely populated of Croatia’s counties, after the City of Zagreb.",
+				"The castle of Čakovec was the seat of the Zrinski, one of Croatia’s great noble families, from the 16th century."
+			],
+			"it": [
+				"Il nome significa \"tra la Mura\", per la terra compresa fra la Mura e la Drava.",
+				"È la più densamente popolata delle contee croate, dopo la Città di Zagabria.",
+				"Il castello di Čakovec fu dal Cinquecento la sede degli Zrinski, una delle grandi famiglie nobili croate."
+			],
+			"de": [
+				"Der Name bedeutet „zwischen der Mura“; das Land liegt zwischen Mur und Drau.",
+				"Sie ist nach der Stadt Zagreb die am dichtesten besiedelte Gespanschaft Kroatiens.",
+				"Die Burg von Čakovec war ab dem 16. Jahrhundert der Sitz der Zrinski, einer der großen Adelsfamilien Kroatiens."
+			]
+		}
+	},
+	"varazdinska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Koprivničko-križevačka",
+			"Krapinsko-zagorska",
+			"Međimurska",
+			"Zagrebačka"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for Varaždin, a name of uncertain origin; the town was Croatia’s capital from 1767 until a great fire in 1776.",
+				"Trakošćan castle, on a wooded hill above its lake, is one of the most visited castles in Croatia.",
+				"The hot springs of Varaždinske Toplice were a Roman spa, Aquae Iasae."
+			],
+			"it": [
+				"Prende il nome da Varaždin, un nome di origine incerta; la città fu la capitale della Croazia dal 1767 fino a un grande incendio nel 1776.",
+				"Il castello di Trakošćan, su una collina boscosa sopra il suo lago, è uno dei più visitati della Croazia.",
+				"Le sorgenti calde di Varaždinske Toplice erano già terme romane, Aquae Iasae."
+			],
+			"de": [
+				"Nach Varaždin benannt, einem Namen ungewisser Herkunft; die Stadt war von 1767 bis zu einem großen Brand 1776 die Hauptstadt Kroatiens.",
+				"Schloss Trakošćan auf einem bewaldeten Hügel über seinem See ist eines der meistbesuchten Schlösser Kroatiens.",
+				"Die heißen Quellen von Varaždinske Toplice waren ein römisches Bad, Aquae Iasae."
+			]
+		}
+	},
+	"koprivnicko-krizevacka": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bjelovarsko-bilogorska",
+			"Međimurska",
+			"Varaždinska",
+			"Virovitičko-podravska",
+			"Zagrebačka"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for two towns: Koprivnica, from kopriva, \"nettle\", and Križevci, from križ, \"cross\".",
+				"Podravka, a food company founded in Koprivnica in 1934, makes Vegeta, a seasoning sold around the world since 1959.",
+				"The village of Hlebine gave its name to a school of naive painting, begun by peasant painters in the 1930s."
+			],
+			"it": [
+				"Prende il nome da due città: Koprivnica, da kopriva, \"ortica\", e Križevci, da križ, \"croce\".",
+				"La Podravka, un’azienda alimentare fondata a Koprivnica nel 1934, produce la Vegeta, un condimento venduto in tutto il mondo dal 1959.",
+				"Il villaggio di Hlebine ha dato il nome a una scuola di pittura naïf, nata negli anni Trenta da pittori contadini."
+			],
+			"de": [
+				"Nach zwei Städten benannt: Koprivnica, von kopriva, „Brennnessel“, und Križevci, von križ, „Kreuz“.",
+				"Podravka, ein 1934 in Koprivnica gegründetes Lebensmittelunternehmen, stellt Vegeta her, ein Gewürz, das seit 1959 in alle Welt verkauft wird.",
+				"Das Dorf Hlebine gab einer Schule der naiven Malerei den Namen, die in den 1930er-Jahren von Bauernmalern begonnen wurde."
+			]
+		}
+	},
+	"krapinsko-zagorska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Grad Zagreb",
+			"Varaždinska",
+			"Zagrebačka"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for Krapina and for Zagorje, \"the land beyond the hills\".",
+				"On a hill in Krapina, in 1899, Dragutin Gorjanović-Kramberger found the bones of dozens of Neanderthals.",
+				"Josip Broz Tito was born in the village of Kumrovec in 1892."
+			],
+			"it": [
+				"Prende il nome da Krapina e dallo Zagorje, \"la terra oltre le colline\".",
+				"Su una collina di Krapina, nel 1899, Dragutin Gorjanović-Kramberger trovò le ossa di decine di Neanderthal.",
+				"Josip Broz Tito nacque nel villaggio di Kumrovec nel 1892."
+			],
+			"de": [
+				"Nach Krapina und nach Zagorje benannt, „dem Land hinter den Hügeln“.",
+				"Auf einem Hügel in Krapina fand Dragutin Gorjanović-Kramberger 1899 die Knochen Dutzender Neandertaler.",
+				"Josip Broz Tito wurde 1892 im Dorf Kumrovec geboren."
+			]
+		}
+	},
+	"grad-zagreb": {
+		"kind": "region",
+		"type": "City",
+		"borders": [
+			"Krapinsko-zagorska",
+			"Zagrebačka"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Zagreb",
+			"nameDe": "Zagreb",
+			"nameIt": "Zagabria",
+			"population": 722526
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Grad means \"city\": the capital is a county in its own right.",
+				"Slavoljub Penkala patented a mechanical pencil here in 1906, and his factory made pens and pencils.",
+				"Its funicular, which climbs 66 m of track to the upper town, is one of the shortest in the world."
+			],
+			"it": [
+				"Grad significa \"città\": la capitale è una contea a sé.",
+				"Slavoljub Penkala brevettò qui una matita meccanica nel 1906, e la sua fabbrica produceva penne e matite.",
+				"La sua funicolare, che sale verso la città alta su 66 m di binario, è una delle più corte del mondo."
+			],
+			"de": [
+				"Grad bedeutet „Stadt“: Die Hauptstadt ist eine Gespanschaft für sich.",
+				"Slavoljub Penkala ließ sich hier 1906 einen Drehbleistift patentieren, und seine Fabrik stellte Füller und Bleistifte her.",
+				"Ihre Standseilbahn, die auf 66 m Gleis zur Oberstadt hinaufklettert, ist eine der kürzesten der Welt."
+			]
+		}
+	},
+	"bjelovarsko-bilogorska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Koprivničko-križevačka",
+			"Požeško-slavonska",
+			"Sisačko-moslavačka",
+			"Virovitičko-podravska",
+			"Zagrebačka"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for Bjelovar and the Bilogora hills; both names seem to begin with bijel, \"white\".",
+				"Bjelovar was laid out in 1756 as a garrison town of the Military Frontier, on a regular grid.",
+				"The thermal springs of Daruvar were known to the Romans as Aquae Balissae."
+			],
+			"it": [
+				"Prende il nome da Bjelovar e dalle colline della Bilogora; entrambi i nomi sembrano cominciare con bijel, \"bianco\".",
+				"Bjelovar fu tracciata nel 1756 come città di guarnigione della Frontiera militare, su una pianta regolare.",
+				"Le sorgenti termali di Daruvar erano note ai Romani come Aquae Balissae."
+			],
+			"de": [
+				"Nach Bjelovar und den Bilogora-Hügeln benannt; beide Namen scheinen mit bijel, „weiß“, zu beginnen.",
+				"Bjelovar wurde 1756 als Garnisonsstadt der Militärgrenze auf einem regelmäßigen Raster angelegt.",
+				"Die Römer kannten die Thermalquellen von Daruvar als Aquae Balissae."
+			]
+		}
+	},
+	"zagrebacka": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bjelovarsko-bilogorska",
+			"Grad Zagreb",
+			"Karlovačka",
+			"Koprivničko-križevačka",
+			"Krapinsko-zagorska",
+			"Sisačko-moslavačka",
+			"Varaždinska"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for Zagreb, although the city itself is a county of its own and not part of it.",
+				"Samobor is known across Croatia for its cream cake, the kremšnita.",
+				"The Turopolje pig, a rare spotted breed raised on oak-forest pastures, is named for the Turopolje plain here."
+			],
+			"it": [
+				"Prende il nome da Zagabria, anche se la città è una contea a sé e non ne fa parte.",
+				"Samobor è famosa in tutta la Croazia per il suo dolce alla crema, la kremšnita.",
+				"Il maiale di Turopolje, una rara razza pezzata allevata nei pascoli dei querceti, prende il nome dalla pianura di Turopolje."
+			],
+			"de": [
+				"Nach Zagreb benannt, obwohl die Stadt selbst eine Gespanschaft für sich ist und nicht zu ihr gehört.",
+				"Samobor ist in ganz Kroatien für seine Cremeschnitte bekannt, die kremšnita.",
+				"Das Turopolje-Schwein, eine seltene gefleckte Rasse, die auf Eichenwaldweiden gehalten wird, ist nach der hiesigen Turopolje-Ebene benannt."
+			]
+		}
+	},
+	"viroviticko-podravska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bjelovarsko-bilogorska",
+			"Koprivničko-križevačka",
+			"Osječko-baranjska",
+			"Požeško-slavonska"
+		],
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Virovitičko-podravska County is named after Virovitica and Podravina, the historical region along the Drava.",
+				"Ružica grad in Virovitičko-podravska County was recorded as royal property in 1357.",
+				"Virovitica’s Pejačević Palace, built in 1800–1804, houses the city museum."
+			],
+			"it": [
+				"La contea Virovitičko-podravska prende il nome da Virovitica e dalla Podravina, il territorio storico lungo la Drava.",
+				"Ružica grad, nella contea Virovitičko-podravska, fu registrata come proprietà reale nel 1357.",
+				"Il palazzo Pejačević di Virovitica, costruito nel 1800–1804, ospita il museo cittadino."
+			],
+			"de": [
+				"Die Gespanschaft Virovitica-Podravina ist nach Virovitica und der historischen Region Podravina an der Drau benannt.",
+				"Ružica grad in der Gespanschaft Virovitica-Podravina wurde 1357 als königlicher Besitz erwähnt.",
+				"Das 1800–1804 erbaute Pejačević-Schloss in Virovitica beherbergt das Stadtmuseum."
+			]
+		}
+	},
+	"osjecko-baranjska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Brodsko-posavska",
+			"Požeško-slavonska",
+			"Virovitičko-podravska",
+			"Vukovarsko-srijemska"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Osijek",
+			"nameDe": "Osijek",
+			"nameIt": "Osijek",
+			"population": 95077
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Named for Osijek, the Roman Mursa, and for Baranja, the corner of land between the Drava and the Danube.",
+				"Kopački rit, a floodplain where the Drava meets the Danube, is one of the largest river wetlands in Europe.",
+				"The cathedral of Đakovo was built for Bishop Josip Juraj Strossmayer between 1866 and 1882."
+			],
+			"it": [
+				"Prende il nome da Osijek, la romana Mursa, e dalla Baranja, l’angolo di terra fra la Drava e il Danubio.",
+				"Il Kopački rit, una piana alluvionale alla confluenza della Drava nel Danubio, è una delle più vaste zone umide fluviali d’Europa.",
+				"La cattedrale di Đakovo fu costruita per il vescovo Josip Juraj Strossmayer tra il 1866 e il 1882."
+			],
+			"de": [
+				"Nach Osijek benannt, dem römischen Mursa, und nach der Baranja, dem Landzipfel zwischen Drau und Donau.",
+				"Kopački rit, eine Überschwemmungsaue, wo die Drau auf die Donau trifft, ist eines der größten Flussfeuchtgebiete Europas.",
+				"Der Dom von Đakovo wurde zwischen 1866 und 1882 für Bischof Josip Juraj Strossmayer gebaut."
+			]
+		}
+	},
+	"sisacko-moslavacka": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Bjelovarsko-bilogorska",
+			"Brodsko-posavska",
+			"Karlovačka",
+			"Požeško-slavonska",
+			"Zagrebačka"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for Sisak, the Roman Siscia, and for Moslavina, a land of low hills.",
+				"Two anniversaries fall on 22 June here: the victory over the Ottomans at Sisak in 1593, and the first Partisan unit, formed in a nearby forest in 1941.",
+				"Čigoč, in the Lonjsko polje floodplain, was named Europe’s first stork village in 1994, for the storks that nest on its roofs."
+			],
+			"it": [
+				"Prende il nome da Sisak, la romana Siscia, e dalla Moslavina, una terra di basse colline.",
+				"Qui il 22 giugno cadono due anniversari: la vittoria sugli Ottomani a Sisak nel 1593 e la prima unità partigiana, formata in un bosco vicino nel 1941.",
+				"Čigoč, nella piana alluvionale del Lonjsko polje, fu nominato nel 1994 primo villaggio europeo delle cicogne, per le cicogne che nidificano sui suoi tetti."
+			],
+			"de": [
+				"Nach Sisak benannt, dem römischen Siscia, und nach der Moslavina, einem Land niedriger Hügel.",
+				"Zwei Jahrestage fallen hier auf den 22. Juni: der Sieg über die Osmanen bei Sisak 1593 und die erste Partisaneneinheit, 1941 in einem nahen Wald aufgestellt.",
+				"Čigoč in der Überschwemmungsaue Lonjsko polje wurde 1994 zum ersten Storchendorf Europas ernannt, wegen der Störche, die auf seinen Dächern nisten."
+			]
+		}
+	},
+	"pozesko-slavonska": {
+		"kind": "region",
+		"borders": [
+			"Bjelovarsko-bilogorska",
+			"Brodsko-posavska",
+			"Osječko-baranjska",
+			"Sisačko-moslavačka",
+			"Virovitičko-podravska"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Slavonski Brod",
+			"nameDe": "Slavonski Brod",
+			"nameIt": "Slavonski Brod",
+			"population": 97718
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Named for Požega and for Slavonia, \"the land of the Slavs\".",
+				"The Romans called the valley of Požega Vallis Aurea, the \"golden valley\".",
+				"The wine cellar at Kutjevo goes back to a Cistercian abbey founded in 1232."
+			],
+			"it": [
+				"Prende il nome da Požega e dalla Slavonia, \"la terra degli Slavi\".",
+				"I Romani chiamavano la valle di Požega Vallis Aurea, la \"valle d’oro\".",
+				"La cantina di Kutjevo risale a un’abbazia cistercense fondata nel 1232."
+			],
+			"de": [
+				"Nach Požega und nach Slawonien benannt, „dem Land der Slawen“.",
+				"Die Römer nannten das Tal von Požega Vallis Aurea, das „goldene Tal“.",
+				"Der Weinkeller von Kutjevo geht auf eine 1232 gegründete Zisterzienserabtei zurück."
+			]
+		}
+	},
+	"karlovacka": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Ličko-senjska",
+			"Primorsko-goranska",
+			"Sisačko-moslavačka",
+			"Zadarska",
+			"Zagrebačka"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Karlovac",
+			"nameDe": "Karlovac",
+			"nameIt": "Karlovac",
+			"population": 55063
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for Karlovac, a fortress founded in 1579 and named after Archduke Charles II of Austria.",
+				"Karlovac was built as a six-pointed star, where four rivers meet: the Kupa, the Korana, the Mrežnica and the Dobra.",
+				"At Rastoke, near Slunj, old watermills stand on the falls where the Slunjčica drops into the Korana."
+			],
+			"it": [
+				"Prende il nome da Karlovac, una fortezza fondata nel 1579 e chiamata così per l’arciduca Carlo II d’Austria.",
+				"Karlovac fu costruita a forma di stella a sei punte, dove si incontrano quattro fiumi: la Kupa, la Korana, la Mrežnica e la Dobra.",
+				"A Rastoke, vicino a Slunj, vecchi mulini ad acqua sorgono sulle cascate dove la Slunjčica precipita nella Korana."
+			],
+			"de": [
+				"Nach Karlovac benannt, einer 1579 gegründeten Festung, die nach Erzherzog Karl II. von Österreich benannt wurde.",
+				"Karlovac wurde als sechszackiger Stern gebaut, wo vier Flüsse zusammentreffen: die Kupa, die Korana, die Mrežnica und die Dobra.",
+				"In Rastoke bei Slunj stehen alte Wassermühlen an den Fällen, wo die Slunjčica in die Korana stürzt."
+			]
+		}
+	},
+	"brodsko-posavska": {
+		"kind": "region",
+		"borders": [
+			"Osječko-baranjska",
+			"Požeško-slavonska",
+			"Sisačko-moslavačka",
+			"Vukovarsko-srijemska"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Slavonski Brod",
+			"nameDe": "Slavonski Brod",
+			"nameIt": "Slavonski Brod",
+			"population": 97718
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Named for Slavonski Brod, brod meaning a ford, and for Posavina, \"the land along the Sava\".",
+				"The fortress of Brod, built in the 18th century against the Ottomans, is one of the largest in Croatia.",
+				"Ivana Brlić-Mažuranić, the author of Croatian Tales of Long Ago, lived in Slavonski Brod."
+			],
+			"it": [
+				"Prende il nome da Slavonski Brod, dove brod significa guado, e dalla Posavina, \"la terra lungo la Sava\".",
+				"La fortezza di Brod, costruita nel Settecento contro gli Ottomani, è una delle più grandi della Croazia.",
+				"Ivana Brlić-Mažuranić, l’autrice delle Fiabe croate di tanto tempo fa, visse a Slavonski Brod."
+			],
+			"de": [
+				"Nach Slavonski Brod benannt, wobei brod eine Furt bedeutet, und nach der Posavina, „dem Land an der Save“.",
+				"Die Festung von Brod, im 18. Jahrhundert gegen die Osmanen gebaut, ist eine der größten Kroatiens.",
+				"Ivana Brlić-Mažuranić, die Autorin der „Märchen aus Urzeiten“ (Croatian Tales of Long Ago), lebte in Slavonski Brod."
+			]
+		}
+	},
+	"istarska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Primorsko-goranska"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Pula",
+			"nameDe": "Pula",
+			"nameIt": "Pola",
+			"population": 61599
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for the Histri, the people the Romans found here and conquered in 177 BC.",
+				"The Roman amphitheatre at Pula, of the 1st century AD, is one of the best preserved in the world.",
+				"The Euphrasian Basilica in Poreč keeps its 6th-century mosaics and is a UNESCO site."
+			],
+			"it": [
+				"Prende il nome dagli Istri, il popolo che i Romani trovarono qui e sottomisero nel 177 a.C.",
+				"L’anfiteatro romano di Pola, del I secolo d.C., è uno dei meglio conservati al mondo.",
+				"La Basilica Eufrasiana di Parenzo conserva i suoi mosaici del VI secolo ed è un sito UNESCO."
+			],
+			"de": [
+				"Benannt nach den Histriern, dem Volk, das die Römer hier vorfanden und 177 v. Chr. unterwarfen.",
+				"Das römische Amphitheater von Pula aus dem 1. Jahrhundert n. Chr. ist eines der besterhaltenen der Welt.",
+				"Die Euphrasius-Basilika in Poreč bewahrt ihre Mosaiken aus dem 6. Jahrhundert und ist eine UNESCO-Stätte."
+			]
+		}
+	},
+	"vukovarsko-srijemska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Brodsko-posavska",
+			"Osječko-baranjska"
+		],
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for Vukovar, \"the fort on the Vuka\", and for Srijem, which keeps the name of the Roman city of Sirmium.",
+				"In 1991 Vukovar was besieged for 87 days and largely destroyed; its scarred water tower is kept as a memorial.",
+				"The Vučedol Dove, a clay vessel almost 5,000 years old, was found near Vukovar in 1938."
+			],
+			"it": [
+				"Prende il nome da Vukovar, \"la fortezza sulla Vuka\", e dal Srijem, che conserva il nome della città romana di Sirmium.",
+				"Nel 1991 Vukovar fu assediata per 87 giorni e in gran parte distrutta; la sua torre dell’acqua, segnata dai colpi, è conservata come memoriale.",
+				"La colomba di Vučedol, un vaso di argilla di quasi 5.000 anni, fu trovata vicino a Vukovar nel 1938."
+			],
+			"de": [
+				"Nach Vukovar benannt, „der Festung an der Vuka“, und nach Syrmien (Srijem), das den Namen der römischen Stadt Sirmium bewahrt.",
+				"1991 wurde Vukovar 87 Tage lang belagert und weitgehend zerstört; sein vernarbter Wasserturm wird als Mahnmal erhalten.",
+				"Die Taube von Vučedol, ein fast 5.000 Jahre altes Tongefäß, wurde 1938 bei Vukovar gefunden."
+			]
+		}
+	},
+	"primorsko-goranska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Istarska",
+			"Karlovačka",
+			"Ličko-senjska"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Rijeka",
+			"nameDe": "Rijeka",
+			"nameIt": "Fiume",
+			"population": 170992
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for Primorje, \"the littoral\", and for Gorski kotar, \"the mountain district\".",
+				"The Baška tablet, found on Krk, is one of the oldest inscriptions in Croatian, carved in Glagolitic letters around 1100.",
+				"Opatija became a fashionable resort of the Habsburg empire in the late 19th century."
+			],
+			"it": [
+				"Prende il nome dal Primorje, \"il litorale\", e dal Gorski kotar, \"il distretto montano\".",
+				"La lapide di Baška, trovata a Veglia, è una delle più antiche iscrizioni in croato, incisa in caratteri glagolitici intorno al 1100.",
+				"Abbazia divenne una stazione di villeggiatura alla moda dell’impero asburgico alla fine dell’Ottocento."
+			],
+			"de": [
+				"Nach Primorje benannt, „der Küstenregion“, und nach Gorski kotar, „dem Bergland“.",
+				"Die Tafel von Baška, auf Krk gefunden, ist eine der ältesten Inschriften auf Kroatisch, um 1100 in glagolitischen Buchstaben gemeißelt.",
+				"Opatija wurde im späten 19. Jahrhundert ein mondäner Kurort der Habsburgermonarchie."
+			]
+		}
+	},
+	"licko-senjska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Karlovačka",
+			"Primorsko-goranska",
+			"Zadarska"
+		],
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for Lika, the upland that takes its name from the river Lika, and for the port of Senj.",
+				"The Plitvice Lakes, sixteen lakes stepped down a valley and joined by waterfalls, became a UNESCO site in 1979.",
+				"Nikola Tesla was born in the village of Smiljan in 1856."
+			],
+			"it": [
+				"Prende il nome dalla Lika, l’altopiano che prende il nome dal fiume Lika, e dal porto di Segna.",
+				"I laghi di Plitvice, sedici laghi a gradoni lungo una valle e uniti da cascate, sono un sito UNESCO dal 1979.",
+				"Nikola Tesla nacque nel villaggio di Smiljan nel 1856."
+			],
+			"de": [
+				"Nach der Lika benannt, dem Hochland, das seinen Namen vom Fluss Lika hat, und nach dem Hafen Senj.",
+				"Die Plitvicer Seen, sechzehn Seen, die in einem Tal stufenförmig angeordnet und durch Wasserfälle verbunden sind, wurden 1979 zur UNESCO-Stätte.",
+				"Nikola Tesla wurde 1856 im Dorf Smiljan geboren."
+			]
+		}
+	},
+	"zadarska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Karlovačka",
+			"Ličko-senjska",
+			"Šibensko-kninska",
+			"Splitsko-dalmatinska"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Zadar",
+			"nameDe": "Zadar",
+			"nameIt": "Zara",
+			"population": 71258
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for Zadar, the Iader of the Romans, a name older than Rome whose meaning is unknown.",
+				"Zadar’s Sea Organ, built into the waterfront in 2005, plays notes pushed through its pipes by the waves.",
+				"Maraschino, a liqueur of marasca cherries, was made in Zadar by Luxardo from 1821 until the firm moved to Italy after the Second World War."
+			],
+			"it": [
+				"Prende il nome da Zara, la Iader dei Romani, un nome più antico di Roma di cui non si conosce il significato.",
+				"L’Organo marino di Zara, costruito nel lungomare nel 2005, suona le note che le onde spingono nelle sue canne.",
+				"Il maraschino, un liquore di marasche, fu prodotto a Zara dalla Luxardo dal 1821 finché l’azienda si trasferì in Italia dopo la Seconda guerra mondiale."
+			],
+			"de": [
+				"Nach Zadar benannt, dem Iader der Römer, einem Namen, der älter ist als Rom und dessen Bedeutung unbekannt ist.",
+				"Zadars Meeresorgel, 2005 in die Uferpromenade eingebaut, spielt Töne, die von den Wellen durch ihre Pfeifen gedrückt werden.",
+				"Maraschino, ein Likör aus Maraskakirschen, wurde von Luxardo von 1821 bis zum Umzug der Firma nach Italien nach dem Zweiten Weltkrieg in Zadar hergestellt."
+			]
+		}
+	},
+	"sibensko-kninska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Splitsko-dalmatinska",
+			"Zadarska"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Šibenik",
+			"nameDe": "Šibenik",
+			"nameIt": "Sebenico",
+			"population": 37112
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for Šibenik and for Knin, the seat of Croatia’s kings in the 11th century.",
+				"The cathedral of St James in Šibenik, built between 1431 and 1535 entirely of stone, is a UNESCO site.",
+				"In 1895 a power station on the Krka gave Šibenik electric street lights, one of the first alternating-current systems in the world."
+			],
+			"it": [
+				"Prende il nome da Sebenico e da Knin, la sede dei re di Croazia nell’XI secolo.",
+				"La cattedrale di San Giacomo a Sebenico, costruita tra il 1431 e il 1535 interamente in pietra, è un sito UNESCO.",
+				"Nel 1895 una centrale sul Krka diede a Sebenico l’illuminazione elettrica, uno dei primi sistemi a corrente alternata al mondo."
+			],
+			"de": [
+				"Nach Šibenik und nach Knin benannt, dem Sitz der kroatischen Könige im 11. Jahrhundert.",
+				"Die Kathedrale des heiligen Jakob in Šibenik, zwischen 1431 und 1535 vollständig aus Stein gebaut, ist eine UNESCO-Stätte.",
+				"1895 bekam Šibenik durch ein Kraftwerk an der Krka elektrische Straßenbeleuchtung, eines der ersten Wechselstromsysteme der Welt."
+			]
+		}
+	},
+	"splitsko-dalmatinska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Dubrovačko-neretvanska",
+			"Šibensko-kninska",
+			"Zadarska"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Split",
+			"nameDe": "Split",
+			"nameIt": "Spalato",
+			"population": 214741
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for Split and for Dalmatia, the land of the Delmatae, an Illyrian people whose name is perhaps linked to a word for sheep.",
+				"On Hvar, the fields of Stari Grad are still divided as Greek settlers laid them out in the 4th century BC.",
+				"The Sinjska alka, a tournament of horsemen tilting at a ring, has been held in Sinj since 1715 to mark a victory over the Ottomans."
+			],
+			"it": [
+				"Prende il nome da Spalato e dalla Dalmazia, la terra dei Dalmati, un popolo illirico il cui nome è forse legato a una parola per \"pecora\".",
+				"A Hvar, i campi di Stari Grad sono ancora divisi come li tracciarono i coloni greci nel IV secolo a.C.",
+				"La Sinjska alka, un torneo di cavalieri che infilano un anello con la lancia, si tiene a Sinj dal 1715 per ricordare una vittoria sugli Ottomani."
+			],
+			"de": [
+				"Nach Split und nach Dalmatien benannt, dem Land der Delmaten, eines illyrischen Volkes, dessen Name vielleicht mit einem Wort für Schaf zusammenhängt.",
+				"Auf Hvar sind die Felder von Stari Grad noch immer so aufgeteilt, wie griechische Siedler sie im 4. Jahrhundert v. Chr. angelegt haben.",
+				"Die Sinjska alka, ein Turnier von Reitern, die nach einem Ring stechen, wird in Sinj seit 1715 abgehalten, zum Gedenken an einen Sieg über die Osmanen."
+			]
+		}
+	},
+	"dubrovacko-neretvanska": {
+		"kind": "region",
+		"type": "County",
+		"borders": [
+			"Splitsko-dalmatinska"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Dubrovnik",
+			"nameDe": "Dubrovnik",
+			"nameIt": "Ragusa",
+			"population": 36994
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Named for Dubrovnik, from dubrava, \"oak wood\", and for the river Neretva.",
+				"The Republic of Ragusa, a merchant state, kept its independence for centuries until Napoleon’s army ended it in 1808.",
+				"The walls of Ston, built to guard the republic’s salt pans, run for about 5 km over the hills."
+			],
+			"it": [
+				"Prende il nome da Dubrovnik, da dubrava, \"querceto\", e dal fiume Narenta.",
+				"La Repubblica di Ragusa, uno stato di mercanti, rimase indipendente per secoli finché l’esercito di Napoleone non la abolì nel 1808.",
+				"Le mura di Stagno, costruite per proteggere le saline della repubblica, corrono per circa 5 km sulle colline."
+			],
+			"de": [
+				"Nach Dubrovnik benannt, von dubrava, „Eichenwald“, und nach dem Fluss Neretva.",
+				"Die Republik Ragusa, ein Handelsstaat, behielt jahrhundertelang ihre Unabhängigkeit, bis Napoleons Armee sie 1808 beendete.",
+				"Die Mauern von Ston, gebaut, um die Salzpfannen der Republik zu schützen, erstrecken sich über etwa 5 km durch die Hügel."
+			]
+		}
+	}
+}

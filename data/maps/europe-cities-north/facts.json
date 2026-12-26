@@ -1,0 +1,1082 @@
+{
+	"troms": {
+		"kind": "city",
+		"population": 52436,
+		"populationRank": 42,
+		"region": "Troms",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"The city takes its name from the island Tromsøya.",
+				"Its cultural reputation earned it the nickname Paris of the North.",
+				"Roald Amundsen departed from here on his fatal rescue flight in 1928."
+			],
+			"it": [
+				"La città prende il nome dall’isola di Tromsøya.",
+				"La sua fama culturale le valse il soprannome di Parigi del Nord.",
+				"Roald Amundsen partì da qui per il fatale volo di soccorso del 1928."
+			],
+			"de": [
+				"Die Stadt ist nach der Insel Tromsøya benannt.",
+				"Ihr kultureller Ruf brachte ihr den Beinamen Paris des Nordens ein.",
+				"Roald Amundsen startete hier 1928 zu seinem tödlich endenden Rettungsflug."
+			]
+		}
+	},
+	"oulu": {
+		"kind": "city",
+		"population": 136752,
+		"populationRank": 15,
+		"region": "Northern Ostrobothnia",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Probably from a Sámi word for flood water, or from a word for a river.",
+				"Built on tar: Finnish pine tar was shipped from here in barrels to caulk the world’s sailing fleets.",
+				"It later grew Nokia’s radio research, and it hosts the air guitar world championships every August."
+			],
+			"it": [
+				"Probabilmente da una parola sámi per l’acqua di piena, oppure da una parola che indica un fiume.",
+				"Costruita sul catrame: da qui il catrame di pino finlandese partiva in barili per calafatare le flotte a vela di tutto il mondo.",
+				"In seguito vi crebbe la ricerca radio di Nokia, e ogni agosto ospita i campionati mondiali di air guitar."
+			],
+			"de": [
+				"Wahrscheinlich von einem samischen Wort für Hochwasser oder von einem Wort für einen Fluss.",
+				"Auf Teer gebaut: Finnischer Kiefernteer wurde von hier in Fässern verschifft, um die Segelflotten der Welt abzudichten.",
+				"Später entwickelte sich dort Nokias Funkforschung, und jeden August finden dort die Luftgitarren-Weltmeisterschaften statt."
+			]
+		}
+	},
+	"reykjavik": {
+		"kind": "city",
+		"population": 166212,
+		"populationRank": 12,
+		"region": "Suðurnes",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Smoky bay\", for the steam of its hot springs.",
+				"The northernmost capital of a sovereign state.",
+				"Nearly all its houses are heated with water from under the ground."
+			],
+			"it": [
+				"\"Baia fumosa\", per il vapore delle sue sorgenti calde.",
+				"La capitale di Stato sovrano più a nord del mondo.",
+				"Quasi tutte le sue case sono riscaldate con acqua che viene dal sottosuolo."
+			],
+			"de": [
+				"„Rauchbucht“, nach dem Dampf ihrer heißen Quellen.",
+				"Die nördlichste Hauptstadt eines souveränen Staates.",
+				"Fast alle ihre Häuser werden mit Wasser aus dem Untergrund geheizt."
+			]
+		}
+	},
+	"umea": {
+		"kind": "city",
+		"population": 78197,
+		"populationRank": 28,
+		"region": "Västerbotten",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"King Gustav II Adolf re-established Umeå as a town in 1622 after an earlier unsuccessful foundation.",
+				"Birches were planted along Umeå’s streets after the fire of 1888 to help prevent fires spreading.",
+				"Umeå was a European Capital of Culture in 2014."
+			],
+			"it": [
+				"Re Gustavo II Adolfo rifondò Umeå come città nel 1622 dopo un precedente tentativo fallito.",
+				"Dopo l’incendio del 1888 furono piantate betulle lungo le strade di Umeå per ostacolare la propagazione degli incendi.",
+				"Umeå fu Capitale europea della cultura nel 2014."
+			],
+			"de": [
+				"König Gustav II. Adolf gründete Umeå 1622 nach einem früheren erfolglosen Versuch erneut als Stadt.",
+				"Nach dem Brand von 1888 wurden Birken an Umeås Straßen gepflanzt, um die Ausbreitung künftiger Brände zu bremsen.",
+				"Umeå war 2014 Europäische Kulturhauptstadt."
+			]
+		}
+	},
+	"trondheim": {
+		"kind": "city",
+		"population": 147139,
+		"populationRank": 14,
+		"region": "Sør-Trøndelag",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Its medieval name Nidaros means mouth of the Nid river.",
+				"It was a royal centre and capital in medieval Norway.",
+				"Nidaros Cathedral grew around the shrine of Saint Olaf."
+			],
+			"it": [
+				"Il nome medievale Nidaros significa foce del fiume Nid.",
+				"Fu un centro reale e una capitale della Norvegia medievale.",
+				"La cattedrale di Nidaros si sviluppò intorno al santuario di sant’Olav."
+			],
+			"de": [
+				"Der mittelalterliche Name Nidaros bedeutet Mündung des Flusses Nid.",
+				"Die Stadt war ein königliches Zentrum und eine Hauptstadt des mittelalterlichen Norwegens.",
+				"Der Nidarosdom entstand um das Heiligtum des heiligen Olav."
+			]
+		}
+	},
+	"vaasa": {
+		"kind": "city",
+		"population": 57014,
+		"populationRank": 39,
+		"region": "Western Finland",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Founded in 1606, Vaasa received its name in 1611 in honour of Sweden’s royal House of Vasa.",
+				"Finland’s Senate met in Vaasa during the civil war of 1918.",
+				"After the fire of 1852, Vaasa was rebuilt at a new site, leaving the ruins now known as Old Vaasa."
+			],
+			"it": [
+				"Fondata nel 1606, Vaasa ricevette il proprio nome nel 1611 in onore della casa reale svedese dei Vasa.",
+				"Il Senato finlandese si riunì a Vaasa durante la guerra civile del 1918.",
+				"Dopo l’incendio del 1852, Vaasa fu ricostruita in un nuovo sito, lasciando le rovine oggi conosciute come Vecchia Vaasa."
+			],
+			"de": [
+				"Vaasa wurde 1606 gegründet und erhielt 1611 seinen Namen zu Ehren des schwedischen Königshauses Wasa.",
+				"Finnlands Senat tagte während des Bürgerkriegs von 1918 in Vaasa.",
+				"Nach dem Brand von 1852 wurde Vaasa an einem neuen Standort wiederaufgebaut; zurück blieben die heute als Alt-Vaasa bekannten Ruinen."
+			]
+		}
+	},
+	"kuopio": {
+		"kind": "city",
+		"population": 91900,
+		"populationRank": 23,
+		"region": "Eastern Finland",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Of uncertain origin, possibly from a personal name or from a word for a hollow.",
+				"Its kalakukko — fish and pork baked inside a rye loaf — has protected status.",
+				"Puijo tower above it looks out over the Kallavesi lake system in every direction."
+			],
+			"it": [
+				"Di origine incerta, forse da un nome di persona o da una parola che indica un avvallamento.",
+				"Il suo kalakukko, pesce e maiale cotti dentro una pagnotta di segale, è un prodotto a denominazione protetta.",
+				"Dalla torre di Puijo, che la sovrasta, lo sguardo abbraccia in ogni direzione il sistema lacustre del Kallavesi."
+			],
+			"de": [
+				"Von ungewisser Herkunft, möglicherweise von einem Personennamen oder von einem Wort für eine Mulde.",
+				"Sein Kalakukko – Fisch und Schweinefleisch, in einem Roggenbrotlaib gebacken – hat geschützten Status.",
+				"Der Puijo-Turm darüber blickt in jede Richtung über das Seensystem des Kallavesi."
+			]
+		}
+	},
+	"joensuu": {
+		"kind": "city",
+		"population": 53388,
+		"populationRank": 41,
+		"region": "North Karelia",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Joensuu means ‘river mouth’, referring to the Pielisjoki estuary.",
+				"Joensuu’s old town hall, designed by Eliel Saarinen, was completed in 1914.",
+				"Emperor Nicholas I confirmed Joensuu’s status as a town in 1848."
+			],
+			"it": [
+				"Joensuu significa «foce del fiume», in riferimento all’estuario del Pielisjoki.",
+				"Il vecchio municipio di Joensuu, progettato da Eliel Saarinen, fu completato nel 1914.",
+				"L’imperatore Nicola I confermò lo status di città di Joensuu nel 1848."
+			],
+			"de": [
+				"Joensuu bedeutet „Flussmündung“ und bezieht sich auf die Mündung des Pielisjoki.",
+				"Joensuus altes Rathaus wurde von Eliel Saarinen entworfen und 1914 fertiggestellt.",
+				"Kaiser Nikolaus I. bestätigte Joensuus Status als Stadt im Jahr 1848."
+			]
+		}
+	},
+	"sundsvall": {
+		"kind": "city",
+		"population": 73389,
+		"populationRank": 31,
+		"region": "Västernorrland",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"King Gustav II Adolf granted Sundsvall town privileges in 1621.",
+				"After the fire of 1888, Sundsvall’s centre was rebuilt with masonry buildings.",
+				"Sundsvall’s Kulturmagasinet opened in 1986 inside four converted harbour warehouses."
+			],
+			"it": [
+				"Re Gustavo II Adolfo concesse a Sundsvall i privilegi cittadini nel 1621.",
+				"Dopo l’incendio del 1888, il centro di Sundsvall fu ricostruito con edifici in muratura.",
+				"Il Kulturmagasinet di Sundsvall aprì nel 1986 in quattro magazzini portuali riconvertiti."
+			],
+			"de": [
+				"König Gustav II. Adolf verlieh Sundsvall 1621 die Stadtrechte.",
+				"Nach dem Brand von 1888 wurde Sundsvalls Zentrum mit Gebäuden aus Mauerwerk wiederaufgebaut.",
+				"Sundsvalls Kulturmagasinet eröffnete 1986 in vier umgebauten Hafenspeichern."
+			]
+		}
+	},
+	"jyvaskyla": {
+		"kind": "city",
+		"population": 98136,
+		"populationRank": 21,
+		"region": "Central Finland",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"\"Grain village\" — jyvä is a grain, kylä a village.",
+				"Alvar Aalto studied and built here, and the city holds more of his buildings than anywhere else.",
+				"Its rally has run since 1951 and has been a round of the World Rally Championship since 1973, on gravel roads that produce the sport’s biggest jumps."
+			],
+			"it": [
+				"\"Villaggio del grano\": jyvä significa chicco, kylä villaggio.",
+				"Alvar Aalto studiò e costruì qui, e la città conserva più edifici suoi di qualunque altro luogo.",
+				"Il suo rally si corre dal 1951 ed è una prova del Campionato del mondo dal 1973, su strade sterrate che regalano i salti più lunghi di questo sport."
+			],
+			"de": [
+				"„Korndorf“ – jyvä ist ein Korn, kylä ein Dorf.",
+				"Alvar Aalto studierte und baute hier, und die Stadt hat mehr von seinen Bauten als jeder andere Ort.",
+				"Seine Rallye wird seit 1951 gefahren und ist seit 1973 ein Lauf der Rallye-Weltmeisterschaft, auf Schotterstraßen, die die größten Sprünge des Sports hervorbringen."
+			]
+		}
+	},
+	"tampere": {
+		"kind": "city",
+		"population": 259279,
+		"populationRank": 7,
+		"region": "Pirkanmaa",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Probably from a Swedish or older word for the rapids the town was built on.",
+				"Built on the Tammerkoski rapids between two lakes, it was Finland’s industrial city — the Manchester of the north.",
+				"Lenin and Stalin met for the first time here in 1905, and the world’s only Lenin museum outside Russia ran in the building until 2024."
+			],
+			"it": [
+				"Probabilmente da una parola svedese, o più antica, per le rapide su cui sorse la città.",
+				"Costruita sulle rapide del Tammerkoski tra due laghi, fu la città industriale della Finlandia: la Manchester del nord.",
+				"Lenin e Stalin si incontrarono qui per la prima volta nel 1905, e l’unico museo di Lenin al mondo fuori dalla Russia ha avuto sede nell’edificio fino al 2024."
+			],
+			"de": [
+				"Wahrscheinlich von einem schwedischen oder älteren Wort für die Stromschnellen, auf denen die Stadt gebaut wurde.",
+				"Auf den Tammerkoski-Stromschnellen zwischen zwei Seen gebaut, war sie Finnlands Industriestadt – das Manchester des Nordens.",
+				"Lenin und Stalin trafen sich hier 1905 zum ersten Mal, und das einzige Lenin-Museum der Welt außerhalb Russlands bestand bis 2024 in dem Gebäude."
+			]
+		}
+	},
+	"pori": {
+		"kind": "city",
+		"population": 76772,
+		"populationRank": 29,
+		"region": "Satakunta",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Swedish Björneborg, \"bear fortress\" — Pori is the Finnish rendering of it.",
+				"Its jazz festival, running since 1966, is one of the oldest and largest in Europe.",
+				"Yyteri beach nearby is the longest sand beach in the Nordic countries."
+			],
+			"it": [
+				"Dallo svedese Björneborg, \"fortezza dell’orso\": Pori ne è la resa finlandese.",
+				"Il suo festival jazz, nato nel 1966, è uno dei più antichi e più grandi d’Europa.",
+				"La vicina spiaggia di Yyteri è la spiaggia di sabbia più lunga dei paesi nordici."
+			],
+			"de": [
+				"Vom schwedischen Björneborg, „Bärenburg“ – Pori ist die finnische Wiedergabe davon.",
+				"Sein Jazzfestival, das seit 1966 stattfindet, ist eines der ältesten und größten Europas.",
+				"Der Strand von Yyteri in der Nähe ist der längste Sandstrand der nordischen Länder."
+			]
+		}
+	},
+	"lappeenranta": {
+		"kind": "city",
+		"population": 59276,
+		"populationRank": 38,
+		"region": "South Karelia",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Lappeenranta is known in Swedish as Villmanstrand, a name associated with the wild-man figure on its town seal.",
+				"Swedish fortifications at Lappeenranta began in the 1720s, and Russian authorities later continued the fortress works.",
+				"The Orthodox Church of the Protection of the Mother of God in Lappeenranta’s fortress was consecrated in 1785."
+			],
+			"it": [
+				"Lappeenranta è conosciuta in svedese come Villmanstrand, nome associato alla figura dell’uomo selvatico sul sigillo cittadino.",
+				"Le fortificazioni svedesi di Lappeenranta iniziarono negli anni Venti del Settecento e le autorità russe proseguirono in seguito i lavori della fortezza.",
+				"La chiesa ortodossa della Protezione della Madre di Dio nella fortezza di Lappeenranta fu consacrata nel 1785."
+			],
+			"de": [
+				"Lappeenranta heißt auf Schwedisch Villmanstrand, ein Name, der mit der Figur des wilden Mannes auf dem Stadtsiegel verbunden ist.",
+				"Die schwedischen Befestigungsarbeiten in Lappeenranta begannen in den 1720er Jahren und wurden später unter russischer Herrschaft fortgesetzt.",
+				"Die orthodoxe Kirche Mariä Schutz in Lappeenrantas Festung wurde 1785 geweiht."
+			]
+		}
+	},
+	"lahti": {
+		"kind": "city",
+		"population": 98826,
+		"populationRank": 19,
+		"region": "Päijänne Tavastia",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Finnish for \"bay\" — the town sits at the end of one on Lake Vesijärvi.",
+				"Its ski jumps are Finland’s best known, and it has hosted the Nordic world championships seven times.",
+				"It was European Green Capital in 2021, having cleaned up a lake that industry had effectively killed."
+			],
+			"it": [
+				"In finlandese \"baia\": la città sorge in fondo a una baia del lago Vesijärvi.",
+				"I suoi trampolini sono i più noti della Finlandia, e la città ha ospitato sette volte i Mondiali di sci nordico.",
+				"Nel 2021 è stata Capitale verde europea, dopo aver risanato un lago che l’industria aveva di fatto ucciso."
+			],
+			"de": [
+				"Finnisch für „Bucht“ – die Stadt liegt am Ende einer solchen am See Vesijärvi.",
+				"Ihre Sprungschanzen sind Finnlands bekannteste, und sie hat die nordischen Weltmeisterschaften siebenmal ausgerichtet.",
+				"Sie war 2021 Europäische Grüne Hauptstadt, nachdem sie einen See gesäubert hatte, den die Industrie praktisch getötet hatte."
+			]
+		}
+	},
+	"gavle": {
+		"kind": "city",
+		"population": 68635,
+		"populationRank": 34,
+		"region": "Gävleborg",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Gävle received town status in 1446.",
+				"Gävle’s giant straw Christmas goat was first erected in 1966.",
+				"Gävle’s Holy Trinity Church survived the destructive town fire of 1869."
+			],
+			"it": [
+				"Gävle ricevette lo status di città nel 1446.",
+				"Il gigantesco caprone natalizio di paglia di Gävle fu eretto per la prima volta nel 1966.",
+				"La chiesa della Santissima Trinità di Gävle sopravvisse al devastante incendio cittadino del 1869."
+			],
+			"de": [
+				"Gävle erhielt 1446 den Stadtstatus.",
+				"Gävles riesiger Weihnachtsbock aus Stroh wurde 1966 zum ersten Mal aufgestellt.",
+				"Gävles Dreifaltigkeitskirche überstand den verheerenden Stadtbrand von 1869."
+			]
+		}
+	},
+	"turku": {
+		"kind": "city",
+		"population": 175945,
+		"populationRank": 10,
+		"region": "Finland Proper",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From an Old East Slavic word for a marketplace, torgu — the same root as the Russian torg.",
+				"The oldest city in Finland and its capital until 1812, with a cathedral begun in the 1280s.",
+				"The 1827 fire destroyed three quarters of it, the worst fire in Nordic history — but the capital had already moved to Helsinki in 1812."
+			],
+			"it": [
+				"Da una parola dell’antico slavo orientale per mercato, torgu: la stessa radice del russo torg.",
+				"La città più antica della Finlandia e sua capitale fino al 1812, con una cattedrale iniziata negli anni Ottanta del Duecento.",
+				"L’incendio del 1827 ne distrusse tre quarti, il peggiore della storia nordica; ma la capitale si era già spostata a Helsinki nel 1812."
+			],
+			"de": [
+				"Von einem altostslawischen Wort für einen Marktplatz, torgu – dieselbe Wurzel wie das russische torg.",
+				"Die älteste Stadt Finnlands und bis 1812 seine Hauptstadt, mit einem Dom, der in den 1280er-Jahren begonnen wurde.",
+				"Der Brand von 1827 zerstörte drei Viertel der Stadt, der schlimmste Brand der nordischen Geschichte – doch die Hauptstadt war bereits 1812 nach Helsinki verlegt worden."
+			]
+		}
+	},
+	"bergen": {
+		"kind": "city",
+		"population": 213585,
+		"populationRank": 9,
+		"region": "Hordaland",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Bryggen, its Hanseatic wharf, is a UNESCO site.",
+				"One of the rainiest cities in Europe.",
+				"The composer Edvard Grieg was born here in 1843."
+			],
+			"it": [
+				"Bryggen, il suo molo anseatico, è un sito UNESCO.",
+				"Una delle città più piovose d’Europa.",
+				"Qui nacque nel 1843 il compositore Edvard Grieg."
+			],
+			"de": [
+				"Bryggen, seine Hansekaianlage, ist eine UNESCO-Stätte.",
+				"Eine der regenreichsten Städte Europas.",
+				"Der Komponist Edvard Grieg wurde 1843 hier geboren."
+			]
+		}
+	},
+	"helsinki": {
+		"kind": "city",
+		"population": 1115000,
+		"populationRank": 2,
+		"population1950": 366000,
+		"region": "Southern Finland",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Helsinge, a parish name probably brought by settlers from Hälsingland in Sweden.",
+				"Founded in 1550 to rival Tallinn, it stayed a small town for 250 years until Russia made it the capital in 1812.",
+				"Its centre was rebuilt in neoclassical style to resemble St Petersburg, which is why Cold War films used it as a stand-in for Moscow."
+			],
+			"it": [
+				"Da Helsinge, nome di una parrocchia portato probabilmente da coloni venuti dall’Hälsingland, in Svezia.",
+				"Fondata nel 1550 per rivaleggiare con Tallinn, rimase una piccola città per 250 anni, finché la Russia non ne fece la capitale nel 1812.",
+				"Il centro fu ricostruito in stile neoclassico sul modello di San Pietroburgo, ed è per questo che i film della guerra fredda lo usavano come controfigura di Mosca."
+			],
+			"de": [
+				"Von Helsinge, einem Gemeindenamen, der wahrscheinlich von Siedlern aus Hälsingland in Schweden mitgebracht wurde.",
+				"1550 gegründet, um mit Tallinn zu rivalisieren, blieb es 250 Jahre lang eine Kleinstadt, bis Russland es 1812 zur Hauptstadt machte.",
+				"Sein Zentrum wurde im neoklassizistischen Stil wieder aufgebaut, um St. Petersburg zu ähneln, weshalb Filme des Kalten Krieges es als Ersatz für Moskau nutzten."
+			]
+		}
+	},
+	"oslo": {
+		"kind": "city",
+		"population": 835000,
+		"populationRank": 4,
+		"population1950": 468000,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From 1624 to 1925 it was called Christiania, for the Danish king Christian IV.",
+				"The Nobel Peace Prize is awarded here.",
+				"Edvard Munch’s The Scream is in its museums."
+			],
+			"it": [
+				"Dal 1624 al 1925 si chiamò Christiania, dal re danese Cristiano IV.",
+				"Qui si assegna il premio Nobel per la pace.",
+				"L’Urlo di Edvard Munch è nei suoi musei."
+			],
+			"de": [
+				"Von 1624 bis 1925 hieß sie Christiania, nach dem dänischen König Christian IV.",
+				"Hier wird der Friedensnobelpreis verliehen.",
+				"Edvard Munchs „Der Schrei“ hängt in ihren Museen."
+			]
+		}
+	},
+	"uppsala": {
+		"kind": "city",
+		"population": 133117,
+		"populationRank": 16,
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Upper halls\" — the high seat of the old kings, as against a lower Sala downstream.",
+				"Gamla Uppsala's royal burial mounds are from the 500s, and the pagan temple beside them was described by a German chronicler in 1070.",
+				"Its university, 1477, is the oldest in Scandinavia, and Linnaeus taught here — his garden is still planted to his own plan."
+			],
+			"it": [
+				"\"Sale alte\": la sede elevata degli antichi re, in contrapposizione a una Sala più in basso, a valle.",
+				"I tumuli reali di Gamla Uppsala risalgono al VI secolo, e il tempio pagano che sorgeva accanto fu descritto da un cronista tedesco nel 1070.",
+				"La sua università, del 1477, è la più antica della Scandinavia, e qui insegnò Linneo: il suo giardino è ancora piantato secondo il disegno che ne fece lui stesso."
+			],
+			"de": [
+				"„Obere Hallen“ – der hohe Sitz der alten Könige, im Gegensatz zu einem weiter flussabwärts gelegenen Sala.",
+				"Die königlichen Grabhügel von Gamla Uppsala stammen aus dem 6. Jahrhundert, und der heidnische Tempel daneben wurde 1070 von einem deutschen Chronisten beschrieben.",
+				"Ihre Universität, 1477 gegründet, ist die älteste Skandinaviens, und Linné lehrte hier – sein Garten wird noch immer nach seinem eigenen Plan bepflanzt."
+			]
+		}
+	},
+	"drammen": {
+		"kind": "city",
+		"population": 90722,
+		"populationRank": 25,
+		"region": "Buskerud",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Its name preserves Drafn, an old name for the local waterway.",
+				"Bragernes and Strømsø united as one town in 1811.",
+				"The Spiralen road tunnel climbs through a hill in six turns."
+			],
+			"it": [
+				"Il nome conserva Drafn, un’antica denominazione del corso d’acqua locale.",
+				"Bragernes e Strømsø si unirono in un’unica città nel 1811.",
+				"Il tunnel stradale Spiralen sale all’interno di una collina con sei giri."
+			],
+			"de": [
+				"Der Name bewahrt Drafn, eine alte Bezeichnung des örtlichen Gewässers.",
+				"Bragernes und Strømsø wurden 1811 zu einer Stadt vereinigt.",
+				"Der Straßentunnel Spiralen steigt in sechs Windungen durch einen Berg."
+			]
+		}
+	},
+	"vasteras": {
+		"kind": "city",
+		"population": 107194,
+		"populationRank": 18,
+		"region": "Västmanland",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Western Aros\" — aros is a river mouth, so the name is the western river mouth, against Uppsala’s eastern one.",
+				"ASEA, which became ABB, was based here from 1890 and made the town an electrical engineering centre.",
+				"Its Anundshög is Sweden’s largest burial mound, with stone ship settings beside it."
+			],
+			"it": [
+				"\"Aros occidentale\": aros è una foce di fiume, quindi il nome significa la foce occidentale, in contrapposizione a quella orientale di Uppsala.",
+				"L’ASEA, poi diventata ABB, ebbe qui la sua sede dal 1890 e fece della città un centro dell’ingegneria elettrica.",
+				"Il suo Anundshög è il più grande tumulo funerario della Svezia, affiancato da navi di pietra."
+			],
+			"de": [
+				"„Westliches Aros“ – aros ist eine Flussmündung, der Name bedeutet also die westliche Flussmündung, im Gegensatz zu Uppsalas östlicher.",
+				"ASEA, das zu ABB wurde, hatte hier ab 1890 seinen Sitz und machte die Stadt zu einem Zentrum der Elektrotechnik.",
+				"Ihr Anundshög ist Schwedens größter Grabhügel, mit Steinschiffssetzungen daneben."
+			]
+		}
+	},
+	"karlstad": {
+		"kind": "city",
+		"population": 74141,
+		"populationRank": 30,
+		"region": "Värmland",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Duke Charles, later King Charles IX, founded Karlstad in 1584.",
+				"Sweden and Norway negotiated the peaceful dissolution of their union at Karlstad in 1905.",
+				"Karlstad’s Östra Bron stone bridge was built between 1761 and 1811 with twelve arches."
+			],
+			"it": [
+				"Il duca Carlo, poi re Carlo IX, fondò Karlstad nel 1584.",
+				"Svezia e Norvegia negoziarono a Karlstad lo scioglimento pacifico della loro unione nel 1905.",
+				"Il ponte in pietra Östra Bron di Karlstad fu costruito tra il 1761 e il 1811 con dodici arcate."
+			],
+			"de": [
+				"Herzog Karl, der spätere König Karl IX., gründete Karlstad 1584.",
+				"Schweden und Norwegen verhandelten 1905 in Karlstad über die friedliche Auflösung ihrer Union.",
+				"Karlstads Steinbrücke Östra Bron wurde zwischen 1761 und 1811 mit zwölf Bögen erbaut."
+			]
+		}
+	},
+	"stockholm": {
+		"kind": "city",
+		"population": 1264000,
+		"populationRank": 1,
+		"population1950": 741000,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Log islet\" — stock, a log, plus holme, an islet: the city began on a fortified island in 1252.",
+				"It is built on fourteen islands where Lake Mälaren meets the Baltic, and its archipelago has about 30,000 more.",
+				"The Vasa, a warship that sank on her maiden voyage in 1628, was raised in 1961 and is 98% original timber."
+			],
+			"it": [
+				"\"Isolotto del tronco\": stock è il tronco, holme l’isolotto, e la città nacque su un’isola fortificata nel 1252.",
+				"È costruita su quattordici isole dove il lago Mälaren incontra il Baltico, e il suo arcipelago ne conta altre 30.000 circa.",
+				"Il Vasa, nave da guerra affondata durante il viaggio inaugurale nel 1628, fu recuperato nel 1961 e il suo legno è originale al 98%."
+			],
+			"de": [
+				"„Baumstamm-Eiland“ – stock, ein Baumstamm, plus holme, ein Eiland: Die Stadt begann 1252 auf einer befestigten Insel.",
+				"Sie ist auf vierzehn Inseln gebaut, wo der Mälarsee auf die Ostsee trifft, und ihr Schärengarten hat etwa 30.000 weitere.",
+				"Die Vasa, ein Kriegsschiff, das 1628 auf seiner Jungfernfahrt sank, wurde 1961 gehoben und besteht zu 98 % aus Originalholz."
+			]
+		}
+	},
+	"orebro": {
+		"kind": "city",
+		"population": 98573,
+		"populationRank": 20,
+		"region": "Orebro",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Gravel bridge\" — ör is gravel, bro a bridge: the ford over the Svartån where the town grew.",
+				"Its castle sits on an island in the middle of the town, and in 1810 the Riksdag here chose Bernadotte as crown prince, founding Sweden's present royal house.",
+				"It made most of Sweden's shoes until the 1960s, and its shoe museum is the national one."
+			],
+			"it": [
+				"\"Ponte di ghiaia\": ör è la ghiaia, bro il ponte, ed era il guado sullo Svartån intorno al quale crebbe la città.",
+				"Il suo castello sorge su un’isola in mezzo alla città, e qui nel 1810 il Riksdag scelse Bernadotte come principe ereditario, fondando l’attuale casa reale svedese.",
+				"Fino agli anni Sessanta produceva la maggior parte delle scarpe svedesi, e il suo museo della calzatura è quello nazionale."
+			],
+			"de": [
+				"„Kiesbrücke“ – ör ist Kies, bro eine Brücke: die Furt über den Svartån, an der die Stadt entstand.",
+				"Ihr Schloss liegt auf einer Insel mitten in der Stadt, und 1810 wählte der Reichstag hier Bernadotte zum Kronprinzen und begründete damit Schwedens heutiges Königshaus.",
+				"Sie stellte bis in die 1960er-Jahre die meisten Schuhe Schwedens her, und ihr Schuhmuseum ist das nationale."
+			]
+		}
+	},
+	"skien": {
+		"kind": "city",
+		"population": 73330,
+		"populationRank": 32,
+		"region": "Telemark",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Its medieval name Skiða was also a river name.",
+				"Henrik Ibsen was born here in 1828.",
+				"The nearby Fossum ironworks began in 1539."
+			],
+			"it": [
+				"Il nome medievale Skiða era anche il nome di un fiume.",
+				"Henrik Ibsen nacque qui nel 1828.",
+				"La vicina ferriera di Fossum ebbe inizio nel 1539."
+			],
+			"de": [
+				"Der mittelalterliche Name Skiða war auch ein Flussname.",
+				"Henrik Ibsen wurde hier 1828 geboren.",
+				"Das nahe Eisenwerk Fossum wurde 1539 gegründet."
+			]
+		}
+	},
+	"stavanger": {
+		"kind": "city",
+		"population": 173132,
+		"populationRank": 11,
+		"region": "Rogaland",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Its old name Stafangr contains angr, an old word for a bay.",
+				"Offshore oil development transformed the city in the 1970s.",
+				"Gamle Stavanger preserves rows of old wooden houses."
+			],
+			"it": [
+				"L’antico nome Stafangr contiene angr, un’antica parola che indica una baia.",
+				"Lo sviluppo del petrolio offshore trasformò la città negli anni Settanta.",
+				"Gamle Stavanger conserva file di antiche case in legno."
+			],
+			"de": [
+				"Der alte Name Stafangr enthält angr, ein altes Wort für eine Bucht.",
+				"Die Erschließung von Offshore-Erdöl veränderte die Stadt in den 1970er-Jahren.",
+				"Gamle Stavanger bewahrt Reihen alter Holzhäuser."
+			]
+		}
+	},
+	"norrkoping": {
+		"kind": "city",
+		"population": 88639,
+		"populationRank": 27,
+		"region": "Östergötland",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"King Albrecht of Mecklenburg granted Norrköping town privileges in 1384.",
+				"Norrköping’s Strykjärnet textile factory was completed in 1917 with a seven-cornered plan following Laxholmen island.",
+				"The Museum of Work opened in Norrköping’s former Strykjärnet factory in 1991."
+			],
+			"it": [
+				"Re Alberto di Meclemburgo concesse a Norrköping i privilegi cittadini nel 1384.",
+				"La fabbrica tessile Strykjärnet di Norrköping fu completata nel 1917 con una pianta a sette angoli che segue l’isola di Laxholmen.",
+				"Il Museo del lavoro aprì nel 1991 nell’ex fabbrica Strykjärnet di Norrköping."
+			],
+			"de": [
+				"König Albrecht von Mecklenburg verlieh Norrköping 1384 die Stadtrechte.",
+				"Norrköpings Textilfabrik Strykjärnet wurde 1917 mit einem siebeneckigen Grundriss entsprechend der Insel Laxholmen fertiggestellt.",
+				"Das Museum der Arbeit eröffnete 1991 in Norrköpings ehemaliger Fabrik Strykjärnet."
+			]
+		}
+	},
+	"linkoping": {
+		"kind": "city",
+		"population": 96732,
+		"populationRank": 22,
+		"region": "Östergötland",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Supporters of King Sigismund were executed at Linköping in 1600 in the event known as the Linköping Bloodbath.",
+				"Linköping University received university status in 1975.",
+				"Saab’s Gripen fighter made its first flight at Linköping on 9 December 1988."
+			],
+			"it": [
+				"Sostenitori di re Sigismondo furono giustiziati a Linköping nel 1600 nell’evento noto come il bagno di sangue di Linköping.",
+				"L’Università di Linköping ottenne lo status universitario nel 1975.",
+				"Il caccia Gripen della Saab effettuò il primo volo a Linköping il 9 dicembre 1988."
+			],
+			"de": [
+				"Anhänger König Sigismunds wurden 1600 in Linköping beim sogenannten Blutbad von Linköping hingerichtet.",
+				"Die Universität Linköping erhielt 1975 den Universitätsstatus.",
+				"Saabs Jagdflugzeug Gripen absolvierte am 9. Dezember 1988 in Linköping seinen Erstflug."
+			]
+		}
+	},
+	"kristiansand": {
+		"kind": "city",
+		"population": 63814,
+		"populationRank": 36,
+		"region": "Vest-Agder",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Christian IV founded it in 1641 and gave it his name.",
+				"The centre’s grid plan is known as Kvadraturen.",
+				"Posebyen preserves a historic neighbourhood of wooden houses."
+			],
+			"it": [
+				"Cristiano IV la fondò nel 1641 e le diede il proprio nome.",
+				"La pianta a griglia del centro è nota come Kvadraturen.",
+				"Posebyen conserva uno storico quartiere di case in legno."
+			],
+			"de": [
+				"Christian IV. gründete die Stadt 1641 und gab ihr seinen Namen.",
+				"Der schachbrettartige Stadtgrundriss ist als Kvadraturen bekannt.",
+				"Posebyen bewahrt ein historisches Viertel mit Holzhäusern."
+			]
+		}
+	},
+	"jonkoping": {
+		"kind": "city",
+		"population": 89780,
+		"populationRank": 26,
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From an old market place at the köping — a trading town — by the Junebäck stream.",
+				"It made the world's safety matches: the Jönköping factory perfected the separate striking surface in the 1840s.",
+				"It sits at the southern tip of Vättern, Sweden's second lake, which is so clean that its water needs little treatment to drink."
+			],
+			"it": [
+				"Da un antico luogo di mercato, il köping, ossia un borgo di commercio, presso il ruscello Junebäck.",
+				"Ha dato al mondo i fiammiferi di sicurezza: la fabbrica di Jönköping perfezionò la superficie di sfregamento separata negli anni Quaranta dell’Ottocento.",
+				"Sorge sulla punta meridionale del Vättern, il secondo lago della Svezia, così pulito che la sua acqua ha bisogno di pochi trattamenti per essere bevuta."
+			],
+			"de": [
+				"Von einem alten Marktplatz beim köping – einer Handelsstadt – am Bach Junebäck.",
+				"Hier entstanden die Sicherheitszündhölzer der Welt: Die Fabrik in Jönköping vervollkommnete in den 1840er-Jahren die getrennte Reibfläche.",
+				"Sie liegt am Südende des Vättern, Schwedens zweitem See, der so sauber ist, dass sein Wasser kaum aufbereitet werden muss, um es zu trinken."
+			]
+		}
+	},
+	"boras": {
+		"kind": "city",
+		"population": 65008,
+		"populationRank": 35,
+		"region": "Västra Götaland",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Borås received its town charter in 1621.",
+				"The two wool shears in Borås’s coat of arms recall the area’s old smithing tradition.",
+				"Travelling peddlers from the Borås region used a special trade argot called månsing."
+			],
+			"it": [
+				"Borås ricevette i privilegi cittadini nel 1621.",
+				"Le due forbici da tosatura nello stemma di Borås richiamano l’antica tradizione dei fabbri della zona.",
+				"I venditori ambulanti della regione di Borås usavano un gergo commerciale speciale chiamato månsing."
+			],
+			"de": [
+				"Borås erhielt 1621 seine Stadtrechte.",
+				"Die beiden Wollscheren in Borås’ Wappen erinnern an die alte Schmiedetradition der Gegend.",
+				"Wanderhändler aus der Region Borås verwendeten eine besondere Handelssprache namens Månsing."
+			]
+		}
+	},
+	"goteborg": {
+		"kind": "city",
+		"population": 537797,
+		"populationRank": 5,
+		"region": "Västra Götaland",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Fortress of the Geats\" — Göta plus borg, founded in 1621 by Gustav II Adolf with Dutch engineers, which is why it has canals.",
+				"Volvo was founded here in 1927, and the name is Latin for \"I roll\".",
+				"Its Liseberg is the largest amusement park in Scandinavia, and the city holds Sweden’s biggest port."
+			],
+			"it": [
+				"\"Fortezza dei Geati\", da Göta più borg: fu fondata nel 1621 da Gustavo II Adolfo con ingegneri olandesi, ed è per questo che ha i canali.",
+				"Qui nel 1927 nacque la Volvo, il cui nome in latino significa \"io rotolo\".",
+				"Il suo Liseberg è il più grande parco divertimenti della Scandinavia, e la città ha il maggior porto della Svezia."
+			],
+			"de": [
+				"„Burg der Götar“ – Göta plus borg, 1621 von Gustav II. Adolf mit niederländischen Ingenieuren gegründet, weshalb es Kanäle hat.",
+				"Volvo wurde 1927 hier gegründet, und der Name ist lateinisch für „ich rolle“.",
+				"Sein Liseberg ist der größte Vergnügungspark Skandinaviens, und die Stadt hat Schwedens größten Hafen."
+			]
+		}
+	},
+	"aalborg": {
+		"kind": "city",
+		"population": 122219,
+		"populationRank": 17,
+		"region": "Nordjylland",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Eleventh-century coins recorded the name Alabu.",
+				"Lindholm Høje preserves Iron Age and Viking burial grounds.",
+				"Akvavit distilling became an important local industry in the nineteenth century."
+			],
+			"it": [
+				"Monete dell’XI secolo riportavano il nome Alabu.",
+				"Lindholm Høje conserva necropoli dell’età del ferro e dell’epoca vichinga.",
+				"La distillazione dell’akvavit divenne un’importante industria locale nell’Ottocento."
+			],
+			"de": [
+				"Münzen des elften Jahrhunderts trugen den Namen Alabu.",
+				"Lindholm Høje bewahrt Gräberfelder aus Eisen- und Wikingerzeit.",
+				"Die Akvavitbrennerei wurde im neunzehnten Jahrhundert ein wichtiger örtlicher Wirtschaftszweig."
+			]
+		}
+	},
+	"vaxjo": {
+		"kind": "city",
+		"population": 59600,
+		"populationRank": 37,
+		"region": "Kronoberg",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"King Magnus Eriksson granted Växjö town privileges in 1342.",
+				"Växjö’s House of Emigrants was built in 1968 to commemorate Swedish emigration.",
+				"Växjö’s Stortorget square was enlarged after the town fire of 1843."
+			],
+			"it": [
+				"Re Magnus Eriksson concesse a Växjö i privilegi cittadini nel 1342.",
+				"La Casa degli emigranti di Växjö fu costruita nel 1968 per ricordare l’emigrazione svedese.",
+				"La piazza Stortorget di Växjö fu ampliata dopo l’incendio cittadino del 1843."
+			],
+			"de": [
+				"König Magnus Eriksson verlieh Växjö 1342 die Stadtrechte.",
+				"Växjös Haus der Auswanderer wurde 1968 zur Erinnerung an die schwedische Auswanderung gebaut.",
+				"Växjös Stortorget wurde nach dem Stadtbrand von 1843 vergrößert."
+			]
+		}
+	},
+	"halmstad": {
+		"kind": "city",
+		"population": 55657,
+		"populationRank": 40,
+		"region": "Halland",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Halmstad’s oldest surviving town charter dates from 1307, before the town moved from Övraby in the 1320s.",
+				"Halmstad came under Swedish rule with Halland in 1645.",
+				"Picasso’s Woman’s Head sculpture at Halmstad was erected in concrete by Carl Nesjar in 1971."
+			],
+			"it": [
+				"Il più antico documento conservato dei privilegi di Halmstad risale al 1307, prima del trasferimento della città da Övraby negli anni Venti del Trecento.",
+				"Halmstad passò sotto il dominio svedese insieme all’Halland nel 1645.",
+				"La scultura Testa di donna di Picasso a Halmstad fu realizzata in cemento da Carl Nesjar nel 1971."
+			],
+			"de": [
+				"Halmstads älteste erhaltene Stadtrechtsurkunde stammt von 1307, vor der Verlegung der Stadt aus Övraby in den 1320er-Jahren.",
+				"Halmstad kam 1645 mit Halland unter schwedische Herrschaft.",
+				"Picassos Skulptur Frauenkopf in Halmstad wurde 1971 von Carl Nesjar in Beton errichtet."
+			]
+		}
+	},
+	"arhus": {
+		"kind": "city",
+		"population": 237551,
+		"populationRank": 8,
+		"region": "Midtjylland",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Its older name Aros means river mouth.",
+				"Den Gamle By preserves historic Danish urban buildings in an open-air museum.",
+				"ARoS gained its circular rainbow panorama in 2011."
+			],
+			"it": [
+				"L’antico nome Aros significa foce del fiume.",
+				"Den Gamle By conserva edifici urbani danesi storici in un museo all’aperto.",
+				"ARoS si arricchì del suo panorama circolare arcobaleno nel 2011."
+			],
+			"de": [
+				"Der ältere Name Aros bedeutet Flussmündung.",
+				"Den Gamle By bewahrt historische dänische Stadtgebäude in einem Freilichtmuseum.",
+				"ARoS erhielt 2011 sein kreisförmiges Regenbogenpanorama."
+			]
+		}
+	},
+	"helsingborg": {
+		"kind": "city",
+		"population": 91304,
+		"populationRank": 24,
+		"region": "Skåne",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The eleventh-century chronicler Adam of Bremen recorded Helsingborg as Halsingburg.",
+				"Helsingborg’s surviving Kärnan tower was completed around 1320, according to tree-ring dating.",
+				"Helsingborg passed from Danish to Swedish rule in 1658."
+			],
+			"it": [
+				"Il cronista dell’XI secolo Adamo di Brema riportò Helsingborg con il nome Halsingburg.",
+				"La torre Kärnan conservata a Helsingborg fu completata intorno al 1320, secondo la datazione degli anelli degli alberi.",
+				"Helsingborg passò dal dominio danese a quello svedese nel 1658."
+			],
+			"de": [
+				"Der Chronist Adam von Bremen überlieferte Helsingborg im elften Jahrhundert als Halsingburg.",
+				"Helsingborgs erhaltener Turm Kärnan wurde nach dendrochronologischer Datierung um 1320 fertiggestellt.",
+				"Helsingborg wechselte 1658 von dänischer zu schwedischer Herrschaft."
+			]
+		}
+	},
+	"vejle": {
+		"kind": "city",
+		"population": 51177,
+		"populationRank": 43,
+		"region": "Syddanmark",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Its name means a ford or shallow crossing.",
+				"The nearby tenth-century Jelling stones are often called Denmark’s birth certificate.",
+				"Bølgen’s wave-shaped apartment blocks became a waterfront landmark."
+			],
+			"it": [
+				"Il nome significa un guado o un attraversamento poco profondo.",
+				"Le vicine pietre di Jelling del X secolo sono spesso chiamate il certificato di nascita della Danimarca.",
+				"I condomini ondulati di Bølgen divennero un simbolo del lungomare."
+			],
+			"de": [
+				"Der Name bedeutet Furt oder seichte Querung.",
+				"Die nahen Jellingsteine aus dem zehnten Jahrhundert werden oft als Dänemarks Geburtsurkunde bezeichnet.",
+				"Bølgens wellenförmige Wohnhäuser wurden zum Wahrzeichen am Wasser."
+			]
+		}
+	},
+	"k-benhavn": {
+		"kind": "city",
+		"population": 1085000,
+		"populationRank": 3,
+		"population1950": 1216000,
+		"region": "Hovedstaden",
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Its Danish name København means merchants’ harbour.",
+				"The Little Mermaid statue was unveiled in 1913.",
+				"Tivoli Gardens opened in 1843."
+			],
+			"it": [
+				"Il nome danese København significa porto dei mercanti.",
+				"La statua della Sirenetta fu inaugurata nel 1913.",
+				"I Giardini di Tivoli aprirono nel 1843."
+			],
+			"de": [
+				"Der dänische Name København bedeutet Hafen der Kaufleute.",
+				"Die Statue der Kleinen Meerjungfrau wurde 1913 eingeweiht.",
+				"Der Tivoli eröffnete 1843."
+			]
+		}
+	},
+	"malmo": {
+		"kind": "city",
+		"population": 269349,
+		"populationRank": 6,
+		"region": "Skåne",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Probably from malm, a sandy or gravelly ground, plus haug, a mound.",
+				"Danish until 1658, and now joined to Copenhagen by the Öresund bridge, which becomes a tunnel halfway across.",
+				"Its Turning Torso, twisting 90 degrees over 54 floors, was the tallest building in Scandinavia when finished."
+			],
+			"it": [
+				"Probabilmente da malm, terreno sabbioso o ghiaioso, più haug, un tumulo.",
+				"Danese fino al 1658, oggi è collegata a Copenaghen dal ponte dell’Öresund, che a metà percorso diventa un tunnel.",
+				"Il suo Turning Torso, che ruota di 90 gradi su 54 piani, al suo completamento era l’edificio più alto della Scandinavia."
+			],
+			"de": [
+				"Wahrscheinlich aus malm („sandiger oder kiesiger Boden“) und haug („Hügel“).",
+				"Bis 1658 dänisch und heute durch die Öresundbrücke mit Kopenhagen verbunden, die auf halbem Weg zum Tunnel wird.",
+				"Ihr Turning Torso, der sich über 54 Stockwerke um 90 Grad dreht, war bei seiner Fertigstellung das höchste Gebäude Skandinaviens."
+			]
+		}
+	},
+	"esbjerg": {
+		"kind": "city",
+		"population": 72205,
+		"populationRank": 33,
+		"region": "Syddanmark",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"The new port town adopted the name of the older Esbjerg farm.",
+				"Its export port was established under a law of 1868.",
+				"Offshore oil and wind industries later reshaped its harbour."
+			],
+			"it": [
+				"La nuova città portuale adottò il nome dell’antica fattoria di Esbjerg.",
+				"Il porto commerciale fu istituito con una legge del 1868.",
+				"Le industrie offshore del petrolio e dell’eolico trasformarono in seguito il porto."
+			],
+			"de": [
+				"Die neue Hafenstadt übernahm den Namen des älteren Hofes Esbjerg.",
+				"Der Exporthafen wurde durch ein Gesetz von 1868 gegründet.",
+				"Später veränderten Offshore-Öl- und Windindustrie den Hafen."
+			]
+		}
+	},
+	"odense": {
+		"kind": "city",
+		"population": 158222,
+		"populationRank": 13,
+		"region": "Syddanmark",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Odin’s shrine\".",
+				"Hans Christian Andersen was born here in 1805.",
+				"The composer Carl Nielsen grew up in a village nearby."
+			],
+			"it": [
+				"\"Il santuario di Odino\".",
+				"Qui nacque Hans Christian Andersen, nel 1805.",
+				"Il compositore Carl Nielsen crebbe in un villaggio qui vicino."
+			],
+			"de": [
+				"„Odins Heiligtum“.",
+				"Hans Christian Andersen wurde hier 1805 geboren.",
+				"Der Komponist Carl Nielsen wuchs in einem nahen Dorf auf."
+			]
+		}
+	}
+}

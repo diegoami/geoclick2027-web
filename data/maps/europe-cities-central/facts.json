@@ -1,0 +1,1710 @@
+{
+	"gdynia": {
+		"kind": "city",
+		"population": 314664,
+		"populationRank": 40,
+		"region": "Pomeranian",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From an old Pomeranian name, probably from a personal name or a word for a marsh.",
+				"It was a fishing village until Poland, cut off from Gdańsk by the Free City arrangement, built a port here from 1926.",
+				"Within thirteen years it was the busiest port on the Baltic, which is why it looks entirely modernist."
+			],
+			"it": [
+				"Da un antico nome pomerano, probabilmente da un nome di persona o da una parola che indicava una palude.",
+				"Era un villaggio di pescatori finché la Polonia, tagliata fuori da Danzica dal regime di Città libera, non vi costruì un porto a partire dal 1926.",
+				"In tredici anni era diventata il porto più trafficato del Baltico, ed è per questo che ha un aspetto interamente modernista."
+			],
+			"de": [
+				"Von einem alten pommerschen Namen, wahrscheinlich von einem Personennamen oder einem Wort für Sumpf.",
+				"Sie war ein Fischerdorf, bis Polen, durch die Regelung der Freien Stadt von Danzig abgeschnitten, hier ab 1926 einen Hafen baute.",
+				"Binnen dreizehn Jahren war sie der verkehrsreichste Hafen der Ostsee, weshalb sie ganz modernistisch aussieht."
+			]
+		}
+	},
+	"gdansk": {
+		"kind": "city",
+		"population": 740000,
+		"populationRank": 23,
+		"region": "Pomeranian",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From the river Gdań, itself from an old Slavic root; the German form was Danzig.",
+				"The Second World War began here on 1 September 1939 with the shelling of Westerplatte.",
+				"Solidarity was founded in its shipyard in 1980, and that is where the end of communism in Europe started."
+			],
+			"it": [
+				"Dal fiume Gdań, a sua volta da un’antica radice slava; la forma tedesca era Danzig.",
+				"La seconda guerra mondiale cominciò qui il 1° settembre 1939, con il bombardamento di Westerplatte.",
+				"Solidarność nacque nel suo cantiere navale nel 1980, ed è lì che cominciò la fine del comunismo in Europa."
+			],
+			"de": [
+				"Vom Fluss Gdań, selbst von einer alten slawischen Wurzel; auf Deutsch Danzig.",
+				"Der Zweite Weltkrieg begann hier am 1. September 1939 mit dem Beschuss der Westerplatte.",
+				"Die Solidarność wurde 1980 auf ihrer Werft gegründet, und dort begann das Ende des Kommunismus in Europa."
+			]
+		}
+	},
+	"hamburg": {
+		"kind": "city",
+		"population": 1757000,
+		"populationRank": 7,
+		"population1950": 1608000,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Hammaburg, a castle built in the early ninth century — hamma is a bend in a river, and the Elbe bends here.",
+				"Officially the Free and Hanseatic City: the Hanse's habits of independence are still in its name and in its number plates, HH.",
+				"It has more bridges than Venice, Amsterdam and London combined — around 2,500 of them, over canals and the harbour."
+			],
+			"it": [
+				"Da Hammaburg, un castello costruito all’inizio del IX secolo: hamma è l’ansa di un fiume, e qui l’Elba fa un’ansa.",
+				"Ufficialmente è la Libera e Anseatica Città: l’abitudine all’indipendenza dell’Hansa sopravvive nel nome e nelle targhe, HH.",
+				"Ha più ponti di Venezia, Amsterdam e Londra messe insieme: circa 2.500, sopra i canali e il porto."
+			],
+			"de": [
+				"Von Hammaburg, einer Burg aus dem frühen neunten Jahrhundert – hamma bedeutet Flussbiegung, und die Elbe macht hier eine.",
+				"Offiziell die Freie und Hansestadt: Der Unabhängigkeitssinn der Hanse steckt noch im Namen und im Autokennzeichen HH.",
+				"Es hat mehr Brücken als Venedig, Amsterdam und London zusammen – rund 2.500, über Kanäle und den Hafen."
+			]
+		}
+	},
+	"szczecin": {
+		"kind": "city",
+		"population": 407811,
+		"populationRank": 34,
+		"region": "West Pomeranian",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From a Slavic root, possibly szczet, a bristle, or a personal name; German Stettin.",
+				"It is 12 km from Germany, was German until 1945, and is older than the Polish state.",
+				"Catherine the Great was born here, as Sophie of Anhalt-Zerbst, before marrying into the Russian throne."
+			],
+			"it": [
+				"Da una radice slava, forse szczet, \"setola\", o da un nome di persona; in tedesco Stettin.",
+				"Dista 12 km dalla Germania, è stata tedesca fino al 1945 ed è più antica dello Stato polacco.",
+				"Qui nacque Caterina la Grande, come Sofia di Anhalt-Zerbst, prima di sposare l’erede al trono russo."
+			],
+			"de": [
+				"Von einer slawischen Wurzel, möglicherweise szczet, eine Borste, oder ein Personenname; deutsch Stettin.",
+				"Sie liegt 12 km von Deutschland entfernt, war bis 1945 deutsch und ist älter als der polnische Staat.",
+				"Katharina die Große wurde hier als Sophie von Anhalt-Zerbst geboren, bevor sie in die russische Zarenfamilie einheiratete."
+			]
+		}
+	},
+	"bia-ystok": {
+		"kind": "city",
+		"population": 291855,
+		"populationRank": 41,
+		"region": "Podlachian",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"White slope\" or \"white stream\" — biały white, stok a slope or watercourse.",
+				"Ludwik Zamenhof was born here and invented Esperanto, partly because the town’s Poles, Jews, Germans and Russians could not talk to each other.",
+				"The Branicki Palace in it is called the Versailles of Podlasie."
+			],
+			"it": [
+				"\"Pendio bianco\" o \"ruscello bianco\": biały vuol dire bianco, stok pendio o corso d’acqua.",
+				"Qui nacque Ludwik Zamenhof, che inventò l’esperanto anche perché polacchi, ebrei, tedeschi e russi della città non riuscivano a capirsi.",
+				"Il Palazzo Branicki, in città, è chiamato la Versailles della Podlachia."
+			],
+			"de": [
+				"„Weißer Hang“ oder „weißer Bach“ – biały weiß, stok ein Hang oder Wasserlauf.",
+				"Ludwik Zamenhof wurde hier geboren und erfand das Esperanto, auch weil sich die Polen, Juden, Deutschen und Russen der Stadt nicht verständigen konnten.",
+				"Der Branicki-Palast darin wird das Versailles von Podlachien genannt."
+			]
+		}
+	},
+	"bydgoszcz": {
+		"kind": "city",
+		"population": 366452,
+		"populationRank": 36,
+		"region": "Kuyavian-Pomeranian",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From a personal name, Bydgost, plus a possessive ending.",
+				"German as Bromberg for over a century; its canal of 1774 linked the Vistula and the Oder basins.",
+				"Its granary buildings on the Brda and the sculpture of a man on a tightrope over the river are the city’s emblem."
+			],
+			"it": [
+				"Da un nome di persona, Bydgost, più un suffisso possessivo.",
+				"Tedesca per oltre un secolo con il nome di Bromberg; il suo canale del 1774 collegò i bacini della Vistola e dell’Oder.",
+				"I granai sulla Brda e la scultura del funambolo sospeso sopra il fiume sono l’emblema della città."
+			],
+			"de": [
+				"Von einem Personennamen, Bydgost, plus einer Possessivendung.",
+				"Über ein Jahrhundert lang deutsch als Bromberg; ihr Kanal von 1774 verband die Einzugsgebiete von Weichsel und Oder.",
+				"Ihre Speichergebäude an der Brda und die Skulptur eines Mannes auf einem Drahtseil über dem Fluss sind das Wahrzeichen der Stadt."
+			]
+		}
+	},
+	"bremen": {
+		"kind": "city",
+		"population": 724909,
+		"populationRank": 25,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From bremo, Old Saxon for \"edge\" — the town sat on the bank of the Weser where the ground rose above the marsh.",
+				"The smallest state, and a strange shape: it is two cities, Bremen and Bremerhaven, 60 km apart with Niedersachsen in between.",
+				"The Bremen Town Musicians of the fairy tale never actually reach Bremen, but the statue of them is the city’s best-known landmark."
+			],
+			"it": [
+				"Da bremo, \"orlo\" in antico sassone: la città sorgeva sulla riva del Weser, dove il terreno si alzava sopra la palude.",
+				"Il Land più piccolo, e dalla forma strana: sono due città, Brema e Bremerhaven, a 60 km l’una dall’altra, con la Bassa Sassonia in mezzo.",
+				"I musicanti di Brema della fiaba a Brema non ci arrivano mai, ma la loro statua è il monumento più noto della città."
+			],
+			"de": [
+				"Von bremo, altsächsisch für „Rand“ – die Stadt lag am Weserufer, wo das Land aus der Marsch aufstieg.",
+				"Das kleinste Bundesland und von seltsamer Gestalt: Es besteht aus zwei Städten, Bremen und Bremerhaven, 60 km voneinander entfernt, mit Niedersachsen dazwischen.",
+				"Die Bremer Stadtmusikanten aus dem Märchen kommen nie in Bremen an, doch ihre Statue ist das bekannteste Wahrzeichen der Stadt."
+			]
+		}
+	},
+	"berlin": {
+		"kind": "city",
+		"population": 3406000,
+		"populationRank": 1,
+		"population1950": 3352000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Not the bear: it is most likely Slavic berl-, a swamp — the bear on the coat of arms is a pun that came later and stuck.",
+				"An island in Brandenburg, and its own state; the two voted on merging in 1996 and said no.",
+				"It has more museums than rainy days a year, and the Wall ran 155 km through and around it for 28 years."
+			],
+			"it": [
+				"Non viene dall’orso: molto probabilmente è lo slavo berl-, \"palude\"; l’orso dello stemma è un gioco di parole venuto dopo, che ha attecchito.",
+				"Un’isola dentro il Brandeburgo, e un Land a sé; i due votarono sulla fusione nel 1996, e dissero no.",
+				"Ha più musei che giorni di pioggia all’anno, e per 28 anni il Muro l’ha attraversata e circondata per 155 km."
+			],
+			"de": [
+				"Nicht der Bär: Wahrscheinlich steckt slawisch berl- darin, „Sumpf“ – der Bär im Wappen ist ein Wortspiel, das erst später kam und blieb.",
+				"Eine Insel in Brandenburg und doch ein eigenes Land; 1996 stimmten beide über eine Fusion ab und sagten Nein.",
+				"Es hat mehr Museen, als das Jahr Regentage hat, und die Mauer verlief 28 Jahre lang auf 155 km durch und um die Stadt."
+			]
+		}
+	},
+	"poznan": {
+		"kind": "city",
+		"population": 623997,
+		"populationRank": 30,
+		"region": "Greater Poland",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From a personal name, Poznan, meaning roughly \"the known one\".",
+				"Poland began here: Mieszko I was baptised in 966 in this area, which is the founding date of the Polish state.",
+				"Two mechanical goats butt heads on its town hall clock every noon, a ritual since 1551."
+			],
+			"it": [
+				"Da un nome di persona, Poznan, che significa più o meno \"il conosciuto\".",
+				"La Polonia nacque qui: nel 966 Mieszko I fu battezzato in questa zona, e quella è la data di fondazione dello Stato polacco.",
+				"Ogni giorno a mezzogiorno due capre meccaniche si danno cornate sull’orologio del municipio: un rito che dura dal 1551."
+			],
+			"de": [
+				"Von einem Personennamen, Poznan, ungefähr „der Bekannte“.",
+				"Polen begann hier: Mieszko I. wurde 966 in dieser Gegend getauft, was das Gründungsdatum des polnischen Staates ist.",
+				"Zwei mechanische Ziegenböcke stoßen seit 1551 jeden Mittag auf der Rathausuhr die Köpfe zusammen."
+			]
+		}
+	},
+	"hannover": {
+		"kind": "city",
+		"population": 722490,
+		"populationRank": 26,
+		"region": "Niedersachsen",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"High bank\" — hohes Ufer, the raised ground above the Leine.",
+				"Its electors became kings of Britain in 1714, so Britain and Hanover shared a monarch for 123 years.",
+				"Leibniz worked here for forty years as court librarian, and the city’s Herrenhausen gardens are baroque in the Dutch manner."
+			],
+			"it": [
+				"\"Riva alta\": hohes Ufer, il terreno rialzato sopra la Leine.",
+				"I suoi principi elettori divennero re di Gran Bretagna nel 1714, così Gran Bretagna e Hannover ebbero lo stesso sovrano per 123 anni.",
+				"Leibniz vi lavorò per quarant’anni come bibliotecario di corte, e i giardini di Herrenhausen sono barocchi alla maniera olandese."
+			],
+			"de": [
+				"„Am hohen Ufer“ – dem erhöhten Gelände über der Leine.",
+				"Seine Kurfürsten wurden 1714 Könige von Großbritannien, sodass Großbritannien und Hannover 123 Jahre lang einen Monarchen teilten.",
+				"Leibniz arbeitete vierzig Jahre lang als Hofbibliothekar hier, und die Herrenhäuser Gärten der Stadt sind barock nach niederländischer Art."
+			]
+		}
+	},
+	"warszawa": {
+		"kind": "city",
+		"population": 1707000,
+		"populationRank": 9,
+		"population1950": 768000,
+		"region": "Masovian",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From a personal name, Warsz — the mermaid legend of Wars and Sawa is a later folk invention.",
+				"About 85% of the city was deliberately destroyed after the 1944 uprising and rebuilt from paintings and photographs.",
+				"That reconstruction is itself a UNESCO site, listed for the act of rebuilding rather than for the original."
+			],
+			"it": [
+				"Da un nome di persona, Warsz: la leggenda della sirena, di Wars e Sawa, è un’invenzione popolare successiva.",
+				"Circa l’85% della città fu distrutto deliberatamente dopo l’insurrezione del 1944 e ricostruito sulla base di dipinti e fotografie.",
+				"Quella ricostruzione è essa stessa patrimonio UNESCO, iscritta per l’atto del ricostruire e non per l’originale."
+			],
+			"de": [
+				"Von einem Personennamen, Warsz – die Meerjungfrauenlegende von Wars und Sawa ist eine spätere Volkserfindung.",
+				"Etwa 85 % der Stadt wurden nach dem Aufstand von 1944 absichtlich zerstört und nach Gemälden und Fotografien wieder aufgebaut.",
+				"Dieser Wiederaufbau ist selbst UNESCO-Welterbe, eingetragen für den Akt des Wiederaufbaus und nicht für das Original."
+			]
+		}
+	},
+	"odz": {
+		"kind": "city",
+		"population": 758000,
+		"populationRank": 21,
+		"population1950": 608000,
+		"region": "Lódz",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Łódź means \"boat\", and the coat of arms is one, though the city sits on no navigable river.",
+				"It grew from 800 people to 300,000 in a century on textiles, which is why it is laid out like Manchester.",
+				"Its Piotrkowska Street runs over 4 km, one of the longest commercial streets in Europe."
+			],
+			"it": [
+				"Łódź significa \"barca\", e lo stemma è proprio una barca, anche se la città non sorge su alcun fiume navigabile.",
+				"In un secolo passò da 800 a 300.000 abitanti grazie al tessile, ed è per questo che è disegnata come Manchester.",
+				"La sua via Piotrkowska corre per oltre 4 km: una delle vie commerciali più lunghe d’Europa."
+			],
+			"de": [
+				"Łódź heißt „Boot“, und das Wappen zeigt eins, obwohl die Stadt an keinem schiffbaren Fluss liegt.",
+				"Sie wuchs in einem Jahrhundert dank der Textilindustrie von 800 auf 300.000 Einwohner, weshalb sie wie Manchester angelegt ist.",
+				"Ihre Piotrkowska-Straße verläuft über 4 km, eine der längsten Geschäftsstraßen Europas."
+			]
+		}
+	},
+	"essen": {
+		"kind": "city",
+		"population": 1742135,
+		"populationRank": 8,
+		"region": "Nordrhein-Westfalen",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Of uncertain origin, possibly from a word for a forge or from asnithi, a meadow.",
+				"Krupp built its steel and armaments empire here, and the family villa has 269 rooms.",
+				"The Zollverein coal mine, called the most beautiful colliery in the world, is a UNESCO site."
+			],
+			"it": [
+				"Di origine incerta, forse da una parola per fucina o da asnithi, un prato.",
+				"Qui la Krupp costruì il suo impero dell’acciaio e delle armi, e la villa di famiglia ha 269 stanze.",
+				"La miniera di carbone dello Zollverein, detta la più bella miniera del mondo, è patrimonio UNESCO."
+			],
+			"de": [
+				"Von ungewisser Herkunft, möglicherweise von einem Wort für Esse oder von asnithi, Wiese.",
+				"Krupp baute hier sein Stahl- und Rüstungsimperium auf, und die Familienvilla hat 269 Zimmer.",
+				"Die Zeche Zollverein, „die schönste Zeche der Welt“ genannt, ist UNESCO-Welterbe."
+			]
+		}
+	},
+	"duisburg": {
+		"kind": "city",
+		"population": 1276757,
+		"populationRank": 11,
+		"region": "Nordrhein-Westfalen",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From an old word for a fortified place, duis being possibly a marsh or a hill.",
+				"It has the largest inland port in the world, where the Ruhr meets the Rhine.",
+				"Mercator, who invented the map projection every sailor used, lived and died here."
+			],
+			"it": [
+				"Da un’antica parola per luogo fortificato; duis forse indicava una palude o una collina.",
+				"Ha il più grande porto fluviale del mondo, dove la Ruhr incontra il Reno.",
+				"Qui visse e morì Mercatore, che inventò la proiezione cartografica usata da ogni navigatore."
+			],
+			"de": [
+				"Von einem alten Wort für einen befestigten Ort; duis bedeutet möglicherweise Sumpf oder Hügel.",
+				"Hier liegt der größte Binnenhafen der Welt, dort, wo die Ruhr in den Rhein mündet.",
+				"Mercator, der die Kartenprojektion erfand, die jeder Seemann benutzte, lebte und starb hier."
+			]
+		}
+	},
+	"lublin": {
+		"kind": "city",
+		"population": 360044,
+		"populationRank": 37,
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Probably from the personal name Lubla.",
+				"The Union of Lublin of 1569 joined Poland and Lithuania into one commonwealth for two centuries.",
+				"Majdanek on its edge was a Nazi camp captured almost intact in 1944, the first the world saw in full."
+			],
+			"it": [
+				"Probabilmente dal nome di persona Lubla.",
+				"L’Unione di Lublino del 1569 fece di Polonia e Lituania un’unica confederazione per due secoli.",
+				"Majdanek, alle porte della città, fu un campo nazista liberato quasi intatto nel 1944: il primo che il mondo vide per intero."
+			],
+			"de": [
+				"Wahrscheinlich vom Personennamen Lubla.",
+				"Die Union von Lublin von 1569 verband Polen und Litauen zwei Jahrhunderte lang zu einem Gemeinwesen.",
+				"Majdanek an ihrem Rand war ein NS-Lager, das 1944 fast unversehrt erobert wurde, das erste, das die Welt vollständig sah."
+			]
+		}
+	},
+	"wuppertal": {
+		"kind": "city",
+		"population": 776525,
+		"populationRank": 19,
+		"region": "Nordrhein-Westfalen",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Wupper valley\" — a name invented in 1930 when several towns merged.",
+				"Its Schwebebahn, a suspended monorail hanging over the river, opened in 1901 and still runs.",
+				"An elephant fell out of it into the river in 1950 and survived; Friedrich Engels was born in the town."
+			],
+			"it": [
+				"\"Valle della Wupper\": un nome inventato nel 1930, quando diverse città si fusero.",
+				"La sua Schwebebahn, una monorotaia sospesa sopra il fiume, fu inaugurata nel 1901 e funziona ancora.",
+				"Nel 1950 un elefante cadde dalla monorotaia nel fiume e sopravvisse; Friedrich Engels nacque in questa città."
+			],
+			"de": [
+				"„Tal der Wupper“ – ein Name, der 1930 erfunden wurde, als mehrere Städte zusammengelegt wurden.",
+				"Ihre Schwebebahn, eine über dem Fluss hängende Einschienenbahn, wurde 1901 eröffnet und fährt noch heute.",
+				"1950 fiel ein Elefant aus ihr in den Fluss und überlebte; Friedrich Engels wurde in der Stadt geboren."
+			]
+		}
+	},
+	"dusseldorf": {
+		"kind": "city",
+		"population": 1220000,
+		"populationRank": 14,
+		"region": "Nordrhein-Westfalen",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Village on the Düssel\" — dorf is a village, and the Düssel is a small tributary.",
+				"Its Königsallee is one of the most expensive shopping streets in Europe.",
+				"It has the largest Japanese community in Germany, and Kraftwerk invented electronic pop here in the 1970s."
+			],
+			"it": [
+				"\"Villaggio sulla Düssel\": dorf è villaggio, e la Düssel è un piccolo affluente.",
+				"La sua Königsallee è una delle vie commerciali più care d’Europa.",
+				"Ha la più grande comunità giapponese della Germania, e qui negli anni Settanta i Kraftwerk inventarono il pop elettronico."
+			],
+			"de": [
+				"„Dorf an der Düssel“ – dorf ist ein Dorf, und die Düssel ein kleiner Nebenfluss.",
+				"Ihre Königsallee ist eine der teuersten Einkaufsstraßen Europas.",
+				"Hier lebt die größte japanische Gemeinde Deutschlands, und Kraftwerk erfand hier in den 1970er-Jahren den elektronischen Pop."
+			]
+		}
+	},
+	"wroc-aw": {
+		"kind": "city",
+		"population": 634893,
+		"populationRank": 29,
+		"region": "Lower Silesian",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Vratislav, a Bohemian duke — German Breslau is the same name worn differently.",
+				"It has been Polish, Bohemian, Austrian, Prussian and German before returning in 1945, and its population was almost wholly exchanged.",
+				"Over 600 small bronze dwarf figures are hidden around the city, a nod to an anti-communist protest movement."
+			],
+			"it": [
+				"Da Vratislav, un duca boemo: il tedesco Breslau è lo stesso nome, consumato in un altro modo.",
+				"È stata polacca, boema, austriaca, prussiana e tedesca prima di tornare polacca nel 1945, e la sua popolazione fu quasi del tutto sostituita.",
+				"Oltre 600 piccoli nani di bronzo sono nascosti per la città: un omaggio a un movimento di protesta anticomunista."
+			],
+			"de": [
+				"Von Vratislav, einem böhmischen Herzog – deutsch Breslau ist derselbe Name, anders abgeschliffen.",
+				"Sie war polnisch, böhmisch, österreichisch, preußisch und deutsch, bevor sie 1945 zurückkehrte, und ihre Bevölkerung wurde fast vollständig ausgetauscht.",
+				"Über 600 kleine Bronzezwerge sind in der Stadt versteckt, ein Verweis auf eine antikommunistische Protestbewegung."
+			]
+		}
+	},
+	"koln": {
+		"kind": "city",
+		"population": 1004000,
+		"populationRank": 17,
+		"population1950": 598000,
+		"region": "Nordrhein-Westfalen",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From Colonia Claudia Ara Agrippinensium — the Roman colony founded for Agrippina, who was born there.",
+				"Its cathedral took 632 years to build, from 1248 to 1880, and was then the tallest building in the world.",
+				"Eau de Cologne was invented here in 1709, which is why the city’s name is a perfume."
+			],
+			"it": [
+				"Da Colonia Claudia Ara Agrippinensium: la colonia romana fondata per Agrippina, che vi era nata.",
+				"La sua cattedrale richiese 632 anni di lavori, dal 1248 al 1880, e all’epoca era l’edificio più alto del mondo.",
+				"L’acqua di Colonia fu inventata qui nel 1709: ecco perché il nome della città è diventato un profumo."
+			],
+			"de": [
+				"Von Colonia Claudia Ara Agrippinensium – der römischen Kolonie, die für Agrippina gegründet wurde, die dort geboren wurde.",
+				"Sein Dom brauchte 632 Jahre bis zur Vollendung, von 1248 bis 1880, und war dann das höchste Gebäude der Welt.",
+				"Hier wurde 1709 das Kölnisch Wasser erfunden, weshalb der Name der Stadt ein Parfüm ist."
+			]
+		}
+	},
+	"kielce": {
+		"kind": "city",
+		"population": 215733,
+		"populationRank": 50,
+		"region": "Swietokrzyskie",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Of uncertain origin, possibly from kieł or a personal name.",
+				"A pogrom here in 1946, after the war, killed 42 Jewish survivors and drove most of Poland’s remaining Jews to emigrate.",
+				"The Świętokrzyskie mountains around it are among the oldest in Europe."
+			],
+			"it": [
+				"Di origine incerta, forse da kieł o da un nome di persona.",
+				"Nel 1946, a guerra finita, un pogrom uccise qui 42 sopravvissuti ebrei e spinse gran parte degli ebrei rimasti in Polonia a emigrare.",
+				"I monti della Santa Croce, tutto intorno, sono tra i più antichi d’Europa."
+			],
+			"de": [
+				"Von ungewisser Herkunft, möglicherweise von kieł oder einem Personennamen.",
+				"Ein Pogrom hier 1946, nach dem Krieg, tötete 42 jüdische Überlebende und trieb die meisten der noch in Polen verbliebenen Juden zur Auswanderung.",
+				"Das Heiligkreuzgebirge ringsum gehört zu den ältesten Europas."
+			]
+		}
+	},
+	"liberec": {
+		"kind": "city",
+		"population": 102175,
+		"populationRank": 67,
+		"region": "Liberecký",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Liberec, historically called Reichenberg in German, developed a major textile industry.",
+				"The hotel and television transmitter on Ještěd above Liberec opened in 1973.",
+				"Liberec’s Neo-Renaissance town hall was completed in 1893 to designs by Franz Neumann."
+			],
+			"it": [
+				"Liberec, storicamente chiamata Reichenberg in tedesco, sviluppò un’importante industria tessile.",
+				"L’albergo e trasmettitore televisivo sul Ještěd, sopra Liberec, aprì nel 1973.",
+				"Il municipio neorinascimentale di Liberec fu completato nel 1893 su progetto di Franz Neumann."
+			],
+			"de": [
+				"Liberec, auf Deutsch historisch Reichenberg genannt, entwickelte eine bedeutende Textilindustrie.",
+				"Das Hotel mit Fernsehsender auf dem Ještěd oberhalb von Liberec wurde 1973 eröffnet.",
+				"Das Rathaus von Liberec im Stil der Neorenaissance wurde 1893 nach Plänen von Franz Neumann fertiggestellt."
+			]
+		}
+	},
+	"bonn": {
+		"kind": "city",
+		"population": 680543,
+		"populationRank": 27,
+		"region": "Nordrhein-Westfalen",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From Latin Bonna, probably from a Celtic word for a foundation or a settlement.",
+				"It was the capital of West Germany from 1949 to 1990, chosen partly because it was small enough not to rival a reunified Berlin.",
+				"Beethoven was born here in 1770, and his birthplace is a museum."
+			],
+			"it": [
+				"Dal latino Bonna, probabilmente da una parola celtica per fondazione o insediamento.",
+				"Fu la capitale della Germania Ovest dal 1949 al 1990, scelta anche perché abbastanza piccola da non fare concorrenza a una Berlino riunificata.",
+				"Beethoven vi nacque nel 1770, e la sua casa natale è un museo."
+			],
+			"de": [
+				"Vom lateinischen Bonna, wahrscheinlich von einem keltischen Wort für Gründung oder Siedlung.",
+				"Von 1949 bis 1990 war es die Hauptstadt Westdeutschlands, unter anderem gewählt, weil es zu klein war, um einem wiedervereinigten Berlin Konkurrenz zu machen.",
+				"Beethoven wurde 1770 hier geboren, und sein Geburtshaus ist ein Museum."
+			]
+		}
+	},
+	"bytom": {
+		"kind": "city",
+		"population": 662247,
+		"populationRank": 28,
+		"region": "Silesian",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Probably from byt, a dwelling or existence — German Beuthen.",
+				"Coal and zinc were mined directly under the town, and parts of it have subsided visibly.",
+				"It is one of the oldest towns of Upper Silesia, with charter rights from 1254."
+			],
+			"it": [
+				"Probabilmente da byt, \"dimora\" o \"esistenza\": in tedesco Beuthen.",
+				"Carbone e zinco venivano estratti proprio sotto la città, e alcune sue parti sono visibilmente sprofondate.",
+				"È una delle città più antiche dell’Alta Slesia, con i diritti di città dal 1254."
+			],
+			"de": [
+				"Wahrscheinlich von byt, Behausung oder Dasein – deutsch Beuthen.",
+				"Direkt unter der Stadt wurden Kohle und Zink abgebaut, und Teile von ihr sind sichtbar abgesackt.",
+				"Sie ist eine der ältesten Städte Oberschlesiens, mit Stadtrechten seit 1254."
+			]
+		}
+	},
+	"gliwice": {
+		"kind": "city",
+		"population": 507670,
+		"populationRank": 31,
+		"region": "Silesian",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Of uncertain Slavic origin — German Gleiwitz.",
+				"The Gleiwitz incident of 31 August 1939, a staged Polish attack on its radio tower, was the Nazi pretext for invading Poland.",
+				"That tower still stands and, at 111 m, is probably the tallest wooden structure in Europe."
+			],
+			"it": [
+				"Di incerta origine slava: in tedesco Gleiwitz.",
+				"L’incidente di Gleiwitz del 31 agosto 1939, un attacco polacco inscenato contro la sua torre radio, fu il pretesto nazista per invadere la Polonia.",
+				"Quella torre è ancora in piedi e, con i suoi 111 m, è probabilmente la struttura in legno più alta d’Europa."
+			],
+			"de": [
+				"Von ungewisser slawischer Herkunft – deutsch Gleiwitz.",
+				"Der Gleiwitz-Zwischenfall vom 31. August 1939, ein inszenierter polnischer Angriff auf ihren Sendeturm, war der NS-Vorwand für den Überfall auf Polen.",
+				"Dieser Turm steht noch und ist mit 111 m wahrscheinlich das höchste Holzbauwerk Europas."
+			]
+		}
+	},
+	"katowice": {
+		"kind": "city",
+		"population": 2746000,
+		"populationRank": 4,
+		"region": "Silesian",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Probably from kat, a hangman, or from a personal name Kat.",
+				"It sits over a coalfield so intensively worked that whole districts were built for miners.",
+				"Its Spodek arena of 1971, shaped like a flying saucer, is a landmark of Polish modernism."
+			],
+			"it": [
+				"Probabilmente da kat, \"boia\", o da un nome di persona, Kat.",
+				"Sorge su un bacino carbonifero sfruttato così intensamente che interi quartieri furono costruiti per i minatori.",
+				"Lo Spodek, la sua arena del 1971 a forma di disco volante, è un simbolo del modernismo polacco."
+			],
+			"de": [
+				"Wahrscheinlich von kat, Henker, oder von einem Personennamen Kat.",
+				"Sie liegt über einem so intensiv ausgebeuteten Kohlerevier, dass ganze Stadtviertel für Bergleute gebaut wurden.",
+				"Ihre Spodek-Arena von 1971, geformt wie eine fliegende Untertasse, ist ein Wahrzeichen der polnischen Moderne."
+			]
+		}
+	},
+	"frankfurt": {
+		"kind": "city",
+		"population": 2895000,
+		"populationRank": 3,
+		"region": "Hessen",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"The ford of the Franks\" — a crossing of the Main used by the Frankish people.",
+				"Holy Roman Emperors were elected and later crowned here for six centuries.",
+				"Goethe was born in the city, and it now holds the European Central Bank and the world’s largest book fair."
+			],
+			"it": [
+				"\"Il guado dei Franchi\": un passaggio sul Meno usato dal popolo franco.",
+				"Per sei secoli qui furono eletti, e più tardi incoronati, gli imperatori del Sacro Romano Impero.",
+				"Goethe nacque in questa città, che oggi ospita la Banca centrale europea e la più grande fiera del libro del mondo."
+			],
+			"de": [
+				"„Furt der Franken“ – eine Mainüberquerung, die das Volk der Franken nutzte.",
+				"Römisch-deutsche Kaiser wurden hier sechs Jahrhunderte lang gewählt und später gekrönt.",
+				"Goethe wurde in der Stadt geboren, und heute sitzen hier die Europäische Zentralbank und die größte Buchmesse der Welt."
+			]
+		}
+	},
+	"prague": {
+		"kind": "city",
+		"population": 1162000,
+		"populationRank": 15,
+		"population1950": 935000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Praha probably comes from an old word for a threshold, or a ford across the Vltava.",
+				"Its castle is often called the largest ancient castle complex in the world.",
+				"Its astronomical clock, of 1410, is one of the oldest still working."
+			],
+			"it": [
+				"Praha viene probabilmente da un’antica parola per soglia, o per un guado della Moldava.",
+				"Il suo castello è spesso definito il più grande complesso di castelli antichi del mondo.",
+				"Il suo orologio astronomico, del 1410, è uno dei più antichi ancora in funzione."
+			],
+			"de": [
+				"Praha (Prag) kommt wahrscheinlich von einem alten Wort für eine Schwelle oder eine Furt durch die Moldau.",
+				"Ihre Burg wird oft die größte alte Burganlage der Welt genannt.",
+				"Ihre astronomische Uhr von 1410 ist eine der ältesten, die noch funktionieren."
+			]
+		}
+	},
+	"krakow": {
+		"kind": "city",
+		"population": 756000,
+		"populationRank": 22,
+		"population1950": 339000,
+		"region": "Lesser Poland",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From Krak, the legendary founder who, in the story, killed a dragon that lived under the castle hill.",
+				"It was Poland’s capital for five centuries and survived the war almost undamaged, unlike Warsaw.",
+				"A trumpeter plays from St Mary’s tower every hour and breaks off mid-note, for a trumpeter said to have been shot in the throat in 1241."
+			],
+			"it": [
+				"Da Krak, il fondatore leggendario che, secondo la storia, uccise un drago che viveva sotto la collina del castello.",
+				"Fu la capitale della Polonia per cinque secoli e, a differenza di Varsavia, attraversò la guerra quasi senza danni.",
+				"Ogni ora un trombettiere suona dalla torre di Santa Maria e si interrompe a metà di una nota, in ricordo di un trombettiere che, si dice, fu colpito alla gola nel 1241."
+			],
+			"de": [
+				"Von Krak, dem legendären Gründer, der der Geschichte nach einen Drachen tötete, der unter dem Burgberg lebte.",
+				"Sie war fünf Jahrhunderte lang Polens Hauptstadt und überstand den Krieg fast unversehrt, anders als Warschau.",
+				"Ein Trompeter spielt jede Stunde vom Turm der Marienkirche und bricht mitten im Ton ab, für einen Trompeter, der 1241 in die Kehle geschossen worden sein soll."
+			]
+		}
+	},
+	"pardubice": {
+		"kind": "city",
+		"population": 107064,
+		"populationRank": 65,
+		"region": "Královéhradecký",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The name Pardubice became established in the fifteenth century after older forms such as Pordobitz.",
+				"The Velká pardubická steeplechase in Pardubice was first held in 1874.",
+				"Semtex was developed at the chemical works in Semtín, now part of Pardubice, in the mid-twentieth century."
+			],
+			"it": [
+				"Il nome Pardubice si affermò nel XV secolo dopo forme più antiche come Pordobitz.",
+				"La corsa a ostacoli Velká pardubická di Pardubice si disputò per la prima volta nel 1874.",
+				"Il Semtex fu sviluppato negli stabilimenti chimici di Semtín, oggi parte di Pardubice, a metà del XX secolo."
+			],
+			"de": [
+				"Der Name Pardubice setzte sich im 15. Jahrhundert nach älteren Formen wie Pordobitz durch.",
+				"Das Hindernisrennen Velká pardubická in Pardubice fand erstmals 1874 statt.",
+				"Semtex wurde Mitte des 20. Jahrhunderts in den Chemiewerken von Semtín entwickelt, das heute zu Pardubice gehört."
+			]
+		}
+	},
+	"rzeszow": {
+		"kind": "city",
+		"population": 245686,
+		"populationRank": 47,
+		"region": "Subcarpathian",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"From a personal name, Rzech.",
+				"It has become Poland’s aviation centre, with an industrial cluster called Aviation Valley.",
+				"It is the closest large Polish city to Ukraine and became the main logistics hub for aid after 2022."
+			],
+			"it": [
+				"Da un nome di persona, Rzech.",
+				"È diventata il centro dell’aeronautica polacca, con un distretto industriale chiamato Aviation Valley.",
+				"È la grande città polacca più vicina all’Ucraina, e dopo il 2022 è diventata il principale snodo logistico per gli aiuti."
+			],
+			"de": [
+				"Von einem Personennamen, Rzech.",
+				"Sie ist zu Polens Luftfahrtzentrum geworden, mit einem Industriecluster namens Aviation Valley.",
+				"Sie ist die der Ukraine nächstgelegene große polnische Stadt und wurde nach 2022 zum wichtigsten Logistikzentrum für Hilfslieferungen."
+			]
+		}
+	},
+	"ostrava": {
+		"kind": "city",
+		"population": 478963,
+		"populationRank": 32,
+		"region": "Moravskoslezský",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Ostrava takes its name from the Ostravice River.",
+				"The former ironworks at Dolní Vítkovice in Ostrava now host cultural and educational venues.",
+				"The last coal from Ostrava’s mines was brought up at the Odra mine in Přívoz on 30 June 1994."
+			],
+			"it": [
+				"Ostrava prende il nome dal fiume Ostravice.",
+				"Gli ex impianti siderurgici di Dolní Vítkovice a Ostrava ospitano oggi spazi culturali ed educativi.",
+				"L’ultimo carbone delle miniere di Ostrava fu estratto nella miniera Odra di Přívoz il 30 giugno 1994."
+			],
+			"de": [
+				"Ostrava hat seinen Namen vom Fluss Ostravice.",
+				"Das ehemalige Eisenwerk Dolní Vítkovice in Ostrava beherbergt heute Kultur- und Bildungseinrichtungen.",
+				"Die letzte Kohle aus Ostravas Bergwerken wurde am 30. Juni 1994 in der Grube Odra in Přívoz gefördert."
+			]
+		}
+	},
+	"plzen": {
+		"kind": "city",
+		"population": 164180,
+		"populationRank": 55,
+		"region": "Karlovarský",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Plzeň is historically known in German as Pilsen.",
+				"Josef Groll brewed the beer that became Pilsner Urquell in Plzeň in 1842.",
+				"Plzeň’s Škoda engineering works developed from a nineteenth-century factory producing equipment for industries such as brewing and sugar refining."
+			],
+			"it": [
+				"Plzeň è storicamente conosciuta in tedesco come Pilsen.",
+				"Josef Groll produsse a Plzeň nel 1842 la birra che sarebbe diventata la Pilsner Urquell.",
+				"Gli stabilimenti meccanici Škoda di Plzeň si svilupparono da una fabbrica ottocentesca che produceva impianti per settori come la birrificazione e la raffinazione dello zucchero."
+			],
+			"de": [
+				"Plzeň ist auf Deutsch historisch als Pilsen bekannt.",
+				"Josef Groll braute 1842 in Plzeň das Bier, aus dem Pilsner Urquell hervorging.",
+				"Die Škoda-Maschinenwerke in Plzeň entstanden aus einer Fabrik des 19. Jahrhunderts, die Anlagen etwa für Brauereien und Zuckerraffinerien herstellte."
+			]
+		}
+	},
+	"olomouc": {
+		"kind": "city",
+		"population": 101268,
+		"populationRank": 68,
+		"region": "Moravskoslezský",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Olomouc was historically called Olmütz in German.",
+				"Olomouc’s Holy Trinity Column was completed in 1754 and entered the UNESCO World Heritage List in 2000.",
+				"The eleven-year-old Mozart composed his Sixth Symphony in F major in Olomouc in 1767."
+			],
+			"it": [
+				"Olomouc era storicamente chiamata Olmütz in tedesco.",
+				"La Colonna della Santissima Trinità di Olomouc fu completata nel 1754 e iscritta nella Lista del Patrimonio Mondiale dell’UNESCO nel 2000.",
+				"Mozart, undicenne, compose a Olomouc la sua Sesta Sinfonia in fa maggiore nel 1767."
+			],
+			"de": [
+				"Olomouc hieß auf Deutsch historisch Olmütz.",
+				"Die Dreifaltigkeitssäule in Olomouc wurde 1754 fertiggestellt und 2000 in die UNESCO-Welterbeliste aufgenommen.",
+				"Der elfjährige Mozart komponierte 1767 in Olomouc seine Sechste Sinfonie in F-Dur."
+			]
+		}
+	},
+	"mannheim": {
+		"kind": "city",
+		"population": 2362000,
+		"populationRank": 6,
+		"region": "Baden-Württemberg",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From a personal name, Manno, plus Heim, a home.",
+				"Its centre is laid out as a grid of numbered and lettered blocks rather than named streets — unique in Germany.",
+				"Karl Benz drove the first automobile here in 1886, and his wife then made the first long-distance drive from the town."
+			],
+			"it": [
+				"Da un nome di persona, Manno, più Heim, casa.",
+				"Il suo centro è una griglia di isolati indicati da lettere e numeri anziché vie con un nome: un caso unico in Germania.",
+				"Karl Benz vi guidò la prima automobile nel 1886, e poi sua moglie partì da qui per il primo viaggio a lunga distanza."
+			],
+			"de": [
+				"Von einem Personennamen, Manno, plus Heim, ein Zuhause.",
+				"Die Innenstadt ist als Raster aus nummerierten und mit Buchstaben bezeichneten Quadraten statt aus benannten Straßen angelegt – einzigartig in Deutschland.",
+				"Karl Benz fuhr hier 1886 das erste Automobil, und seine Frau unternahm dann von der Stadt aus die erste Fernfahrt."
+			]
+		}
+	},
+	"nurnberg": {
+		"kind": "city",
+		"population": 737304,
+		"populationRank": 24,
+		"region": "Bayern",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Probably \"rocky hill\" — from an old word nuor for rock, plus Berg.",
+				"Its Nazi rally grounds and then the post-war trials made the city’s name a byword for both.",
+				"The pocket watch, the first globe and the first recorded gingerbread guild all came from here."
+			],
+			"it": [
+				"Probabilmente \"colle roccioso\": da un’antica parola nuor, roccia, più Berg.",
+				"L’area dei raduni nazisti e poi i processi del dopoguerra hanno reso il nome della città sinonimo di entrambi.",
+				"L’orologio da tasca, il primo globo e la prima corporazione documentata di fornai di panpepato vengono tutti da qui."
+			],
+			"de": [
+				"Wahrscheinlich „felsiger Hügel“ – von einem alten Wort nuor für Fels plus Berg.",
+				"Das Reichsparteitagsgelände der Nationalsozialisten und danach die Prozesse der Nachkriegszeit haben den Namen der Stadt zum Inbegriff für beides gemacht.",
+				"Die Taschenuhr, der erste Globus und die erste belegte Lebkuchenzunft stammen alle von hier."
+			]
+		}
+	},
+	"saarbrucken": {
+		"kind": "city",
+		"population": 770001,
+		"populationRank": 20,
+		"region": "Saarland",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Bridges over the Saar.\"",
+				"It has changed between France and Germany repeatedly, most recently returning in 1957.",
+				"Its Völklingen ironworks nearby is the only intact nineteenth-century ironworks in the world and a UNESCO site."
+			],
+			"it": [
+				"\"Ponti sulla Saar\".",
+				"È passata più volte dalla Francia alla Germania e viceversa, l’ultima volta tornando nel 1957.",
+				"Le vicine ferriere di Völklingen sono l’unico impianto siderurgico ottocentesco rimasto intatto al mondo, e sono patrimonio UNESCO."
+			],
+			"de": [
+				"„Brücken über die Saar“.",
+				"Es wechselte wiederholt zwischen Frankreich und Deutschland, zuletzt 1957 zurück.",
+				"Die nahe Völklinger Hütte ist das einzige vollständig erhaltene Eisenwerk des 19. Jahrhunderts auf der Welt und UNESCO-Welterbe."
+			]
+		}
+	},
+	"zlin": {
+		"kind": "city",
+		"population": 124610,
+		"populationRank": 59,
+		"region": "Kraj Vysocina",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Zlín was renamed Gottwaldov in 1949 and recovered its earlier name in 1990.",
+				"The Baťa shoe company transformed Zlín during the 1920s and 1930s with factories, public buildings and planned workers’ housing.",
+				"The Baťa administration building numbered 21 in Zlín contains an office built inside a lift."
+			],
+			"it": [
+				"Zlín fu ribattezzata Gottwaldov nel 1949 e recuperò il nome precedente nel 1990.",
+				"L’azienda calzaturiera Baťa trasformò Zlín negli anni Venti e Trenta con fabbriche, edifici pubblici e quartieri pianificati per gli operai.",
+				"L’edificio amministrativo Baťa numero 21 di Zlín contiene un ufficio costruito dentro un ascensore."
+			],
+			"de": [
+				"Zlín wurde 1949 in Gottwaldov umbenannt und erhielt 1990 seinen früheren Namen zurück.",
+				"Die Schuhfirma Baťa verwandelte Zlín in den 1920er und 1930er Jahren mit Fabriken, öffentlichen Gebäuden und geplanten Arbeitersiedlungen.",
+				"Das Baťa-Verwaltungsgebäude Nummer 21 in Zlín enthält ein Büro in einem Aufzug."
+			]
+		}
+	},
+	"brno": {
+		"kind": "city",
+		"population": 388277,
+		"populationRank": 35,
+		"region": "Kraj Vysocina",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Gregor Mendel worked out the laws of heredity in the garden of its abbey in the 1860s.",
+				"The Villa Tugendhat, built by Mies van der Rohe in 1930, is a UNESCO site.",
+				"The Bren gun takes the \"Br\" of its name from Brno."
+			],
+			"it": [
+				"Gregor Mendel scoprì le leggi dell’ereditarietà nel giardino della sua abbazia, negli anni Sessanta dell’Ottocento.",
+				"Villa Tugendhat, costruita da Mies van der Rohe nel 1930, è un sito UNESCO.",
+				"Il fucile mitragliatore Bren prende il \"Br\" del suo nome da Brno."
+			],
+			"de": [
+				"Gregor Mendel entdeckte in den 1860er-Jahren im Garten seines Klosters die Gesetze der Vererbung.",
+				"Die Villa Tugendhat, 1930 von Mies van der Rohe gebaut, ist UNESCO-Welterbe.",
+				"Das „Br“ im Namen des Bren-Maschinengewehrs stammt von Brno."
+			]
+		}
+	},
+	"stuttgart": {
+		"kind": "city",
+		"population": 2944700,
+		"populationRank": 2,
+		"region": "Baden-Württemberg",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"From Stuotgarten, \"stud garden\" — a horse stud founded about 950, which is why a horse is on the city arms.",
+				"Mercedes and Porsche both build here, and Karl Benz’s successors made the city the birthplace of the car.",
+				"It sits in a bowl of vineyards, and vines grow inside the city limits."
+			],
+			"it": [
+				"Da Stuotgarten, \"giardino delle giumente\": un allevamento di cavalli fondato intorno al 950, ed è per questo che nello stemma della città c’è un cavallo.",
+				"Mercedes e Porsche producono entrambe qui, e i successori di Karl Benz hanno fatto della città la culla dell’automobile.",
+				"Sorge in una conca di vigneti, e le viti crescono anche dentro i confini comunali."
+			],
+			"de": [
+				"Von Stuotgarten, „Stutengarten“ – ein um 950 gegründetes Gestüt, weshalb ein Pferd im Stadtwappen steht.",
+				"Mercedes und Porsche bauen beide hier, und Karl Benz’ Nachfolger machten die Stadt zur Wiege des Autos.",
+				"Sie liegt in einem Kessel aus Weinbergen, und innerhalb der Stadtgrenzen wächst Wein."
+			]
+		}
+	},
+	"kosice": {
+		"kind": "city",
+		"population": 236563,
+		"populationRank": 48,
+		"region": "Košický",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Cassovia was its medieval Latin name.",
+				"An early royal coat-of-arms grant dates from 1369.",
+				"Saint Elisabeth’s cathedral became its great Gothic landmark."
+			],
+			"it": [
+				"Cassovia era il suo nome latino medievale.",
+				"Una delle prime concessioni reali di stemma risale al 1369.",
+				"La cattedrale di Sant’Elisabetta divenne il suo grande simbolo gotico."
+			],
+			"de": [
+				"Cassovia war der mittelalterliche lateinische Name.",
+				"Eine frühe königliche Wappenverleihung stammt von 1369.",
+				"Der Elisabethdom wurde zum großen gotischen Wahrzeichen."
+			]
+		}
+	},
+	"linz": {
+		"kind": "city",
+		"population": 349161,
+		"populationRank": 38,
+		"region": "Oberösterreich",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Roman Lentia, a name perhaps from a Celtic word for a bend in the river.",
+				"Johannes Kepler lived here and published his Harmony of the World in 1619.",
+				"Its Ars Electronica festival, held since 1979, is one of the oldest festivals of media art."
+			],
+			"it": [
+				"La romana Lentia, un nome forse da una parola celtica per un’ansa del fiume.",
+				"Qui visse Giovanni Keplero, che vi pubblicò l’Armonia del mondo nel 1619.",
+				"Il suo festival Ars Electronica, che si tiene dal 1979, è uno dei più antichi festival di arte digitale."
+			],
+			"de": [
+				"Das römische Lentia, ein Name vielleicht von einem keltischen Wort für eine Flussbiegung.",
+				"Johannes Kepler lebte hier und veröffentlichte 1619 seine Weltharmonik.",
+				"Ihr Festival Ars Electronica, das seit 1979 stattfindet, gehört zu den ältesten Festivals für Medienkunst."
+			]
+		}
+	},
+	"wien": {
+		"kind": "city",
+		"population": 2400000,
+		"populationRank": 5,
+		"population1950": 2086000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for the Wien river; the Romans had a camp here called Vindobona.",
+				"The Congress of Vienna, in 1814 and 1815, redrew the map of Europe after Napoleon.",
+				"Its coffee houses are on UNESCO’s list of intangible heritage."
+			],
+			"it": [
+				"Prende il nome dal fiume Wien; i Romani vi avevano un accampamento chiamato Vindobona.",
+				"Il Congresso di Vienna, nel 1814 e 1815, ridisegnò la carta d’Europa dopo Napoleone.",
+				"I suoi caffè sono nella lista UNESCO del patrimonio immateriale."
+			],
+			"de": [
+				"Benannt nach dem Fluss Wien; die Römer hatten hier ein Lager namens Vindobona.",
+				"Der Wiener Kongress von 1814 und 1815 zeichnete nach Napoleon die Landkarte Europas neu.",
+				"Ihre Kaffeehäuser stehen auf der UNESCO-Liste des immateriellen Kulturerbes."
+			]
+		}
+	},
+	"bratislava": {
+		"kind": "city",
+		"population": 423737,
+		"populationRank": 33,
+		"region": "Bratislavský",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"It took its present name only in 1919; before, it was Pressburg in German and Pozsony in Hungarian.",
+				"The only capital that borders two other countries, Austria and Hungary.",
+				"Its castle, a white square block with four corner towers, looks down on the Danube."
+			],
+			"it": [
+				"Ha preso il nome attuale solo nel 1919; prima era Pressburg in tedesco e Pozsony in ungherese.",
+				"L’unica capitale che confina con due altri paesi, l’Austria e l’Ungheria.",
+				"Il suo castello, un blocco quadrato bianco con quattro torri agli angoli, domina il Danubio."
+			],
+			"de": [
+				"Ihren heutigen Namen erhielt sie erst 1919; zuvor hieß sie auf Deutsch Pressburg und auf Ungarisch Pozsony.",
+				"Die einzige Hauptstadt, die an zwei andere Staaten grenzt, Österreich und Ungarn.",
+				"Ihre Burg, ein weißer quadratischer Block mit vier Ecktürmen, blickt auf die Donau."
+			]
+		}
+	},
+	"munchen": {
+		"kind": "city",
+		"population": 1275000,
+		"populationRank": 12,
+		"population1950": 831000,
+		"region": "Bayern",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"\"By the monks\" — Munichen, from a monastic settlement, which is why a monk is on the city arms.",
+				"Oktoberfest began as a royal wedding party in 1810 and now draws about six million people.",
+				"Its Englischer Garten is larger than Central Park, and surfers ride a standing wave on a stream inside it."
+			],
+			"it": [
+				"\"Presso i monaci\": Munichen, da un insediamento monastico, ed è per questo che nello stemma della città c’è un monaco.",
+				"L’Oktoberfest nacque nel 1810 come festa per un matrimonio reale e oggi richiama circa sei milioni di persone.",
+				"Il suo Englischer Garten è più grande di Central Park, e al suo interno i surfisti cavalcano un’onda stazionaria su un ruscello."
+			],
+			"de": [
+				"„Bei den Mönchen“ – Munichen, von einer Mönchssiedlung, weshalb ein Mönch im Stadtwappen steht.",
+				"Das Oktoberfest begann 1810 als königliche Hochzeitsfeier und zieht heute etwa sechs Millionen Menschen an.",
+				"Sein Englischer Garten ist größer als der Central Park, und Surfer reiten darin auf einer stehenden Welle in einem Bach."
+			]
+		}
+	},
+	"miskolc": {
+		"kind": "city",
+		"population": 247757,
+		"populationRank": 46,
+		"region": "Borsod-Abaúj-Zemplén",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The name remembers the medieval Miskóc clan.",
+				"The castle of Diósgyőr recalls its royal past.",
+				"Thermal waters made Miskolctapolca’s caves famous."
+			],
+			"it": [
+				"Il nome ricorda il clan medievale dei Miskóc.",
+				"Il castello di Diósgyőr richiama il suo passato reale.",
+				"Le acque termali resero famose le grotte di Miskolctapolca."
+			],
+			"de": [
+				"Der Name erinnert an die mittelalterliche Sippe Miskóc.",
+				"Burg Diósgyőr erinnert an die königliche Vergangenheit.",
+				"Thermalwasser machte die Höhlen von Miskolctapolca berühmt."
+			]
+		}
+	},
+	"nyiregyhaza": {
+		"kind": "city",
+		"population": 176880,
+		"populationRank": 54,
+		"region": "Szabolcs-Szatmár-Bereg",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Its name joins nyír, “birch”, with egyház, “church”.",
+				"Slovak settlers helped rebuild it in the eighteenth century.",
+				"Sóstó’s museum village preserves old regional buildings."
+			],
+			"it": [
+				"Il nome unisce nyír, “betulla”, a egyház, “chiesa”.",
+				"I coloni slovacchi contribuirono a ricostruirla nel Settecento.",
+				"Il villaggio museo di Sóstó conserva antichi edifici della regione."
+			],
+			"de": [
+				"Der Name verbindet nyír, „Birke“, mit egyház, „Kirche“.",
+				"Slowakische Siedler halfen im 18. Jahrhundert beim Wiederaufbau.",
+				"Das Museumsdorf Sóstó bewahrt alte Gebäude aus der Region."
+			]
+		}
+	},
+	"salzburg": {
+		"kind": "city",
+		"population": 206279,
+		"populationRank": 51,
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Salt castle\", for the salt carried down the Salzach.",
+				"Mozart was born here in 1756.",
+				"Ruled by its prince-archbishops until 1803, it became Austrian only in 1816."
+			],
+			"it": [
+				"\"Castello del sale\", per il sale trasportato lungo la Salzach.",
+				"Qui nacque Mozart, nel 1756.",
+				"Governata dai suoi principi arcivescovi fino al 1803, divenne austriaca solo nel 1816."
+			],
+			"de": [
+				"„Salzburg“, nach dem Salz, das auf der Salzach flussabwärts transportiert wurde.",
+				"Mozart wurde hier 1756 geboren.",
+				"Bis 1803 von ihren Fürsterzbischöfen regiert, kam sie erst 1816 zu Österreich."
+			]
+		}
+	},
+	"gyor": {
+		"kind": "city",
+		"population": 136081,
+		"populationRank": 58,
+		"region": "Gyor-Moson-Sopron",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The Roman settlement was called Arrabona.",
+				"The Rába meets a branch of the Danube here.",
+				"Baroque churches and palaces shape its historic centre."
+			],
+			"it": [
+				"L’insediamento romano si chiamava Arrabona.",
+				"Qui la Rába incontra un ramo del Danubio.",
+				"Chiese e palazzi barocchi caratterizzano il centro storico."
+			],
+			"de": [
+				"Die römische Siedlung hieß Arrabona.",
+				"Hier mündet die Raab in einen Donauarm.",
+				"Barocke Kirchen und Paläste prägen die Altstadt."
+			]
+		}
+	},
+	"basel": {
+		"kind": "city",
+		"population": 830000,
+		"populationRank": 18,
+		"region": "Basel-Stadt",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"The Rhine turns north here, where Switzerland, France and Germany meet.",
+				"Its university, founded in 1460, is the oldest in Switzerland.",
+				"Art Basel, one of the world’s great art fairs, has been held here since 1970."
+			],
+			"it": [
+				"Qui il Reno piega verso nord, dove si incontrano Svizzera, Francia e Germania.",
+				"La sua università, fondata nel 1460, è la più antica della Svizzera.",
+				"Art Basel, una delle grandi fiere d’arte del mondo, si tiene qui dal 1970."
+			],
+			"de": [
+				"Hier biegt der Rhein nach Norden ab, wo die Schweiz, Frankreich und Deutschland zusammenstossen.",
+				"Ihre 1460 gegründete Universität ist die älteste der Schweiz.",
+				"Die Art Basel, eine der grossen Kunstmessen der Welt, findet hier seit 1970 statt."
+			]
+		}
+	},
+	"debrecen": {
+		"kind": "city",
+		"population": 231286,
+		"populationRank": 49,
+		"region": "Hajdú-Bihar",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Its Reformed tradition earned it the nickname “Calvinist Rome”.",
+				"Kossuth declared independence from the Habsburgs in its Great Church in 1849.",
+				"It again hosted a temporary Hungarian government in 1944."
+			],
+			"it": [
+				"La tradizione riformata le valse il soprannome di “Roma calvinista”.",
+				"Kossuth proclamò l’indipendenza dagli Asburgo nella sua Grande Chiesa nel 1849.",
+				"Nel 1944 ospitò nuovamente un governo provvisorio ungherese."
+			],
+			"de": [
+				"Die reformierte Tradition brachte den Beinamen „calvinistisches Rom“ ein.",
+				"Kossuth erklärte 1849 in der Großen Kirche die Unabhängigkeit von den Habsburgern.",
+				"1944 beherbergte die Stadt erneut eine provisorische ungarische Regierung."
+			]
+		}
+	},
+	"budapest": {
+		"kind": "city",
+		"population": 1679000,
+		"populationRank": 10,
+		"population1950": 1618000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Buda, Pest and Óbuda united in 1873.",
+				"Its 1896 metro is continental Europe’s oldest electric underground.",
+				"Thermal springs feed the city’s historic baths."
+			],
+			"it": [
+				"Buda, Pest e Óbuda si unirono nel 1873.",
+				"La metropolitana del 1896 è la più antica linea sotterranea elettrica dell’Europa continentale.",
+				"Le sorgenti termali alimentano gli storici bagni della città."
+			],
+			"de": [
+				"Buda, Pest und Óbuda vereinigten sich 1873.",
+				"Die U-Bahn von 1896 ist die älteste elektrische Untergrundbahn Kontinentaleuropas.",
+				"Thermalquellen speisen die historischen Bäder."
+			]
+		}
+	},
+	"zurich": {
+		"kind": "city",
+		"population": 1108000,
+		"populationRank": 16,
+		"population1950": 494000,
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Roman Turicum.",
+				"Huldrych Zwingli began the Swiss Reformation here in 1519.",
+				"The Dada movement was born at its Cabaret Voltaire in 1916."
+			],
+			"it": [
+				"La romana Turicum.",
+				"Qui Huldrych Zwingli avviò la Riforma svizzera nel 1519.",
+				"Il movimento dada nacque al suo Cabaret Voltaire nel 1916."
+			],
+			"de": [
+				"Das römische Turicum.",
+				"Huldrych Zwingli begann hier 1519 die Schweizer Reformation.",
+				"Die Dada-Bewegung entstand 1916 in ihrem Cabaret Voltaire."
+			]
+		}
+	},
+	"innsbruck": {
+		"kind": "city",
+		"population": 155214,
+		"populationRank": 56,
+		"region": "Tirol",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"\"Bridge over the Inn\".",
+				"It hosted the Winter Olympics twice, in 1964 and 1976.",
+				"The Golden Roof, of more than 2,600 gilded copper tiles, was built for Emperor Maximilian I around 1500."
+			],
+			"it": [
+				"\"Ponte sull’Inn\".",
+				"Ha ospitato due volte le Olimpiadi invernali, nel 1964 e nel 1976.",
+				"Il Tettuccio d’oro, fatto di oltre 2.600 tegole di rame dorato, fu costruito per l’imperatore Massimiliano I intorno al 1500."
+			],
+			"de": [
+				"„Brücke über den Inn“.",
+				"Sie war zweimal Gastgeberin der Olympischen Winterspiele, 1964 und 1976.",
+				"Das Goldene Dachl aus mehr als 2.600 vergoldeten Kupferschindeln wurde um 1500 für Kaiser Maximilian I. gebaut."
+			]
+		}
+	},
+	"szombathely": {
+		"kind": "city",
+		"population": 109518,
+		"populationRank": 62,
+		"region": "Vas",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Saturday market\".",
+				"Roman Savaria, the oldest town in Hungary.",
+				"Saint Martin of Tours was born here, around 316."
+			],
+			"it": [
+				"\"Mercato del sabato\".",
+				"La romana Savaria, la città più antica d’Ungheria.",
+				"Qui nacque san Martino di Tours, intorno al 316."
+			],
+			"de": [
+				"„Samstagsmarkt“.",
+				"Das römische Savaria, die älteste Stadt Ungarns.",
+				"Der heilige Martin von Tours wurde hier um 316 geboren."
+			]
+		}
+	},
+	"szekesfehervar": {
+		"kind": "city",
+		"population": 144319,
+		"populationRank": 57,
+		"region": "Fejér",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"White castle and a royal seat are joined in its name.",
+				"Hungarian kings were crowned here for centuries.",
+				"The coronation basilica’s ruins form a memorial garden."
+			],
+			"it": [
+				"Il nome unisce un castello bianco a una sede reale.",
+				"Per secoli i re d’Ungheria furono incoronati qui.",
+				"Le rovine della basilica delle incoronazioni formano un giardino commemorativo."
+			],
+			"de": [
+				"Der Name verbindet eine weiße Burg mit einem königlichen Sitz.",
+				"Jahrhundertelang wurden hier Ungarns Könige gekrönt.",
+				"Die Ruinen der Krönungsbasilika bilden einen Gedenkgarten."
+			]
+		}
+	},
+	"szolnok": {
+		"kind": "city",
+		"population": 109261,
+		"populationRank": 63,
+		"region": "Jász-Nagykun-Szolnok",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"A 1075 charter records the name as Zounok.",
+				"Its artists’ colony was established in 1902.",
+				"The Tisza and Zagyva meet in the city."
+			],
+			"it": [
+				"Un documento del 1075 registra il nome come Zounok.",
+				"La sua colonia di artisti fu fondata nel 1902.",
+				"La Tisza e la Zagyva si incontrano in città."
+			],
+			"de": [
+				"Eine Urkunde von 1075 verzeichnet den Namen als Zounok.",
+				"Die Künstlerkolonie wurde 1902 gegründet.",
+				"Theiß und Zagyva treffen in der Stadt zusammen."
+			]
+		}
+	},
+	"graz": {
+		"kind": "city",
+		"population": 263234,
+		"populationRank": 44,
+		"region": "Steiermark",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Slavic gradec, \"little castle\".",
+				"Its old town is one of the best preserved in central Europe, and a UNESCO site.",
+				"Arnold Schwarzenegger grew up in a village on its edge."
+			],
+			"it": [
+				"Dallo slavo gradec, \"piccolo castello\".",
+				"Il suo centro storico è uno dei meglio conservati dell’Europa centrale, e un sito UNESCO.",
+				"Arnold Schwarzenegger crebbe in un villaggio alle sue porte."
+			],
+			"de": [
+				"Vom slawischen gradec, „kleine Burg“.",
+				"Ihre Altstadt ist eine der am besten erhaltenen Mitteleuropas und UNESCO-Welterbe.",
+				"Arnold Schwarzenegger wuchs in einem Dorf an ihrem Rand auf."
+			]
+		}
+	},
+	"luzern": {
+		"kind": "city",
+		"population": 250000,
+		"populationRank": 45,
+		"region": "Lucerne",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Much of Lucerne’s fourteenth-century Chapel Bridge was rebuilt after a fire in 1993.",
+				"Lucerne’s Lion Monument, inaugurated in 1821, commemorates Swiss Guards killed in Paris in 1792.",
+				"Lucerne’s Spreuer Bridge preserves seventeenth-century paintings of the Dance of Death."
+			],
+			"it": [
+				"Gran parte del ponte della Cappella di Lucerna, di origine trecentesca, fu ricostruita dopo un incendio nel 1993.",
+				"Il Monumento del Leone di Lucerna, inaugurato nel 1821, ricorda le Guardie svizzere uccise a Parigi nel 1792.",
+				"Il ponte Spreuer di Lucerna conserva dipinti secenteschi della Danza macabra."
+			],
+			"de": [
+				"Große Teile von Luzerns Kapellbrücke aus dem vierzehnten Jahrhundert wurden nach einem Brand von 1993 wiederaufgebaut.",
+				"Luzerns 1821 eingeweihtes Löwendenkmal erinnert an die 1792 in Paris getöteten Schweizergardisten.",
+				"Luzerns Spreuerbrücke bewahrt Totentanzgemälde aus dem siebzehnten Jahrhundert."
+			]
+		}
+	},
+	"bern": {
+		"kind": "city",
+		"population": 275329,
+		"populationRank": 42,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"By legend its founder named it for the first animal he killed in the woods, a bear, and bears are still kept in the town.",
+				"Albert Einstein wrote his papers of 1905 while living here.",
+				"Officially it is not the capital but the \"federal city\"."
+			],
+			"it": [
+				"Secondo la leggenda il fondatore le diede il nome del primo animale che uccise nei boschi, un orso, e in città si tengono ancora degli orsi.",
+				"Albert Einstein scrisse qui i suoi articoli del 1905.",
+				"Ufficialmente non è la capitale ma la \"città federale\"."
+			],
+			"de": [
+				"Der Legende nach nannte ihr Gründer sie nach dem ersten Tier, das er im Wald erlegte, einem Bären, und noch heute werden in der Stadt Bären gehalten.",
+				"Albert Einstein schrieb seine Arbeiten von 1905, während er hier lebte.",
+				"Offiziell ist sie nicht die Hauptstadt, sondern die „Bundesstadt“."
+			]
+		}
+	},
+	"kecskemet": {
+		"kind": "city",
+		"population": 113895,
+		"populationRank": 61,
+		"region": "Bács-Kiskun",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Kecske, “goat”, gives the first part of its name.",
+				"Composer Zoltán Kodály was born here in 1882.",
+				"Its ornate Art Nouveau buildings became civic landmarks."
+			],
+			"it": [
+				"Kecske, “capra”, dà la prima parte del nome.",
+				"Qui nacque nel 1882 il compositore Zoltán Kodály.",
+				"Gli edifici decorati in stile liberty divennero simboli cittadini."
+			],
+			"de": [
+				"Kecske, „Ziege“, bildet den ersten Teil des Namens.",
+				"Hier wurde 1882 der Komponist Zoltán Kodály geboren.",
+				"Prächtige Jugendstilbauten wurden zu Wahrzeichen der Stadt."
+			]
+		}
+	},
+	"maribor": {
+		"kind": "city",
+		"population": 114228,
+		"populationRank": 60,
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Its historical German name was Marburg an der Drau.",
+				"Its old vine is recognised as the oldest cultivated grapevine still bearing fruit.",
+				"The city was a European Capital of Culture in 2012."
+			],
+			"it": [
+				"Il nome storico tedesco era Marburg an der Drau.",
+				"La sua antica vite è riconosciuta come la più vecchia vite coltivata ancora fruttifera.",
+				"La città fu Capitale europea della cultura nel 2012."
+			],
+			"de": [
+				"Der historische deutsche Name lautete Marburg an der Drau.",
+				"Die Alte Rebe gilt als älteste noch fruchttragende Kulturrebe.",
+				"Die Stadt war 2012 Europäische Kulturhauptstadt."
+			]
+		}
+	},
+	"lausanne": {
+		"kind": "city",
+		"population": 265702,
+		"populationRank": 43,
+		"region": "Vaud",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Lausanne’s Vidy quarter preserves the remains of Roman Lousonna.",
+				"Pope Gregory X consecrated Lausanne Cathedral in 1275.",
+				"The International Olympic Committee established its headquarters in Lausanne in 1915."
+			],
+			"it": [
+				"Il quartiere di Vidy a Losanna conserva i resti della Lousonna romana.",
+				"Papa Gregorio X consacrò la cattedrale di Losanna nel 1275.",
+				"Il Comitato Olimpico Internazionale stabilì la propria sede a Losanna nel 1915."
+			],
+			"de": [
+				"Lausannes Stadtteil Vidy bewahrt die Überreste des römischen Lousonna.",
+				"Papst Gregor X. weihte die Kathedrale von Lausanne im Jahr 1275.",
+				"Das Internationale Olympische Komitee richtete 1915 seinen Hauptsitz in Lausanne ein."
+			]
+		}
+	},
+	"kaposvar": {
+		"kind": "city",
+		"population": 108528,
+		"populationRank": 64,
+		"region": "Somogy",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The name joins the Kapos River with vár, “castle”.",
+				"Painter József Rippl-Rónai was born here.",
+				"It is often called the “city of flowers”."
+			],
+			"it": [
+				"Il nome unisce il fiume Kapos a vár, “castello”.",
+				"Qui nacque il pittore József Rippl-Rónai.",
+				"È spesso chiamata la “città dei fiori”."
+			],
+			"de": [
+				"Der Name verbindet den Fluss Kapos mit vár, „Burg“.",
+				"Hier wurde der Maler József Rippl-Rónai geboren.",
+				"Die Stadt wird oft „Stadt der Blumen“ genannt."
+			]
+		}
+	},
+	"szeged": {
+		"kind": "city",
+		"population": 187765,
+		"populationRank": 52,
+		"region": "Csongrád",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The name is often linked to szeg, a corner or bend.",
+				"The 1879 Tisza flood led to a major rebuilding.",
+				"Paprika became one of its signature products."
+			],
+			"it": [
+				"Il nome è spesso legato a szeg, un angolo o una curva.",
+				"L’alluvione della Tisza del 1879 portò a una grande ricostruzione.",
+				"La paprika divenne uno dei suoi prodotti simbolo."
+			],
+			"de": [
+				"Der Name wird oft mit szeg, einer Ecke oder Biegung, verbunden.",
+				"Das Theiß-Hochwasser von 1879 führte zu einem großen Wiederaufbau.",
+				"Paprika wurde zu einem charakteristischen Erzeugnis."
+			]
+		}
+	},
+	"geneva": {
+		"kind": "city",
+		"population": 1240000,
+		"populationRank": 13,
+		"region": "Genève",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"The Red Cross was founded here in 1863.",
+				"At CERN, on its edge, the World Wide Web was invented in 1989.",
+				"John Calvin made it the heart of the Protestant Reformation in the 16th century."
+			],
+			"it": [
+				"Qui fu fondata la Croce Rossa, nel 1863.",
+				"Al CERN, alle sue porte, fu inventato il World Wide Web nel 1989.",
+				"Giovanni Calvino ne fece il cuore della Riforma protestante nel Cinquecento."
+			],
+			"de": [
+				"Das Rote Kreuz wurde hier 1863 gegründet.",
+				"Am CERN am Stadtrand wurde 1989 das World Wide Web erfunden.",
+				"Johannes Calvin machte sie im 16. Jahrhundert zum Herzen der protestantischen Reformation."
+			]
+		}
+	},
+	"pecs": {
+		"kind": "city",
+		"population": 186262,
+		"populationRank": 53,
+		"region": "Baranya",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Roman Sopianae, whose early Christian tombs are a UNESCO site.",
+				"The first university in Hungary was founded here in 1367.",
+				"The Zsolnay ceramics works, founded in 1853, gave it its glazed roofs."
+			],
+			"it": [
+				"La romana Sopianae, le cui tombe paleocristiane sono un sito UNESCO.",
+				"Qui fu fondata nel 1367 la prima università d’Ungheria.",
+				"La manifattura di ceramiche Zsolnay, fondata nel 1853, le ha dato i suoi tetti smaltati."
+			],
+			"de": [
+				"Das römische Sopianae, dessen frühchristliche Grabkammern UNESCO-Welterbe sind.",
+				"Die erste Universität Ungarns wurde hier 1367 gegründet.",
+				"Die 1853 gegründete Zsolnay-Keramikmanufaktur verlieh ihr die glasierten Dächer."
+			]
+		}
+	},
+	"ljubljana": {
+		"kind": "city",
+		"population": 314807,
+		"populationRank": 39,
+		"region": "Osrednjeslovenska",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Where the name comes from is disputed; a legend puts Jason and the Argonauts here, killing the dragon now on its arms.",
+				"The architect Jože Plečnik reshaped much of it between the wars.",
+				"It was European Green Capital in 2016."
+			],
+			"it": [
+				"Da dove venga il nome è discusso; una leggenda porta qui Giasone e gli Argonauti, che uccisero il drago oggi sul suo stemma.",
+				"L’architetto Jože Plečnik ne ridisegnò buona parte tra le due guerre.",
+				"Fu Capitale verde europea nel 2016."
+			],
+			"de": [
+				"Woher der Name kommt, ist umstritten; eine Legende lässt Jason und die Argonauten hier den Drachen töten, der heute in ihrem Wappen steht.",
+				"Der Architekt Jože Plečnik hat zwischen den Kriegen einen großen Teil von ihr umgestaltet.",
+				"Sie war 2016 Umwelthauptstadt Europas."
+			]
+		}
+	},
+	"lugano": {
+		"kind": "city",
+		"population": 105388,
+		"populationRank": 66,
+		"region": "Ticino",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Lugano’s Santa Maria degli Angioli contains a large Renaissance fresco of Christ’s Passion and Crucifixion.",
+				"Lugano’s LAC arts and culture centre opened in 2015.",
+				"The Monte San Salvatore funicular from nearby Paradiso began public service in 1890."
+			],
+			"it": [
+				"Santa Maria degli Angioli a Lugano conserva un grande affresco rinascimentale della Passione e Crocifissione di Cristo.",
+				"Il centro d’arte e cultura LAC di Lugano aprì nel 2015.",
+				"La funicolare del Monte San Salvatore dalla vicina Paradiso iniziò il servizio pubblico nel 1890."
+			],
+			"de": [
+				"Luganos Kirche Santa Maria degli Angioli bewahrt ein großes Renaissancefresko mit Christi Passion und Kreuzigung.",
+				"Luganos Kunst- und Kulturzentrum LAC eröffnete 2015.",
+				"Die Standseilbahn auf den Monte San Salvatore vom nahen Paradiso nahm 1890 den öffentlichen Betrieb auf."
+			]
+		}
+	}
+}

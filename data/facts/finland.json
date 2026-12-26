@@ -1,0 +1,535 @@
+{
+	"_note": [
+		"Name-facts for Finland (FT-41, docs/PLAN_V0.9.md). See italy.json for",
+		"the rules.",
+		"",
+		"Finnish regions are compass points plus an old tribal province, and the",
+		"compass words do most of the work:",
+		"",
+		"  pohjois = north    etelä = south    keski = middle    varsinais = proper",
+		"  -maa = land        pohjanmaa = the land at the bottom (of the gulf)",
+		"",
+		"So Pohjois-Pohjanmaa is North Ostrobothnia and Varsinais-Suomi is",
+		"'Finland proper' - the part the name Finland meant first. The historical",
+		"provinces underneath are Savo, Karjala (Karelia), Häme and Pohjanmaa.",
+		"",
+		"Ids drop the umlauts, so Etelä-Savo is 'etela-savo'.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"etela-karjala": {
+		"en": [
+			"South Karelia — the part of Karelia Finland kept, with the border running right past Lappeenranta.",
+			"Its Saimaa Canal runs to Vyborg on the Russian side, leased from Russia and used by Finnish shipping.",
+			"Imatra's rapids were Finland's first tourist attraction; Catherine the Great came to see them in 1772."
+		],
+		"it": [
+			"Carelia meridionale: la parte di Carelia che la Finlandia ha conservato, con il confine che passa proprio accanto a Lappeenranta.",
+			"Il suo canale del Saimaa, preso in affitto dalla Russia e usato dalla navigazione finlandese, arriva fino a Vyborg, sul lato russo.",
+			"Le rapide di Imatra furono la prima attrazione turistica della Finlandia; Caterina la Grande venne a vederle nel 1772."
+		],
+		"de": [
+			"Südkarelien – der Teil Kareliens, den Finnland behielt, mit der Grenze unmittelbar an Lappeenranta vorbei.",
+			"Sein Saimaakanal führt nach Wyborg auf russischer Seite, von Russland gepachtet und von der finnischen Schifffahrt genutzt.",
+			"Die Stromschnellen von Imatra waren Finnlands erste Touristenattraktion; Katharina die Große kam 1772, um sie zu sehen."
+		]
+	},
+	"etela-pohjanmaa": {
+		"en": [
+			"South Ostrobothnia, the third of the Bothnian lands, and the only one entirely inland.",
+			"Its people have a reputation for stubbornness and a knife-carrying past, and the puukkojunkkarit of the 1800s were its bandits.",
+			"The flattest farmland in Finland, and the Provinssi festival at Seinäjoki is one of the country's oldest."
+		],
+		"it": [
+			"Ostrobotnia meridionale, la terza delle terre botniche, e l’unica interamente nell’entroterra.",
+			"La sua gente ha fama di testardaggine e un passato col coltello alla cintura, e i puukkojunkkarit dell’Ottocento erano i suoi banditi.",
+			"Le terre coltivate più piatte della Finlandia, e il festival Provinssi a Seinäjoki è tra i più antichi del paese."
+		],
+		"de": [
+			"Südösterbotten, das dritte der bottnischen Länder und das einzige, das ganz im Binnenland liegt.",
+			"Seine Bewohner gelten als stur und blicken auf eine Vergangenheit als Messerträger zurück; die puukkojunkkarit des 19. Jahrhunderts waren die Banditen der Region.",
+			"Das flachste Ackerland Finnlands, und das Provinssi-Festival in Seinäjoki ist eines der ältesten des Landes."
+		]
+	},
+	"etela-savo": {
+		"en": [
+			"South Savo, the other half of the old Savo province.",
+			"Saimaa, Finland's largest lake and Europe's fourth, fills much of it — and holds the Saimaa ringed seal, of which about 400 exist.",
+			"Olavinlinna castle at Savonlinna, built in 1475 to face Russia, now stages an opera festival in its courtyard."
+		],
+		"it": [
+			"Savo meridionale, l’altra metà dell’antica provincia di Savo.",
+			"Il Saimaa, il lago più grande della Finlandia e il quarto d’Europa, ne occupa gran parte e ospita la foca degli anelli del Saimaa, di cui esistono circa 400 esemplari.",
+			"Il castello di Olavinlinna a Savonlinna, costruito nel 1475 per fronteggiare la Russia, oggi ospita un festival d’opera nel suo cortile."
+		],
+		"de": [
+			"Südsavo, die andere Hälfte der alten Provinz Savo.",
+			"Der Saimaa, Finnlands größter See und der viertgrößte Europas, füllt einen großen Teil davon – und beherbergt die Saimaa-Ringelrobbe, von der etwa 400 existieren.",
+			"Die Burg Olavinlinna in Savonlinna, 1475 gegen Russland gebaut, beherbergt heute in ihrem Hof ein Opernfestival."
+		]
+	},
+	"helsinki": {
+		"en": [
+			"From Helsinge, a parish name probably brought by settlers from Hälsingland in Sweden.",
+			"Founded in 1550 to rival Tallinn, it stayed a small town for 250 years until Russia made it the capital in 1812.",
+			"Its centre was rebuilt in neoclassical style to resemble St Petersburg, which is why Cold War films used it as a stand-in for Moscow."
+		],
+		"it": [
+			"Da Helsinge, nome di una parrocchia portato probabilmente da coloni venuti dall’Hälsingland, in Svezia.",
+			"Fondata nel 1550 per rivaleggiare con Tallinn, rimase una piccola città per 250 anni, finché la Russia non ne fece la capitale nel 1812.",
+			"Il centro fu ricostruito in stile neoclassico sul modello di San Pietroburgo, ed è per questo che i film della guerra fredda lo usavano come controfigura di Mosca."
+		],
+		"de": [
+			"Von Helsinge, einem Gemeindenamen, der wahrscheinlich von Siedlern aus Hälsingland in Schweden mitgebracht wurde.",
+			"1550 gegründet, um mit Tallinn zu rivalisieren, blieb es 250 Jahre lang eine Kleinstadt, bis Russland es 1812 zur Hauptstadt machte.",
+			"Sein Zentrum wurde im neoklassizistischen Stil wieder aufgebaut, um St. Petersburg zu ähneln, weshalb Filme des Kalten Krieges es als Ersatz für Moskau nutzten."
+		]
+	},
+	"joensuu": {
+		"city": {
+			"en": [
+				"Joensuu means ‘river mouth’, referring to the Pielisjoki estuary.",
+				"Joensuu’s old town hall, designed by Eliel Saarinen, was completed in 1914.",
+				"Emperor Nicholas I confirmed Joensuu’s status as a town in 1848."
+			],
+			"it": [
+				"Joensuu significa «foce del fiume», in riferimento all’estuario del Pielisjoki.",
+				"Il vecchio municipio di Joensuu, progettato da Eliel Saarinen, fu completato nel 1914.",
+				"L’imperatore Nicola I confermò lo status di città di Joensuu nel 1848."
+			],
+			"de": [
+				"Joensuu bedeutet „Flussmündung“ und bezieht sich auf die Mündung des Pielisjoki.",
+				"Joensuus altes Rathaus wurde von Eliel Saarinen entworfen und 1914 fertiggestellt.",
+				"Kaiser Nikolaus I. bestätigte Joensuus Status als Stadt im Jahr 1848."
+			]
+		}
+	},
+	"jyvaskyla": {
+		"en": [
+			"\"Grain village\" — jyvä is a grain, kylä a village.",
+			"Alvar Aalto studied and built here, and the city holds more of his buildings than anywhere else.",
+			"Its rally has run since 1951 and has been a round of the World Rally Championship since 1973, on gravel roads that produce the sport’s biggest jumps."
+		],
+		"it": [
+			"\"Villaggio del grano\": jyvä significa chicco, kylä villaggio.",
+			"Alvar Aalto studiò e costruì qui, e la città conserva più edifici suoi di qualunque altro luogo.",
+			"Il suo rally si corre dal 1951 ed è una prova del Campionato del mondo dal 1973, su strade sterrate che regalano i salti più lunghi di questo sport."
+		],
+		"de": [
+			"„Korndorf“ – jyvä ist ein Korn, kylä ein Dorf.",
+			"Alvar Aalto studierte und baute hier, und die Stadt hat mehr von seinen Bauten als jeder andere Ort.",
+			"Seine Rallye wird seit 1951 gefahren und ist seit 1973 ein Lauf der Rallye-Weltmeisterschaft, auf Schotterstraßen, die die größten Sprünge des Sports hervorbringen."
+		]
+	},
+	"kainuu": {
+		"en": [
+			"An old name, probably from kainu, a word for the people of the gulf shore — the same root that gives Kvenland in Norse sources.",
+			"One of the emptiest regions in the European Union, mostly forest and bog.",
+			"Kuhmo in it hosts a chamber music festival that brings the world's soloists to a town of 8,000."
+		],
+		"it": [
+			"Un nome antico, probabilmente da kainu, una parola per la gente della costa del golfo: la stessa radice che dà Kvenland nelle fonti norrene.",
+			"Una delle regioni più spopolate dell’Unione europea: quasi tutta foreste e paludi.",
+			"Kuhmo, in questa regione, ospita un festival di musica da camera che porta i solisti di tutto il mondo in una cittadina di 8.000 abitanti."
+		],
+		"de": [
+			"Ein alter Name, wahrscheinlich von kainu, einem Wort für die Menschen am Golfufer – dieselbe Wurzel wie in Kvenland in nordischen Quellen.",
+			"Eine der menschenleersten Regionen der Europäischen Union, größtenteils Wald und Moor.",
+			"In Kuhmo findet ein Kammermusikfestival statt, das Solisten aus aller Welt in eine Stadt mit 8.000 Einwohnern lockt."
+		]
+	},
+	"kanta-hame": {
+		"en": [
+			"\"Häme proper\" — kanta means the base or stock, marking this as the original Häme against its neighbour.",
+			"Häme castle at Hämeenlinna was built by the Swedes around 1260 to hold the region, and is one of Finland's three medieval royal castles.",
+			"Sibelius was born in Hämeenlinna, and the Hämeen Härkätie, the Ox Road across it, is Finland's oldest road."
+		],
+		"it": [
+			"\"Tavastia propria\": kanta significa base o ceppo, e la indica come la Tavastia originaria rispetto alla regione vicina.",
+			"Il castello di Häme a Hämeenlinna fu costruito dagli svedesi intorno al 1260 per controllare la regione, ed è uno dei tre castelli reali medievali della Finlandia.",
+			"Sibelius nacque a Hämeenlinna, e la Hämeen Härkätie, la Via dei Buoi che la attraversa, è la strada più antica della Finlandia."
+		],
+		"de": [
+			"„Eigentliches Häme“ – kanta bedeutet Basis oder Stamm und kennzeichnet dies als das ursprüngliche Häme gegenüber seinem Nachbarn.",
+			"Die Burg Häme in Hämeenlinna wurde um 1260 von den Schweden gebaut, um die Region zu halten, und ist eine von Finnlands drei mittelalterlichen Königsburgen.",
+			"Sibelius wurde in Hämeenlinna geboren, und der Hämeen Härkätie, der Ochsenweg quer durch das Gebiet, ist Finnlands älteste Straße."
+		]
+	},
+	"keski-pohjanmaa": {
+		"en": [
+			"\"Central Ostrobothnia\", the middle of the three Bothnian lands.",
+			"Kokkola, its capital, has Finland's largest inorganic chemistry cluster, built on cobalt refining.",
+			"It is bilingual: its coast is Swedish-speaking, its interior Finnish, and the line between them is sharp."
+		],
+		"it": [
+			"\"Ostrobotnia centrale\", quella di mezzo fra le tre terre botniche.",
+			"Kokkola, il capoluogo, ospita il più grande polo della chimica inorganica di Finlandia, nato dalla raffinazione del cobalto.",
+			"È bilingue: la costa parla svedese, l’interno finlandese, e il confine tra i due è netto."
+		],
+		"de": [
+			"„Mittelösterbotten“, die Mitte der drei bottnischen Länder.",
+			"Kokkola, seine Hauptstadt, hat Finnlands größtes Cluster der anorganischen Chemie, aufgebaut auf der Kobaltraffination.",
+			"Es ist zweisprachig: Seine Küste ist schwedischsprachig, sein Inneres finnischsprachig, und die Grenze zwischen beiden ist scharf."
+		]
+	},
+	"keski-suomi": {
+		"en": [
+			"\"Central Finland\", and it is, more or less, the middle of the country.",
+			"Jyväskylä in it holds more buildings by Alvar Aalto than anywhere else, including his experimental summer house on Muuratsalo island.",
+			"Its Petäjävesi church, built of logs in 1765 by a local farmer with no plans, is a UNESCO site."
+		],
+		"it": [
+			"\"Finlandia centrale\", e in effetti è, più o meno, il centro del paese.",
+			"Jyväskylä conserva più edifici di Alvar Aalto di qualunque altro luogo, compresa la sua casa estiva sperimentale sull’isola di Muuratsalo.",
+			"La sua chiesa di Petäjävesi, costruita in tronchi nel 1765 da un contadino del posto senza alcun progetto, è patrimonio UNESCO."
+		],
+		"de": [
+			"„Mittelfinnland“ – und es liegt tatsächlich mehr oder weniger in der Mitte des Landes.",
+			"Jyväskylä darin hat mehr Gebäude von Alvar Aalto als jeder andere Ort, darunter sein experimentelles Sommerhaus auf der Insel Muuratsalo.",
+			"Seine Kirche von Petäjävesi, 1765 von einem ortsansässigen Bauern ohne Pläne aus Baumstämmen gebaut, ist eine UNESCO-Stätte."
+		]
+	},
+	"kuopio": {
+		"en": [
+			"Of uncertain origin, possibly from a personal name or from a word for a hollow.",
+			"Its kalakukko — fish and pork baked inside a rye loaf — has protected status.",
+			"Puijo tower above it looks out over the Kallavesi lake system in every direction."
+		],
+		"it": [
+			"Di origine incerta, forse da un nome di persona o da una parola che indica un avvallamento.",
+			"Il suo kalakukko, pesce e maiale cotti dentro una pagnotta di segale, è un prodotto a denominazione protetta.",
+			"Dalla torre di Puijo, che la sovrasta, lo sguardo abbraccia in ogni direzione il sistema lacustre del Kallavesi."
+		],
+		"de": [
+			"Von ungewisser Herkunft, möglicherweise von einem Personennamen oder von einem Wort für eine Mulde.",
+			"Sein Kalakukko – Fisch und Schweinefleisch, in einem Roggenbrotlaib gebacken – hat geschützten Status.",
+			"Der Puijo-Turm darüber blickt in jede Richtung über das Seensystem des Kallavesi."
+		]
+	},
+	"kymenlaakso": {
+		"en": [
+			"\"The valley of the Kymi\", the river that runs through it to the Gulf of Finland.",
+			"Kotka and Hamina grew as border fortresses, and Hamina is laid out as a perfect octagon around its town hall.",
+			"The Kymi's rapids powered Finland's paper industry, and the region still ships a large share of it."
+		],
+		"it": [
+			"\"La valle del Kymi\", il fiume che la attraversa fino al golfo di Finlandia.",
+			"Kotka e Hamina nacquero come fortezze di confine, e Hamina è disegnata come un ottagono perfetto attorno al suo municipio.",
+			"Le rapide del Kymi alimentarono l’industria cartaria finlandese, e la regione ne spedisce ancora una buona parte."
+		],
+		"de": [
+			"„Das Tal des Kymi“, des Flusses, der es zum Finnischen Meerbusen durchfließt.",
+			"Kotka und Hamina entstanden als Grenzfestungen, und Hamina ist als perfektes Achteck um sein Rathaus angelegt.",
+			"Die Stromschnellen des Kymi trieben Finnlands Papierindustrie an, und die Region verschifft noch immer einen großen Teil davon."
+		]
+	},
+	"lahti": {
+		"en": [
+			"Finnish for \"bay\" — the town sits at the end of one on Lake Vesijärvi.",
+			"Its ski jumps are Finland’s best known, and it has hosted the Nordic world championships seven times.",
+			"It was European Green Capital in 2021, having cleaned up a lake that industry had effectively killed."
+		],
+		"it": [
+			"In finlandese \"baia\": la città sorge in fondo a una baia del lago Vesijärvi.",
+			"I suoi trampolini sono i più noti della Finlandia, e la città ha ospitato sette volte i Mondiali di sci nordico.",
+			"Nel 2021 è stata Capitale verde europea, dopo aver risanato un lago che l’industria aveva di fatto ucciso."
+		],
+		"de": [
+			"Finnisch für „Bucht“ – die Stadt liegt am Ende einer solchen am See Vesijärvi.",
+			"Ihre Sprungschanzen sind Finnlands bekannteste, und sie hat die nordischen Weltmeisterschaften siebenmal ausgerichtet.",
+			"Sie war 2021 Europäische Grüne Hauptstadt, nachdem sie einen See gesäubert hatte, den die Industrie praktisch getötet hatte."
+		]
+	},
+	"lappeenranta": {
+		"city": {
+			"en": [
+				"Lappeenranta is known in Swedish as Villmanstrand, a name associated with the wild-man figure on its town seal.",
+				"Swedish fortifications at Lappeenranta began in the 1720s, and Russian authorities later continued the fortress works.",
+				"The Orthodox Church of the Protection of the Mother of God in Lappeenranta’s fortress was consecrated in 1785."
+			],
+			"it": [
+				"Lappeenranta è conosciuta in svedese come Villmanstrand, nome associato alla figura dell’uomo selvatico sul sigillo cittadino.",
+				"Le fortificazioni svedesi di Lappeenranta iniziarono negli anni Venti del Settecento e le autorità russe proseguirono in seguito i lavori della fortezza.",
+				"La chiesa ortodossa della Protezione della Madre di Dio nella fortezza di Lappeenranta fu consacrata nel 1785."
+			],
+			"de": [
+				"Lappeenranta heißt auf Schwedisch Villmanstrand, ein Name, der mit der Figur des wilden Mannes auf dem Stadtsiegel verbunden ist.",
+				"Die schwedischen Befestigungsarbeiten in Lappeenranta begannen in den 1720er Jahren und wurden später unter russischer Herrschaft fortgesetzt.",
+				"Die orthodoxe Kirche Mariä Schutz in Lappeenrantas Festung wurde 1785 geweiht."
+			]
+		}
+	},
+	"lappi": {
+		"en": [
+			"Lapland, from a word outsiders used for the Sámi; the Sámi call their own land Sápmi and consider Lapp pejorative.",
+			"The largest region, nearly a third of Finland, with about 3% of its people and more reindeer than residents.",
+			"The sun stays up for over two months at its northern tip, and does not rise at all for nearly as long in winter."
+		],
+		"it": [
+			"Lapponia viene da una parola con cui gli estranei indicavano i Sámi; i Sámi chiamano la propria terra Sápmi e considerano spregiativo il termine lappone.",
+			"La regione più vasta, quasi un terzo della Finlandia, con circa il 3% degli abitanti e più renne che residenti.",
+			"All’estremità settentrionale il sole resta sopra l’orizzonte per oltre due mesi, e d’inverno non sorge affatto per quasi altrettanto tempo."
+		],
+		"de": [
+			"Lappland, von einem Wort, das Außenstehende für die Samen verwendeten; die Samen nennen ihr eigenes Land Sápmi und halten „Lappe“ für abwertend.",
+			"Die größte Region, fast ein Drittel Finnlands, mit etwa 3 % seiner Bevölkerung und mehr Rentieren als Einwohnern.",
+			"An seiner nördlichen Spitze bleibt die Sonne über zwei Monate lang oben und geht im Winter fast ebenso lange gar nicht auf."
+		]
+	},
+	"oulu": {
+		"en": [
+			"Probably from a Sámi word for flood water, or from a word for a river.",
+			"Built on tar: Finnish pine tar was shipped from here in barrels to caulk the world’s sailing fleets.",
+			"It later grew Nokia’s radio research, and it hosts the air guitar world championships every August."
+		],
+		"it": [
+			"Probabilmente da una parola sámi per l’acqua di piena, oppure da una parola che indica un fiume.",
+			"Costruita sul catrame: da qui il catrame di pino finlandese partiva in barili per calafatare le flotte a vela di tutto il mondo.",
+			"In seguito vi crebbe la ricerca radio di Nokia, e ogni agosto ospita i campionati mondiali di air guitar."
+		],
+		"de": [
+			"Wahrscheinlich von einem samischen Wort für Hochwasser oder von einem Wort für einen Fluss.",
+			"Auf Teer gebaut: Finnischer Kiefernteer wurde von hier in Fässern verschifft, um die Segelflotten der Welt abzudichten.",
+			"Später entwickelte sich dort Nokias Funkforschung, und jeden August finden dort die Luftgitarren-Weltmeisterschaften statt."
+		]
+	},
+	"paijat-hame": {
+		"en": [
+			"Häme by the Päijänne — Häme is one of the oldest tribal names in Finland, and Päijänne is its long lake.",
+			"Lahti's ski jumps are the country's best known, and it has hosted the Nordic world championships seven times.",
+			"Helsinki drinks from this region: a 120 km rock tunnel carries water from Päijänne to the capital."
+		],
+		"it": [
+			"La Tavastia sul Päijänne: Häme, cioè Tavastia, è uno dei nomi tribali più antichi della Finlandia, e il Päijänne è il suo lungo lago.",
+			"I trampolini di Lahti sono i più noti del paese, e la città ha ospitato sette volte i Mondiali di sci nordico.",
+			"Helsinki beve da questa regione: una galleria di 120 km scavata nella roccia porta l’acqua dal Päijänne alla capitale."
+		],
+		"de": [
+			"Häme am Päijänne – Häme ist einer der ältesten Stammesnamen Finnlands, und der Päijänne ist sein langer See.",
+			"Lahtis Sprungschanzen sind die bekanntesten des Landes, und es hat die nordischen Weltmeisterschaften siebenmal ausgerichtet.",
+			"Helsinki trinkt aus dieser Region: Ein 120 km langer Felstunnel führt Wasser vom Päijänne in die Hauptstadt."
+		]
+	},
+	"pirkanmaa": {
+		"en": [
+			"Named for the Pirkkalaiset, medieval traders and tax collectors who ranged north into Lapland.",
+			"Tampere in it was Finland's industrial city, built on rapids between two lakes, and is called the Manchester of the north.",
+			"The Finnish sauna society counts Tampere the sauna capital of the world, with more public saunas than any other city."
+		],
+		"it": [
+			"Prende il nome dai Pirkkalaiset, mercanti ed esattori medievali che si spingevano a nord fino in Lapponia.",
+			"Tampere, in questa regione, fu la città industriale della Finlandia, sorta sulle rapide tra due laghi, e la chiamano la Manchester del nord.",
+			"La Società finlandese della sauna considera Tampere la capitale mondiale della sauna, con più saune pubbliche di qualunque altra città."
+		],
+		"de": [
+			"Benannt nach den Pirkkalaiset, mittelalterlichen Händlern und Steuereintreibern, die nach Norden bis nach Lappland zogen.",
+			"Tampere darin war Finnlands Industriestadt, auf Stromschnellen zwischen zwei Seen gebaut, und wird das Manchester des Nordens genannt.",
+			"Der finnische Saunaverband bezeichnet Tampere als Saunahauptstadt der Welt; dort gibt es mehr öffentliche Saunen als in jeder anderen Stadt."
+		]
+	},
+	"pohjanmaa": {
+		"en": [
+			"Ostrobothnia without a qualifier — the coastal land at the bottom of the gulf.",
+			"The most Swedish-speaking region on the Finnish mainland: about half its people speak Swedish at home.",
+			"Vaasa on its coast is the centre of a large energy-technology cluster, and the land between it and Sweden is still rising out of the sea."
+		],
+		"it": [
+			"L’Ostrobotnia senza aggettivi: la terra costiera in fondo al golfo.",
+			"La regione più svedesofona della Finlandia continentale: circa metà degli abitanti parla svedese in casa.",
+			"Vaasa, sulla sua costa, è il centro di un grande polo delle tecnologie energetiche, e la terra tra la città e la Svezia continua a emergere dal mare."
+		],
+		"de": [
+			"Österbotten ohne Zusatz – das Küstenland am Ende des Meerbusens.",
+			"Die am stärksten schwedischsprachige Region des finnischen Festlands: Etwa die Hälfte ihrer Bewohner spricht zu Hause Schwedisch.",
+			"Vaasa an ihrer Küste ist das Zentrum eines großen Energietechnik-Clusters, und das Land zwischen ihr und Schweden hebt sich noch immer aus dem Meer."
+		]
+	},
+	"pohjois-karjala": {
+		"en": [
+			"North Karelia — the Finnish part of Karelia, most of which was ceded to the Soviet Union in 1944.",
+			"Koli hill here is the national landscape: the view from it was painted so often that it became what Finland looks like.",
+			"It holds the easternmost point of the mainland European Union, and its Orthodox monastery at Valamo was moved here wholesale from the lost territory."
+		],
+		"it": [
+			"Carelia settentrionale: la parte finlandese della Carelia, regione in gran parte ceduta all’Unione Sovietica nel 1944.",
+			"Qui il colle di Koli è il paesaggio nazionale: la vista dalla sua cima è stata dipinta così tante volte da diventare l’immagine stessa della Finlandia.",
+			"Qui si trova il punto più orientale dell’Unione europea continentale, e il suo monastero ortodosso di Valamo fu trasferito qui in blocco dai territori perduti."
+		],
+		"de": [
+			"Nordkarelien – der finnische Teil Kareliens; der größte Teil Kareliens wurde 1944 an die Sowjetunion abgetreten.",
+			"Der Koli-Hügel hier ist die Nationallandschaft: Die Aussicht von ihm wurde so oft gemalt, dass sie zu dem wurde, wie Finnland aussieht.",
+			"Hier liegt der östlichste Punkt des Festlands der Europäischen Union, und sein orthodoxes Kloster Valamo wurde vollständig aus dem verlorenen Gebiet hierher verlegt."
+		]
+	},
+	"pohjois-pohjanmaa": {
+		"en": [
+			"\"North Ostrobothnia\" — pohja means both north and the bottom of something, and this is the top of the Gulf of Bothnia.",
+			"Oulu in it was built on tar: Finnish pine tar caulked the world's sailing fleets, and it was shipped from here in barrels.",
+			"The same town later grew Nokia's radio research, and it holds the air guitar world championships every August."
+		],
+		"it": [
+			"\"Ostrobotnia settentrionale\": pohja significa sia nord sia il fondo di qualcosa, e qui si è in cima al golfo di Botnia.",
+			"Oulu, in questa regione, fu costruita sul catrame: il catrame di pino finlandese calafatava le flotte a vela di tutto il mondo, e da qui partiva in barili.",
+			"In seguito la stessa città vide crescere la ricerca radio di Nokia, e ogni agosto ospita i campionati mondiali di air guitar."
+		],
+		"de": [
+			"„Nordösterbotten“ – pohja bedeutet sowohl Norden als auch den Grund von etwas, und dies ist das obere Ende des Bottnischen Meerbusens.",
+			"Oulu darin wurde auf Teer gebaut: Finnischer Kiefernteer dichtete die Segelflotten der Welt ab und wurde von hier in Fässern verschifft.",
+			"Später entwickelte sich dort Nokias Funkforschung, und jeden August finden dort die Luftgitarren-Weltmeisterschaften statt."
+		]
+	},
+	"pohjois-savo": {
+		"en": [
+			"North Savo — Savo is an ancient tribal name, and its dialect is the one Finns find funniest, with a reputation for never giving a straight answer.",
+			"Kuopio's kalakukko is fish and pork baked inside a rye loaf, and it has protected status.",
+			"The region is more water than most: the Saimaa lake system reaches into it, and Puijo tower above Kuopio looks over it all."
+		],
+		"it": [
+			"Savo settentrionale: Savo è un antico nome tribale, e il suo dialetto è quello che i finlandesi trovano più buffo, con la fama di non dare mai una risposta diretta.",
+			"Il kalakukko di Kuopio è pesce e maiale cotti dentro una pagnotta di segale, ed è un prodotto a denominazione protetta.",
+			"Una regione con più acqua di quasi tutte le altre: il sistema lacustre del Saimaa vi si spinge, e dalla torre di Puijo, sopra Kuopio, lo si domina tutto."
+		],
+		"de": [
+			"Nordsavo – Savo ist ein alter Stammesname, und sein Dialekt ist der, den Finnen am komischsten finden, mit dem Ruf, nie eine gerade Antwort zu geben.",
+			"Kuopios Kalakukko ist Fisch und Schweinefleisch, in einem Roggenbrotlaib gebacken, und hat geschützten Status.",
+			"Die Region ist wasserreicher als die meisten: Das Seensystem des Saimaa reicht in sie hinein, und der Puijo-Turm über Kuopio überblickt das Ganze."
+		]
+	},
+	"pori": {
+		"en": [
+			"From Swedish Björneborg, \"bear fortress\" — Pori is the Finnish rendering of it.",
+			"Its jazz festival, running since 1966, is one of the oldest and largest in Europe.",
+			"Yyteri beach nearby is the longest sand beach in the Nordic countries."
+		],
+		"it": [
+			"Dallo svedese Björneborg, \"fortezza dell’orso\": Pori ne è la resa finlandese.",
+			"Il suo festival jazz, nato nel 1966, è uno dei più antichi e più grandi d’Europa.",
+			"La vicina spiaggia di Yyteri è la spiaggia di sabbia più lunga dei paesi nordici."
+		],
+		"de": [
+			"Vom schwedischen Björneborg, „Bärenburg“ – Pori ist die finnische Wiedergabe davon.",
+			"Sein Jazzfestival, das seit 1966 stattfindet, ist eines der ältesten und größten Europas.",
+			"Der Strand von Yyteri in der Nähe ist der längste Sandstrand der nordischen Länder."
+		]
+	},
+	"satakunta": {
+		"en": [
+			"\"A hundred\" — the old administrative hundred, the same unit as in England's hundreds and Sweden's härad.",
+			"Rauma's old town is the largest wooden town centre in the Nordic countries and a UNESCO site.",
+			"Its Sammallahdenmäki burial cairns are Bronze Age, 3,000 years old, and also UNESCO-listed."
+		],
+		"it": [
+			"\"Centena\": l’antica circoscrizione amministrativa, la stessa unità degli hundreds inglesi e dello härad svedese.",
+			"Il centro storico di Rauma è il più grande centro in legno dei paesi nordici ed è patrimonio UNESCO.",
+			"I suoi tumuli funerari di Sammallahdenmäki risalgono all’età del bronzo, hanno 3.000 anni e sono anch’essi patrimonio UNESCO."
+		],
+		"de": [
+			"„Hundert“ – die alte Verwaltungseinheit Hundertschaft, dieselbe Einheit wie Englands hundreds und Schwedens härad.",
+			"Die Altstadt von Rauma ist das größte hölzerne Stadtzentrum der nordischen Länder und eine UNESCO-Stätte.",
+			"Seine Grabhügel von Sammallahdenmäki stammen aus der Bronzezeit, sind 3.000 Jahre alt und ebenfalls UNESCO-gelistet."
+		]
+	},
+	"tampere": {
+		"en": [
+			"Probably from a Swedish or older word for the rapids the town was built on.",
+			"Built on the Tammerkoski rapids between two lakes, it was Finland’s industrial city — the Manchester of the north.",
+			"Lenin and Stalin met for the first time here in 1905, and the world’s only Lenin museum outside Russia ran in the building until 2024."
+		],
+		"it": [
+			"Probabilmente da una parola svedese, o più antica, per le rapide su cui sorse la città.",
+			"Costruita sulle rapide del Tammerkoski tra due laghi, fu la città industriale della Finlandia: la Manchester del nord.",
+			"Lenin e Stalin si incontrarono qui per la prima volta nel 1905, e l’unico museo di Lenin al mondo fuori dalla Russia ha avuto sede nell’edificio fino al 2024."
+		],
+		"de": [
+			"Wahrscheinlich von einem schwedischen oder älteren Wort für die Stromschnellen, auf denen die Stadt gebaut wurde.",
+			"Auf den Tammerkoski-Stromschnellen zwischen zwei Seen gebaut, war sie Finnlands Industriestadt – das Manchester des Nordens.",
+			"Lenin und Stalin trafen sich hier 1905 zum ersten Mal, und das einzige Lenin-Museum der Welt außerhalb Russlands bestand bis 2024 in dem Gebäude."
+		]
+	},
+	"turku": {
+		"en": [
+			"From an Old East Slavic word for a marketplace, torgu — the same root as the Russian torg.",
+			"The oldest city in Finland and its capital until 1812, with a cathedral begun in the 1280s.",
+			"The 1827 fire destroyed three quarters of it, the worst fire in Nordic history — but the capital had already moved to Helsinki in 1812."
+		],
+		"it": [
+			"Da una parola dell’antico slavo orientale per mercato, torgu: la stessa radice del russo torg.",
+			"La città più antica della Finlandia e sua capitale fino al 1812, con una cattedrale iniziata negli anni Ottanta del Duecento.",
+			"L’incendio del 1827 ne distrusse tre quarti, il peggiore della storia nordica; ma la capitale si era già spostata a Helsinki nel 1812."
+		],
+		"de": [
+			"Von einem altostslawischen Wort für einen Marktplatz, torgu – dieselbe Wurzel wie das russische torg.",
+			"Die älteste Stadt Finnlands und bis 1812 seine Hauptstadt, mit einem Dom, der in den 1280er-Jahren begonnen wurde.",
+			"Der Brand von 1827 zerstörte drei Viertel der Stadt, der schlimmste Brand der nordischen Geschichte – doch die Hauptstadt war bereits 1812 nach Helsinki verlegt worden."
+		]
+	},
+	"uusimaa": {
+		"en": [
+			"\"New land\" — new because Swedish settlers came to this coast in the 1200s and 1300s, after the older provinces inland.",
+			"Helsinki was founded in 1550 to rival Tallinn and stayed a small town for 250 years until Russia made it the capital in 1812.",
+			"A third of all Finns live here, and Suomenlinna, the sea fortress off Helsinki, is a UNESCO site built by Sweden and captured by Russia."
+		],
+		"it": [
+			"\"Terra nuova\": nuova perché i coloni svedesi arrivarono su questa costa nel Duecento e nel Trecento, dopo le province più antiche dell’interno.",
+			"Helsinki fu fondata nel 1550 per rivaleggiare con Tallinn e rimase una piccola città per 250 anni, finché la Russia non ne fece la capitale nel 1812.",
+			"Qui vive un terzo di tutti i finlandesi, e Suomenlinna, la fortezza sul mare davanti a Helsinki, è un sito UNESCO costruito dalla Svezia e conquistato dalla Russia."
+		],
+		"de": [
+			"„Neues Land“ – neu, weil schwedische Siedler im 13. und 14. Jahrhundert an diese Küste kamen, nach den älteren Provinzen im Binnenland.",
+			"Helsinki wurde 1550 gegründet, um mit Tallinn zu rivalisieren, und blieb 250 Jahre lang eine Kleinstadt, bis Russland es 1812 zur Hauptstadt machte.",
+			"Ein Drittel aller Finnen lebt hier, und Suomenlinna, die Seefestung vor Helsinki, ist eine UNESCO-Stätte, von Schweden gebaut und von Russland erobert."
+		]
+	},
+	"vaasa": {
+		"city": {
+			"en": [
+				"Founded in 1606, Vaasa received its name in 1611 in honour of Sweden’s royal House of Vasa.",
+				"Finland’s Senate met in Vaasa during the civil war of 1918.",
+				"After the fire of 1852, Vaasa was rebuilt at a new site, leaving the ruins now known as Old Vaasa."
+			],
+			"it": [
+				"Fondata nel 1606, Vaasa ricevette il proprio nome nel 1611 in onore della casa reale svedese dei Vasa.",
+				"Il Senato finlandese si riunì a Vaasa durante la guerra civile del 1918.",
+				"Dopo l’incendio del 1852, Vaasa fu ricostruita in un nuovo sito, lasciando le rovine oggi conosciute come Vecchia Vaasa."
+			],
+			"de": [
+				"Vaasa wurde 1606 gegründet und erhielt 1611 seinen Namen zu Ehren des schwedischen Königshauses Wasa.",
+				"Finnlands Senat tagte während des Bürgerkriegs von 1918 in Vaasa.",
+				"Nach dem Brand von 1852 wurde Vaasa an einem neuen Standort wiederaufgebaut; zurück blieben die heute als Alt-Vaasa bekannten Ruinen."
+			]
+		}
+	},
+	"varsinais-suomi": {
+		"en": [
+			"\"Finland proper\" — this is where the name Finland meant, before it spread to the whole country.",
+			"Turku was the capital until 1812 and has Finland's oldest university tradition, from 1640.",
+			"Its archipelago is made of tens of thousands of islands, the largest such archipelago in the world by island count."
+		],
+		"it": [
+			"\"Finlandia propria\": è questo il luogo che il nome Finlandia indicava, prima di estendersi a tutto il paese.",
+			"Turku fu la capitale fino al 1812 e vanta la più antica tradizione universitaria della Finlandia, dal 1640.",
+			"Il suo arcipelago conta decine di migliaia di isole: il più grande al mondo per numero di isole."
+		],
+		"de": [
+			"„Eigentliches Finnland“ – hier bezeichnete der Name Finnland ursprünglich dieses Gebiet, bevor er sich auf das ganze Land ausbreitete.",
+			"Turku war bis 1812 die Hauptstadt und hat Finnlands älteste Universitätstradition, seit 1640.",
+			"Sein Schärenmeer besteht aus Zehntausenden von Inseln, nach der Inselzahl der größte Archipel der Welt."
+		]
+	},
+	"_sources": {
+		"vaasa:city": [
+			"https://www.vaasa.fi/app/uploads/2024/03/f4ef20f7-foremalsjakt-vasa-400-sve.pdf",
+			"https://www.vaasa.fi/uploads/2019/10/7b8e01c8-kaupunkikavelyesite-setterbergin-vaasa.pdf",
+			"https://www.kyppi.fi/palveluikkuna/VARKL/asp/v_kohde_det.aspx?KOHDE_ID=1000006122"
+		],
+		"joensuu:city": [
+			"https://www.joensuunoppaat.fi/en/joensuu/",
+			"https://joensuunmuseot.fi/opi-ja-koe/kulttuurireitit/siltareitti/",
+			"https://www.visitjoensuu.fi/en-FI/topic/6037d4aed6f09f25ba65ea8c"
+		],
+		"lappeenranta:city": [
+			"https://projects.gtk.fi/export/sites/projects/ENPI/results/documents/lappeenranta_town_guide.pdf",
+			"https://visitlappeenranta.fi/en/Experience/Sights-and-history/Fortress",
+			"https://visitlappeenranta.fi/en/Experience/Sights-and-history/Churches/The-Orthodox-Church"
+		]
+	}
+}

@@ -1,0 +1,776 @@
+{
+	"_note": [
+		"Name-facts for Kazakhstan (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"v0.19 added the 16 regions of 2017 (the set the map shows), each as a \"region\" entry (en, it, de); Astana sits beside the city of the same id. South Kazakhstan was renamed Turkistan Region in 2018.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"astana": {
+		"city": {
+			"en": [
+				"\"Capital\" in Kazakh; it replaced Almaty in 1997 and has changed its name four times since the Soviet era.",
+				"Its Bayterek tower is meant to be a tree holding a golden egg.",
+				"It is one of the coldest capitals in the world."
+			],
+			"it": [
+				"\"Capitale\" in kazako; prese il posto di Almaty nel 1997 e dall’epoca sovietica ha cambiato nome quattro volte.",
+				"La sua torre Bayterek vuole essere un albero che regge un uovo d’oro.",
+				"È una delle capitali più fredde del mondo."
+			],
+			"de": [
+				"„Hauptstadt“ auf Kasachisch; sie löste 1997 Almaty ab und hat seit der Sowjetzeit viermal ihren Namen gewechselt.",
+				"Ihr Turm Baiterek soll einen Baum darstellen, der ein goldenes Ei hält.",
+				"Sie ist eine der kältesten Hauptstädte der Welt."
+			]
+		},
+		"region": {
+			"en": [
+				"Astana means \"capital\" in Kazakh; it is a city with the status of a region of its own, like Almaty.",
+				"A new city centre was laid out from 1998 on the Ishim river, to a plan by the Japanese architect Kisho Kurokawa.",
+				"Khan Shatyr, a transparent tent 150 m high, holds a shopping centre with an indoor beach."
+			],
+			"it": [
+				"Astana significa \"capitale\" in kazako; è una città con lo status di regione a sé, come Almaty.",
+				"Dal 1998 un nuovo centro cittadino fu tracciato sul fiume Išim, su un piano dell’architetto giapponese Kisho Kurokawa.",
+				"Khan Shatyr, una tenda trasparente alta 150 m, ospita un centro commerciale con una spiaggia al coperto."
+			],
+			"de": [
+				"Astana bedeutet auf Kasachisch „Hauptstadt“; es ist eine Stadt mit dem Status einer eigenen Region, wie Almaty.",
+				"Ab 1998 wurde am Ischim ein neues Stadtzentrum nach einem Plan des japanischen Architekten Kisho Kurokawa angelegt.",
+				"Khan Shatyr, ein durchsichtiges Zelt von 150 m Höhe, beherbergt ein Einkaufszentrum mit einem Strand in der Halle."
+			]
+		}
+	},
+	"north-kazakhstan": {
+		"region": {
+			"en": [
+				"Named for its place in the north of the country, on the border with Russia.",
+				"In the 1950s the Soviet Virgin Lands campaign ploughed up its steppe for wheat.",
+				"Its grain belt still makes Kazakhstan one of the world’s big wheat exporters."
+			],
+			"it": [
+				"Prende il nome dalla sua posizione nel nord del paese, al confine con la Russia.",
+				"Negli anni Cinquanta la campagna sovietica delle Terre Vergini arò la sua steppa per coltivare grano.",
+				"La sua cintura cerealicola fa ancora del Kazakistan uno dei grandi esportatori mondiali di grano."
+			],
+			"de": [
+				"Benannt nach seiner Lage im Norden des Landes, an der Grenze zu Russland.",
+				"In den 1950er-Jahren pflügte die sowjetische Neulandkampagne seine Steppe für den Weizenanbau um.",
+				"Sein Getreidegürtel macht Kasachstan noch heute zu einem der großen Weizenexporteure der Welt."
+			]
+		}
+	},
+	"pavlodar": {
+		"region": {
+			"en": [
+				"The city’s name joins Pavel and dar, \"gift\": it was named in 1861 for a son of Tsar Alexander II.",
+				"The Irtysh river flows through the region on its way from the Altai to Siberia.",
+				"At Ekibastuz, a power station has one of the tallest chimneys in the world, about 420 m."
+			],
+			"it": [
+				"Il nome della città unisce Pavel e dar, \"dono\": fu dato nel 1861 in onore di un figlio dello zar Alessandro II.",
+				"Il fiume Irtyš attraversa la regione dall’Altaj verso la Siberia.",
+				"A Ekibastuz una centrale elettrica ha uno dei camini più alti del mondo, circa 420 m."
+			],
+			"de": [
+				"Der Name der Stadt verbindet Pawel und dar, „Geschenk“: Sie wurde 1861 nach einem Sohn von Zar Alexander II. benannt.",
+				"Der Irtysch fließt vom Altai nach Sibirien durch die Region.",
+				"In Ekibastus hat ein Kraftwerk einen der höchsten Schornsteine der Welt, etwa 420 m."
+			]
+		},
+		"city": {
+			"en": [
+				"Pavlodar was formerly Koryakovskaya and received its present name when it became a town in 1861.",
+				"Pavlodar’s Potanin Regional History Museum occupies a former trading house from the late nineteenth century.",
+				"Pavlodar’s Pavel Vasilyev house-museum opened in 1994 and preserves manuscripts, photographs and personal objects of the poet."
+			],
+			"it": [
+				"Pavlodar si chiamava in precedenza Koryakovskaya e ricevette il nome attuale quando ottenne lo status di città nel 1861.",
+				"Il Museo regionale di storia Potanin di Pavlodar occupa un ex edificio commerciale della fine dell’Ottocento.",
+				"La casa-museo Pavel Vasil’ev di Pavlodar aprì nel 1994 e conserva manoscritti, fotografie e oggetti personali del poeta."
+			],
+			"de": [
+				"Pavlodar hieß früher Korjakowskaja und erhielt seinen heutigen Namen mit der Erhebung zur Stadt im Jahr 1861.",
+				"Pavlodars Regionalgeschichtsmuseum Potanin befindet sich in einem ehemaligen Handelshaus aus dem späten 19. Jahrhundert.",
+				"Pavlodars Hausmuseum des Dichters Pawel Wassiljew wurde 1994 eröffnet und bewahrt seine Manuskripte, Fotografien und persönlichen Gegenstände."
+			]
+		}
+	},
+	"akmola": {
+		"region": {
+			"en": [
+				"From Kazakh ak mola, usually translated \"white tomb\" or \"white shrine\"; it was also the old name of Astana.",
+				"The region surrounds the capital, Astana, which has a region’s status of its own.",
+				"Burabay, a resort of lakes and granite hills, is sometimes called the Switzerland of Kazakhstan."
+			],
+			"it": [
+				"Dal kazako ak mola, di solito tradotto \"tomba bianca\" o \"santuario bianco\"; era anche l’antico nome di Astana.",
+				"La regione circonda la capitale, Astana, che ha lo status di regione a sé.",
+				"Burabay, una località di laghi e colline di granito, è detta talvolta la Svizzera del Kazakistan."
+			],
+			"de": [
+				"Vom kasachischen ak mola, meist mit „weißes Grab“ oder „weißer Schrein“ übersetzt; so hieß früher auch Astana.",
+				"Die Region umgibt die Hauptstadt Astana, die den Status einer eigenen Region hat.",
+				"Burabai, ein Urlaubsort mit Seen und Granithügeln, wird manchmal die Schweiz Kasachstans genannt."
+			]
+		}
+	},
+	"kostanay": {
+		"region": {
+			"en": [
+				"Its city was founded in 1879 as a Russian settlement and has been called Kostanay (Kustanay) since 1895.",
+				"Rudny, in the region, is a mining town built on a huge iron-ore deposit.",
+				"Naurzum Nature Reserve, with Korgalzhyn, is part of a World Heritage site of steppe and lakes."
+			],
+			"it": [
+				"La sua città fu fondata nel 1879 come insediamento russo e si chiama Kostanay (Kustanaj) dal 1895.",
+				"Rudny, nella regione, è una città mineraria costruita su un enorme giacimento di ferro.",
+				"La riserva naturale di Naurzum, insieme a Korgalzhyn, fa parte di un sito Patrimonio dell’Umanità di steppa e laghi."
+			],
+			"de": [
+				"Die Stadt wurde 1879 als russische Siedlung gegründet und heißt seit 1895 Kostanai (Kustanai).",
+				"Rudny in der Region ist eine Bergbaustadt auf einer riesigen Eisenerzlagerstätte.",
+				"Das Naturreservat Naurzum gehört zusammen mit Korgalschyn zu einem Welterbe aus Steppe und Seen."
+			]
+		},
+		"city": {
+			"en": [
+				"Kostanay was briefly called Nikolaevsk before the name Kustanai was restored in 1895.",
+				"Construction of Kostanay began in 1879 as a new administrative settlement under the Russian Empire.",
+				"Kostanay’s former Yaushev trading house sheltered evacuated collections from Moscow’s State Historical Museum during the Second World War."
+			],
+			"it": [
+				"Kostanay fu chiamata per breve tempo Nikolaevsk prima che il nome Kustanai fosse ripristinato nel 1895.",
+				"La costruzione di Kostanay iniziò nel 1879 come nuovo insediamento amministrativo dell’Impero russo.",
+				"L’ex edificio commerciale Jaušev di Kostanay ospitò collezioni evacuate dal Museo storico di Stato di Mosca durante la seconda guerra mondiale."
+			],
+			"de": [
+				"Kostanay hieß vorübergehend Nikolajewsk, bevor 1895 der Name Kustanai wiederhergestellt wurde.",
+				"Der Bau von Kostanay begann 1879 als neue Verwaltungssiedlung des Russischen Reiches.",
+				"Kostanays ehemaliges Handelshaus Jauschew beherbergte im Zweiten Weltkrieg evakuierte Sammlungen des Staatlichen Historischen Museums in Moskau."
+			]
+		}
+	},
+	"west-kazakhstan": {
+		"region": {
+			"en": [
+				"Named for its place in the west of the country, on the border with Russia.",
+				"The Ural river, which flows through the city of Oral, is a traditional boundary between Europe and Asia.",
+				"The Karachaganak field is one of the largest gas and condensate fields in the world."
+			],
+			"it": [
+				"Prende il nome dalla sua posizione nell’ovest del paese, al confine con la Russia.",
+				"Il fiume Ural, che attraversa la città di Oral, è un confine tradizionale tra Europa e Asia.",
+				"Il giacimento di Karačaganak è uno dei maggiori giacimenti di gas e condensato del mondo."
+			],
+			"de": [
+				"Benannt nach seiner Lage im Westen des Landes, an der Grenze zu Russland.",
+				"Der Ural, der durch die Stadt Oral fließt, gilt traditionell als Grenze zwischen Europa und Asien.",
+				"Das Feld Karatschaganak ist eines der größten Gas- und Kondensatfelder der Welt."
+			]
+		}
+	},
+	"karaganda": {
+		"region": {
+			"en": [
+				"Named for karagan, a thorny steppe shrub; Karaganda means \"place of karagan\".",
+				"Its coalfield made the city a centre of Soviet mining and heavy industry.",
+				"The Karlag, one of the largest camps of the Gulag, once held tens of thousands of prisoners on its steppe."
+			],
+			"it": [
+				"Prende il nome dal karagan, un arbusto spinoso della steppa; Karaganda significa \"luogo del karagan\".",
+				"Il suo bacino carbonifero fece della città un centro dell’industria mineraria e pesante sovietica.",
+				"Il Karlag, uno dei maggiori campi del Gulag, tenne un tempo decine di migliaia di prigionieri nella sua steppa."
+			],
+			"de": [
+				"Benannt nach dem Karagan, einem dornigen Steppenstrauch; Karaganda bedeutet „Ort des Karagan“.",
+				"Sein Kohlerevier machte die Stadt zu einem Zentrum des sowjetischen Bergbaus und der Schwerindustrie.",
+				"Das Karlag, eines der größten Lager des Gulag, hielt einst Zehntausende Häftlinge in seiner Steppe fest."
+			]
+		},
+		"city": {
+			"en": [
+				"Karaganda takes its name from the caragana shrub, often called yellow acacia.",
+				"Karaganda’s Miners’ Palace of Culture was completed in 1952 after construction began in 1940.",
+				"Karaganda’s Miners’ Glory monument, unveiled in 1974, depicts two miners raising a lump of coal above their heads."
+			],
+			"it": [
+				"Karaganda prende il nome dall’arbusto caragana, spesso chiamato acacia gialla.",
+				"Il Palazzo della cultura dei minatori di Karaganda fu completato nel 1952, dopo l’inizio dei lavori nel 1940.",
+				"Il monumento Gloria dei Minatori di Karaganda, inaugurato nel 1974, raffigura due minatori che sollevano un blocco di carbone sopra le teste."
+			],
+			"de": [
+				"Karaganda ist nach dem Karaganastrauch benannt, der oft als gelbe Akazie bezeichnet wird.",
+				"Karagandas Kulturpalast der Bergleute wurde 1952 fertiggestellt, nachdem der Bau 1940 begonnen hatte.",
+				"Karagandas 1974 eingeweihtes Denkmal Ruhm der Bergleute zeigt zwei Bergleute, die einen Kohlebrocken über ihre Köpfe heben."
+			]
+		}
+	},
+	"east-kazakhstan": {
+		"region": {
+			"en": [
+				"Named for its place in the east of the country, where Kazakhstan meets Russia, China and the Altai.",
+				"Mount Belukha, the highest peak of the Altai, rises on the border with Russia.",
+				"From 1949 to 1989 the Soviet Union tested nuclear weapons at the Semipalatinsk Test Site in the region."
+			],
+			"it": [
+				"Prende il nome dalla sua posizione nell’est del paese, dove il Kazakistan incontra la Russia, la Cina e l’Altaj.",
+				"Il monte Belucha, la cima più alta dell’Altaj, si alza al confine con la Russia.",
+				"Dal 1949 al 1989 l’Unione Sovietica collaudò armi nucleari nel poligono di Semipalatinsk, nella regione."
+			],
+			"de": [
+				"Benannt nach seiner Lage im Osten des Landes, wo Kasachstan an Russland, China und den Altai grenzt.",
+				"Der Belucha, der höchste Gipfel des Altai, erhebt sich an der Grenze zu Russland.",
+				"Von 1949 bis 1989 testete die Sowjetunion im Gebiet Atomwaffen auf dem Testgelände von Semipalatinsk."
+			]
+		}
+	},
+	"aktobe": {
+		"region": {
+			"en": [
+				"Aktobe means \"white hill\" in Kazakh.",
+				"The region has one of the world’s great chromite deposits, used to make stainless steel.",
+				"It lies in the west of the country; the Mugodzhar Hills, the southern end of the Ural mountains, run through it."
+			],
+			"it": [
+				"Aktobe significa \"collina bianca\" in kazako.",
+				"La regione ha uno dei grandi giacimenti mondiali di cromite, usata per fare l’acciaio inossidabile.",
+				"Si trova nell’ovest del paese; i monti Mugodžary, l’estremità meridionale degli Urali, lo attraversano."
+			],
+			"de": [
+				"Aktobe bedeutet auf Kasachisch „weißer Hügel“.",
+				"Die Region hat eine der großen Chromitlagerstätten der Welt; Chromit wird für rostfreien Stahl gebraucht.",
+				"Sie liegt im Westen des Landes; die Mugodscharberge, das südliche Ende des Urals, durchziehen sie."
+			]
+		},
+		"city": {
+			"en": [
+				"Aktobe’s Kazakh name means white hill.",
+				"Aktobe’s Aliya Moldagulova Memorial Museum opened in 1985 and commemorates the Kazakh sniper who served in the Second World War.",
+				"Aktobe’s regional planetarium was established in January 1967 to present astronomy through projections of the night sky."
+			],
+			"it": [
+				"Il nome kazako Aktobe significa collina bianca.",
+				"Il Museo memoriale Aliya Moldagulova di Aktobe aprì nel 1985 e ricorda la tiratrice scelta kazaka che combatté nella seconda guerra mondiale.",
+				"Il planetario regionale di Aktobe fu istituito nel gennaio 1967 per presentare l’astronomia attraverso proiezioni del cielo notturno."
+			],
+			"de": [
+				"Aktobes kasachischer Name bedeutet weißer Hügel.",
+				"Aktobes Gedenkmuseum Aliya Moldagulova wurde 1985 eröffnet und erinnert an die kasachische Scharfschützin, die im Zweiten Weltkrieg kämpfte.",
+				"Aktobes regionales Planetarium wurde im Januar 1967 eingerichtet, um Astronomie durch Projektionen des Nachthimmels zu vermitteln."
+			]
+		}
+	},
+	"atyrau": {
+		"region": {
+			"en": [
+				"Atyrau comes from Kazakh atyrau, \"river mouth\": the city lies where the Ural river reaches the Caspian.",
+				"Its Tengiz field is one of the largest oil fields in the world.",
+				"The city of Atyrau stands on both sides of the Ural river, so it lies partly in Europe and partly in Asia."
+			],
+			"it": [
+				"Atyrau viene dal kazako atyrau, \"foce di fiume\": la città sorge dove il fiume Ural raggiunge il Caspio.",
+				"Il suo giacimento di Tengiz è uno dei maggiori giacimenti petroliferi del mondo.",
+				"La città di Atyrau sorge su entrambe le rive del fiume Ural, quindi si trova in parte in Europa e in parte in Asia."
+			],
+			"de": [
+				"Atyrau kommt vom kasachischen atyrau, „Flussmündung“: Die Stadt liegt dort, wo der Ural das Kaspische Meer erreicht.",
+				"Das Feld Tengis ist eines der größten Ölfelder der Welt.",
+				"Die Stadt Atyrau liegt zu beiden Seiten des Ural und damit teils in Europa, teils in Asien."
+			]
+		},
+		"city": {
+			"en": [
+				"Atyrau was formerly known as Guryev.",
+				"Atyrau’s regional art museum opened in 1992 and was named for the Kazakh painter Shaymardan Sariev in 2005.",
+				"Atyrau’s Isatay–Makhambet memorial honours Isatay Taimanuly and the poet Makhambet Utemisuly, leaders of the uprising of 1836–1838."
+			],
+			"it": [
+				"Atyrau era un tempo conosciuta come Guryev.",
+				"Il museo regionale d’arte di Atyrau aprì nel 1992 e nel 2005 fu intitolato al pittore kazako Shaymardan Sariev.",
+				"Il memoriale Isatay–Makhambet di Atyrau ricorda Isatay Taimanuly e il poeta Makhambet Utemisuly, capi della rivolta del 1836–1838."
+			],
+			"de": [
+				"Atyrau war früher als Gurjew bekannt.",
+				"Atyraus regionales Kunstmuseum wurde 1992 eröffnet und 2005 nach dem kasachischen Maler Shaymardan Sariev benannt.",
+				"Atyraus Isatay–Makhambet-Gedenkstätte erinnert an Isatay Taimanuly und den Dichter Makhambet Utemisuly, die Anführer des Aufstands von 1836–1838."
+			]
+		}
+	},
+	"kyzylorda": {
+		"region": {
+			"en": [
+				"Kyzylorda means \"red capital\": it was the capital of the Kazakh republic from 1925 to 1929.",
+				"The Baikonur Cosmodrome, from which Yuri Gagarin was launched in 1961, lies in the region.",
+				"The Syr Darya runs through it towards the Aral Sea, which has largely dried up."
+			],
+			"it": [
+				"Kyzylorda significa \"capitale rossa\": fu la capitale della repubblica kazaka dal 1925 al 1929.",
+				"Nella regione si trova il cosmodromo di Bajkonur, da cui fu lanciato Jurij Gagarin nel 1961.",
+				"Il Syr Darya la attraversa verso il lago d’Aral, in gran parte prosciugato."
+			],
+			"de": [
+				"Kysylorda bedeutet „rote Hauptstadt“: Es war von 1925 bis 1929 die Hauptstadt der Kasachischen Republik.",
+				"In der Region liegt das Kosmodrom Baikonur, von dem 1961 Juri Gagarin gestartet wurde.",
+				"Der Syrdarja fließt hindurch in Richtung Aralsee, der weitgehend ausgetrocknet ist."
+			]
+		}
+	},
+	"almaty-region": {
+		"region": {
+			"en": [
+				"Named for Almaty, whose name is usually explained as \"place of apples\".",
+				"Charyn Canyon, a gorge of red rock, is sometimes compared with the Grand Canyon.",
+				"The ancestor of the cultivated apple, Malus sieversii, still grows wild in the Tian Shan foothills."
+			],
+			"it": [
+				"Prende il nome da Almaty, il cui nome è di solito spiegato come \"luogo delle mele\".",
+				"Il canyon di Charyn, una gola di roccia rossa, è talvolta paragonato al Grand Canyon.",
+				"L’antenato del melo coltivato, Malus sieversii, cresce ancora allo stato selvatico ai piedi del Tien Shan."
+			],
+			"de": [
+				"Benannt nach Almaty, dessen Name meist als „Ort der Äpfel“ erklärt wird.",
+				"Der Scharyn-Canyon, eine Schlucht aus rotem Fels, wird manchmal mit dem Grand Canyon verglichen.",
+				"Der Vorfahr des Kulturapfels, Malus sieversii, wächst in den Vorbergen des Tian Shan noch wild."
+			]
+		}
+	},
+	"jambyl": {
+		"region": {
+			"en": [
+				"Named for Jambyl Jabayev, a Kazakh akyn, or bard, who lived to be nearly a hundred.",
+				"Near its main city, Taraz, the battle of Talas in 751 set Arab and Chinese armies against each other.",
+				"The Aisha Bibi mausoleum near Taraz is famous for its carved brick patterns."
+			],
+			"it": [
+				"Prende il nome da Jambyl Jabayev, un akyn kazako, cioè un bardo, vissuto quasi cent’anni.",
+				"Vicino al suo centro principale, Taraz, la battaglia del Talas nel 751 oppose eserciti arabi e cinesi.",
+				"Il mausoleo di Aisha Bibi, vicino a Taraz, è famoso per i suoi motivi scolpiti nel mattone."
+			],
+			"de": [
+				"Benannt nach Dschambul Dschabajew, einem kasachischen Akyn, also Barden, der fast hundert Jahre alt wurde.",
+				"Nahe der Hauptstadt der Region, Taras, standen sich 751 in der Schlacht am Talas arabische und chinesische Heere gegenüber.",
+				"Das Aisha-Bibi-Mausoleum bei Taras ist für seine geschnitzten Ziegelmuster berühmt."
+			]
+		}
+	},
+	"mangystau": {
+		"region": {
+			"en": [
+				"The name is often explained as \"a thousand winter quarters\"; the origin is uncertain.",
+				"The Karagiye depression, about 132 m below sea level, is the lowest point in Kazakhstan.",
+				"The Valley of Balls has round stones, some of them huge, lying on the desert floor."
+			],
+			"it": [
+				"Il nome è spesso spiegato come \"mille quartieri invernali\"; l’origine è incerta.",
+				"La depressione di Karagiye, circa 132 m sotto il livello del mare, è il punto più basso del Kazakistan.",
+				"Nella Valle delle Sfere pietre rotonde, alcune enormi, giacciono sul fondo del deserto."
+			],
+			"de": [
+				"Der Name wird oft als „tausend Winterlager“ erklärt; die Herkunft ist ungewiss.",
+				"Die Senke von Karagije, etwa 132 m unter dem Meeresspiegel, ist der tiefste Punkt Kasachstans.",
+				"Im Tal der Kugeln liegen runde Steine, einige davon riesig, auf dem Wüstenboden."
+			]
+		}
+	},
+	"south-kazakhstan": {
+		"region": {
+			"en": [
+				"Named for its place in the south; it was renamed Turkistan Region in 2018.",
+				"The mausoleum of Khoja Ahmed Yasawi in Turkistan, begun by Timur in 1389, is a World Heritage Site.",
+				"Shymkent, its biggest city, became a city with the status of a region in 2018."
+			],
+			"it": [
+				"Prende il nome dalla sua posizione nel sud; nel 2018 è stata rinominata regione del Turkestan.",
+				"Il mausoleo di Khoja Ahmed Yasawi a Turkistan, iniziato da Tamerlano nel 1389, è Patrimonio dell’Umanità.",
+				"Shymkent, la sua città più grande, è diventata nel 2018 una città con lo status di regione."
+			],
+			"de": [
+				"Benannt nach seiner Lage im Süden; 2018 wurde es in Gebiet Turkestan umbenannt.",
+				"Das Mausoleum von Khoja Ahmed Yasawi in Turkestan, 1389 von Timur begonnen, ist Welterbe.",
+				"Schymkent, die größte Stadt, wurde 2018 zu einer Stadt mit dem Status einer Region."
+			]
+		}
+	},
+	"almaty": {
+		"region": {
+			"en": [
+				"Almaty is a city with the status of a region of its own; its name is usually explained as \"place of apples\".",
+				"It was the capital of Kazakhstan until 1997, when the capital moved to Astana.",
+				"The Medeu ice rink, high in the mountains above the city, is among the highest in the world."
+			],
+			"it": [
+				"Almaty è una città con lo status di regione a sé; il suo nome è di solito spiegato come \"luogo delle mele\".",
+				"Fu la capitale del Kazakistan fino al 1997, quando la capitale passò ad Astana.",
+				"La pista di pattinaggio di Medeu, in alto sui monti sopra la città, è tra le più alte del mondo."
+			],
+			"de": [
+				"Almaty ist eine Stadt mit dem Status einer eigenen Region; ihr Name wird meist als „Ort der Äpfel“ erklärt.",
+				"Es war bis 1997 die Hauptstadt Kasachstans, dann zog die Hauptstadt nach Astana.",
+				"Die Eisbahn von Medeo, hoch in den Bergen über der Stadt, gehört zu den höchstgelegenen der Welt."
+			]
+		},
+		"city": {
+			"en": [
+				"Almaty was formerly known as Verny and Alma-Ata.",
+				"Almaty’s wooden Ascension Cathedral was completed in 1907 and survived the earthquake of 1911.",
+				"Almaty’s Ykhlas Museum of Folk Musical Instruments displays traditional Kazakh instruments, including the dombra and kobyz."
+			],
+			"it": [
+				"Almaty era precedentemente conosciuta come Verny e Alma-Ata.",
+				"La cattedrale lignea dell’Ascensione di Almaty fu completata nel 1907 e resistette al terremoto del 1911.",
+				"Il Museo degli strumenti musicali popolari Ykhlas di Almaty espone strumenti tradizionali kazaki, tra cui la dombra e il kobyz."
+			],
+			"de": [
+				"Almaty war früher als Werny und Alma-Ata bekannt.",
+				"Almatys hölzerne Christi-Himmelfahrts-Kathedrale wurde 1907 fertiggestellt und überstand das Erdbeben von 1911.",
+				"Almatys Ykhlas-Museum für Volksmusikinstrumente zeigt traditionelle kasachische Instrumente, darunter Dombra und Kobys."
+			]
+		}
+	},
+	"_sources": {
+		"petropavl:city": [
+			"https://oq.gov.kz/en/abai/abylay-khan-rezidentsiyasy",
+			"https://e-museum.kz/ru/museum/68da37991b650f90c-ru/"
+		],
+		"kokshetau:city": [
+			"https://www.gov.kz/org/aqmola-madeniet/activities/5605?lang=ru",
+			"https://www.gov.kz/org/aqmola-madeniet/activities/67925?parentId=5604",
+			"https://www.gov.kz/memleket/entities/aqmola-madeniet/press/article/details/194757"
+		],
+		"kostanay:city": [
+			"https://www.gov.kz/org/kostanai-kalasy-akimat/press/article/details/215731?lang=en",
+			"https://www.gov.kz/org/kostanai-kalasy-akimat/press/article/details/31852?lang=ru"
+		],
+		"rudny:city": [
+			"https://lisakovsk-museum.gov.kz/wp-content/uploads/2024/04/1-1-4.pdf",
+			"https://www.rii.edu.kz/en/institute-history/"
+		],
+		"pavlodar:city": [
+			"https://www.gov.kz/uploads/2022/4/13/f2798d55c2f9f24f5dad86825839205d_original.1826220.pdf",
+			"https://kazakhstan.travel/ru/attractions/327",
+			"https://dmpv-pav.kz/ru/index.html"
+		],
+		"ekibastuz:city": [
+			"https://el.kz/content-12469_8020/",
+			"https://www.solzhenitsyn.ru/upload/books/Odin_den_Ivana_Denisovicha_kommentarii.pdf",
+			"https://pavlkraimuz.kz/ru/filialy/ekibastuzskij-istoriko-kraevedcheskij-muzej.html"
+		],
+		"oral:city": [
+			"https://wkr.invest.gov.kz/ru/doing-business-here/intro/",
+			"https://kazakhstan.travel/en/attractions/611",
+			"https://kazakhstan.travel/en/attractions/614"
+		],
+		"semey:city": [
+			"https://old.adilet.zan.kz/rus/docs/U070000351_",
+			"https://kazakhstan.travel/en/attractions/567",
+			"https://abai-museum.kz/about-us/?lang=en"
+		],
+		"aktobe:city": [
+			"https://www.gov.kz/memleket/entities/aktobe-akt?lang=ru",
+			"https://aliya-museum.kz/ru/about-the-museum/muzej-t-rikhy",
+			"https://visitaktobe.kz/en/guide/page/aktyubinskij-oblastnoj-memorialnyj-muzej-moldagulovoj",
+			"https://www.visitaktobe.kz/ru/guide/page/aktyubinskij-oblastnoj-planetarij-gkkp-aktyubinskij-oblastnoj-planetarij"
+		],
+		"temirtau:city": [
+			"https://parkhistory.kz/?p=about",
+			"https://temirtau-museum.kz/blog-rukovoditelya/gos-zakupki/11-infotsentr/smi-o-nas/975-rasskazyvayut-raritety.html",
+			"https://www.gov.kz/org/karaganda/press/news/details/1253077",
+			"https://temirtau-museum.kz/en/news/1368-the-first-exhibit.html"
+		],
+		"oskemen:city": [
+			"https://oskemen.info/5979-arhivnye-dokumenty-17191720-godov-o-vybore-mesta-i-osnovanii-ust-kamenogorskoy-kreposti.html",
+			"https://gmirk.kz/images/pdf/kasteevskie-chteniya-2018.pdf",
+			"https://vkoem.kz/index.php/kz/museumhistory/istoriya-muzeya",
+			"https://www.vkoem.kz/index.php/kz/museumhistory/istoriya-muzeya/64-states"
+		],
+		"karaganda:city": [
+			"https://lib.kstu.kz/en/the-history-of-karaganda/",
+			"https://www.gov.kz/memleket/entities/karaganda/press/news/details/473208?lang=en",
+			"https://www.visitkaraganda.kz/en/services/792"
+		],
+		"zhezkazgan:city": [
+			"https://gtg.webhost.uoradea.ro/PDF/GTG-2-2017/249_Aliaskarov.pdf",
+			"https://www.kazakhmys.kz/en/about/history",
+			"https://museum-karaganda.kz/index.php/ru/muzei/jezkazgansk-muzey"
+		],
+		"atyrau:city": [
+			"https://mitropolia.kz/archbishop/worship/9538-mitropolit-aleksandr-sovershil-liturgiyu-v-uspenskom-kafedralnom-sobore-goroda-atyrau.html",
+			"https://kazakhstan.travel/en/attractions/125",
+			"https://www.gov.kz/uploads/2024/12/17/148a062fd29a0cbc1c895e00bcb7cbe2_original.18425835.pdf"
+		],
+		"qyzylorda:city": [
+			"https://docs.historyrussia.org/ru/nodes/394971-postanovlenie-prezidiuma-tsentralnogo-ispolnitelnogo-komiteta-o-pereimenovanii-gor-ak-mechet-v-g-kzyl-orda-24-iyulya-1925-g",
+			"https://e-history.kz/storage/upload/library_ru_files/iblock/77c/77c5ae0e3376c427fefdd015a6d289d5.pdf",
+			"https://www.gov.kz/memleket/entities/mam/press/news/details/1107708?lang=ru"
+		],
+		"aktau:city": [
+			"https://bigenc.ru/c/aktau-031f57?ya_src=serp300",
+			"https://www.gov.kz/org/akimat-goroda-aktau/press/news/details/762966",
+			"https://www-pub.iaea.org/MTCD/Publications/PDF/te_1326_web.pdf"
+		],
+		"almaty:city": [
+			"https://nta.visitalmaty.kz/en/guides/almaty-culture-and-history-day",
+			"https://cathedral.kz/ru/news/mitropolit-aleksandr-provel-rabochee-soveshchanie-po-voprosam-osvyashcheniya-voznesenskogo-kafedralnogo-sobora-alma-aty",
+			"https://almatymuseums.kz/en/vnutrennyaya-muzeya-yhlasa"
+		],
+		"taraz:city": [
+			"https://adilet.zan.kz/rus/docs/U970003315A",
+			"https://ezhelgi-taraz.kz/en/page/arakhan-kesenesi-khi-khii",
+			"https://ezhelgi-taraz.kz/en/page/history"
+		],
+		"shymkent:city": [
+			"https://www.gov.kz/uploads/2020/10/20/ca5b45529fe47b2f1abdccd9fb789641_original.7669485.pdf",
+			"https://oq.gov.kz/en/abai/shymkent-qalashyghy",
+			"https://www.shymkentmuseums.kz/en/museum-departments/department-museum-of-victims-of-political-repression.html"
+		]
+	},
+	"petropavl": {
+		"city": {
+			"en": [
+				"Petropavl grew from the Fort of Saint Peter, established in 1752.",
+				"Petropavl’s Abylai Khan Residence museum complex opened in 2008 to explore the khan’s life and era.",
+				"Petropavl’s regional history museum occupies nineteenth-century buildings formerly owned by the merchant Strelov and the entrepreneur Arkel."
+			],
+			"it": [
+				"Petropavl si sviluppò dal forte di San Pietro, fondato nel 1752.",
+				"Il complesso museale Residenza di Abylai Khan a Petropavl aprì nel 2008 per raccontare la vita e l’epoca del khan.",
+				"Il museo regionale di storia di Petropavl occupa edifici ottocenteschi un tempo appartenuti al mercante Strelov e all’imprenditore Arkel."
+			],
+			"de": [
+				"Petropavl entwickelte sich aus dem 1752 gegründeten Fort Sankt Peter.",
+				"Petropavls Museumskomplex Residenz Abylai Khans wurde 2008 eröffnet und behandelt das Leben und die Epoche des Khans.",
+				"Petropavls regionales Geschichtsmuseum befindet sich in Gebäuden des 19. Jahrhunderts, die einst dem Kaufmann Strelow und dem Unternehmer Arkel gehörten."
+			]
+		}
+	},
+	"kokshetau": {
+		"city": {
+			"en": [
+				"Kokshetau’s Kazakh name means blue mountain.",
+				"Kokshetau’s City History Museum occupies a wooden house where the family of Soviet statesman Valerian Kuibyshev lived from 1889 to 1905.",
+				"Kokshetau’s Malik Gabdullin Museum opened in 1995 to honour the writer, scholar and decorated wartime soldier."
+			],
+			"it": [
+				"Il nome kazako Kokshetau significa montagna azzurra.",
+				"Il Museo di storia della città di Kokshetau occupa una casa in legno dove la famiglia dello statista sovietico Valerian Kujbyšev visse dal 1889 al 1905.",
+				"Il Museo Malik Gabdullin di Kokshetau aprì nel 1995 per ricordare lo scrittore, studioso e soldato decorato durante la guerra."
+			],
+			"de": [
+				"Kokshetaus kasachischer Name bedeutet blauer Berg.",
+				"Kokshetaus Stadtgeschichtsmuseum befindet sich in einem Holzhaus, in dem die Familie des sowjetischen Staatsmanns Walerian Kuibyschew von 1889 bis 1905 lebte.",
+				"Kokshetaus Malik-Gabdullin-Museum wurde 1995 zu Ehren des Schriftstellers, Wissenschaftlers und ausgezeichneten Kriegsteilnehmers eröffnet."
+			]
+		}
+	},
+	"rudny": {
+		"city": {
+			"en": [
+				"Rudny’s name refers to the iron ore deposits that prompted its construction.",
+				"A Soviet decision in 1954 launched construction of Rudny and the Sokolov–Sarbai mining and processing plant.",
+				"Higher technical education began in Rudny in 1959 with an external faculty training engineers and technicians for the mining industry."
+			],
+			"it": [
+				"Il nome Rudny richiama i giacimenti di minerale di ferro che ne determinarono la costruzione.",
+				"Una decisione sovietica del 1954 avviò la costruzione di Rudny e del complesso minerario e di arricchimento Sokolov–Sarbai.",
+				"L’istruzione tecnica superiore iniziò a Rudny nel 1959 con una facoltà per studenti lavoratori che formava ingegneri e tecnici per l’industria mineraria."
+			],
+			"de": [
+				"Rudnys Name bezieht sich auf die Eisenerzlagerstätten, die den Anlass für den Bau der Stadt gaben.",
+				"Ein sowjetischer Beschluss von 1954 leitete den Bau von Rudny und des Bergbau- und Aufbereitungskombinats Sokolow–Sarbai ein.",
+				"Die technische Hochschulausbildung begann in Rudny 1959 mit einer Fakultät für berufsbegleitendes Studium zur Ausbildung von Ingenieuren und Technikern für den Bergbau."
+			]
+		}
+	},
+	"ekibastuz": {
+		"city": {
+			"en": [
+				"Ekibastuz’s Kazakh name is commonly translated as two heads of salt, although several legends explain its origin.",
+				"The writer Aleksandr Solzhenitsyn was imprisoned in the Ekibastuz labour camp from 1950 to 1953.",
+				"Ekibastuz’s local history museum began as a museum department in 1987 and opened its exhibition to visitors in 1997."
+			],
+			"it": [
+				"Il nome kazako Ekibastuz è comunemente tradotto come due teste di sale, ma diverse leggende ne spiegano l’origine.",
+				"Lo scrittore Aleksandr Solženicyn fu prigioniero nel campo di lavoro di Ekibastuz dal 1950 al 1953.",
+				"Il museo di storia locale di Ekibastuz nacque come sezione museale nel 1987 e aprì la sua esposizione ai visitatori nel 1997."
+			],
+			"de": [
+				"Ekibastuz’ kasachischer Name wird gewöhnlich mit zwei Köpfe Salz übersetzt, doch mehrere Legenden erklären seine Herkunft.",
+				"Der Schriftsteller Alexander Solschenizyn war von 1950 bis 1953 im Arbeitslager von Ekibastuz inhaftiert.",
+				"Ekibastuz’ Heimatmuseum entstand 1987 als Museumsabteilung und öffnete seine Ausstellung 1997 für Besucher."
+			]
+		}
+	},
+	"oral": {
+		"city": {
+			"en": [
+				"Oral is also known as Uralsk, the Russian name adopted in 1775 in place of Yaitsky Gorodok.",
+				"Alexander Pushkin visited Oral in 1833 while researching the Pugachev rebellion.",
+				"Oral’s Pugachev House-Museum occupies an eighteenth-century Cossack house associated with the rebel leader’s marriage in 1774."
+			],
+			"it": [
+				"Oral è conosciuta anche come Uralsk, nome russo adottato nel 1775 al posto di Yaitsky Gorodok.",
+				"Aleksandr Puškin visitò Oral nel 1833 per svolgere ricerche sulla rivolta di Pugačëv.",
+				"La casa-museo Pugačëv di Oral occupa una casa cosacca del Settecento legata al matrimonio del capo ribelle nel 1774."
+			],
+			"de": [
+				"Oral ist auch als Uralsk bekannt, dem 1775 anstelle von Jaizki Gorodok eingeführten russischen Namen.",
+				"Alexander Puschkin besuchte Oral 1833 bei seinen Recherchen zum Pugatschow-Aufstand.",
+				"Orals Pugatschow-Hausmuseum befindet sich in einem Kosakenhaus des 18. Jahrhunderts, das mit der Hochzeit des Rebellenführers 1774 verbunden ist."
+			]
+		}
+	},
+	"semey": {
+		"city": {
+			"en": [
+				"Semey was officially renamed from Semipalatinsk by a presidential decree of 21 June 2007.",
+				"Semey’s Dostoevsky Museum occupies a house where the writer lived from 1857 to 1859.",
+				"Semey’s Abai Museum opened to visitors in 1940 and preserves the legacy of the Kazakh poet and thinker."
+			],
+			"it": [
+				"Semey assunse ufficialmente questo nome al posto di Semipalatinsk con un decreto presidenziale del 21 giugno 2007.",
+				"Il Museo Dostoevskij di Semey occupa una casa dove lo scrittore visse dal 1857 al 1859.",
+				"Il Museo Abai di Semey aprì ai visitatori nel 1940 e conserva l’eredità del poeta e pensatore kazako."
+			],
+			"de": [
+				"Semey wurde durch einen Präsidialerlass vom 21. Juni 2007 offiziell von Semipalatinsk in Semey umbenannt.",
+				"Semeys Dostojewski-Museum befindet sich in einem Haus, in dem der Schriftsteller von 1857 bis 1859 lebte.",
+				"Semeys Abai-Museum wurde 1940 für Besucher eröffnet und bewahrt das Erbe des kasachischen Dichters und Denkers."
+			]
+		}
+	},
+	"temirtau": {
+		"city": {
+			"en": [
+				"Temirtau’s Kazakh name means iron mountain, and replaced Samarkandsky when the settlement became a city in 1945.",
+				"Temirtau’s first blast furnace produced pig iron on 3 July 1960, a milestone in the development of its metallurgical combine.",
+				"Temirtau’s local history museum opened to visitors on 6 November 1973 in a building originally intended as a shopping centre."
+			],
+			"it": [
+				"Il nome kazako Temirtau significa montagna di ferro e sostituì Samarkandsky quando l’insediamento divenne città nel 1945.",
+				"Il primo altoforno di Temirtau produsse ghisa il 3 luglio 1960, una tappa nello sviluppo del suo complesso metallurgico.",
+				"Il museo di storia locale di Temirtau aprì ai visitatori il 6 novembre 1973 in un edificio originariamente destinato a centro commerciale."
+			],
+			"de": [
+				"Temirtaus kasachischer Name bedeutet Eisenberg und ersetzte Samarkandski, als die Siedlung 1945 Stadt wurde.",
+				"Temirtaus erster Hochofen erzeugte am 3. Juli 1960 Roheisen, einen Meilenstein in der Entwicklung des Metallurgiekombinats.",
+				"Temirtaus Heimatmuseum wurde am 6. November 1973 in einem ursprünglich als Einkaufszentrum vorgesehenen Gebäude für Besucher eröffnet."
+			]
+		}
+	},
+	"oskemen": {
+		"city": {
+			"en": [
+				"Oskemen grew from the Ust-Kamenogorsk fortress founded in 1720.",
+				"Oskemen’s East Kazakhstan Museum of Arts was established in 1990 to preserve visual art, literature and music.",
+				"The ethnographic museum now based in Oskemen began in a village school at Butakovo in 1968 and moved to the city in 1983."
+			],
+			"it": [
+				"Oskemen si sviluppò dalla fortezza di Ust-Kamenogorsk fondata nel 1720.",
+				"Il Museo delle arti del Kazakistan orientale a Oskemen fu istituito nel 1990 per conservare arti visive, letteratura e musica.",
+				"Il museo etnografico oggi con sede a Oskemen nacque in una scuola del villaggio di Butakovo nel 1968 e si trasferì in città nel 1983."
+			],
+			"de": [
+				"Oskemen entwickelte sich aus der 1720 gegründeten Festung Ust-Kamenogorsk.",
+				"Oskemens Ostkasachisches Kunstmuseum wurde 1990 zur Bewahrung von bildender Kunst, Literatur und Musik eingerichtet.",
+				"Das heute in Oskemen ansässige ethnografische Museum entstand 1968 in einer Dorfschule in Butakowo und zog 1983 in die Stadt."
+			]
+		}
+	},
+	"zhezkazgan": {
+		"city": {
+			"en": [
+				"Zhezkazgan’s name combines the Kazakh words for copper and digging.",
+				"Zhezkazgan’s copper smelter produced its first cathode copper on 23 February 1971.",
+				"Zhezkazgan’s History and Archaeology Museum was established in 1978 from the mining and metallurgical combine’s historical collection."
+			],
+			"it": [
+				"Il nome Zhezkazgan unisce le parole kazake per rame e scavo.",
+				"La fonderia di rame di Zhezkazgan produsse il suo primo rame catodico il 23 febbraio 1971.",
+				"Il Museo di storia e archeologia di Zhezkazgan fu istituito nel 1978 a partire dalla collezione storica del complesso minerario e metallurgico."
+			],
+			"de": [
+				"Zhezkazgans Name verbindet die kasachischen Wörter für Kupfer und Graben.",
+				"Zhezkazgans Kupferhütte erzeugte am 23. Februar 1971 ihr erstes Kathodenkupfer.",
+				"Zhezkazgans Geschichts- und Archäologiemuseum entstand 1978 aus der historischen Sammlung des Bergbau- und Metallurgiekombinats."
+			]
+		}
+	},
+	"qyzylorda": {
+		"city": {
+			"en": [
+				"Qyzylorda was formerly Ak-Mechet and received the name Kzyl-Orda in 1925.",
+				"Qyzylorda served as the capital of the Kazakh Autonomous Soviet Socialist Republic from 1925 to 1929.",
+				"The professional Kazakh theatre that later became the Mukhtar Auezov National Theatre opened in Qyzylorda on 13 January 1926."
+			],
+			"it": [
+				"Qyzylorda si chiamava in precedenza Ak-Mechet e ricevette il nome Kzyl-Orda nel 1925.",
+				"Qyzylorda fu capitale della Repubblica socialista sovietica autonoma kazaka dal 1925 al 1929.",
+				"Il teatro professionale kazako poi divenuto Teatro nazionale Mukhtar Auezov aprì a Qyzylorda il 13 gennaio 1926."
+			],
+			"de": [
+				"Qyzylorda hieß früher Ak-Metschet und erhielt 1925 den Namen Ksyl-Orda.",
+				"Qyzylorda war von 1925 bis 1929 Hauptstadt der Kasachischen Autonomen Sozialistischen Sowjetrepublik.",
+				"Das professionelle kasachische Theater, aus dem später das Nationaltheater Mukhtar Auezov hervorging, wurde am 13. Januar 1926 in Qyzylorda eröffnet."
+			]
+		}
+	},
+	"aktau": {
+		"city": {
+			"en": [
+				"Aktau was called Shevchenko from 1964 to 1991 in honour of the Ukrainian poet Taras Shevchenko.",
+				"Aktau’s Melovoy Lighthouse was installed on the roof of a residential building in 1974.",
+				"The BN-350 reactor near Aktau supplied energy for electricity and seawater desalination from 1973 until its shutdown in 1999."
+			],
+			"it": [
+				"Aktau si chiamò Shevchenko dal 1964 al 1991 in onore del poeta ucraino Taras Ševčenko.",
+				"Il faro Melovoy di Aktau fu installato sul tetto di un edificio residenziale nel 1974.",
+				"Il reattore BN-350 presso Aktau fornì energia per la produzione di elettricità e la desalinizzazione dell’acqua marina dal 1973 fino alla chiusura nel 1999."
+			],
+			"de": [
+				"Aktau hieß von 1964 bis 1991 zu Ehren des ukrainischen Dichters Taras Schewtschenko Schewtschenko.",
+				"Aktaus Leuchtturm Melovoy wurde 1974 auf dem Dach eines Wohnhauses installiert.",
+				"Der Reaktor BN-350 bei Aktau lieferte von 1973 bis zu seiner Stilllegung 1999 Energie zur Stromerzeugung und Meerwasserentsalzung."
+			]
+		}
+	},
+	"taraz": {
+		"city": {
+			"en": [
+				"Taraz recovered its historic name in 1997, replacing Zhambyl by presidential decree.",
+				"Taraz’s Karakhan Mausoleum was rebuilt in 1906 on the site of a medieval tomb.",
+				"Taraz’s archaeological park preserves tenth- to twelfth-century urban remains, including a hammam, caravanserais and a water-supply system."
+			],
+			"it": [
+				"Taraz recuperò il nome storico nel 1997, sostituendo Zhambyl con un decreto presidenziale.",
+				"Il mausoleo Karakhan di Taraz fu ricostruito nel 1906 sul sito di una tomba medievale.",
+				"Il parco archeologico di Taraz conserva resti urbani dal X al XII secolo, tra cui un hammam, caravanserragli e un sistema di approvvigionamento idrico."
+			],
+			"de": [
+				"Taraz erhielt 1997 durch einen Präsidialerlass anstelle von Zhambyl seinen historischen Namen zurück.",
+				"Taraz’ Karakhan-Mausoleum wurde 1906 an der Stelle eines mittelalterlichen Grabmals neu errichtet.",
+				"Taraz’ archäologischer Park bewahrt städtische Überreste aus dem 10. bis 12. Jahrhundert, darunter ein Hammam, Karawansereien und eine Wasserversorgung."
+			]
+		}
+	},
+	"shymkent": {
+		"city": {
+			"en": [
+				"Shymkent was formerly officially called Chimkent, a name form used until 1992.",
+				"Shymkent’s Shym Kala historical complex opened in 2021 around the excavated remains of the old settlement.",
+				"Shymkent’s Museum of Victims of Political Repression opened on 2 November 2001 to document Soviet persecution."
+			],
+			"it": [
+				"Shymkent era ufficialmente chiamata Chimkent, forma del nome usata fino al 1992.",
+				"Il complesso storico Shym Kala di Shymkent aprì nel 2021 attorno ai resti scavati dell’antico insediamento.",
+				"Il Museo delle vittime della repressione politica di Shymkent aprì il 2 novembre 2001 per documentare le persecuzioni sovietiche."
+			],
+			"de": [
+				"Shymkent hieß früher amtlich Chimkent, eine bis 1992 verwendete Namensform.",
+				"Shymkents historischer Komplex Shym Kala wurde 2021 rund um die ausgegrabenen Überreste der alten Siedlung eröffnet.",
+				"Shymkents Museum der Opfer politischer Repression wurde am 2. November 2001 zur Dokumentation sowjetischer Verfolgung eröffnet."
+			]
+		}
+	}
+}

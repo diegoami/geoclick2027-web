@@ -1,0 +1,875 @@
+{
+	"id": "italy-provinces-center",
+	"name": "Italy — Provinces — Center",
+	"country": "Italy",
+	"attribution": "Natural Earth (public domain), https://www.naturalearthdata.com",
+	"tiles": "tiles.pmtiles",
+	"targets": [
+		{
+			"id": "pesaro-e-urbino",
+			"name": "Pesaro e Urbino",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				12.686499999999999,
+				43.701350000000005
+			],
+			"bbox": [
+				12.1958,
+				43.4303,
+				13.1772,
+				43.9724
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						12.3745,
+						43.7084
+					],
+					[
+						12.6682,
+						43.6377
+					],
+					[
+						12.9619,
+						43.7541
+					]
+				],
+				"aspect": 1.03
+			}
+		},
+		{
+			"id": "arezzo",
+			"name": "Arezzo",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				11.87755,
+				43.5197
+			],
+			"bbox": [
+				11.3975,
+				43.1603,
+				12.3576,
+				43.8791
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						11.5784,
+						43.5542
+					],
+					[
+						11.8626,
+						43.4596
+					],
+					[
+						12.1467,
+						43.5629
+					]
+				],
+				"aspect": 0.75
+			}
+		},
+		{
+			"id": "ancona",
+			"name": "Ancona",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.19675,
+				43.4788
+			],
+			"bbox": [
+				12.7465,
+				43.2061,
+				13.647,
+				43.7515
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						12.8104,
+						43.3879
+					],
+					[
+						13.0801,
+						43.6067
+					],
+					[
+						13.4933,
+						43.5907
+					]
+				],
+				"aspect": 2.18
+			}
+		},
+		{
+			"id": "pisa",
+			"name": "Pisa",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				10.633299999999998,
+				43.4666
+			],
+			"bbox": [
+				10.2618,
+				43.1085,
+				11.0048,
+				43.8247
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						10.4053,
+						43.7524
+					],
+					[
+						10.7694,
+						43.5507
+					],
+					[
+						10.8262,
+						43.2213
+					]
+				],
+				"aspect": 2.25
+			}
+		},
+		{
+			"id": "livorno",
+			"name": "Livorno",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				10.4497,
+				43.1868
+			],
+			"bbox": [
+				10.1117,
+				42.7373,
+				10.7877,
+				43.6363
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						10.5921,
+						43.2821
+					],
+					[
+						10.6051,
+						43.1304
+					],
+					[
+						10.6495,
+						42.9863
+					]
+				],
+				"aspect": 2.42
+			}
+		},
+		{
+			"id": "siena",
+			"name": "Siena",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				11.444749999999999,
+				43.17335
+			],
+			"bbox": [
+				10.9117,
+				42.7985,
+				11.9778,
+				43.5482
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						11.0998,
+						43.3903
+					],
+					[
+						11.5197,
+						43.2077
+					],
+					[
+						11.8365,
+						42.9359
+					]
+				],
+				"aspect": 2
+			}
+		},
+		{
+			"id": "macerata",
+			"name": "Macerata",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.2912,
+				43.1499
+			],
+			"bbox": [
+				12.8374,
+				42.8245,
+				13.745,
+				43.4753
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						13.0342,
+						43.0108
+					],
+					[
+						13.1911,
+						43.2874
+					],
+					[
+						13.5958,
+						43.3733
+					]
+				],
+				"aspect": 1.49
+			}
+		},
+		{
+			"id": "perugia",
+			"name": "Perugia",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				12.58335,
+				43.1095
+			],
+			"bbox": [
+				11.9178,
+				42.6022,
+				13.2489,
+				43.6168
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						12.2426,
+						43.4357
+					],
+					[
+						12.425,
+						42.9579
+					],
+					[
+						13.0083,
+						42.7137
+					]
+				],
+				"aspect": 1.93
+			}
+		},
+		{
+			"id": "fermo",
+			"name": "Fermo",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.53555,
+				43.0921
+			],
+			"bbox": [
+				13.2176,
+				42.892,
+				13.8535,
+				43.2922
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						13.3264,
+						42.9544
+					],
+					[
+						13.5442,
+						43.0734
+					],
+					[
+						13.7444,
+						43.2078
+					]
+				],
+				"aspect": 2.78
+			}
+		},
+		{
+			"id": "ascoli-piceno",
+			"name": "Ascoli Piceno",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.55,
+				42.8821
+			],
+			"bbox": [
+				13.1945,
+				42.6877,
+				13.9055,
+				43.0765
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						13.3074,
+						42.7867
+					],
+					[
+						13.5488,
+						42.9093
+					],
+					[
+						13.8236,
+						42.9866
+					]
+				],
+				"aspect": 2.26
+			}
+		},
+		{
+			"id": "grosseto",
+			"name": "Grosseto",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				11.256499999999999,
+				42.77545
+			],
+			"bbox": [
+				10.7051,
+				42.3744,
+				11.8079,
+				43.1765
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						10.868,
+						43.0317
+					],
+					[
+						11.2631,
+						42.8527
+					],
+					[
+						11.5274,
+						42.5716
+					]
+				],
+				"aspect": 1.52
+			}
+		},
+		{
+			"id": "teramo",
+			"name": "Teramo",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.74445,
+				42.660849999999996
+			],
+			"bbox": [
+				13.3376,
+				42.4201,
+				14.1513,
+				42.9016
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						13.4624,
+						42.6069
+					],
+					[
+						13.7163,
+						42.6612
+					],
+					[
+						13.9702,
+						42.6744
+					]
+				],
+				"aspect": 0.99
+			}
+		},
+		{
+			"id": "terni",
+			"name": "Terni",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				12.395499999999998,
+				42.653999999999996
+			],
+			"bbox": [
+				11.889,
+				42.3695,
+				12.902,
+				42.9385
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						12.0143,
+						42.8483
+					],
+					[
+						12.1302,
+						42.7885
+					],
+					[
+						12.2594,
+						42.7429
+					]
+				],
+				"aspect": 0.77
+			}
+		},
+		{
+			"id": "viterbo",
+			"name": "Viterbo",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				11.985949999999999,
+				42.5006
+			],
+			"bbox": [
+				11.4515,
+				42.1508,
+				12.5204,
+				42.8504
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						11.6534,
+						42.4389
+					],
+					[
+						12.0193,
+						42.5119
+					],
+					[
+						12.3853,
+						42.3257
+					]
+				],
+				"aspect": 1.1
+			}
+		},
+		{
+			"id": "rieti",
+			"name": "Rieti",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				12.9205,
+				42.42555
+			],
+			"bbox": [
+				12.4651,
+				42.1065,
+				13.3759,
+				42.7446
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						12.6491,
+						42.2997
+					],
+					[
+						12.9124,
+						42.4182
+					],
+					[
+						13.1757,
+						42.3236
+					]
+				],
+				"aspect": 1.01
+			}
+		},
+		{
+			"id": "pescara",
+			"name": "Pescara",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				14.011299999999999,
+				42.3078
+			],
+			"bbox": [
+				13.7654,
+				42.0751,
+				14.2572,
+				42.5405
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						13.9753,
+						42.143
+					],
+					[
+						13.888,
+						42.3363
+					],
+					[
+						14.0379,
+						42.5081
+					]
+				],
+				"aspect": 1.68
+			}
+		},
+		{
+			"id": "l-aquila",
+			"name": "L'Aquila",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.6289,
+				42.146
+			],
+			"bbox": [
+				13.0284,
+				41.6882,
+				14.2294,
+				42.6038
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						13.3085,
+						42.4718
+					],
+					[
+						13.5008,
+						42.0379
+					],
+					[
+						14.0154,
+						41.806
+					]
+				],
+				"aspect": 2.19
+			}
+		},
+		{
+			"id": "chieti",
+			"name": "Chieti",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				14.418500000000002,
+				42.1111
+			],
+			"bbox": [
+				14.0736,
+				41.7761,
+				14.7634,
+				42.4461
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						14.1417,
+						42.1507
+					],
+					[
+						14.386,
+						42.1444
+					],
+					[
+						14.6303,
+						42.0144
+					]
+				],
+				"aspect": 0.72
+			}
+		},
+		{
+			"id": "roma",
+			"name": "Roma",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				12.51885,
+				41.85835
+			],
+			"bbox": [
+				11.7398,
+				41.4209,
+				13.2979,
+				42.2958
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						12.0884,
+						42.1016
+					],
+					[
+						12.493,
+						41.8851
+					],
+					[
+						12.9927,
+						41.8268
+					]
+				],
+				"aspect": 1.41
+			}
+		},
+		{
+			"id": "campobasso",
+			"name": "Campobasso",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				14.7631,
+				41.7255
+			],
+			"bbox": [
+				14.3827,
+				41.3731,
+				15.1435,
+				42.0779
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						14.5828,
+						41.4439
+					],
+					[
+						14.7828,
+						41.6879
+					],
+					[
+						14.9333,
+						41.9506
+					]
+				],
+				"aspect": 1.56
+			}
+		},
+		{
+			"id": "isernia",
+			"name": "Isernia",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				14.2271,
+				41.6504
+			],
+			"bbox": [
+				13.9457,
+				41.3946,
+				14.5085,
+				41.9062
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						14.0361,
+						41.5792
+					],
+					[
+						14.2271,
+						41.7
+					],
+					[
+						14.4181,
+						41.6837
+					]
+				],
+				"aspect": 0.78
+			}
+		},
+		{
+			"id": "frosinone",
+			"name": "Frosinone",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.5088,
+				41.6298
+			],
+			"bbox": [
+				13.0075,
+				41.3126,
+				14.0101,
+				41.947
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						13.2144,
+						41.7788
+					],
+					[
+						13.4906,
+						41.567
+					],
+					[
+						13.878,
+						41.5042
+					]
+				],
+				"aspect": 1.56
+			}
+		},
+		{
+			"id": "foggia",
+			"name": "Foggia",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				15.563400000000001,
+				41.4996
+			],
+			"bbox": [
+				14.9339,
+				41.0551,
+				16.1929,
+				41.9441
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						15.1603,
+						41.5725
+					],
+					[
+						15.5048,
+						41.475
+					],
+					[
+						15.8493,
+						41.5034
+					]
+				],
+				"aspect": 0.64
+			}
+		},
+		{
+			"id": "latina",
+			"name": "Latina",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				13.2377,
+				41.46855
+			],
+			"bbox": [
+				12.6028,
+				41.2275,
+				13.8726,
+				41.7096
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						12.8411,
+						41.5576
+					],
+					[
+						13.2342,
+						41.3109
+					],
+					[
+						13.7525,
+						41.2912
+					]
+				],
+				"aspect": 3.91
+			}
+		}
+	],
+	"tourOrder": [
+		"pesaro-e-urbino",
+		"arezzo",
+		"ancona",
+		"pisa",
+		"livorno",
+		"siena",
+		"macerata",
+		"perugia",
+		"fermo",
+		"ascoli-piceno",
+		"grosseto",
+		"teramo",
+		"terni",
+		"viterbo",
+		"rieti",
+		"pescara",
+		"l-aquila",
+		"chieti",
+		"roma",
+		"campobasso",
+		"isernia",
+		"frosinone",
+		"foggia",
+		"latina"
+	]
+}

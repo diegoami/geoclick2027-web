@@ -1,0 +1,52 @@
+{
+	"_note": [
+		"Name-facts for Fiji (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"suva": {
+		"city": {
+			"en": [
+				"The capital since 1882, and one of the largest towns of the South Pacific islands.",
+				"It lies on a peninsula on the south-east coast of Viti Levu.",
+				"The University of the South Pacific, founded here in 1968, serves twelve countries."
+			],
+			"it": [
+				"La capitale dal 1882, e una delle città più grandi delle isole del Pacifico meridionale.",
+				"Si trova su una penisola della costa sud-orientale di Viti Levu.",
+				"L’Università del Pacifico meridionale, fondata qui nel 1968, serve dodici paesi."
+			],
+			"de": [
+				"Die Hauptstadt seit 1882 und eine der größten Städte der Inseln des Südpazifiks.",
+				"Sie liegt auf einer Halbinsel an der Südostküste von Viti Levu.",
+				"Die 1968 hier gegründete University of the South Pacific ist für zwölf Länder zuständig."
+			]
+		}
+	},
+	"lautoka": {
+		"city": {
+			"en": [
+				"An oral tradition links its name, spear hit, to a duel between chiefs.",
+				"Its sugar mill opened in 1903 and helped make it the Sugar City.",
+				"William Bligh charted this coast in 1789 after the mutiny on the Bounty."
+			],
+			"it": [
+				"Una tradizione orale collega il suo nome, colpo di lancia, a un duello tra capi.",
+				"Il suo zuccherificio aprì nel 1903 e contribuì a farne la città dello zucchero.",
+				"William Bligh cartografò questa costa nel 1789 dopo l’ammutinamento del Bounty."
+			],
+			"de": [
+				"Eine mündliche Überlieferung verbindet ihren Namen, Speertreffer, mit einem Duell zwischen Häuptlingen.",
+				"Ihre Zuckerfabrik wurde 1903 eröffnet und machte sie zur Zuckerstadt.",
+				"William Bligh kartierte diese Küste 1789 nach der Meuterei auf der Bounty."
+			]
+		}
+	},
+	"_sources": {
+		"lautoka": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Lautoka"
+			]
+		}
+	}
+}

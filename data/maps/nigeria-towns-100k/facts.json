@@ -1,0 +1,1254 @@
+{
+	"sokoto": {
+		"kind": "city",
+		"population": 732178,
+		"populationRank": 17,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Arabic suq, a market — the Hausa rendering of the name of the caliphate's capital.",
+				"The Sokoto Caliphate, founded by Usman dan Fodio in 1804, was the largest state in Africa in the nineteenth century.",
+				"Its Sultan is still the most senior Muslim authority in Nigeria, and the state is the hottest part of the country."
+			],
+			"it": [
+				"Dall’arabo suq, \"mercato\": la resa hausa del nome della capitale del califfato.",
+				"Il califfato di Sokoto, fondato da Usman dan Fodio nel 1804, fu lo stato più grande dell’Africa nell’Ottocento.",
+				"Il suo sultano è ancora oggi la massima autorità musulmana della Nigeria, e lo stato è la zona più calda del paese."
+			],
+			"de": [
+				"Vom arabischen suq, Markt – die Hausa-Wiedergabe des Namens der Hauptstadt des Kalifats.",
+				"Das Kalifat von Sokoto, 1804 von Usman dan Fodio gegründet, war im neunzehnten Jahrhundert der größte Staat Afrikas.",
+				"Sein Sultan ist noch immer die ranghöchste muslimische Autorität Nigerias, und der Bundesstaat ist der heißeste Teil des Landes."
+			]
+		}
+	},
+	"katsina": {
+		"kind": "city",
+		"population": 432149,
+		"populationRank": 25,
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for the city, said to be after Katsina, the wife of a local ruler.",
+				"One of the seven original Hausa city-states, and a centre of Islamic learning that rivalled Timbuktu in the 1500s.",
+				"Its Gobarau minaret, built of mud in the fifteenth century, is one of the oldest surviving structures in West Africa."
+			],
+			"it": [
+				"Prende il nome dalla città, che a sua volta lo prenderebbe da Katsina, moglie di un sovrano locale.",
+				"Una delle sette città-stato hausa originarie, e un centro di studi islamici che nel Cinquecento rivaleggiava con Timbuctù.",
+				"Il suo minareto di Gobarau, costruito in fango nel Quattrocento, è una delle più antiche strutture sopravvissute dell’Africa occidentale."
+			],
+			"de": [
+				"Nach der Stadt benannt, angeblich nach Katsina, der Frau eines einheimischen Herrschers.",
+				"Einer der sieben ursprünglichen Hausa-Stadtstaaten und im 16. Jahrhundert ein Zentrum islamischer Gelehrsamkeit, das mit Timbuktu wetteiferte.",
+				"Sein Gobarau-Minarett, im fünfzehnten Jahrhundert aus Lehm gebaut, ist eines der ältesten erhaltenen Bauwerke Westafrikas."
+			]
+		}
+	},
+	"nguru": {
+		"kind": "city",
+		"population": 111014,
+		"populationRank": 49,
+		"region": "Yobe",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Of Kanuri origin; the town was a trading post of the Bornu empire.",
+				"Its wetlands, where the Hadejia and Jama’are rivers meet, are a vital stop for birds crossing the Sahara.",
+				"It was the northern terminus of the colonial railway branch built to carry groundnuts."
+			],
+			"it": [
+				"Di origine kanuri; la città era un avamposto commerciale dell’impero del Bornu.",
+				"Le sue zone umide, dove si incontrano i fiumi Hadejia e Jama’are, sono una tappa vitale per gli uccelli che attraversano il Sahara.",
+				"Era il capolinea settentrionale della diramazione ferroviaria coloniale costruita per trasportare le arachidi."
+			],
+			"de": [
+				"Kanuri-Ursprungs; die Stadt war ein Handelsposten des Bornu-Reiches.",
+				"Ihre Feuchtgebiete, in denen die Flüsse Hadejia und Jama’are zusammentreffen, sind ein lebenswichtiger Rastplatz für Vögel auf dem Zug über die Sahara.",
+				"Sie war der nördliche Endpunkt der kolonialen Bahnstrecke, die gebaut wurde, um Erdnüsse zu befördern."
+			]
+		}
+	},
+	"gashua": {
+		"kind": "city",
+		"population": 125817,
+		"populationRank": 45,
+		"region": "Yobe",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Of Kanuri or Bade origin.",
+				"It sits on the Yobe river, which forms part of the border with Niger.",
+				"It is a market town for the Bade and Kanuri, in the Sahel scrub."
+			],
+			"it": [
+				"Di origine kanuri o bade.",
+				"Sorge sul fiume Yobe, che segna parte del confine con il Niger.",
+				"È un centro di mercato per i Bade e i Kanuri, nella boscaglia saheliana."
+			],
+			"de": [
+				"Kanuri- oder Bade-Ursprungs.",
+				"Sie liegt am Fluss Yobe, der einen Teil der Grenze zu Niger bildet.",
+				"Sie ist eine Marktstadt für die Bade und Kanuri, im Sahel-Buschland."
+			]
+		}
+	},
+	"birnin-kebbi": {
+		"kind": "city",
+		"population": 108164,
+		"populationRank": 50,
+		"region": "Kebbi",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"\"The walled city of Kebbi\" — birnin is a Hausa word for a walled town.",
+				"It was the capital of the Kebbi kingdom, which held out against the Songhai empire.",
+				"Argungu nearby holds a fishing festival where thousands enter the river at once with hand nets."
+			],
+			"it": [
+				"\"La città murata di Kebbi\": birnin è una parola hausa che indica una città cinta di mura.",
+				"Fu la capitale del regno di Kebbi, che resistette all’impero songhai.",
+				"Nella vicina Argungu si tiene una festa della pesca in cui migliaia di persone entrano insieme nel fiume con reti a mano."
+			],
+			"de": [
+				"„Die Mauerstadt von Kebbi“ – birnin ist ein Hausa-Wort für eine ummauerte Stadt.",
+				"Sie war die Hauptstadt des Königreichs Kebbi, das dem Songhai-Reich standhielt.",
+				"Argungu in der Nähe veranstaltet ein Fischfest, bei dem Tausende gleichzeitig mit Handnetzen in den Fluss steigen."
+			]
+		}
+	},
+	"gusau": {
+		"kind": "city",
+		"population": 226857,
+		"populationRank": 38,
+		"region": "Zamfara",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for a founder or a local family.",
+				"It grew as a cotton and groundnut trading centre after the railway reached it in 1929.",
+				"It is the capital of Zamfara, the first Nigerian state to adopt sharia criminal law."
+			],
+			"it": [
+				"Prende il nome da un fondatore o da una famiglia locale.",
+				"Crebbe come centro di commercio di cotone e arachidi dopo l’arrivo della ferrovia nel 1929.",
+				"È la capitale dello Zamfara, il primo stato nigeriano ad adottare il diritto penale della sharia."
+			],
+			"de": [
+				"Nach einem Gründer oder einer einheimischen Familie benannt.",
+				"Sie wuchs als Handelszentrum für Baumwolle und Erdnüsse, nachdem 1929 die Eisenbahn sie erreicht hatte.",
+				"Sie ist die Hauptstadt von Zamfara, dem ersten nigerianischen Bundesstaat, der das Scharia-Strafrecht einführte."
+			]
+		}
+	},
+	"kano": {
+		"kind": "city",
+		"population": 3140000,
+		"populationRank": 2,
+		"population1950": 115000,
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for the city, traditionally after Kano, a blacksmith who settled at the foot of Dala hill.",
+				"The greatest trans-Saharan trade city in Hausaland, walled since the eleventh century, and its dye pits at Kofar Mata have been worked since 1498.",
+				"It is the most populous state in northern Nigeria and the commercial capital of the north."
+			],
+			"it": [
+				"Prende il nome dalla città, che secondo la tradizione lo deve a Kano, un fabbro stabilitosi ai piedi della collina di Dala.",
+				"La più grande città del commercio transahariano del paese hausa, cinta di mura dall’XI secolo; le sue vasche di tintura di Kofar Mata sono in uso dal 1498.",
+				"È lo stato più popoloso della Nigeria settentrionale e la capitale commerciale del nord."
+			],
+			"de": [
+				"Nach der Stadt benannt, der Überlieferung nach nach Kano, einem Schmied, der sich am Fuß des Hügels Dala niederließ.",
+				"Die größte Transsahara-Handelsstadt im Hausa-Land, seit dem elften Jahrhundert ummauert, und ihre Färbegruben bei Kofar Mata werden seit 1498 betrieben.",
+				"Er ist der bevölkerungsreichste Bundesstaat im Norden Nigerias und die Handelshauptstadt des Nordens."
+			]
+		}
+	},
+	"maiduguri": {
+		"kind": "city",
+		"population": 896000,
+		"populationRank": 11,
+		"population1950": 47000,
+		"region": "Borno",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From a Kanuri phrase, possibly \"the place where one learns\" or a founder’s name.",
+				"It was founded in 1907 as the British headquarters for Bornu, replacing the older capital at Kukawa.",
+				"It became the centre of the Boko Haram insurgency from 2009 and has absorbed hundreds of thousands of displaced people."
+			],
+			"it": [
+				"Da un’espressione kanuri, forse \"il luogo dove si impara\", o dal nome di un fondatore.",
+				"Fu fondata nel 1907 come quartier generale britannico del Bornu, al posto della vecchia capitale di Kukawa.",
+				"Dal 2009 è diventata il centro dell’insurrezione di Boko Haram e ha accolto centinaia di migliaia di sfollati."
+			],
+			"de": [
+				"Von einer Kanuri-Wendung, möglicherweise „der Ort, an dem man lernt“, oder dem Namen eines Gründers.",
+				"Sie wurde 1907 als britisches Hauptquartier für Bornu gegründet und löste die ältere Hauptstadt in Kukawa ab.",
+				"Sie wurde ab 2009 zum Zentrum des Boko-Haram-Aufstands und hat Hunderttausende Vertriebene aufgenommen."
+			]
+		}
+	},
+	"damaturu": {
+		"kind": "city",
+		"population": 255895,
+		"populationRank": 36,
+		"region": "Yobe",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Of Kanuri origin.",
+				"The capital of Yobe, made a state capital only in 1991.",
+				"It sits on the road between Maiduguri and Kano, the main route across the north-east."
+			],
+			"it": [
+				"Di origine kanuri.",
+				"La capitale dello Yobe, diventata capitale di stato solo nel 1991.",
+				"Si trova sulla strada tra Maiduguri e Kano, la via principale attraverso il nord-est."
+			],
+			"de": [
+				"Kanuri-Ursprungs.",
+				"Die Hauptstadt von Yobe, erst 1991 zur Hauptstadt eines Bundesstaates gemacht.",
+				"Sie liegt an der Straße zwischen Maiduguri und Kano, der wichtigsten Route durch den Nordosten."
+			]
+		}
+	},
+	"funtua": {
+		"kind": "city",
+		"population": 180475,
+		"populationRank": 42,
+		"region": "Katsina",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Of Hausa origin.",
+				"It is one of the main cotton and groundnut markets of the north-west.",
+				"It has a textile mill and lies on the railway from Lagos to Kano."
+			],
+			"it": [
+				"Di origine hausa.",
+				"È uno dei principali mercati del cotone e delle arachidi del nord-ovest.",
+				"Ha uno stabilimento tessile e si trova sulla ferrovia da Lagos a Kano."
+			],
+			"de": [
+				"Hausa-Ursprungs.",
+				"Sie ist einer der wichtigsten Baumwoll- und Erdnussmärkte des Nordwestens.",
+				"Sie hat eine Textilfabrik und liegt an der Bahnstrecke von Lagos nach Kano."
+			]
+		}
+	},
+	"bama": {
+		"kind": "city",
+		"population": 118121,
+		"populationRank": 46,
+		"region": "Borno",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Of Kanuri origin; the town was a district capital of the Bornu empire.",
+				"It was one of the towns worst affected by the insurgency and was largely destroyed.",
+				"It sits on the road towards Cameroon, near the Sambisa forest."
+			],
+			"it": [
+				"Di origine kanuri; la città era capoluogo di distretto dell’impero del Bornu.",
+				"Fu una delle città più colpite dall’insurrezione e venne in gran parte distrutta.",
+				"Si trova sulla strada verso il Camerun, vicino alla foresta di Sambisa."
+			],
+			"de": [
+				"Kanuri-Ursprungs; die Stadt war eine Bezirkshauptstadt des Bornu-Reiches.",
+				"Sie gehörte zu den vom Aufstand am schlimmsten getroffenen Städten und wurde größtenteils zerstört.",
+				"Sie liegt an der Straße nach Kamerun, nahe dem Sambisa-Wald."
+			]
+		}
+	},
+	"zaria": {
+		"kind": "city",
+		"population": 889000,
+		"populationRank": 12,
+		"population1950": 47000,
+		"region": "Kaduna",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for Zaria, a daughter of a queen of Zazzau — the older name of the city-state.",
+				"Queen Amina, her sister, is credited with the walls that surround many Hausa towns.",
+				"Ahmadu Bello University here is one of the largest in Africa."
+			],
+			"it": [
+				"Prende il nome da Zaria, figlia di una regina di Zazzau, il nome più antico della città-stato.",
+				"La regina Amina, sua sorella, è ritenuta l’artefice delle mura che circondano molte città hausa.",
+				"L’Università Ahmadu Bello, qui, è una delle più grandi d’Africa."
+			],
+			"de": [
+				"Nach Zaria benannt, einer Tochter einer Königin von Zazzau – dem älteren Namen des Stadtstaates.",
+				"Ihrer Schwester, Königin Amina, werden die Mauern zugeschrieben, die viele Hausa-Städte umgeben.",
+				"Die Ahmadu-Bello-Universität hier ist eine der größten Afrikas."
+			]
+		}
+	},
+	"kaduna": {
+		"kind": "city",
+		"population": 1442000,
+		"populationRank": 5,
+		"population1950": 33000,
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From the Hausa kadduna, plural of kada, \"crocodile\" — the river was full of them.",
+				"The British made it the capital of the Northern Region in 1917, so it is a colonial creation rather than an old emirate.",
+				"It sits on the fault line between Muslim north and Christian south, which has made it the site of repeated communal violence."
+			],
+			"it": [
+				"Dall’hausa kadduna, plurale di kada, \"coccodrillo\": il fiume ne era pieno.",
+				"I britannici ne fecero la capitale della Regione Settentrionale nel 1917: è quindi una creazione coloniale, non un antico emirato.",
+				"Si trova sulla linea di faglia tra il nord musulmano e il sud cristiano, e per questo è stata teatro di ripetute violenze tra comunità."
+			],
+			"de": [
+				"Vom Hausa kadduna, Plural von kada, „Krokodil“ – der Fluss war voll davon.",
+				"Die Briten machten sie 1917 zur Hauptstadt der Nordregion, sie ist also eine koloniale Schöpfung und kein altes Emirat.",
+				"Sie liegt auf der Bruchlinie zwischen muslimischem Norden und christlichem Süden, was sie zum Schauplatz wiederholter Gewalt zwischen den Gemeinschaften gemacht hat."
+			]
+		}
+	},
+	"bauchi": {
+		"kind": "city",
+		"population": 316149,
+		"populationRank": 28,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Said to be named after a hunter called Baushe who founded the town.",
+				"Yankari here is Nigeria's best-known game reserve, with the country's largest surviving elephant population.",
+				"Sir Abubakar Tafawa Balewa, Nigeria's first prime minister, came from this state."
+			],
+			"it": [
+				"Si dice che prenda il nome da un cacciatore di nome Baushe, che fondò la città.",
+				"Qui Yankari è la riserva faunistica più nota della Nigeria, con la più grande popolazione di elefanti sopravvissuta nel paese.",
+				"Sir Abubakar Tafawa Balewa, il primo capo di governo della Nigeria, veniva da questo stato."
+			],
+			"de": [
+				"Angeblich nach einem Jäger namens Baushe benannt, der die Stadt gründete.",
+				"Hier liegt Yankari, Nigerias bekanntestes Wildschutzgebiet, mit der größten noch lebenden Elefantenpopulation des Landes.",
+				"Sir Abubakar Tafawa Balewa, Nigerias erster Premierminister, stammte aus diesem Bundesstaat."
+			]
+		}
+	},
+	"gombe": {
+		"kind": "city",
+		"population": 270366,
+		"populationRank": 33,
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for the town, founded by a Fulani leader in the jihad of the early 1800s.",
+				"Split from Bauchi in 1996, one of the last states created.",
+				"Its Tangale-Waja hills give it more relief than the plains around, and it sits on the edge of the Sahel."
+			],
+			"it": [
+				"Prende il nome dalla città, fondata da un capo fulani durante la jihad dei primi dell’Ottocento.",
+				"Separato dal Bauchi nel 1996: è uno degli ultimi stati creati.",
+				"Le colline di Tangale-Waja gli danno più rilievo delle pianure circostanti, e si trova al margine del Sahel."
+			],
+			"de": [
+				"Nach der Stadt benannt, die ein Fulani-Anführer im Dschihad des frühen 19. Jahrhunderts gründete.",
+				"1996 von Bauchi abgetrennt, einer der zuletzt geschaffenen Bundesstaaten.",
+				"Seine Tangale-Waja-Hügel machen ihn hügeliger als die Ebenen ringsum, und er liegt am Rand des Sahel."
+			]
+		}
+	},
+	"mubi": {
+		"kind": "city",
+		"population": 225705,
+		"populationRank": 39,
+		"region": "Adamawa",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Of local origin, in the Adamawa hills.",
+				"It is a major cattle market on the Cameroon border.",
+				"The Mandara mountains beside it hold communities that resisted both the Fulani jihad and colonial rule."
+			],
+			"it": [
+				"Di origine locale, tra le colline dell’Adamawa.",
+				"È un grande mercato del bestiame sul confine con il Camerun.",
+				"I vicini monti Mandara ospitano comunità che resistettero sia alla jihad fulani sia al dominio coloniale."
+			],
+			"de": [
+				"Einheimischen Ursprungs, in den Adamawa-Hügeln.",
+				"Sie ist ein bedeutender Viehmarkt an der Grenze zu Kamerun.",
+				"Die Mandara-Berge daneben beherbergen Gemeinschaften, die sowohl dem Fulani-Dschihad als auch der Kolonialherrschaft widerstanden."
+			]
+		}
+	},
+	"jos": {
+		"kind": "city",
+		"population": 816824,
+		"populationRank": 14,
+		"region": "Plateau",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Possibly a corruption of Gwosh, a local village name, misheard by the British.",
+				"It sits at about 1,200 m, cool enough that the British built a hill station there.",
+				"The Nok culture nearby produced terracotta sculpture from about 500 BC, the oldest figurative art in West Africa."
+			],
+			"it": [
+				"Forse una storpiatura di Gwosh, il nome di un villaggio locale, capito male dai britannici.",
+				"Si trova a circa 1.200 m, abbastanza al fresco perché i britannici vi costruissero una stazione climatica d’altura.",
+				"La vicina cultura Nok produsse sculture in terracotta a partire dal 500 a.C. circa, la più antica arte figurativa dell’Africa occidentale."
+			],
+			"de": [
+				"Möglicherweise eine Verballhornung von Gwosh, einem einheimischen Dorfnamen, von den Briten falsch verstanden.",
+				"Sie liegt auf etwa 1.200 m, kühl genug, dass die Briten dort eine Bergstation bauten.",
+				"Die nahe Nok-Kultur schuf ab etwa 500 v. Chr. Terrakotta-Skulpturen, die älteste figürliche Kunst Westafrikas."
+			]
+		}
+	},
+	"minna": {
+		"kind": "city",
+		"population": 291905,
+		"populationRank": 31,
+		"region": "Niger",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Of Gwari origin.",
+				"Two Nigerian heads of state, Babangida and Abubakar, came from this town.",
+				"It is a rail junction and the capital of Niger state, Nigeria’s largest by area."
+			],
+			"it": [
+				"Di origine gwari.",
+				"Da questa città vengono due capi di stato nigeriani, Babangida e Abubakar.",
+				"È un nodo ferroviario e la capitale dello stato del Niger, il più grande della Nigeria per superficie."
+			],
+			"de": [
+				"Gwari-Ursprungs.",
+				"Zwei nigerianische Staatsoberhäupter, Babangida und Abubakar, stammten aus dieser Stadt.",
+				"Sie ist ein Bahnknotenpunkt und die Hauptstadt des Bundesstaates Niger, des flächenmäßig größten des Landes."
+			]
+		}
+	},
+	"bida": {
+		"kind": "city",
+		"population": 173849,
+		"populationRank": 43,
+		"region": "Niger",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Of Nupe origin; it was the capital of the Nupe kingdom.",
+				"Its glassmakers and brass workers use techniques passed down through families for centuries.",
+				"Nupe glass beads made here were traded across West Africa."
+			],
+			"it": [
+				"Di origine nupe; era la capitale del regno nupe.",
+				"I suoi vetrai e i suoi ottonai usano tecniche tramandate da secoli di padre in figlio.",
+				"Le perle di vetro nupe fatte qui venivano commerciate in tutta l’Africa occidentale."
+			],
+			"de": [
+				"Nupe-Ursprungs; sie war die Hauptstadt des Königreichs der Nupe.",
+				"Ihre Glasmacher und Messingarbeiter verwenden Techniken, die seit Jahrhunderten in den Familien weitergegeben werden.",
+				"Hier hergestellte Glasperlen der Nupe wurden in ganz Westafrika gehandelt."
+			]
+		}
+	},
+	"abuja": {
+		"kind": "city",
+		"population": 1576000,
+		"populationRank": 4,
+		"population1950": 18000,
+		"region": "Federal Capital Territory",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for an older town, now called Suleja, whose emir was called Abuja.",
+				"Built from nothing after 1976 as a neutral capital, and the government moved in 1991.",
+				"Aso Rock, a 400 m monolith, stands behind the presidential complex and gives it its name."
+			],
+			"it": [
+				"Prende il nome da una città più antica, oggi chiamata Suleja, il cui emiro si chiamava Abuja.",
+				"Costruita dal nulla dopo il 1976 come capitale neutrale; il governo vi si trasferì nel 1991.",
+				"L’Aso Rock, un monolite di 400 m, si erge alle spalle del complesso presidenziale e gli dà il nome."
+			],
+			"de": [
+				"Nach einer älteren Stadt benannt, heute Suleja, deren Emir Abuja hieß.",
+				"Ab 1976 aus dem Nichts als neutrale Hauptstadt gebaut, und die Regierung zog 1991 ein.",
+				"Der Aso Rock, ein 400 m hoher Monolith, steht hinter dem Präsidentenkomplex und gibt ihm seinen Namen."
+			]
+		}
+	},
+	"jalingo": {
+		"kind": "city",
+		"population": 117757,
+		"populationRank": 47,
+		"region": "Taraba",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Of Fulani origin.",
+				"The capital of Taraba, one of Nigeria’s most ethnically diverse states.",
+				"The Mambilla Plateau in its state is the highest land in Nigeria, with tea plantations at 1,800 m."
+			],
+			"it": [
+				"Di origine fulani.",
+				"La capitale del Taraba, uno degli stati etnicamente più eterogenei della Nigeria.",
+				"L’altopiano di Mambilla, nel suo stato, è la terra più alta della Nigeria, con piantagioni di tè a 1.800 m."
+			],
+			"de": [
+				"Fulani-Ursprungs.",
+				"Die Hauptstadt von Taraba, einem der ethnisch vielfältigsten Bundesstaaten Nigerias.",
+				"Das Mambilla-Plateau in ihrem Bundesstaat ist das höchstgelegene Gebiet Nigerias, mit Teeplantagen auf 1.800 m."
+			]
+		}
+	},
+	"ilorin": {
+		"kind": "city",
+		"population": 771000,
+		"populationRank": 15,
+		"population1950": 107000,
+		"region": "Kwara",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From a Yoruba phrase about sharpening iron on stone, ilo irin — or, in another telling, ilu erin, \"city of elephants\".",
+				"It is a Yoruba town that was taken into the Sokoto Caliphate, which is why it is Muslim-majority and Yoruba-speaking at once.",
+				"Its pottery and aso oke weaving are both long-established crafts."
+			],
+			"it": [
+				"Da un’espressione yoruba che parla di affilare il ferro sulla pietra, ilo irin; oppure, secondo un’altra versione, da ilu erin, \"città degli elefanti\".",
+				"È una città yoruba entrata nel califfato di Sokoto: per questo è insieme a maggioranza musulmana e di lingua yoruba.",
+				"La ceramica e la tessitura dell’aso oke sono due mestieri di lunga tradizione."
+			],
+			"de": [
+				"Von einer Yoruba-Wendung über das Schärfen von Eisen auf Stein, ilo irin – oder, in einer anderen Version, ilu erin, „Stadt der Elefanten“.",
+				"Sie ist eine Yoruba-Stadt, die in das Kalifat von Sokoto aufgenommen wurde, weshalb sie zugleich mehrheitlich muslimisch und Yoruba-sprachig ist.",
+				"Ihre Töpferei und die Weberei von aso oke sind beide seit Langem etablierte Handwerke."
+			]
+		}
+	},
+	"lafia": {
+		"kind": "city",
+		"population": 127236,
+		"populationRank": 44,
+		"region": "Nassarawa",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Arabic or Hausa, \"health\" or \"well-being\".",
+				"The capital of Nasarawa, created in 1996.",
+				"The state holds a large share of Nigeria’s barite and lithium deposits."
+			],
+			"it": [
+				"Dall’arabo o dall’hausa, \"salute\" o \"benessere\".",
+				"La capitale del Nasarawa, creato nel 1996.",
+				"Lo stato custodisce una quota importante dei giacimenti di barite e litio della Nigeria."
+			],
+			"de": [
+				"Vom Arabischen oder Hausa, „Gesundheit“ oder „Wohlergehen“.",
+				"Die Hauptstadt des 1996 geschaffenen Bundesstaates Nasarawa.",
+				"Der Bundesstaat besitzt einen großen Anteil an Nigerias Baryt- und Lithiumvorkommen."
+			]
+		}
+	},
+	"ogbomoso": {
+		"kind": "city",
+		"population": 951000,
+		"populationRank": 9,
+		"population1950": 124000,
+		"region": "Oyo",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for Ogunlola, a hunter who beheaded a marauder called Elemoso — \"Ogbori Elemoso\".",
+				"It has one of the largest Nigerian diasporas in the United States relative to its size.",
+				"It is a major yam and cassava market in Oyo state."
+			],
+			"it": [
+				"Prende il nome da Ogunlola, un cacciatore che decapitò un predone chiamato Elemoso: \"Ogbori Elemoso\".",
+				"Ha una delle più grandi diaspore nigeriane negli Stati Uniti in proporzione alle sue dimensioni.",
+				"È un importante mercato di ignami e manioca nello stato di Oyo."
+			],
+			"de": [
+				"Nach Ogunlola benannt, einem Jäger, der einen Plünderer namens Elemoso enthauptete – „Ogbori Elemoso“.",
+				"Sie hat im Verhältnis zu ihrer Größe eine der größten nigerianischen Diasporagemeinden in den Vereinigten Staaten.",
+				"Sie ist ein bedeutender Jams- und Maniokmarkt im Bundesstaat Oyo."
+			]
+		}
+	},
+	"oyo": {
+		"kind": "city",
+		"population": 736072,
+		"populationRank": 16,
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for the Oyo Empire, the dominant Yoruba power from the 1600s to the 1830s, with a cavalry that controlled the savanna.",
+				"Ibadan, its capital, was the largest city in tropical Africa for much of the twentieth century, and has Nigeria's oldest university, from 1948.",
+				"The Old Oyo capital's fall in the 1830s scattered Yoruba people south and is the origin of many modern Yoruba towns."
+			],
+			"it": [
+				"Prende il nome dall’impero di Oyo, la potenza yoruba dominante dal Seicento agli anni Trenta dell’Ottocento, con una cavalleria che controllava la savana.",
+				"Ibadan, la capitale, fu per buona parte del Novecento la più grande città dell’Africa tropicale, e ha la più antica università della Nigeria, del 1948.",
+				"La caduta dell’antica capitale, la Vecchia Oyo, negli anni Trenta dell’Ottocento disperse gli Yoruba verso sud ed è all’origine di molte città yoruba moderne."
+			],
+			"de": [
+				"Nach dem Oyo-Reich benannt, der vom 17. Jahrhundert bis in die 1830er-Jahre beherrschenden Yoruba-Macht, deren Reiterei die Savanne kontrollierte.",
+				"Ibadan, die Hauptstadt, war im zwanzigsten Jahrhundert lange die größte Stadt im tropischen Afrika und hat Nigerias älteste Universität von 1948.",
+				"Der Fall der alten Oyo-Hauptstadt in den 1830er-Jahren zerstreute die Yoruba nach Süden und ist der Ursprung vieler moderner Yoruba-Städte."
+			]
+		}
+	},
+	"osogbo": {
+		"kind": "city",
+		"population": 408245,
+		"populationRank": 27,
+		"region": "Osun",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From a phrase about the goddess Osun — \"oso igbo\", the wizard of the forest.",
+				"Its sacred grove is a UNESCO site, one of the last intact forest shrines of the Yoruba religion.",
+				"An Austrian artist, Susanne Wenger, settled there and spent decades restoring its shrines."
+			],
+			"it": [
+				"Da un’espressione legata alla dea Osun: \"oso igbo\", lo stregone della foresta.",
+				"Il suo bosco sacro è patrimonio UNESCO, uno degli ultimi santuari forestali intatti della religione yoruba.",
+				"Un’artista austriaca, Susanne Wenger, vi si stabilì e passò decenni a restaurarne i santuari."
+			],
+			"de": [
+				"Von einer Wendung über die Göttin Osun – „oso igbo“, der Zauberer des Waldes.",
+				"Ihr heiliger Hain ist ein UNESCO-Welterbe, einer der letzten intakten Waldschreine der Yoruba-Religion.",
+				"Eine österreichische Künstlerin, Susanne Wenger, ließ sich dort nieder und verbrachte Jahrzehnte damit, seine Schreine wiederherzustellen."
+			]
+		}
+	},
+	"makurdi": {
+		"kind": "city",
+		"population": 292645,
+		"populationRank": 30,
+		"region": "Benue",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Of Tiv or Hausa origin.",
+				"It sits on the Benue, and its bridge is one of the few crossings of that river.",
+				"It is the capital of Benue, called the food basket of the nation for its yams."
+			],
+			"it": [
+				"Di origine tiv o hausa.",
+				"Sorge sul Benue, e il suo ponte è uno dei pochi che attraversano quel fiume.",
+				"È la capitale del Benue, chiamato il granaio della nazione per i suoi ignami."
+			],
+			"de": [
+				"Tiv- oder Hausa-Ursprungs.",
+				"Sie liegt am Benue, und ihre Brücke ist eine der wenigen Überquerungen dieses Flusses.",
+				"Sie ist die Hauptstadt von Benue, wegen seiner Jams der Nahrungskorb der Nation genannt."
+			]
+		}
+	},
+	"ado-ekiti": {
+		"kind": "city",
+		"population": 446749,
+		"populationRank": 24,
+		"region": "Ekiti",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"The camp of Ekiti\" — ado means a camp or settlement, Ekiti the land of hills.",
+				"It is the capital of Ekiti, a state that has produced an unusual number of professors for its size.",
+				"Its Ewi is one of the senior traditional rulers of Yorubaland."
+			],
+			"it": [
+				"\"L’accampamento di Ekiti\": ado significa accampamento o insediamento, ed Ekiti è la terra delle colline.",
+				"È la capitale dell’Ekiti, uno stato che ha dato un numero insolito di professori universitari per le sue dimensioni.",
+				"Il suo Ewi è uno dei sovrani tradizionali più eminenti del paese yoruba."
+			],
+			"de": [
+				"„Das Lager von Ekiti“ – ado bedeutet Lager oder Siedlung, Ekiti das Land der Hügel.",
+				"Sie ist die Hauptstadt von Ekiti, einem Bundesstaat, der für seine Größe ungewöhnlich viele Professoren hervorgebracht hat.",
+				"Ihr Ewi ist einer der höchsten traditionellen Herrscher des Yoruba-Landes."
+			]
+		}
+	},
+	"iwo": {
+		"kind": "city",
+		"population": 250443,
+		"populationRank": 37,
+		"region": "Osun",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Of Yoruba origin.",
+				"Its Oluwo is a traditional ruler whose title dates from the sixteenth century.",
+				"It is a farming town in Osun state, growing cocoa and kola nut."
+			],
+			"it": [
+				"Di origine yoruba.",
+				"Il suo Oluwo è un sovrano tradizionale il cui titolo risale al Cinquecento.",
+				"È un centro agricolo dello stato di Osun, dove si coltivano cacao e noci di cola."
+			],
+			"de": [
+				"Yoruba-Ursprungs.",
+				"Ihr Oluwo ist ein traditioneller Herrscher, dessen Titel aus dem sechzehnten Jahrhundert stammt.",
+				"Sie ist eine Bauernstadt im Bundesstaat Osun, in der Kakao und Kolanuss angebaut werden."
+			]
+		}
+	},
+	"ikare": {
+		"kind": "city",
+		"population": 1099931,
+		"populationRank": 7,
+		"region": "Ondo",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Of Yoruba origin, in the Akoko district.",
+				"It sits among granite inselbergs on the border between Ondo and Kogi.",
+				"It is a market town at the meeting point of Yoruba, Edo and Ebira territory."
+			],
+			"it": [
+				"Di origine yoruba, nel distretto di Akoko.",
+				"Sorge tra inselberg di granito sul confine tra Ondo e Kogi.",
+				"È una città di mercato nel punto d’incontro tra le terre yoruba, edo ed ebira."
+			],
+			"de": [
+				"Yoruba-Ursprungs, im Bezirk Akoko.",
+				"Sie liegt zwischen Granit-Inselbergen an der Grenze zwischen Ondo und Kogi.",
+				"Sie ist eine Marktstadt dort, wo die Gebiete der Yoruba, Edo und Ebira aufeinandertreffen."
+			]
+		}
+	},
+	"ife": {
+		"kind": "city",
+		"population": 482365,
+		"populationRank": 22,
+		"region": "Osun",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Ile-Ife means \"the house of expansion\" — Yoruba tradition places the creation of the world here.",
+				"Its bronze and terracotta heads from about 1300 are among the finest naturalistic sculpture ever made in Africa.",
+				"When Europeans first saw them they refused to believe Africans had made them, and invented theories about Greeks."
+			],
+			"it": [
+				"Ile-Ife significa \"la casa dell’espansione\": la tradizione yoruba colloca qui la creazione del mondo.",
+				"Le sue teste in bronzo e terracotta del 1300 circa sono tra le più belle sculture naturalistiche mai realizzate in Africa.",
+				"Quando gli europei le videro per la prima volta si rifiutarono di credere che fossero opera di africani, e inventarono teorie sui Greci."
+			],
+			"de": [
+				"Ile-Ife bedeutet „das Haus der Ausdehnung“ – die Yoruba-Überlieferung verlegt die Erschaffung der Welt hierher.",
+				"Ihre Bronze- und Terrakottaköpfe von etwa 1300 gehören zu den schönsten naturalistischen Skulpturen, die je in Afrika geschaffen wurden.",
+				"Als Europäer sie zum ersten Mal sahen, weigerten sie sich zu glauben, dass Afrikaner sie gemacht hatten, und erfanden Theorien über Griechen."
+			]
+		}
+	},
+	"ibadan": {
+		"kind": "city",
+		"population": 2628000,
+		"populationRank": 3,
+		"population1950": 422000,
+		"region": "Oyo",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"From eba odan, \"by the edge of the savanna\" — where forest meets grassland.",
+				"It was the largest city in tropical Africa for much of the twentieth century.",
+				"Nigeria’s oldest university opened here in 1948, and Wole Soyinka and Chinua Achebe both studied there."
+			],
+			"it": [
+				"Da eba odan, \"al margine della savana\": dove la foresta incontra la prateria.",
+				"Per buona parte del Novecento fu la più grande città dell’Africa tropicale.",
+				"Qui aprì nel 1948 la più antica università della Nigeria, dove studiarono sia Wole Soyinka sia Chinua Achebe."
+			],
+			"de": [
+				"Von eba odan, „am Rand der Savanne“ – wo Wald auf Grasland trifft.",
+				"Sie war im zwanzigsten Jahrhundert lange die größte Stadt im tropischen Afrika.",
+				"Nigerias älteste Universität wurde hier 1948 eröffnet, und Wole Soyinka und Chinua Achebe studierten beide dort."
+			]
+		}
+	},
+	"akure": {
+		"kind": "city",
+		"population": 420594,
+		"populationRank": 26,
+		"region": "Ondo",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Of Yoruba origin, possibly from a phrase about a king’s beads breaking.",
+				"The capital of Ondo, Nigeria’s largest cocoa-producing state.",
+				"The Idanre hills nearby hold an old town on top, reached by 660 steps."
+			],
+			"it": [
+				"Di origine yoruba, forse da un’espressione che parla delle perle di un re che si spezzano.",
+				"La capitale dell’Ondo, lo stato della Nigeria che produce più cacao.",
+				"Le vicine colline di Idanre ospitano in cima un antico abitato, a cui si arriva salendo 660 gradini."
+			],
+			"de": [
+				"Yoruba-Ursprungs, möglicherweise von einer Wendung über das Reißen der Perlen eines Königs.",
+				"Die Hauptstadt von Ondo, Nigerias größtem Kakao anbauenden Bundesstaat.",
+				"Die nahen Idanre-Hügel tragen eine alte Stadt auf der Spitze, die über 660 Stufen erreicht wird."
+			]
+		}
+	},
+	"owo": {
+		"kind": "city",
+		"population": 276574,
+		"populationRank": 32,
+		"region": "Ondo",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Of Yoruba origin.",
+				"Its museum holds terracotta sculpture that links the art of Ife and Benin.",
+				"Its palace was said to be the largest in Africa, with over a hundred courtyards."
+			],
+			"it": [
+				"Di origine yoruba.",
+				"Il suo museo custodisce sculture in terracotta che fanno da ponte tra l’arte di Ife e quella del Benin.",
+				"Si diceva che il suo palazzo fosse il più grande d’Africa, con oltre cento cortili."
+			],
+			"de": [
+				"Yoruba-Ursprungs.",
+				"Ihr Museum zeigt Terrakotta-Skulpturen, die die Kunst von Ife und Benin verbinden.",
+				"Ihr Palast soll der größte Afrikas gewesen sein, mit über hundert Höfen."
+			]
+		}
+	},
+	"abeokuta": {
+		"kind": "city",
+		"population": 593100,
+		"populationRank": 19,
+		"region": "Ogun",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"\"Under the rock\" — abe under, okuta a rock, for the Olumo rock that sheltered refugees.",
+				"That refuge was from the nineteenth-century Yoruba wars, and the rock is still climbed.",
+				"Fela Kuti was born here, and it has produced more Nigerian heads of state than any other town."
+			],
+			"it": [
+				"\"Sotto la roccia\": abe \"sotto\", okuta \"roccia\", per la roccia di Olumo che diede riparo ai profughi.",
+				"Quei profughi fuggivano dalle guerre yoruba dell’Ottocento, e la roccia si scala ancora oggi.",
+				"Qui nacque Fela Kuti, e nessun’altra città ha dato alla Nigeria più capi di stato."
+			],
+			"de": [
+				"„Unter dem Felsen“ – abe unter, okuta ein Felsen, nach dem Olumo-Felsen, der Flüchtlingen Schutz bot.",
+				"Die Flüchtlinge suchten dort Schutz vor den Yoruba-Kriegen des neunzehnten Jahrhunderts, und der Felsen wird noch heute bestiegen.",
+				"Fela Kuti wurde hier geboren, und sie hat mehr nigerianische Staatsoberhäupter hervorgebracht als jede andere Stadt."
+			]
+		}
+	},
+	"ondo": {
+		"kind": "city",
+		"population": 257005,
+		"populationRank": 35,
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Named for the town of Ondo, whose own name is said to mean \"the settlers\".",
+				"Nigeria's largest cocoa producer, and cocoa was the country's main export before oil.",
+				"Idanre hills in it are a UNESCO tentative site, with an old town on top reached by 660 steps."
+			],
+			"it": [
+				"Prende il nome dalla città di Ondo, il cui nome si dice significhi \"i coloni\".",
+				"Il maggior produttore di cacao della Nigeria, e prima del petrolio il cacao era la principale esportazione del paese.",
+				"Le colline di Idanre sono nella lista propositiva dell’UNESCO, con un antico abitato in cima a cui si arriva salendo 660 gradini."
+			],
+			"de": [
+				"Nach der Stadt Ondo benannt, deren eigener Name „die Siedler“ bedeuten soll.",
+				"Nigerias größter Kakaoproduzent, und Kakao war vor dem Öl das wichtigste Exportgut des Landes.",
+				"Die Idanre-Hügel stehen auf der Tentativliste der UNESCO; auf ihrem Gipfel liegt eine alte Stadt, die man über 660 Stufen erreicht."
+			]
+		}
+	},
+	"nsukka": {
+		"kind": "city",
+		"population": 111017,
+		"populationRank": 48,
+		"region": "Enugu",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Of Igbo origin.",
+				"The University of Nigeria here, opened 1960, was the country’s first fully indigenous university.",
+				"Chinua Achebe taught there, and it was overrun early in the Biafran war."
+			],
+			"it": [
+				"Di origine igbo.",
+				"L’Università della Nigeria, aperta qui nel 1960, fu la prima università interamente nigeriana del paese.",
+				"Vi insegnò Chinua Achebe, e fu conquistata già all’inizio della guerra del Biafra."
+			],
+			"de": [
+				"Igbo-Ursprungs.",
+				"Die Universität von Nigeria hier, 1960 eröffnet, war die erste vollständig einheimische Universität des Landes.",
+				"Chinua Achebe lehrte dort, und sie wurde zu Beginn des Biafra-Krieges überrannt."
+			]
+		}
+	},
+	"ijebu-ode": {
+		"kind": "city",
+		"population": 209175,
+		"populationRank": 41,
+		"region": "Ogun",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"\"Ijebu of the outer part\" — the capital of the Ijebu kingdom.",
+				"That kingdom controlled the trade routes to Lagos and resisted the British until 1892.",
+				"Its Ojude Oba festival, three days after Eid, parades age-grade groups on horseback."
+			],
+			"it": [
+				"\"L’Ijebu della parte esterna\": la capitale del regno di Ijebu.",
+				"Quel regno controllava le vie commerciali verso Lagos e resistette ai britannici fino al 1892.",
+				"La sua festa dell’Ojude Oba, tre giorni dopo l’Eid, fa sfilare a cavallo le classi d’età."
+			],
+			"de": [
+				"„Ijebu des äußeren Teils“ – die Hauptstadt des Königreichs Ijebu.",
+				"Dieses Königreich kontrollierte die Handelswege nach Lagos und widerstand den Briten bis 1892.",
+				"Bei ihrem Ojude-Oba-Fest, drei Tage nach dem Eid, ziehen Altersklassengruppen zu Pferd durch die Stadt."
+			]
+		}
+	},
+	"enugu": {
+		"kind": "city",
+		"population": 688862,
+		"populationRank": 18,
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Igbo enu ugwu, \"the top of the hill\".",
+				"Coal was found here in 1909 and the city grew around it — it is still called the coal city.",
+				"It was the capital of Biafra at the start of the 1967–70 war."
+			],
+			"it": [
+				"Dall’igbo enu ugwu, \"la cima della collina\".",
+				"Qui nel 1909 fu trovato il carbone e la città gli crebbe intorno: la chiamano ancora la città del carbone.",
+				"Fu la capitale del Biafra all’inizio della guerra del 1967–70."
+			],
+			"de": [
+				"Vom Igbo enu ugwu, „der Gipfel des Hügels“.",
+				"Hier wurde 1909 Kohle gefunden, und die Stadt wuchs um sie herum – sie heißt noch immer die Kohlestadt.",
+				"Sie war zu Beginn des Krieges 1967–70 die Hauptstadt von Biafra."
+			]
+		}
+	},
+	"lagos": {
+		"kind": "city",
+		"population": 9466000,
+		"populationRank": 1,
+		"population1950": 305000,
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Portuguese for \"lakes\", after the lagoons — named by traders for the town of Lagos in Portugal.",
+				"The smallest state by area and the largest by population, and one of the fastest-growing cities in the world.",
+				"It was Nigeria's capital until 1991 and remains its commercial centre; Nollywood, the world's second-largest film industry by output, is based here."
+			],
+			"it": [
+				"In portoghese \"laghi\", per le lagune: i mercanti la chiamarono come la città di Lagos in Portogallo.",
+				"Lo stato più piccolo per superficie e il più grande per popolazione, e una delle città a crescita più rapida del mondo.",
+				"Fu la capitale della Nigeria fino al 1991 e ne resta il centro commerciale; qui ha sede Nollywood, la seconda industria cinematografica del mondo per numero di film prodotti."
+			],
+			"de": [
+				"Portugiesisch für „Seen“, nach den Lagunen – von Händlern nach der Stadt Lagos in Portugal benannt.",
+				"Der flächenmäßig kleinste und bevölkerungsmäßig größte Bundesstaat und eine der am schnellsten wachsenden Städte der Welt.",
+				"Lagos war bis 1991 Nigerias Hauptstadt und bleibt sein Handelszentrum; Nollywood, die nach Produktion zweitgrößte Filmindustrie der Welt, hat hier seinen Sitz."
+			]
+		}
+	},
+	"benin-city": {
+		"kind": "city",
+		"population": 1190000,
+		"populationRank": 6,
+		"population1950": 46000,
+		"region": "Edo",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"From the kingdom of Benin — unconnected to the modern Republic of Benin next door, which borrowed the name in 1975.",
+				"The Benin Bronzes were looted from its royal palace by a British expedition in 1897.",
+				"Its Walls of Benin were once among the longest earthworks in the world, several times the length of the Great Wall by some estimates."
+			],
+			"it": [
+				"Dal regno del Benin: nessun legame con l’odierna Repubblica del Benin, qui accanto, che ne prese in prestito il nome nel 1975.",
+				"I bronzi del Benin furono saccheggiati dal suo palazzo reale da una spedizione britannica nel 1897.",
+				"Le sue mura del Benin erano un tempo tra le più lunghe opere in terra del mondo: secondo alcune stime, diverse volte la lunghezza della Grande Muraglia."
+			],
+			"de": [
+				"Vom Königreich Benin – ohne Verbindung zur modernen Republik Benin nebenan, die den Namen 1975 übernahm.",
+				"Die Benin-Bronzen wurden 1897 von einer britischen Expedition aus ihrem Königspalast geraubt.",
+				"Die Mauern von Benin gehörten einst zu den längsten Erdwerken der Welt, nach manchen Schätzungen mehrmals so lang wie die Chinesische Mauer."
+			]
+		}
+	},
+	"awka": {
+		"kind": "city",
+		"population": 500000,
+		"populationRank": 21,
+		"region": "Anambra",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Of Igbo origin, linked to blacksmithing — its smiths travelled across Igboland.",
+				"It is the capital of Anambra.",
+				"Igbo-Ukwu nearby produced bronze castings from the ninth century, centuries before Benin or Ife."
+			],
+			"it": [
+				"Di origine igbo, legato alla lavorazione del ferro: i suoi fabbri giravano tutto il paese igbo.",
+				"È la capitale dell’Anambra.",
+				"La vicina Igbo-Ukwu produsse bronzi fusi già dal IX secolo, secoli prima del Benin o di Ife."
+			],
+			"de": [
+				"Igbo-Ursprungs, mit der Schmiedekunst verbunden – ihre Schmiede reisten durch das ganze Igbo-Land.",
+				"Sie ist die Hauptstadt von Anambra.",
+				"Igbo-Ukwu in der Nähe schuf ab dem neunten Jahrhundert Bronzegüsse, Jahrhunderte vor Benin oder Ife."
+			]
+		}
+	},
+	"sapele": {
+		"kind": "city",
+		"population": 309162,
+		"populationRank": 29,
+		"region": "Delta",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"An English rendering of Urhiapele, a local deity — and sapele mahogany is named after the town, not the other way round.",
+				"That timber has been exported to Europe for furniture and veneer for over a century.",
+				"It was a major Niger Delta river port for rubber and palm oil."
+			],
+			"it": [
+				"Resa inglese di Urhiapele, una divinità locale; ed è il mogano sapele a prendere il nome dalla città, non il contrario.",
+				"Quel legno si esporta in Europa da oltre un secolo per mobili e impiallacciature.",
+				"Fu un grande porto fluviale del delta del Niger per la gomma e l’olio di palma."
+			],
+			"de": [
+				"Eine englische Wiedergabe von Urhiapele, einer einheimischen Gottheit – und das Sapelli-Mahagoni ist nach der Stadt benannt, nicht umgekehrt.",
+				"Dieses Holz wird seit über einem Jahrhundert für Möbel und Furniere nach Europa exportiert.",
+				"Sie war ein bedeutender Flusshafen im Nigerdelta für Kautschuk und Palmöl."
+			]
+		}
+	},
+	"umuahia": {
+		"kind": "city",
+		"population": 264662,
+		"populationRank": 34,
+		"region": "Abia",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"The children of Ahia\" — umu is a common Igbo prefix meaning the children or people of.",
+				"It was the capital of Biafra after Enugu fell in 1967.",
+				"The Ojukwu bunker and the war museum there preserve that period."
+			],
+			"it": [
+				"\"I figli di Ahia\": umu è un prefisso igbo diffuso che significa \"i figli di\" o \"la gente di\".",
+				"Fu la capitale del Biafra dopo la caduta di Enugu nel 1967.",
+				"Il bunker di Ojukwu e il museo della guerra ne conservano la memoria."
+			],
+			"de": [
+				"„Die Kinder von Ahia“ – umu ist eine häufige Igbo-Vorsilbe mit der Bedeutung „die Kinder oder Leute von“.",
+				"Sie war die Hauptstadt von Biafra, nachdem Enugu 1967 gefallen war.",
+				"Der Ojukwu-Bunker und das Kriegsmuseum dort bewahren diese Zeit."
+			]
+		}
+	},
+	"warri": {
+		"kind": "city",
+		"population": 830106,
+		"populationRank": 13,
+		"region": "Delta",
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"From Iwere, the name of the Itsekiri kingdom.",
+				"The Portuguese traded here from the 1480s, and an Itsekiri prince was educated in Portugal in the 1600s.",
+				"It is a centre of the oil industry and one of the most ethnically mixed delta towns."
+			],
+			"it": [
+				"Da Iwere, il nome del regno itsekiri.",
+				"I portoghesi vi commerciavano dagli anni Ottanta del Quattrocento, e un principe itsekiri studiò in Portogallo nel Seicento.",
+				"È un centro dell’industria petrolifera e una delle città del delta più mescolate etnicamente."
+			],
+			"de": [
+				"Von Iwere, dem Namen des Königreichs der Itsekiri.",
+				"Die Portugiesen handelten hier ab den 1480er-Jahren, und ein Itsekiri-Prinz wurde im 17. Jahrhundert in Portugal erzogen.",
+				"Sie ist ein Zentrum der Ölindustrie und eine der ethnisch gemischtesten Städte des Deltas."
+			]
+		}
+	},
+	"owerri": {
+		"kind": "city",
+		"population": 215038,
+		"populationRank": 40,
+		"region": "Imo",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Of Igbo origin.",
+				"It is called the entertainment capital of eastern Nigeria for its hotels and nightlife.",
+				"It was the last capital of Biafra before the war ended in January 1970."
+			],
+			"it": [
+				"Di origine igbo.",
+				"La chiamano la capitale del divertimento della Nigeria orientale, per i suoi alberghi e la sua vita notturna.",
+				"Fu l’ultima capitale del Biafra prima della fine della guerra, nel gennaio 1970."
+			],
+			"de": [
+				"Igbo-Ursprungs.",
+				"Sie wird wegen ihrer Hotels und ihres Nachtlebens die Unterhaltungshauptstadt des östlichen Nigeria genannt.",
+				"Sie war die letzte Hauptstadt von Biafra, bevor der Krieg im Januar 1970 endete."
+			]
+		}
+	},
+	"aba": {
+		"kind": "city",
+		"population": 897560,
+		"populationRank": 10,
+		"region": "Abia",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Of Igbo origin.",
+				"Its workshops make shoes and clothing exported across West Africa, which is why it is called Nigeria’s Japan.",
+				"The 1929 Women's War is named after Aba, where much of it was fought: thousands of women protested colonial taxation and forced a policy change."
+			],
+			"it": [
+				"Di origine igbo.",
+				"Le sue botteghe fanno scarpe e abiti esportati in tutta l’Africa occidentale, e per questo la chiamano il Giappone della Nigeria.",
+				"La guerra delle donne del 1929 prende il nome da Aba, dove si svolse in gran parte: migliaia di donne protestarono contro le tasse coloniali e imposero un cambio di politica."
+			],
+			"de": [
+				"Igbo-Ursprungs.",
+				"Ihre Werkstätten stellen Schuhe und Kleidung für den Export in ganz Westafrika her, weshalb sie Nigerias Japan genannt wird.",
+				"Der Frauenkrieg von 1929 ist nach Aba benannt, wo er größtenteils ausgetragen wurde: Tausende von Frauen protestierten gegen die koloniale Besteuerung und erzwangen eine Kursänderung."
+			]
+		}
+	},
+	"uyo": {
+		"kind": "city",
+		"population": 554906,
+		"populationRank": 20,
+		"region": "Akwa Ibom",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Of Ibibio origin.",
+				"The capital of Akwa Ibom, one of Nigeria’s main oil-producing states.",
+				"Its stadium, built in 2014, is one of the best-regarded in the country."
+			],
+			"it": [
+				"Di origine ibibio.",
+				"La capitale dell’Akwa Ibom, uno dei principali stati petroliferi della Nigeria.",
+				"Il suo stadio, costruito nel 2014, è tra i più apprezzati del paese."
+			],
+			"de": [
+				"Ibibio-Ursprungs.",
+				"Die Hauptstadt von Akwa Ibom, einem der wichtigsten Ölförderstaaten Nigerias.",
+				"Ihr Stadion, 2014 gebaut, gehört zu den angesehensten des Landes."
+			]
+		}
+	},
+	"calabar": {
+		"kind": "city",
+		"population": 461796,
+		"populationRank": 23,
+		"region": "Cross River",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Possibly from the Portuguese calabar, or from an Efik phrase; the river was the Calabar.",
+				"It was a major slave-trade port and later the first capital of the Niger Coast Protectorate.",
+				"Its month-long December carnival is the largest street party in Africa."
+			],
+			"it": [
+				"Forse dal portoghese calabar, o da un’espressione efik; il fiume si chiamava Calabar.",
+				"Fu un grande porto della tratta degli schiavi e poi la prima capitale del Protettorato della Costa del Niger.",
+				"Il suo carnevale di dicembre, lungo un mese, è la più grande festa di strada d’Africa."
+			],
+			"de": [
+				"Möglicherweise vom portugiesischen calabar oder von einer Efik-Wendung; der Fluss hieß Calabar.",
+				"Sie war ein bedeutender Sklavenhandelshafen und später die erste Hauptstadt des Niger-Küsten-Protektorats.",
+				"Ihr einen Monat dauernder Dezember-Karneval ist die größte Straßenparty Afrikas."
+			]
+		}
+	},
+	"port-harcourt": {
+		"kind": "city",
+		"population": 1020000,
+		"populationRank": 8,
+		"population1950": 56000,
+		"region": "Rivers",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named in 1913 for Lewis Harcourt, the British colonial secretary, who did not want the honour.",
+				"It was built to ship coal from Enugu and became the centre of Nigeria’s oil industry.",
+				"Ken Saro-Wiwa, executed in 1995 for leading Ogoni protests against oil pollution, was tried here."
+			],
+			"it": [
+				"Prende il nome, dal 1913, da Lewis Harcourt, segretario di Stato britannico per le colonie, che non voleva quell’onore.",
+				"Fu costruita per imbarcare il carbone di Enugu e divenne il centro dell’industria petrolifera nigeriana.",
+				"Ken Saro-Wiwa, giustiziato nel 1995 per aver guidato le proteste ogoni contro l’inquinamento petrolifero, fu processato qui."
+			],
+			"de": [
+				"1913 nach Lewis Harcourt benannt, dem britischen Kolonialminister, der die Ehre nicht wollte.",
+				"Sie wurde gebaut, um Kohle aus Enugu zu verschiffen, und wurde zum Zentrum von Nigerias Ölindustrie.",
+				"Ken Saro-Wiwa, 1995 hingerichtet, weil er Ogoni-Proteste gegen die Ölverschmutzung anführte, wurde hier vor Gericht gestellt."
+			]
+		}
+	}
+}

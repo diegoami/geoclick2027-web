@@ -1,0 +1,77 @@
+{
+	"_note": [
+		"Name-facts for El Salvador (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"san-salvador": {
+		"city": {
+			"en": [
+				"Rebuilt many times after earthquakes, it lies below the San Salvador volcano.",
+				"Its archbishop, Óscar Romero, was shot while saying Mass in 1980, and was made a saint in 2018.",
+				"It lies in the Valley of the Hammocks, a name given for the way its frequent earthquakes rock the ground."
+			],
+			"it": [
+				"Ricostruita molte volte dopo i terremoti, sorge ai piedi del vulcano di San Salvador.",
+				"Il suo arcivescovo, Óscar Romero, fu ucciso mentre diceva messa nel 1980, e fu proclamato santo nel 2018.",
+				"Si trova nella Valle delle Amache, un nome dovuto al modo in cui i frequenti terremoti fanno oscillare il suolo."
+			],
+			"de": [
+				"Nach Erdbeben viele Male wiederaufgebaut, liegt sie unterhalb des Vulkans San Salvador.",
+				"Ihr Erzbischof Óscar Romero wurde 1980 beim Messelesen erschossen und 2018 heiliggesprochen.",
+				"Sie liegt im „Tal der Hängematten“ – so genannt, weil die häufigen Erdbeben den Boden schaukeln lassen."
+			]
+		}
+	},
+	"santa-ana": {
+		"city": {
+			"en": [
+				"Its Spanish name honours Saint Anne.",
+				"Its cathedral is distinguished by Gothic Revival architecture.",
+				"Its National Theatre opened in 1910 with a performance of Rigoletto."
+			],
+			"it": [
+				"Il suo nome spagnolo onora sant’Anna.",
+				"La sua cattedrale si distingue per l’architettura neogotica.",
+				"Il Teatro Nazionale aprì nel 1910 con una rappresentazione di Rigoletto."
+			],
+			"de": [
+				"Ihr spanischer Name ehrt die heilige Anna.",
+				"Ihre Kathedrale zeichnet sich durch neugotische Architektur aus.",
+				"Ihr Nationaltheater wurde 1910 mit einer Aufführung von Rigoletto eröffnet."
+			]
+		}
+	},
+	"_sources": {
+		"santa-ana": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Santa_Ana,_El_Salvador",
+				"https://www.cultura.gob.sv/marco-institucional/direccion-nacional-de-artes/teatro-nacional-de-santa-ana/"
+			]
+		},
+		"san-miguel": {
+			"city": [
+				"https://en.wikipedia.org/wiki/San_Miguel,_El_Salvador"
+			]
+		}
+	},
+	"san-miguel": {
+		"city": {
+			"en": [
+				"Its founding name San Miguel de la Frontera meant Saint Michael of the Frontier.",
+				"Luis de Moscoso Alvarado founded the settlement in 1530.",
+				"The city's carnival grew from celebrations honouring Our Lady of Peace."
+			],
+			"it": [
+				"Il suo nome originario San Miguel de la Frontera significava San Michele della Frontiera.",
+				"Luis de Moscoso Alvarado fondò l’insediamento nel 1530.",
+				"Il carnevale cittadino si sviluppò dalle celebrazioni in onore di Nostra Signora della Pace."
+			],
+			"de": [
+				"Ihr Gründungsname San Miguel de la Frontera bedeutete Sankt Michael der Grenze.",
+				"Luis de Moscoso Alvarado gründete die Siedlung 1530.",
+				"Der Karneval der Stadt entwickelte sich aus den Feiern zu Ehren Unserer Lieben Frau vom Frieden."
+			]
+		}
+	}
+}

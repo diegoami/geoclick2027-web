@@ -1,0 +1,143 @@
+{
+	"_note": [
+		"Name-facts for Bosnia and Herzegovina (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"banja-luka": {
+		"city": {
+			"en": [
+				"The name is usually read as \"the ban’s meadow\", a ban being a governor.",
+				"The largest city of the Republika Srpska.",
+				"Its Ferhadija mosque, of 1579, was blown up in 1993 and rebuilt in 2016."
+			],
+			"it": [
+				"Il nome si legge di solito come \"il prato del bano\", il bano era un governatore.",
+				"La città più grande della Republika Srpska.",
+				"La sua moschea Ferhadija, del 1579, fu fatta saltare nel 1993 e ricostruita nel 2016."
+			],
+			"de": [
+				"Der Name wird meist als „die Wiese des Ban“ gelesen, wobei ein Ban ein Statthalter ist.",
+				"Die größte Stadt der Republika Srpska.",
+				"Ihre Ferhadija-Moschee von 1579 wurde 1993 gesprengt und 2016 wieder aufgebaut."
+			]
+		}
+	},
+	"mostar": {
+		"city": {
+			"en": [
+				"Mostar takes its name from mostari, the keepers who guarded its bridge.",
+				"Diving from Mostar’s Old Bridge into the Neretva is a local tradition documented by the traveller Evliya Çelebi in 1664.",
+				"Mostar’s Old Bridge, destroyed in 1993, was reconstructed and reopened in 2004."
+			],
+			"it": [
+				"Mostar prende il nome dai mostari, i guardiani che sorvegliavano il ponte.",
+				"Tuffarsi dal Ponte Vecchio di Mostar nella Neretva è una tradizione locale documentata dal viaggiatore Evliya Çelebi nel 1664.",
+				"Il Ponte Vecchio di Mostar, distrutto nel 1993, fu ricostruito e riaperto nel 2004."
+			],
+			"de": [
+				"Mostar ist nach den mostari benannt, den Wächtern seiner Brücke.",
+				"Der Sprung von Mostars Alter Brücke in die Neretva ist eine örtliche Tradition, die der Reisende Evliya Çelebi 1664 beschrieb.",
+				"Mostars Alte Brücke wurde 1993 zerstört, anschließend wiederaufgebaut und 2004 erneut eröffnet."
+			]
+		}
+	},
+	"prijedor": {
+		"city": {
+			"en": [
+				"The name Prijedor appears in a Latin military report of 1696 describing a fortified settlement.",
+				"In 1992 thousands of Bosniak and Croat civilians from the Prijedor area were confined in nearby camps, including Omarska and Trnopolje.",
+				"Prijedor’s Kozara Museum was founded in 1953."
+			],
+			"it": [
+				"Il nome Prijedor compare in un rapporto militare in latino del 1696 che descrive un insediamento fortificato.",
+				"Nel 1992 migliaia di civili bosgnacchi e croati della zona di Prijedor furono rinchiusi in campi vicini, fra cui Omarska e Trnopolje.",
+				"Il Museo di Kozara a Prijedor fu fondato nel 1953."
+			],
+			"de": [
+				"Der Name Prijedor erscheint in einem lateinischen Militärbericht von 1696 über eine befestigte Siedlung.",
+				"1992 wurden Tausende bosniakische und kroatische Zivilisten aus dem Raum Prijedor in nahe gelegenen Lagern festgehalten, darunter Omarska und Trnopolje.",
+				"Das Kozara-Museum in Prijedor wurde 1953 gegründet."
+			]
+		}
+	},
+	"sarajevo": {
+		"city": {
+			"en": [
+				"From Turkish saray, \"palace\", and ova, \"field\": the plain in front of the governor’s palace.",
+				"It hosted the Winter Olympics in 1984.",
+				"Its siege, from 1992 to 1996, was the longest of a capital city in modern war."
+			],
+			"it": [
+				"Dal turco saray, \"palazzo\", e ova, \"campo\": la piana davanti al palazzo del governatore.",
+				"Ospitò le Olimpiadi invernali del 1984.",
+				"Il suo assedio, dal 1992 al 1996, fu il più lungo subito da una capitale nella guerra moderna."
+			],
+			"de": [
+				"Vom türkischen saray, „Palast“, und ova, „Feld“: die Ebene vor dem Palast des Statthalters.",
+				"Sie richtete 1984 die Olympischen Winterspiele aus.",
+				"Ihre Belagerung von 1992 bis 1996 war die längste einer Hauptstadt im modernen Krieg."
+			]
+		}
+	},
+	"tuzla": {
+		"city": {
+			"en": [
+				"Tuzla’s name comes from the Turkish word tuz, meaning salt, and refers to its salt deposits.",
+				"The first artificial Pannonian salt lake in central Tuzla opened in July 2003.",
+				"Tuzla’s International Gallery of Portrait dates from 1964 and preserves works by local and international artists."
+			],
+			"it": [
+				"Il nome Tuzla deriva dalla parola turca tuz, cioè sale, e si riferisce ai suoi giacimenti salini.",
+				"Il primo lago salato artificiale del complesso dei laghi Pannonici nel centro di Tuzla aprì nel luglio 2003.",
+				"La Galleria internazionale del ritratto di Tuzla risale al 1964 e conserva opere di artisti locali e internazionali."
+			],
+			"de": [
+				"Tuzlas Name stammt vom türkischen Wort tuz für Salz und bezieht sich auf die Salzvorkommen.",
+				"Der erste künstliche Pannonische Salzsee im Zentrum von Tuzla wurde im Juli 2003 eröffnet.",
+				"Die Internationale Porträtgalerie in Tuzla geht auf das Jahr 1964 zurück und bewahrt Werke einheimischer und internationaler Künstler."
+			]
+		}
+	},
+	"zenica": {
+		"city": {
+			"en": [
+				"The name Zenica is documented in records of the Republic of Dubrovnik from 1436.",
+				"The Bilino Polje declaration of 1203, associated with medieval Bosnian religious history, was made in the area of today’s Zenica.",
+				"Zenica’s iron and steel works were founded in 1892 during Austro-Hungarian rule."
+			],
+			"it": [
+				"Il nome Zenica è documentato nei registri della Repubblica di Dubrovnik del 1436.",
+				"La dichiarazione di Bilino Polje del 1203, legata alla storia religiosa della Bosnia medievale, fu pronunciata nell’area dell’odierna Zenica.",
+				"Gli impianti siderurgici di Zenica furono fondati nel 1892 durante il dominio austro-ungarico."
+			],
+			"de": [
+				"Der Name Zenica ist in Unterlagen der Republik Dubrovnik aus dem Jahr 1436 belegt.",
+				"Die Erklärung von Bilino Polje von 1203, die zur Religionsgeschichte des mittelalterlichen Bosniens gehört, wurde im Gebiet des heutigen Zenica abgegeben.",
+				"Zenicas Eisen- und Stahlwerk wurde 1892 unter österreichisch-ungarischer Herrschaft gegründet."
+			]
+		}
+	},
+	"_sources": {
+		"prijedor:city": [
+			"https://visitprijedor.com/tragom-istorije/",
+			"https://www.icty.org/en/outreach/bridging-the-gap-with-local-communities/prijedor",
+			"https://www.enciklopedija.hr/clanak/prijedor"
+		],
+		"tuzla:city": [
+			"https://www.getty.edu/vow/TGNFullDisplay?english=N&find=&nation=Gabon&place=&subjectid=1065302",
+			"https://panonika.ba/o-nama/",
+			"https://tourism-tk.ba/wp-content/uploads/2024/01/broshura-tuzlanski-eng.pdf"
+		],
+		"zenica:city": [
+			"https://zenica.ba/en/about-zenica/history-of-zenica/",
+			"https://www.enciklopedija.hr/clanak/zenica"
+		],
+		"mostar:city": [
+			"https://whc.unesco.org/en/list/946",
+			"https://pass.mostar.ba/old-bridge-diving-experience/",
+			"https://www.euforbih.org/images/pdfs/Forum/2011/forum71.pdf"
+		]
+	}
+}

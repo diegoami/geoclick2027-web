@@ -1,0 +1,600 @@
+import { wrappedPointBounds } from '../../packages/quiz-engine/src/longitude.js';
+import { combineAttributions, placeSourceAttribution } from './placeSourceAttribution.js';
+import { correctPlaces, placeCorrectionAttribution } from './placeCorrections.js';
+import { appendNeutralBoundaryContext } from './neutralBoundaryContext.js';
+// Builds one point-target map package (towns/cities) from Natural Earth's
+// populated-places dataset: filters by country + a minimum population,
+// builds a PMTiles tileset, and derives a draft map.json (Target[] with
+// point geometry) for manual curation afterward.
+//
+// A separate script from build-map.ts on purpose, not a --type flag
+// added to it - populated places need no dissolve, no polygon
+// simplification, and no separate "labels" layer (a point target's own
+// geometry already is its label anchor, unlike a polygon's). See
+// MAPS.md's "Point-target implementation" section for the full reasoning.
+//
+// Usage:
+// Optional --retain=TownA,TownB keeps named eligible places beyond --max-count.
+//   npx tsx data/scripts/build-points-map.ts --country="Italy" --out=data/maps/italy-towns-100k --name-field=NAME_IT --min-population=100000 --name="Italy — Towns"
+//
+// Several countries at once (#39): --countries (ADM0NAME list) or
+// --continent (admin-0's CONTINENT), with --country naming the map's group:
+//   npx tsx data/scripts/build-points-map.ts --country="Europe" --continent=Europe --capitals --out=data/maps/europe-capitals --name="Europe — Capitals"
+
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import path from 'node:path';
+import { NAME_FIXUPS } from './townNameFixups.js';
+import {
+	REPO_ROOT,
+	LAKES_SHP,
+	PHYSICAL_SHPS,
+	missingSources,
+	parseArgs,
+	slugify,
+	overallBboxOf,
+	selectNearbyLakes,
+	selectCountryContext,
+	selectPhysical,
+	physicalPaths,
+	buildTerrainTileset,
+	cleanupPhysical,
+	padBbox,
+	pmtilesConvert,
+	ADMIN0_SHP,
+	selectAdmin0Context
+} from './mapBuildUtils.js';
+import {
+	ALL_NAME_FIELDS,
+	LANGUAGE_NAME_FIELDS,
+	townNames,
+	COUNTRY_TYPES,
+	NOT_COUNTRIES,
+	capPerCountry,
+	localNameField,
+	parseList,
+	sqlIn,
+	sqlString
+} from './multiCountry.js';
+import { colorizeMapDir } from './mapColors.js';
+import {
+	disambiguate,
+	isUnbounded,
+	parseBounds,
+	withinBounds,
+	spacedOut,
+	retainNamedPlaces
+} from './placeSelection.js';
+
+const SOURCE_SHP = path.join(
+	REPO_ROOT,
+	'data/source/ne_10m_populated_places/ne_10m_populated_places.shp'
+);
+
+// The slice of the populated-places export this script reads - ogr2ogr's
+// -select below asks for exactly `<name-field>,NAME,POP_MAX`. The localized
+// name field varies per run (NAME_IT, NAME_DE...), hence the index signature.
+interface PlaceFeature {
+	type: 'Feature';
+	properties: {
+		NAME: string;
+		POP_MAX: number;
+		[field: string]: string | number | null | undefined;
+	};
+	geometry: { type: 'Point'; coordinates: [number, number] };
+}
+interface PlaceCollection {
+	type: 'FeatureCollection';
+	features: PlaceFeature[];
+}
+
+/**
+ * The ADM0_A3 codes of the countries on a continent, read from the admin-0
+ * layer - populated places carry no continent of their own. The same
+ * country filter as a Countries map (multiCountry.ts), so a continent's
+ * Capitals map and its Countries map agree on what is a country.
+ */
+function countriesOnContinent(continent: string): string[] {
+	const out = execFileSync(
+		'ogr2ogr',
+		[
+			'-f',
+			'CSV',
+			'/vsistdout/',
+			'-where',
+			[
+				`CONTINENT = ${sqlString(continent)}`,
+				sqlIn('TYPE', COUNTRY_TYPES),
+				`NOT (${sqlIn('ADMIN', NOT_COUNTRIES)})`
+			].join(' AND '),
+			'-select',
+			'ADM0_A3',
+			ADMIN0_SHP
+		],
+		{ encoding: 'utf-8' }
+	);
+	return out
+		.split(/\r?\n/)
+		.slice(1)
+		.map((line) => line.trim().replace(/^"|"$/g, ''))
+		.filter(Boolean);
+}
+
+async function main() {
+	const args = parseArgs(process.argv.slice(2));
+	// One country's ADM0NAME - or, with --countries/--continent (#39), the
+	// map's group ("Europe"), written to map.json and never matched.
+	const country = args.country;
+	const countryList = parseList(args.countries);
+	const continent = args.continent;
+	const multiCountry = countryList.length > 0 || Boolean(continent);
+	// --capitals keeps national capitals only (Natural Earth's
+	// 'Admin-0 capital'); the population rules then apply to those.
+	const capitalsOnly = process.argv.includes('--capitals');
+	// --also=Dodoma,Porto-Novo: capitals by NAME that Natural Earth does not
+	// flag as 'Admin-0 capital' - it gives Tanzania Dar es Salaam and Benin
+	// Cotonou, the largest city and seat of government, where each country's
+	// own constitution names Dodoma and Porto-Novo (#39).
+	const also = parseList(args.also);
+	// --max-per-country=N: on a map of several countries, at most N places
+	// from any one, so Russia does not fill Eastern Europe (#39).
+	const maxPerCountry = args['max-per-country'] ? Number(args['max-per-country']) : Infinity;
+	// --source=data/places/germany.geojson reads towns from a snapshot that
+	// fetch-wikidata-places.ts wrote (#39, batch C), in Natural Earth's field
+	// names, instead of Natural Earth's own 58 German places.
+	const placesSource = args.source;
+	const sourcePath = placesSource ? path.resolve(REPO_ROOT, placesSource) : SOURCE_SHP;
+	// --admin1=Bayern,Hessen keeps the towns of those admin-1 areas
+	// (ADM1NAME): a country's towns in parts that follow its own borders.
+	const admin1 = parseList(args.admin1);
+	// --min-spacing=5: no town within 5 km of a bigger one already chosen
+	// (placeSelection.ts's spacedOut). Off by default, so every map built
+	// before it existed rebuilds identically.
+	const minSpacing = Number(args['min-spacing'] ?? 0);
+	let attribution = combineAttributions(
+		placesSource ? placeSourceAttribution(sourcePath) : '',
+		'Natural Earth (public domain), https://www.naturalearthdata.com'
+	);
+	// Reuse the administrative map's current polygons and canonical names.
+	const regionsMapId = args['regions-map'];
+	const regionsMap = regionsMapId
+		? (JSON.parse(
+				readFileSync(path.join(REPO_ROOT, 'data/maps', regionsMapId, 'map.json'), 'utf8')
+			) as {
+				country: string;
+				attribution: string;
+				boundarySource?: string;
+				boundaryFacts?: boolean;
+				boundaryRenames?: Record<string, string>;
+				targets: { name: string; bbox: [number, number, number, number] }[];
+			})
+		: undefined;
+	if (regionsMap && (multiCountry || regionsMap.country !== country))
+		throw new Error('regions-map must belong to this one country');
+	// --extent=regions draws land, lakes and terrain out to the whole
+	// administrative map, not only around the towns: Bolivia's 100k towns
+	// leave its eastern third bare, which otherwise rendered as sea.
+	const regionsExtent = args.extent === 'regions';
+	if (args.extent !== undefined && !regionsExtent) throw new Error('--extent takes only "regions"');
+	if (regionsExtent && !regionsMap) throw new Error('--extent=regions needs --regions-map');
+	if (regionsMap) attribution = combineAttributions(attribution, regionsMap.attribution);
+	const correctionCredit = placeCorrectionAttribution(country);
+	if (correctionCredit) attribution = combineAttributions(attribution, correctionCredit);
+	const outDir = args.out;
+	const minPopulation = Number(args['min-population'] ?? 100000);
+	// Adaptive selection, added when the >100k-population threshold alone
+	// stopped scaling across a much wider range of countries (Sweden: 5
+	// towns clear 100k, an unhelpfully tiny map even though it's the
+	// correct threshold answer; China/India-scale countries: hundreds to
+	// thousands would clear it, unusable for a curated quiz). Both are
+	// no-ops at their defaults, so every map built before these existed
+	// regenerates identically:
+	// --min-count guarantees at least N towns even if that means dipping
+	// below --min-population - the N most populous places in the country,
+	// not just whatever happens to clear the threshold.
+	const minCount = Number(args['min-count'] ?? 0);
+	// --max-count caps the result at the N most populous places that
+	// cleared --min-population, for a country where the threshold alone
+	// would select far more than a curated quiz can reasonably use.
+	const maxCount = args['max-count'] ? Number(args['max-count']) : Infinity;
+	// Which localized name field to prefer (e.g. NAME_IT, NAME_DE) - falls
+	// back to the plain NAME field (usually English) for any row where the
+	// localized one is empty, same spirit as build-map.ts's NAME_FIXUPS but
+	// using a field the dataset already provides instead of a manual table.
+	// --name-field=local reads each country's own field (multiCountry.ts's
+	// LOCAL_NAME_FIELD), so München is München on every map it is on. The
+	// default for a map of several countries.
+	const nameField = args['name-field'] ?? (multiCountry ? 'local' : 'NAME');
+	const mapName = args.name ?? `${country} — Towns`;
+	// --exclude=Belfast drops named features by their NAME field - e.g. a
+	// "Great Britain" towns map excluding Northern Ireland (part of the UK,
+	// not Great Britain), same reasoning as build-map.ts's --exclude.
+	const exclude = args.exclude ? args.exclude.split(',').map((s) => s.trim()) : [];
+	// --lon-min/--lon-max/--lat-min/--lat-max cut a country into slices, for a
+	// country with far more cities than one map can hold (FT-27,
+	// docs/PLAN_V0.7.md). Unbounded by default, so every map built before
+	// these existed rebuilds identically.
+	const bounds = parseBounds(args);
+
+	if (!country || !outDir) {
+		console.error(
+			'Several countries: --country="Europe" (the group) plus --countries=France,Belgium or --continent=Europe, with [--capitals] [--max-per-country=15] [--name-field=local].'
+		);
+		console.error(
+			'Usage: build-points-map.ts --country="Italy" --out=data/maps/italy-towns-100k [--name-field=NAME_IT] [--min-population=100000] [--min-count=5] [--max-count=50] [--name="Italy — Towns"] [--exclude=Belfast] [--lon-min=-104 --lon-max=-87] [--lat-min=41.3 --lat-max=43.8]'
+		);
+		process.exit(1);
+	}
+	const missing = missingSources([sourcePath, ADMIN0_SHP, LAKES_SHP, ...PHYSICAL_SHPS]);
+	if (missing.length > 0) {
+		console.error(
+			`Source shapefile(s) not found:\n  ${missing.join('\n  ')}\n` +
+				'Run data/scripts/fetch-natural-earth.sh first.'
+		);
+		process.exit(1);
+	}
+
+	const absOutDir = path.resolve(REPO_ROOT, outDir);
+	mkdirSync(absOutDir, { recursive: true });
+
+	const filteredPath = path.join(absOutDir, '.tmp-filtered.geojson');
+	const targetsPath = path.join(absOutDir, '.tmp-targets.geojson');
+	const lakesPath = path.join(absOutDir, '.tmp-lakes.geojson');
+	const contextPath = path.join(absOutDir, '.tmp-context.geojson');
+	const landPath = path.join(absOutDir, '.tmp-land.geojson');
+	const physical = physicalPaths(absOutDir);
+	const mbtilesPath = path.join(absOutDir, '.tmp-tiles.mbtiles');
+	const pmtilesPath = path.join(absOutDir, 'tiles.pmtiles');
+	const mapJsonPath = path.join(absOutDir, 'map.json');
+	const tourJsonPath = path.join(absOutDir, 'tour.json');
+
+	console.log(`[1/5] Filtering "${country}" from Natural Earth...`);
+	const continentA3 = continent ? countriesOnContinent(continent) : [];
+	if (continent && continentA3.length === 0) {
+		console.error(`No countries found on continent "${continent}".`);
+		process.exit(1);
+	}
+	// POP_MAX, deliberately, not POP_MIN or the POPxxxx yearly fields -
+	// checked all three against known-tricky rows before choosing: POP_MIN
+	// reads as flatly wrong for some capitals (Rome: 35,452 - a real bug in
+	// the source data, would silently exclude Italy's own capital from a
+	// ">100k" list), and the yearly POPxxxx fields are only populated for a
+	// handful of the world's largest cities (0/missing for all but a few
+	// rows checked here). POP_MAX sometimes reads as an urban-agglomeration
+	// estimate rather than city-proper (inflates a few German cities, e.g.
+	// Stuttgart/Mannheim, well past their real city population) - but it
+	// never wrongly *excludes* a real major city, which is the safer
+	// failure mode for a threshold filter. Disclosed in MAPS.md.
+	//
+	// The population threshold itself is applied in JS below, not here -
+	// --min-count/--max-count need to see every candidate (not just the
+	// ones already above --min-population) to decide whether to reach
+	// below the threshold or truncate above it. `POP_MAX > 0` just drops
+	// rows with missing/zero population data, which are meaningless for
+	// any of the three selection modes.
+	const countryClause = continent
+		? sqlIn('ADM0_A3', continentA3)
+		: countryList.length > 0
+			? sqlIn('ADM0NAME', countryList)
+			: sqlIn('ADM0NAME', [args['source-country'] ?? country]);
+	const whereClause =
+		`${countryClause} AND POP_MAX > 0` +
+		(admin1.length ? ` AND ${sqlIn('ADM1NAME', admin1)}` : '') +
+		(capitalsOnly
+			? ` AND (FEATURECLA = 'Admin-0 capital'${also.length ? ` OR ${sqlIn('NAME', also)}` : ''})`
+			: '') +
+		(exclude.length ? ` AND NOT (${sqlIn('NAME', exclude)})` : '');
+	const nameFields =
+		nameField === 'local' ? [...ALL_NAME_FIELDS] : [...new Set([nameField, 'NAME'])];
+	// A map of several countries names each town in every language (#71).
+	if (multiCountry) nameFields.push(...LANGUAGE_NAME_FIELDS.filter((f) => !nameFields.includes(f)));
+	execFileSync('ogr2ogr', [
+		'-f',
+		'GeoJSON',
+		'-where',
+		whereClause,
+		'-select',
+		// ADM1NAME rides along so two places of the same name can be told
+		// apart by the region they are in (FT-27).
+		`${nameFields.join(',')},ADM0NAME,ADM1NAME,POP_MAX`,
+		filteredPath,
+		sourcePath
+	]);
+
+	console.log(
+		`[2/5] Selecting towns (population > ${minPopulation}, min ${minCount}, max ${maxCount === Infinity ? 'none' : maxCount}) and deriving draft map.json...`
+	);
+	const geojson: PlaceCollection = JSON.parse(readFileSync(filteredPath, 'utf-8'));
+	geojson.features = correctPlaces(geojson.features);
+	// The slice is applied first: "the 50 biggest" then means the 50 biggest
+	// of this part of the country, not of the whole of it.
+	const inSlice = withinBounds(
+		geojson.features.map((feature) => ({
+			feature,
+			lon: feature.geometry.coordinates[0],
+			lat: feature.geometry.coordinates[1]
+		})),
+		bounds
+	).map((entry) => entry.feature);
+	if (!isUnbounded(bounds))
+		console.log(
+			`      slice keeps ${inSlice.length} of ${geojson.features.length} places in the country`
+		);
+	const byPopulationDesc = [...inSlice].sort((a, b) => b.properties.POP_MAX - a.properties.POP_MAX);
+	let selectedFeatures = byPopulationDesc.filter(
+		(feature) => feature.properties.POP_MAX > minPopulation
+	);
+	if (minSpacing > 0) {
+		const before = selectedFeatures.length;
+		selectedFeatures = spacedOut(
+			selectedFeatures.map((feature) => ({
+				feature,
+				lon: feature.geometry.coordinates[0],
+				lat: feature.geometry.coordinates[1]
+			})),
+			minSpacing
+		).map((entry) => entry.feature);
+		console.log(
+			`      spacing keeps ${selectedFeatures.length} of ${before} (>= ${minSpacing} km apart)`
+		);
+	}
+	// Reach below the threshold, most-populous-first, rather than leaving a
+	// sparse country (e.g. Sweden: only 5 places clear 100k) with an
+	// unhelpfully tiny map.
+	if (selectedFeatures.length < minCount) {
+		selectedFeatures = byPopulationDesc.slice(0, minCount);
+	}
+	// Truncate to the most populous places, for a country where the
+	// threshold alone would select far more than a curated quiz can
+	// reasonably use (e.g. China).
+	selectedFeatures = capPerCountry(
+		selectedFeatures,
+		(feature) => String(feature.properties.ADM0NAME),
+		maxPerCountry
+	);
+	if (selectedFeatures.length > maxCount) {
+		selectedFeatures = selectedFeatures.slice(0, maxCount);
+	}
+
+	// Explicit curation may retain useful county seats below the population cap.
+	selectedFeatures = retainNamedPlaces(
+		selectedFeatures,
+		byPopulationDesc.filter((feature) => feature.properties.POP_MAX > minPopulation),
+		(args['retain-json']
+			? JSON.parse(args['retain-json'])
+			: parseList(args.retain ?? '')) as string[],
+		(feature) => feature.properties.NAME
+	);
+
+	// Two places of the same name would collide on the map's feature-state key
+	// (promoteId: 'name'), so each gets its region added and keeps the plain
+	// name as an alias - "Kansas City, Missouri" and "Kansas City, Kansas"
+	// (FT-27). A name that is already unique is untouched.
+	const named = disambiguate(
+		selectedFeatures.map((feature) => {
+			const p = feature.properties;
+			const placeCountry = String(p.ADM0NAME);
+			const field = nameField === 'local' ? localNameField(placeCountry) : nameField;
+			const rawName: string = (p[field] as string | null | undefined) || p.NAME;
+			// A row's fixups are its own country's, whatever map it is on.
+			const fixups = NAME_FIXUPS[multiCountry ? placeCountry : country] ?? {};
+			return {
+				feature,
+				name: fixups[rawName] ?? rawName,
+				// On a map of several countries, two places of the same name
+				// are told apart by country: "Córdoba, Spain", not by province.
+				region: multiCountry ? placeCountry : (p.ADM1NAME as string | null | undefined) || undefined
+			};
+		})
+	);
+	const withNames = named.map(({ feature, name, aliases }) => {
+		const centroid = feature.geometry.coordinates as [number, number];
+		return {
+			id: slugify(name),
+			name,
+			type: 'city',
+			tier: 1,
+			aliases,
+			// Which country each town is in, on a map of several (#39) - the
+			// facts builder reads it to find the town's authored sentences.
+			...(multiCountry ? { country: String(feature.properties.ADM0NAME) } : {}),
+			// Its names in English, Italian and German (#71), on a map of several
+			// countries only: a country's own maps keep the local name. Not for a
+			// name the region was added to - "Córdoba, Spain" keeps one form.
+			...(() => {
+				if (!multiCountry || aliases.length > 0) return {};
+				const p = feature.properties;
+				const field = (f: string) => p[f] as string | null | undefined;
+				const names = townNames(name, {
+					en: field('NAME_EN'),
+					it: field('NAME_IT'),
+					de: field('NAME_DE')
+				});
+				return Object.keys(names).length > 0 ? { names } : {};
+			})(),
+			centroid,
+			// Degenerate, not a real extent - a point target has no area.
+			// TourView branches on target.type before reading bbox for
+			// camera framing; see mapDefinition.ts and MAPS.md.
+			bbox: [...centroid, ...centroid] as [number, number, number, number]
+		};
+	});
+	// Natural Earth has a handful of exact-duplicate rows for the same city
+	// (found while adding Brazil/Mexico/Indonesia: Vila Velha and Natal
+	// twice each in Brazil, Mazatlán twice in Mexico, Bandar Lampung twice
+	// in Indonesia) - a real data bug, not a naming issue, and left
+	// unhandled it would silently ship two identically-named/identically-ID
+	// slips for the same target. `withNames` is still in population-
+	// descending order at this point, so keeping the first occurrence of
+	// each id keeps whichever duplicate row had the higher POP_MAX.
+	const seenIds = new Set<string>();
+	const targets = withNames.filter((target) => {
+		if (seenIds.has(target.id)) return false;
+		seenIds.add(target.id);
+		return true;
+	});
+	targets.sort((a, b) => b.centroid[1] - a.centroid[1]); // north to south, same convention as build-map.ts
+
+	if (process.argv.includes('--preview')) {
+		console.log('SELECTION_JSON=' + JSON.stringify(targets));
+		rmSync(filteredPath);
+		return;
+	}
+	const mapDefinition = {
+		id: path.basename(outDir),
+		name: mapName,
+		country,
+		...(process.argv.includes('--wrap-longitude') ? { wrapLongitude: true } : {}),
+		attribution,
+		// Where the towns came from, when not Natural Earth: build-facts.ts
+		// reads the same file to match each town to its row.
+		...(placesSource ? { placesSource } : {}),
+		...(regionsMapId ? { regionsMap: regionsMapId } : {}),
+		...(regionsExtent ? { extent: 'regions' } : {}),
+		tiles: 'tiles.pmtiles',
+		targets,
+		tourOrder: targets.map((t) => t.id)
+	};
+	writeFileSync(mapJsonPath, JSON.stringify(mapDefinition, null, '\t') + '\n');
+
+	const DEFAULT_DWELL_MS = 3000;
+	const tour = {
+		mapId: mapDefinition.id,
+		steps: mapDefinition.tourOrder.map((targetId: string) => ({
+			targetId,
+			dwellMs: DEFAULT_DWELL_MS
+		}))
+	};
+	writeFileSync(tourJsonPath, JSON.stringify(tour, null, '\t') + '\n');
+
+	// Clean targets GeoJSON for the tileset - name/id only, not the raw
+	// dataset's field names, so the 'targets' source-layer matches what
+	// build-map.ts's polygon maps produce (promoteId: 'name' needs a plain
+	// `name` property either way). No separate "labels" layer for points -
+	// a point's own geometry already is its label anchor.
+	const targetsGeojson = {
+		type: 'FeatureCollection',
+		features: targets.map((t) => ({
+			type: 'Feature',
+			properties: { name: t.name, id: t.id },
+			geometry: { type: 'Point', coordinates: t.centroid }
+		}))
+	};
+	writeFileSync(targetsPath, JSON.stringify(targetsGeojson));
+
+	console.log('[3/5] Selecting nearby lakes, country/region context and terrain...');
+	const extent = process.argv.includes('--wrap-longitude')
+		? wrappedPointBounds(targets.map((target) => target.centroid))
+		: overallBboxOf(regionsExtent && regionsMap ? [...targets, ...regionsMap.targets] : targets);
+	selectNearbyLakes(extent, lakesPath);
+	// Sea, rivers and named terrain (FT-33) - off by default in the app,
+	// behind the map bar's Terrain button.
+	selectPhysical(padBbox(extent), physical, padBbox(extent, 0.05));
+	// A point map's markers otherwise float with nothing showing the
+	// country's outline or internal admin-1 borders - a polygon map doesn't
+	// have this problem (the targets themselves, filled edge to edge,
+	// already show the whole country). Same admin-1 dataset build-map.ts
+	// uses for actual polygon targets, purely for visual context here. See
+	// MAPS.md's "Point-target implementation" section.
+	if (multiCountry) {
+		// Country outlines rather than one country's admin-1 lines (#39).
+		selectAdmin0Context(padBbox(extent), contextPath);
+	} else {
+		let neutralContext: unknown[] = [];
+		if (regionsMap?.boundarySource && regionsMap.boundaryFacts) {
+			const external = JSON.parse(
+				readFileSync(path.join(REPO_ROOT, regionsMap.boundarySource), 'utf8')
+			);
+			neutralContext = external.contextFeatures ?? [];
+			writeFileSync(contextPath, JSON.stringify(external));
+		} else selectCountryContext(country, contextPath);
+		if (regionsMap) {
+			const context = JSON.parse(readFileSync(contextPath, 'utf8')) as {
+				features: { properties: Record<string, unknown>; geometry: unknown; type: string }[];
+			};
+			const allowed = new Set(regionsMap.targets.map((t) => t.name));
+			for (const feature of context.features) {
+				const original = String(feature.properties.name ?? feature.properties.shapeName ?? '');
+				const name = regionsMap.boundaryRenames?.[original] ?? original;
+				if (!allowed.has(name))
+					throw new Error('Context polygon is not a canonical region: ' + name);
+				feature.properties = { name };
+			}
+			writeFileSync(contextPath, JSON.stringify(context));
+			execFileSync(
+				'npx',
+				[
+					'mapshaper',
+					contextPath,
+					'-dissolve',
+					'fields=name',
+					'-o',
+					contextPath,
+					'format=geojson',
+					'force'
+				],
+				{ stdio: 'inherit' }
+			);
+		}
+
+		// Separate the mapped country's context (colored for city maps) from
+		// neighboring land, which stays subdued and distinct from the sea.
+		selectAdmin0Context(padBbox(extent), landPath, regionsMap?.boundarySource ? [] : [country]);
+		appendNeutralBoundaryContext(landPath, neutralContext);
+	}
+
+	console.log('[4/5] Building vector tiles (tippecanoe + pmtiles convert)...');
+	// --drop-rate=1: tippecanoe's default behavior thins out point features
+	// at lower zoom levels for visual decluttering (a general-basemap
+	// assumption) - caught directly, not assumed, by checking
+	// queryRenderedFeatures against a built tileset and finding only 4 of
+	// 40 city markers actually rendered at the map's initial (zoomed-out,
+	// whole-country) view. Every target has to be hittable at whatever zoom
+	// the quiz displays it at, since it's a fixed curated set, not a
+	// general map - --drop-rate=1 disables that thinning entirely.
+	execFileSync('tippecanoe', [
+		'--output',
+		mbtilesPath,
+		'--force',
+		'--minimum-zoom=0',
+		'--maximum-zoom=8',
+		'--drop-rate=1',
+		`--name=${mapName}`,
+		'--attribution=' + attribution,
+		'--generate-ids',
+		'-L',
+		`targets:${targetsPath}`,
+		'-L',
+		`lakes:${lakesPath}`,
+		'-L',
+		`context:${contextPath}`,
+		...(multiCountry ? [] : ['-L', `land:${landPath}`])
+	]);
+	pmtilesConvert(mbtilesPath, pmtilesPath);
+	// Its own archive, fetched only when the player switches Terrain on.
+	buildTerrainTileset(physical, {
+		absOutDir,
+		mapName,
+		bbox: padBbox(extent)
+	});
+
+	console.log('[5/5] Cleaning up...');
+	rmSync(filteredPath);
+	rmSync(targetsPath);
+	rmSync(lakesPath);
+	rmSync(contextPath);
+	if (!multiCountry) rmSync(landPath);
+	cleanupPhysical(physical);
+	rmSync(mbtilesPath);
+
+	console.log(`Done: ${targets.length} targets -> ${mapJsonPath}`);
+	console.log(`Tour -> ${tourJsonPath}`);
+	console.log(`Tiles -> ${pmtilesPath}`);
+
+	// Adjacency-aware colour slots (GC-032), computed from the tiles just built -
+	// rerun `npm run build-map-colors -- --map=<id>` after hand-editing map.json.
+	const { colours } = await colorizeMapDir(absOutDir);
+	console.log(`Colours -> ${colours} colorIndex slots in map.json`);
+}
+
+await main();

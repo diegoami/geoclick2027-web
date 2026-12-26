@@ -1,0 +1,968 @@
+{
+	"silistra": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Силистра",
+		"borders": [
+			"Dobrich",
+			"Razgrad",
+			"Ruse",
+			"Shumen"
+		],
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Named for its town, the Roman Durostorum, a name worn down over the centuries through Dristra to Silistra.",
+				"Srebarna, a lake where Dalmatian pelicans nest, has been a UNESCO site since 1983.",
+				"Early in the Crimean War, in 1854, the Ottoman garrison of Silistra held out against a Russian siege."
+			],
+			"it": [
+				"Prende il nome dalla sua città, la romana Durostorum, un nome consumato dai secoli passando per Dristra fino a Silistra.",
+				"Srebarna, un lago dove nidificano i pellicani ricci, è un sito UNESCO dal 1983.",
+				"All’inizio della guerra di Crimea, nel 1854, la guarnigione ottomana di Silistra resistette a un assedio russo."
+			],
+			"de": [
+				"Nach seiner Stadt benannt, dem römischen Durostorum, einem Namen, der im Lauf der Jahrhunderte über Dristra zu Silistra abgeschliffen wurde.",
+				"Srebarna, ein See, an dem Krauskopfpelikane nisten, ist seit 1983 eine UNESCO-Stätte.",
+				"Zu Beginn des Krimkriegs, 1854, hielt die osmanische Garnison von Silistra einer russischen Belagerung stand."
+			]
+		}
+	},
+	"vidin": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Видин",
+		"borders": [
+			"Montana"
+		],
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for its town, the Roman Bononia, which medieval Bulgarians called Bdin.",
+				"Baba Vida, on the Danube, is often called the only medieval castle in Bulgaria to survive whole.",
+				"The Tsardom of Vidin was the last Bulgarian state to fall to the Ottomans, in 1396."
+			],
+			"it": [
+				"Prende il nome dalla sua città, la romana Bononia, che i Bulgari del Medioevo chiamavano Bdin.",
+				"Baba Vida, sul Danubio, è spesso indicata come l’unico castello medievale della Bulgaria giunto intero fino a noi.",
+				"Lo zarato di Vidin fu l’ultimo stato bulgaro a cadere in mano ottomana, nel 1396."
+			],
+			"de": [
+				"Nach seiner Stadt benannt, dem römischen Bononia, das die mittelalterlichen Bulgaren Bdin nannten.",
+				"Baba Vida an der Donau wird oft als die einzige mittelalterliche Burg Bulgariens bezeichnet, die vollständig erhalten blieb.",
+				"Das Zarentum Widin war 1396 der letzte bulgarische Staat, der an die Osmanen fiel."
+			]
+		}
+	},
+	"ruse": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Русенска",
+		"borders": [
+			"Razgrad",
+			"Silistra",
+			"Targovishte",
+			"Veliko Tarnovo"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ruse",
+			"nameDe": "Russe",
+			"nameIt": "Ruse",
+			"population": 184270
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for Ruse, which the Ottomans called Rusçuk; the origin of the name is disputed.",
+				"The rock-hewn churches of Ivanovo, painted in the 13th and 14th centuries, are a UNESCO site.",
+				"Bulgaria’s first railway, from Ruse to Varna, opened in 1866."
+			],
+			"it": [
+				"Prende il nome da Ruse, che gli Ottomani chiamavano Rusçuk; l’origine del nome è discussa.",
+				"Le chiese rupestri di Ivanovo, affrescate nel XIII e XIV secolo, sono un sito UNESCO.",
+				"La prima ferrovia della Bulgaria, da Ruse a Varna, fu aperta nel 1866."
+			],
+			"de": [
+				"Nach Russe benannt, das die Osmanen Rusçuk nannten; die Herkunft des Namens ist umstritten.",
+				"Die Felsenkirchen von Iwanowo, im 13. und 14. Jahrhundert ausgemalt, sind eine UNESCO-Stätte.",
+				"Bulgariens erste Eisenbahn, von Russe nach Varna, wurde 1866 eröffnet."
+			]
+		}
+	},
+	"dobrich": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Добрич",
+		"borders": [
+			"Shumen",
+			"Silistra",
+			"Varna"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Dobrich",
+			"nameDe": "Dobritsch",
+			"nameIt": "Dobrič",
+			"population": 94831
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Named for its town, which took the name of Dobrotitsa, a 14th-century ruler of this land; from 1949 to 1990 it was called Tolbukhin.",
+				"Southern Dobruja, most of which lies here, belonged to Romania from 1913 to 1940.",
+				"At Balchik, Queen Marie of Romania built a summer palace in the 1920s and 1930s."
+			],
+			"it": [
+				"Prende il nome dalla sua città, che porta il nome di Dobrotica, signore di queste terre nel Trecento; dal 1949 al 1990 si chiamò Tolbuchin.",
+				"La Dobrugia meridionale, che si trova in gran parte qui, appartenne alla Romania dal 1913 al 1940.",
+				"A Balčik la regina Maria di Romania fece costruire un palazzo estivo negli anni Venti e Trenta."
+			],
+			"de": [
+				"Nach seiner Stadt benannt, die den Namen Dobrotitsas übernahm, eines Herrschers dieses Landes im 14. Jahrhundert; von 1949 bis 1990 hieß sie Tolbuchin.",
+				"Die Süddobrudscha, deren größter Teil hier liegt, gehörte von 1913 bis 1940 zu Rumänien.",
+				"In Baltschik ließ sich Königin Marie von Rumänien in den 1920er- und 1930er-Jahren einen Sommerpalast bauen."
+			]
+		}
+	},
+	"razgrad": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Разград",
+		"borders": [
+			"Ruse",
+			"Shumen",
+			"Silistra",
+			"Targovishte"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Razgrad",
+			"nameDe": "Rasgrad",
+			"nameIt": "Razgrad",
+			"population": 38285
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Named for Razgrad, a town that grew near the ruins of Roman Abritus; the origin of its own name is uncertain.",
+				"At Abritus, in 251, the emperor Decius was killed fighting the Goths, the first Roman emperor to die in battle against a foreign enemy.",
+				"The Thracian tomb at Sveshtari, with its carved women holding up the roof, is a UNESCO site."
+			],
+			"it": [
+				"Prende il nome da Razgrad, una città nata vicino alle rovine della romana Abritus; l’origine del suo nome è incerta.",
+				"Ad Abritus, nel 251, l’imperatore Decio morì combattendo contro i Goti, il primo imperatore romano caduto in battaglia contro un nemico straniero.",
+				"La tomba tracia di Sveštari, con le sue figure femminili scolpite che reggono il soffitto, è un sito UNESCO."
+			],
+			"de": [
+				"Nach Rasgrad benannt, einer Stadt, die nahe den Ruinen des römischen Abritus entstand; die Herkunft ihres eigenen Namens ist ungewiss.",
+				"Bei Abritus fiel 251 Kaiser Decius im Kampf gegen die Goten, der erste römische Kaiser, der im Kampf gegen einen auswärtigen Feind starb.",
+				"Das thrakische Grab von Swestari, dessen Dach von geschnitzten Frauengestalten getragen wird, ist eine UNESCO-Stätte."
+			]
+		}
+	},
+	"pleven": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Плевенска",
+		"borders": [
+			"Lovech",
+			"Veliko Tarnovo",
+			"Vratsa"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Pleven",
+			"nameDe": "Plewen",
+			"nameIt": "Pleven",
+			"population": 118675
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Pleven Province is named after its seat, historically known in English as Plevna.",
+				"At Oescus near Gigen in Pleven Province, Constantine inaugurated a bridge across the Danube in 328.",
+				"Nikopol in Pleven Province commemorates the crusaders defeated in the battle of 1396 with a monument in the town centre."
+			],
+			"it": [
+				"La provincia di Pleven prende il nome dal capoluogo, storicamente noto in inglese come Plevna.",
+				"A Oescus, presso Gigen nella provincia di Pleven, Costantino inaugurò un ponte sul Danubio nel 328.",
+				"Nikopol, nella provincia di Pleven, ricorda con un monumento nel centro cittadino i crociati sconfitti nella battaglia del 1396."
+			],
+			"de": [
+				"Die Provinz Pleven ist nach ihrem Verwaltungssitz benannt, der im Englischen historisch als Plevna bekannt war.",
+				"Bei Oescus nahe Gigen in der Provinz Pleven weihte Konstantin 328 eine Brücke über die Donau ein.",
+				"Nikopol in der Provinz Pleven erinnert mit einem Denkmal im Stadtzentrum an die 1396 in der Schlacht besiegten Kreuzfahrer."
+			]
+		}
+	},
+	"montana": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Монтана",
+		"borders": [
+			"Sofia Province",
+			"Vidin",
+			"Vratsa"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Montana",
+			"nameDe": "Montana",
+			"nameIt": "Montana",
+			"population": 47445
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for Castra ad Montanesium, a Roman fort; the town was Kutlovitsa, then Ferdinand, then Mihaylovgrad, and Montana only from 1993.",
+				"The Catholic merchants of Chiprovtsi led a rising against the Ottomans in 1688.",
+				"The carpets woven at Chiprovtsi are on UNESCO’s list of intangible heritage."
+			],
+			"it": [
+				"Prende il nome da Castra ad Montanesium, un forte romano; la città fu Kutlovica, poi Ferdinand, poi Michajlovgrad, e Montana solo dal 1993.",
+				"I mercanti cattolici di Čiprovci guidarono una rivolta contro gli Ottomani nel 1688.",
+				"I tappeti tessuti a Čiprovci sono nella lista UNESCO del patrimonio immateriale."
+			],
+			"de": [
+				"Benannt nach Castra ad Montanesium, einem römischen Kastell; die Stadt hieß Kutlowitsa, dann Ferdinand, dann Michajlowgrad und erst seit 1993 Montana.",
+				"Die katholischen Kaufleute von Tschiprowzi führten 1688 einen Aufstand gegen die Osmanen an.",
+				"Die in Tschiprowzi gewebten Teppiche stehen auf der UNESCO-Liste des immateriellen Erbes."
+			]
+		}
+	},
+	"vratsa": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Враца",
+		"borders": [
+			"Lovech",
+			"Montana",
+			"Pleven",
+			"Sofia Province"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Vratsa",
+			"nameDe": "Wraza",
+			"nameIt": "Vraca",
+			"population": 71633
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from vrata, \"gate\", for the gorge where the town stands.",
+				"The Rogozen treasure, 165 Thracian silver vessels, was found by farmers digging in a garden in 1985 and 1986.",
+				"The poet Hristo Botev was killed in its mountains in 1876; on 2 June, at noon, sirens sound across Bulgaria in his memory."
+			],
+			"it": [
+				"Probabilmente da vrata, \"porta\", per la gola dove sorge la città.",
+				"Il tesoro di Rogozen, 165 vasi d’argento traci, fu trovato da contadini che scavavano in un orto nel 1985 e nel 1986.",
+				"Il poeta Hristo Botev fu ucciso sui suoi monti nel 1876; il 2 giugno, a mezzogiorno, le sirene suonano in tutta la Bulgaria in suo ricordo."
+			],
+			"de": [
+				"Wahrscheinlich von vrata, „Tor“, nach der Schlucht, in der die Stadt liegt.",
+				"Der Schatz von Rogosen, 165 thrakische Silbergefäße, wurde 1985 und 1986 von Bauern beim Graben in einem Garten gefunden.",
+				"Der Dichter Christo Botew wurde 1876 in ihren Bergen getötet; am 2. Juni heulen um zwölf Uhr mittags in ganz Bulgarien zu seinem Gedenken die Sirenen."
+			]
+		}
+	},
+	"shumen": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Шумен",
+		"borders": [
+			"Burgas",
+			"Dobrich",
+			"Razgrad",
+			"Silistra",
+			"Sliven",
+			"Targovishte",
+			"Varna"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Shumen",
+			"nameDe": "Schumen",
+			"nameIt": "Šumen",
+			"population": 87283
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"The name is sometimes linked to Slavic shuma, \"forest\", but its origin is uncertain.",
+				"The Madara Rider, a horseman carved into a cliff in the 8th century, is a UNESCO site.",
+				"Both the first capitals of Bulgaria are here: Pliska, from 681, and Preslav, from 893."
+			],
+			"it": [
+				"Il nome è talvolta collegato allo slavo shuma, \"bosco\", ma la sua origine è incerta.",
+				"Il Cavaliere di Madara, scolpito in una parete di roccia nell’VIII secolo, è un sito UNESCO.",
+				"Qui si trovano entrambe le prime capitali della Bulgaria: Pliska, dal 681, e Preslav, dall’893."
+			],
+			"de": [
+				"Der Name wird manchmal mit dem slawischen schuma, „Wald“, in Verbindung gebracht, doch seine Herkunft ist ungewiss.",
+				"Der Reiter von Madara, ein im 8. Jahrhundert in eine Felswand gemeißelter Reiter, ist eine UNESCO-Stätte.",
+				"Beide ersten Hauptstädte Bulgariens liegen hier: Pliska, ab 681, und Preslaw, ab 893."
+			]
+		}
+	},
+	"targovishte": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Търговищка",
+		"borders": [
+			"Razgrad",
+			"Ruse",
+			"Shumen",
+			"Sliven",
+			"Veliko Tarnovo"
+		],
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Targovishte Province takes its name from its seat, called Eski Dzhumaya until 1934.",
+				"The ruins of Misionis in Targovishte Province preserve a fortified settlement occupied in late antiquity and the Bulgarian Middle Ages.",
+				"The Kralevo treasure was discovered in a Thracian burial mound in Targovishte Province in 1979."
+			],
+			"it": [
+				"La provincia di Targovishte prende il nome dal capoluogo, chiamato Eski Dzhumaya fino al 1934.",
+				"Le rovine di Misionis nella provincia di Targovishte conservano un insediamento fortificato occupato nella tarda antichità e nel Medioevo bulgaro.",
+				"Il tesoro di Kralevo fu scoperto in un tumulo funerario tracio nella provincia di Targovishte nel 1979."
+			],
+			"de": [
+				"Die Provinz Targovishte ist nach ihrem Verwaltungssitz benannt, der bis 1934 Eski Dzhumaya hieß.",
+				"Die Ruinen von Misionis in der Provinz Targovishte bewahren eine befestigte Siedlung aus der Spätantike und dem bulgarischen Mittelalter.",
+				"Der Schatz von Kralevo wurde 1979 in einem thrakischen Grabhügel in der Provinz Targovishte entdeckt."
+			]
+		}
+	},
+	"veliko-tarnovo": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Велико Търново",
+		"borders": [
+			"Gabrovo",
+			"Lovech",
+			"Pleven",
+			"Ruse",
+			"Sliven",
+			"Stara Zagora",
+			"Targovishte"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Turnovo",
+			"nameDe": "Weliko Tarnowo",
+			"nameIt": "Veliko Tărnovo",
+			"population": 53115
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Veliko, \"great\", was added to Tarnovo’s name in 1965; Tarnovo itself is often traced to tran, \"thorn\".",
+				"Tarnovo was the capital of the Second Bulgarian Empire, from 1185 until the Ottomans took it in 1393.",
+				"Bulgaria’s first constitution was adopted in Tarnovo in 1879."
+			],
+			"it": [
+				"Veliko, \"grande\", fu aggiunto al nome di Tarnovo nel 1965; Tarnovo è spesso fatto risalire a tran, \"spina\".",
+				"Tarnovo fu la capitale del secondo impero bulgaro, dal 1185 finché gli Ottomani non la presero nel 1393.",
+				"La prima costituzione della Bulgaria fu adottata a Tarnovo nel 1879."
+			],
+			"de": [
+				"Weliko, „groß“, wurde dem Namen Tarnowos 1965 hinzugefügt; Tarnowo selbst wird oft auf tran, „Dorn“, zurückgeführt.",
+				"Tarnowo war von 1185 bis zur Einnahme durch die Osmanen 1393 die Hauptstadt des Zweiten Bulgarischen Reichs.",
+				"Bulgariens erste Verfassung wurde 1879 in Tarnowo angenommen."
+			]
+		}
+	},
+	"varna": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Варна",
+		"borders": [
+			"Burgas",
+			"Dobrich",
+			"Shumen"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Varna",
+			"nameDe": "Warna",
+			"nameIt": "Varna",
+			"population": 312770
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for Varna, a name whose origin is disputed; from 1949 to 1956 the city was called Stalin.",
+				"At the battle of Varna, in 1444, the Ottomans defeated a crusade and killed Władysław III, king of Poland and Hungary.",
+				"Pobiti Kamani, \"the planted stones\", is a field of natural stone columns in the sand, several metres high."
+			],
+			"it": [
+				"Prende il nome da Varna, un nome di origine discussa; dal 1949 al 1956 la città si chiamò Stalin.",
+				"Nella battaglia di Varna, nel 1444, gli Ottomani sconfissero una crociata e uccisero Ladislao III, re di Polonia e d’Ungheria.",
+				"Pobiti Kamani, \"le pietre piantate\", è un campo di colonne di pietra naturali che spuntano dalla sabbia, alte diversi metri."
+			],
+			"de": [
+				"Nach Varna benannt, einem Namen umstrittener Herkunft; von 1949 bis 1956 hieß die Stadt Stalin.",
+				"In der Schlacht bei Warna besiegten die Osmanen 1444 ein Kreuzfahrerheer und töteten Władysław III., König von Polen und Ungarn.",
+				"Pobiti Kamani, „die gepflanzten Steine“, ist ein Feld natürlicher Steinsäulen im Sand, mehrere Meter hoch."
+			]
+		}
+	},
+	"lovech": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Ловеч",
+		"borders": [
+			"Gabrovo",
+			"Pleven",
+			"Plovdiv",
+			"Sofia Province",
+			"Veliko Tarnovo",
+			"Vratsa"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Lovec",
+			"nameDe": "Lowetsch",
+			"nameIt": "Loveč",
+			"population": 42211
+		},
+		"peak": {
+			"name": "Botev",
+			"elevation": 2376
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for its town, Lovech, a name of uncertain origin.",
+				"The revolutionary Vasil Levski was captured at the inn of Kakrina, near Lovech, in 1872.",
+				"The town’s covered bridge, first built by Kolyo Ficheto in 1874, burned in 1925; the one that stands today dates from 1981."
+			],
+			"it": [
+				"Prende il nome dalla sua città, Lovech, un nome di origine incerta.",
+				"Il rivoluzionario Vasil Levski fu catturato alla locanda di Kakrina, vicino a Lovech, nel 1872.",
+				"Il ponte coperto della città, costruito la prima volta da Kolyo Ficheto nel 1874, bruciò nel 1925; quello che si vede oggi è del 1981."
+			],
+			"de": [
+				"Nach seiner Stadt Lowetsch benannt, einem Namen ungewisser Herkunft.",
+				"Der Revolutionär Wassil Lewski wurde 1872 in der Herberge von Kakrina bei Lowetsch gefangen genommen.",
+				"Die überdachte Brücke der Stadt, 1874 erstmals von Kolju Fitscheto gebaut, brannte 1925 nieder; die heutige stammt von 1981."
+			]
+		}
+	},
+	"gabrovo": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Габрово",
+		"borders": [
+			"Lovech",
+			"Plovdiv",
+			"Stara Zagora",
+			"Veliko Tarnovo"
+		],
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The name comes from gabar, the hornbeam tree.",
+				"The town is the butt of Bulgarian jokes about thrift, and has made the most of it with a House of Humour and Satire, opened in 1972.",
+				"The Etar open-air museum shows the crafts of the 19th century in working water-powered workshops."
+			],
+			"it": [
+				"Il nome viene da gabar, il carpino.",
+				"La città è la protagonista delle barzellette bulgare sulla tirchieria, e ne ha fatto un vanto con una Casa dell’umorismo e della satira, aperta nel 1972.",
+				"Il museo all’aperto di Etar mostra i mestieri dell’Ottocento in botteghe mosse dall’acqua ancora in funzione."
+			],
+			"de": [
+				"Der Name kommt von gabar, der Hainbuche.",
+				"Die Stadt ist die Zielscheibe bulgarischer Witze über Sparsamkeit und hat das Beste daraus gemacht, mit einem 1972 eröffneten Haus des Humors und der Satire.",
+				"Das Freilichtmuseum Etar zeigt das Handwerk des 19. Jahrhunderts in funktionierenden, wasserbetriebenen Werkstätten."
+			]
+		}
+	},
+	"sofia-city": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "София-град",
+		"borders": [
+			"Pernik",
+			"Sofia Province"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sofia",
+			"nameDe": "Sofia",
+			"nameIt": "Sofia",
+			"population": 1185000
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"The capital as a province of its own; the name comes from its church of Saint Sophia, \"wisdom\", not from a woman.",
+				"The frescoes of the Boyana Church, painted in 1259, are a UNESCO site.",
+				"The Alexander Nevsky Cathedral, finished in 1912, honours the Russian soldiers who died in the war of 1877 and 1878."
+			],
+			"it": [
+				"La capitale come provincia a sé; il nome viene dalla sua chiesa di Santa Sofia, \"sapienza\", non da una donna.",
+				"Gli affreschi della chiesa di Bojana, dipinti nel 1259, sono un sito UNESCO.",
+				"La cattedrale di Aleksandr Nevskij, terminata nel 1912, onora i soldati russi caduti nella guerra del 1877 e 1878."
+			],
+			"de": [
+				"Die Hauptstadt als eigene Provinz; der Name kommt von ihrer Kirche der heiligen Sophia, der „Weisheit“, nicht von einer Frau.",
+				"Die Fresken der Bojana-Kirche, 1259 gemalt, sind eine UNESCO-Stätte.",
+				"Die Alexander-Newski-Kathedrale, 1912 fertiggestellt, ehrt die russischen Soldaten, die im Krieg von 1877 und 1878 starben."
+			]
+		}
+	},
+	"sofia-province": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Sofija",
+		"borders": [
+			"Blagoevgrad",
+			"Kyustendil",
+			"Lovech",
+			"Montana",
+			"Pazardzhik",
+			"Pernik",
+			"Plovdiv",
+			"Sofia City",
+			"Vratsa"
+		],
+		"coastal": false,
+		"peak": {
+			"name": "Musala",
+			"elevation": 2925
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for Sofia, which is not part of it: the capital is a province of its own.",
+				"The April Uprising against the Ottomans broke out at Koprivshtitsa in 1876.",
+				"Borovets, begun as a royal hunting lodge in the 1890s, is Bulgaria’s oldest mountain resort."
+			],
+			"it": [
+				"Prende il nome da Sofia, che non ne fa parte: la capitale è una provincia a sé.",
+				"La rivolta d’aprile contro gli Ottomani scoppiò a Koprivštica nel 1876.",
+				"Borovec, nata come riserva di caccia reale negli anni Novanta dell’Ottocento, è la più antica stazione di montagna della Bulgaria."
+			],
+			"de": [
+				"Nach Sofia benannt, das nicht zu ihr gehört: Die Hauptstadt ist eine eigene Provinz.",
+				"Der Aprilaufstand gegen die Osmanen brach 1876 in Kopriwschtiza aus.",
+				"Borowez, in den 1890er-Jahren als königliches Jagdschloss begonnen, ist Bulgariens ältester Bergurlaubsort."
+			]
+		}
+	},
+	"pernik": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Перник",
+		"borders": [
+			"Kyustendil",
+			"Sofia City",
+			"Sofia Province"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Pernik",
+			"nameDe": "Pernik",
+			"nameIt": "Pernik",
+			"population": 82467
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"The name is often linked to Perun, the Slavic god of thunder, but this is not certain.",
+				"It grew around coal mines worked by the state from 1891, and was called Dimitrovo from 1949 to 1962.",
+				"Its villages’ masked winter processions are on UNESCO’s list of intangible heritage, and Pernik holds a festival of them, Surva, every January."
+			],
+			"it": [
+				"Il nome è spesso collegato a Perun, il dio slavo del tuono, ma non è certo.",
+				"Crebbe intorno alle miniere di carbone gestite dallo stato dal 1891, e dal 1949 al 1962 si chiamò Dimitrovo.",
+				"Le processioni invernali in maschera dei suoi villaggi sono nella lista UNESCO del patrimonio immateriale, e ogni gennaio Pernik ne ospita un festival, il Surva."
+			],
+			"de": [
+				"Der Name wird oft mit Perun in Verbindung gebracht, dem slawischen Gewittergott, doch das ist nicht sicher.",
+				"Die Stadt wuchs um Kohlebergwerke, die ab 1891 vom Staat betrieben wurden, und hieß von 1949 bis 1962 Dimitrowo.",
+				"Die maskierten Winterumzüge seiner Dörfer stehen auf der UNESCO-Liste des immateriellen Erbes, und Pernik veranstaltet jeden Januar dazu ein Festival: Surva."
+			]
+		}
+	},
+	"sliven": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Сливен",
+		"borders": [
+			"Burgas",
+			"Shumen",
+			"Stara Zagora",
+			"Targovishte",
+			"Veliko Tarnovo",
+			"Yambol"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sliven",
+			"nameDe": "Sliwen",
+			"nameIt": "Sliven",
+			"population": 96368
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The name is sometimes read as \"confluence\", but its origin is uncertain.",
+				"Known as the town of a hundred voivodes, for the rebel leaders it gave to the fight against the Ottomans.",
+				"The first factory in the Bulgarian lands, a woollen mill, was opened in Sliven in 1834 by Dobri Zhelyazkov."
+			],
+			"it": [
+				"Il nome è talvolta interpretato come \"confluenza\", ma la sua origine è incerta.",
+				"È detta la città dei cento voivoda, per i capi ribelli che diede alla lotta contro gli Ottomani.",
+				"La prima fabbrica delle terre bulgare, un lanificio, fu aperta a Sliven nel 1834 da Dobri Željazkov."
+			],
+			"de": [
+				"Der Name wird manchmal als „Zusammenfluss“ gelesen, doch seine Herkunft ist ungewiss.",
+				"Bekannt als die Stadt der hundert Woiwoden, nach den Rebellenführern, die sie im Kampf gegen die Osmanen hervorbrachte.",
+				"Die erste Fabrik in den bulgarischen Ländern, eine Tuchfabrik, wurde 1834 von Dobri Scheljasskow in Sliven eröffnet."
+			]
+		}
+	},
+	"burgas": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Бургас",
+		"borders": [
+			"Shumen",
+			"Sliven",
+			"Varna",
+			"Yambol"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Burgas",
+			"nameDe": "Burgas",
+			"nameIt": "Burgas",
+			"population": 195966
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for Burgas, a name probably from Latin burgus, a small fort.",
+				"The Roman general Lucullus carried off a bronze Apollo about 13 m high from Apollonia, now Sozopol, in 72 BC.",
+				"In a few villages of the Strandzha, the nestinari still dance barefoot on embers, a rite on UNESCO’s list of intangible heritage."
+			],
+			"it": [
+				"Prende il nome da Burgas, un nome che viene probabilmente dal latino burgus, un piccolo forte.",
+				"Il generale romano Lucullo portò via da Apollonia, oggi Sozopol, un Apollo di bronzo alto circa 13 m, nel 72 a.C.",
+				"In alcuni villaggi della Strandža i nestinari danzano ancora a piedi nudi sulle braci, un rito nella lista UNESCO del patrimonio immateriale."
+			],
+			"de": [
+				"Nach Burgas benannt, einem Namen, der wahrscheinlich vom lateinischen burgus kommt, einer kleinen Festung.",
+				"Der römische Feldherr Lucullus ließ 72 v. Chr. eine etwa 13 m hohe Bronzestatue des Apollon aus Apollonia, dem heutigen Sozopol, wegschaffen.",
+				"In einigen Dörfern des Strandscha-Gebirges tanzen die Nestinari noch immer barfuß auf Glut, ein Ritus, der auf der UNESCO-Liste des immateriellen Erbes steht."
+			]
+		}
+	},
+	"stara-zagora": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Стара Загора",
+		"borders": [
+			"Gabrovo",
+			"Haskovo",
+			"Plovdiv",
+			"Sliven",
+			"Veliko Tarnovo",
+			"Yambol"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Stara Zagora",
+			"nameDe": "Stara Sagora",
+			"nameIt": "Stara Zagora",
+			"population": 143431
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named for its town; Stara Zagora means \"old Zagora\", and Zagora the land beyond the mountains.",
+				"Most of Bulgaria’s rose oil comes from the Valley of the Roses around Kazanlak.",
+				"The Thracian tomb of Kazanlak, painted in the 4th century BC, is a UNESCO site."
+			],
+			"it": [
+				"Prende il nome dalla sua città; Stara Zagora significa \"vecchia Zagora\", e Zagora è la terra oltre i monti.",
+				"Gran parte dell’olio di rosa bulgaro viene dalla Valle delle rose intorno a Kazanlak.",
+				"La tomba tracia di Kazanlak, affrescata nel IV secolo a.C., è un sito UNESCO."
+			],
+			"de": [
+				"Nach seiner Stadt benannt; Stara Sagora bedeutet „Alt-Sagora“, und Sagora ist das Land hinter den Bergen.",
+				"Der größte Teil von Bulgariens Rosenöl stammt aus dem Rosental um Kasanlak.",
+				"Das thrakische Grab von Kasanlak, im 4. Jahrhundert v. Chr. bemalt, ist eine UNESCO-Stätte."
+			]
+		}
+	},
+	"kyustendil": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Кюстендил",
+		"borders": [
+			"Blagoevgrad",
+			"Pernik",
+			"Sofia Province"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Kyustendil",
+			"nameDe": "Kjustendil",
+			"nameIt": "Kjustendil",
+			"population": 51067
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From Turkish Köstendil, \"the land of Konstantin\", for Constantine Dragaš, a 14th-century Serbian lord of the region.",
+				"The Romans called the town Pautalia, and used its hot springs.",
+				"The Rila Monastery, founded by the hermit John of Rila in the 10th century, is a UNESCO site."
+			],
+			"it": [
+				"Dal turco Köstendil, \"la terra di Costantino\", per Costantino Dragaš, signore serbo della regione nel Trecento.",
+				"I Romani chiamavano la città Pautalia, e ne usavano le sorgenti calde.",
+				"Il monastero di Rila, fondato dall’eremita Giovanni di Rila nel X secolo, è un sito UNESCO."
+			],
+			"de": [
+				"Vom türkischen Köstendil, „das Land des Konstantin“, nach Konstantin Dragaš, einem serbischen Herrn der Region im 14. Jahrhundert.",
+				"Die Römer nannten die Stadt Pautalia und nutzten ihre heißen Quellen.",
+				"Das Rila-Kloster, im 10. Jahrhundert vom Einsiedler Johannes von Rila gegründet, ist eine UNESCO-Stätte."
+			]
+		}
+	},
+	"plovdiv": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Пловдив",
+		"borders": [
+			"Gabrovo",
+			"Haskovo",
+			"Kardzhali",
+			"Lovech",
+			"Pazardzhik",
+			"Smolyan",
+			"Sofia Province",
+			"Stara Zagora"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Plovdiv",
+			"nameDe": "Plowdiw",
+			"nameIt": "Plovdiv",
+			"population": 340494
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The name is a Slavic wearing-down of Pulpudeva, the Thracian form of the Greek Philippopolis.",
+				"The Bachkovo Monastery was founded in 1083 by Gregory Pakourianos, a Georgian general in Byzantine service.",
+				"Vasil Levski, the hero of Bulgaria’s struggle for freedom, was born in Karlovo in 1837."
+			],
+			"it": [
+				"Il nome è la forma slava, consumata dal tempo, di Pulpudeva, il nome tracio della greca Filippopoli.",
+				"Il monastero di Bačkovo fu fondato nel 1083 da Gregorio Pakourianos, un generale georgiano al servizio di Bisanzio.",
+				"Vasil Levski, l’eroe della lotta bulgara per la libertà, nacque a Karlovo nel 1837."
+			],
+			"de": [
+				"Der Name ist eine slawische Abschleifung von Pulpudeva, der thrakischen Form des griechischen Philippopolis.",
+				"Das Batschkowo-Kloster wurde 1083 von Gregorios Pakurianos gegründet, einem georgischen General in byzantinischen Diensten.",
+				"Wassil Lewski, der Held von Bulgariens Freiheitskampf, wurde 1837 in Karlowo geboren."
+			]
+		}
+	},
+	"yambol": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Ямбол",
+		"borders": [
+			"Burgas",
+			"Haskovo",
+			"Sliven",
+			"Stara Zagora"
+		],
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"The name probably comes from Diampolis, as the Byzantines called the town.",
+				"Kabile, near Yambol, was a Thracian royal town before the Macedonians and then the Romans held it.",
+				"The town’s bezisten, a covered market of the 15th century, is one of the few left in Bulgaria."
+			],
+			"it": [
+				"Il nome viene probabilmente da Diampolis, come i Bizantini chiamavano la città.",
+				"Kabile, vicino a Jambol, fu una città regia tracia prima di passare ai Macedoni e poi ai Romani.",
+				"Il bezisten della città, un mercato coperto del Quattrocento, è uno dei pochi rimasti in Bulgaria."
+			],
+			"de": [
+				"Der Name kommt wahrscheinlich von Diampolis, wie die Byzantiner die Stadt nannten.",
+				"Kabile bei Jambol war eine thrakische Königsstadt, bevor die Makedonen und dann die Römer sie besaßen.",
+				"Der Bezistan der Stadt, ein überdachter Markt aus dem 15. Jahrhundert, ist einer der wenigen, die in Bulgarien erhalten sind."
+			]
+		}
+	},
+	"pazardzhik": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Пазарджик",
+		"borders": [
+			"Blagoevgrad",
+			"Plovdiv",
+			"Smolyan",
+			"Sofia Province"
+		],
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Pazardzhik Province is named after its seat, historically called Tatar Bazari.",
+				"At Batak in Pazardzhik Province, many civilians were killed during the suppression of the April Uprising in 1876.",
+				"The Panagyurishte gold treasure, discovered in Pazardzhik Province in 1949, consists of nine vessels from the fourth–third centuries BC."
+			],
+			"it": [
+				"La provincia di Pazardzhik prende il nome dal capoluogo, storicamente chiamato Tatar Bazari.",
+				"A Batak, nella provincia di Pazardzhik, molti civili furono uccisi durante la repressione della rivolta d’aprile del 1876.",
+				"Il tesoro d’oro di Panagyurishte, scoperto nella provincia di Pazardzhik nel 1949, comprende nove recipienti del IV–III secolo a.C."
+			],
+			"de": [
+				"Die Provinz Pazardzhik ist nach ihrem Verwaltungssitz benannt, der historisch Tatar Bazari hieß.",
+				"In Batak in der Provinz Pazardzhik wurden bei der Niederschlagung des Aprilaufstands von 1876 zahlreiche Zivilisten getötet.",
+				"Der 1949 in der Provinz Pazardzhik entdeckte Goldschatz von Panagyurishte besteht aus neun Gefäßen des 4.–3. Jahrhunderts v. Chr."
+			]
+		}
+	},
+	"haskovo": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Хасково",
+		"borders": [
+			"Kardzhali",
+			"Plovdiv",
+			"Stara Zagora",
+			"Yambol"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Khaskovo",
+			"nameDe": "Chaskowo",
+			"nameIt": "Haskovo",
+			"population": 79699
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From Turkish Hasköy, \"the crown’s village\".",
+				"A statue of the Virgin and Child on a hill above Haskovo, 32 m high, entered the Guinness book in 2005 as the tallest of its kind.",
+				"The Thracian tomb found at Alexandrovo in 2000 is painted with hunting scenes of the 4th century BC."
+			],
+			"it": [
+				"Dal turco Hasköy, \"il villaggio della corona\".",
+				"Una statua della Madonna col Bambino su una collina sopra Haskovo, alta 32 m, è entrata nel Guinness nel 2005 come la più alta del suo genere.",
+				"La tomba tracia scoperta ad Aleksandrovo nel 2000 è affrescata con scene di caccia del IV secolo a.C."
+			],
+			"de": [
+				"Vom türkischen Hasköy, „das Dorf der Krone“.",
+				"Eine 32 m hohe Statue der Jungfrau mit Kind auf einem Hügel über Haskovo kam 2005 als die höchste ihrer Art ins Guinness-Buch.",
+				"Das 2000 bei Alexandrowo gefundene thrakische Grab ist mit Jagdszenen aus dem 4. Jahrhundert v. Chr. bemalt."
+			]
+		}
+	},
+	"blagoevgrad": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Благоевград",
+		"borders": [
+			"Kyustendil",
+			"Pazardzhik",
+			"Smolyan",
+			"Sofia Province"
+		],
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Named in 1950 for Dimitar Blagoev, the founder of Bulgaria’s socialist party; the town had been Gorna Dzhumaya.",
+				"Melnik, with a couple of hundred people, is Bulgaria’s smallest town, set among pillars of eroded sandstone.",
+				"The Pirin National Park has been a UNESCO site since 1983."
+			],
+			"it": [
+				"Prende il nome, dal 1950, da Dimitar Blagoev, il fondatore del partito socialista bulgaro; prima la città si chiamava Gorna Džumaja.",
+				"Melnik, con un paio di centinaia di abitanti, è la città più piccola della Bulgaria, circondata da pinnacoli di arenaria erosa.",
+				"Il Parco nazionale del Pirin è un sito UNESCO dal 1983."
+			],
+			"de": [
+				"1950 nach Dimitar Blagoev benannt, dem Gründer der sozialistischen Partei Bulgariens; die Stadt hatte zuvor Gorna Dschumaja geheißen.",
+				"Melnik mit ein paar hundert Einwohnern ist Bulgariens kleinste Stadt, eingebettet zwischen Säulen aus erodiertem Sandstein.",
+				"Der Pirin-Nationalpark ist seit 1983 eine UNESCO-Stätte."
+			]
+		}
+	},
+	"smolyan": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Смолян",
+		"borders": [
+			"Blagoevgrad",
+			"Kardzhali",
+			"Pazardzhik",
+			"Plovdiv"
+		],
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for the Smolyani, a Slavic tribe that settled the Rhodopes in the early Middle Ages.",
+				"A Rhodope folk song sung by Valya Balkanska, from a village here, went into space in 1977 on the Voyager Golden Record.",
+				"At the Devil’s Throat cave, a river vanishes underground and falls in a waterfall inside the mountain."
+			],
+			"it": [
+				"Prende il nome dagli Smoljani, una tribù slava che si stabilì sui Rodopi nell’alto Medioevo.",
+				"Un canto popolare dei Rodopi interpretato da Valja Balkanska, nata in un villaggio della provincia, partì per lo spazio nel 1977 sul disco d’oro delle Voyager.",
+				"Nella grotta della Gola del Diavolo un fiume scompare sottoterra e precipita in una cascata dentro la montagna."
+			],
+			"de": [
+				"Benannt nach den Smoljanen, einem slawischen Stamm, der sich im frühen Mittelalter in den Rhodopen niederließ.",
+				"Ein Rhodopen-Volkslied, gesungen von Walja Balkanska aus einem Dorf hier, ging 1977 auf der Golden Record der Voyager ins All.",
+				"In der Höhle Teufelsschlund verschwindet ein Fluss unter der Erde und stürzt im Inneren des Berges als Wasserfall hinab."
+			]
+		}
+	},
+	"kardzhali": {
+		"kind": "region",
+		"type": "Province",
+		"localName": "Кърджалийска",
+		"borders": [
+			"Haskovo",
+			"Plovdiv",
+			"Smolyan"
+		],
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"By tradition named for Kırca Ali, an Ottoman commander who settled here.",
+				"Perperikon, a Thracian sanctuary and later a fortress city cut into a rocky hill, has been dug since 2000.",
+				"Most of its people are Turkish by ethnicity, the largest share of any province in Bulgaria."
+			],
+			"it": [
+				"Secondo la tradizione prende il nome da Kırca Ali, un comandante ottomano che si stabilì qui.",
+				"Perperikon, un santuario tracio e poi una città fortificata scavata in una collina rocciosa, è in corso di scavo dal 2000.",
+				"La maggior parte dei suoi abitanti è di etnia turca, la quota più alta fra le province bulgare."
+			],
+			"de": [
+				"Der Überlieferung nach nach Kırca Ali benannt, einem osmanischen Befehlshaber, der sich hier niederließ.",
+				"Perperikon, ein thrakisches Heiligtum und später eine in einen felsigen Hügel gehauene Festungsstadt, wird seit 2000 ausgegraben.",
+				"Die meisten seiner Einwohner sind ethnische Türken, der höchste Anteil aller Provinzen Bulgariens."
+			]
+		}
+	}
+}

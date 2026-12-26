@@ -1,0 +1,52 @@
+{
+	"_note": [
+		"Name-facts for Congo (Brazzaville) (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"brazzaville": {
+		"city": {
+			"en": [
+				"Its Basilica of Saint Anne, of 1949, is roofed in green tiles.",
+				"Kinshasa, across the Congo, is closer to it than any other two capitals in the world are to each other, apart from Rome and the Vatican.",
+				"Its Poto-Poto school of painting was founded in 1951."
+			],
+			"it": [
+				"La sua basilica di Sant’Anna, del 1949, ha il tetto di tegole verdi.",
+				"Kinshasa, al di là del Congo, le è più vicina di quanto lo siano tra loro qualsiasi altre due capitali, a parte Roma e il Vaticano.",
+				"La sua scuola di pittura di Poto-Poto fu fondata nel 1951."
+			],
+			"de": [
+				"Ihre Basilika Sainte-Anne von 1949 ist mit grünen Ziegeln gedeckt.",
+				"Kinshasa jenseits des Kongo ist ihr näher, als es zwei andere Hauptstädte der Welt einander sind, abgesehen von Rom und dem Vatikan.",
+				"Ihre Malerschule Poto-Poto wurde 1951 gegründet."
+			]
+		}
+	},
+	"pointe-noire": {
+		"city": {
+			"en": [
+				"Its name means black point, recalling dark rocks noticed by Portuguese navigators.",
+				"An earlier fishing village on the site was called Ndji-Ndji.",
+				"It became the ocean terminus of the Congo–Ocean Railway from Brazzaville."
+			],
+			"it": [
+				"Il suo nome significa punta nera e richiama le rocce scure notate dai navigatori portoghesi.",
+				"Un precedente villaggio di pescatori sul sito si chiamava Ndji-Ndji.",
+				"Divenne il capolinea oceanico della ferrovia Congo–Oceano proveniente da Brazzaville."
+			],
+			"de": [
+				"Ihr Name bedeutet Schwarze Spitze und erinnert an dunkle Felsen, die portugiesischen Seefahrern auffielen.",
+				"Ein früheres Fischerdorf an diesem Ort hieß Ndji-Ndji.",
+				"Sie wurde der Endpunkt der Kongo–Ozean-Bahn von Brazzaville am Meer."
+			]
+		}
+	},
+	"_sources": {
+		"pointe-noire": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Pointe-Noire"
+			]
+		}
+	}
+}

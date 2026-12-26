@@ -1,0 +1,443 @@
+{
+	"id": "netherlands-regions",
+	"name": "Netherlands — Provinces",
+	"country": "Netherlands",
+	"attribution": "Natural Earth (public domain), https://www.naturalearthdata.com",
+	"tiles": "tiles.pmtiles",
+	"targets": [
+		{
+			"id": "groningen",
+			"name": "Groningen",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				6.681850000000001,
+				53.150949999999995
+			],
+			"bbox": [
+				6.1691,
+				52.8413,
+				7.1946,
+				53.4606
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						6.3854,
+						53.3255
+					],
+					[
+						6.8961,
+						53.2946
+					],
+					[
+						7.174,
+						53.0373
+					]
+				],
+				"aspect": 1.85
+			}
+		},
+		{
+			"id": "friesland",
+			"name": "Friesland",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				5.8042,
+				53.11035
+			],
+			"bbox": [
+				5.1789,
+				52.7903,
+				6.4295,
+				53.4304
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						5.3733,
+						52.9751
+					],
+					[
+						5.7661,
+						53.1529
+					],
+					[
+						6.1588,
+						53.1042
+					]
+				],
+				"aspect": 0.94
+			}
+		},
+		{
+			"id": "drenthe",
+			"name": "Drenthe",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				6.600849999999999,
+				52.91205
+			],
+			"bbox": [
+				6.1295,
+				52.6196,
+				7.0722,
+				53.2045
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						6.2827,
+						52.8501
+					],
+					[
+						6.6292,
+						52.9441
+					],
+					[
+						6.9756,
+						52.8375
+					]
+				],
+				"aspect": 0.99
+			}
+		},
+		{
+			"id": "noord-holland",
+			"name": "Noord-Holland",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				4.9392,
+				52.6779
+			],
+			"bbox": [
+				4.5081,
+				52.1681,
+				5.3703,
+				53.1877
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						4.8045,
+						52.2812
+					],
+					[
+						4.8931,
+						52.5868
+					],
+					[
+						5.0572,
+						52.881
+					]
+				],
+				"aspect": 1.79
+			}
+		},
+		{
+			"id": "flevoland",
+			"name": "Flevoland",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				5.51085,
+				52.553200000000004
+			],
+			"bbox": [
+				5.0952,
+				52.2677,
+				5.9265,
+				52.8387
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						5.2272,
+						52.4718
+					],
+					[
+						5.5117,
+						52.5458
+					],
+					[
+						5.7963,
+						52.6293
+					]
+				],
+				"aspect": 0.78
+			}
+		},
+		{
+			"id": "overijssel",
+			"name": "Overijssel",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				6.4167,
+				52.4811
+			],
+			"bbox": [
+				5.7852,
+				52.1088,
+				7.0482,
+				52.8534
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						6.0017,
+						52.7182
+					],
+					[
+						6.3264,
+						52.4166
+					],
+					[
+						6.8608,
+						52.2589
+					]
+				],
+				"aspect": 2.23
+			}
+		},
+		{
+			"id": "gelderland",
+			"name": "Gelderland",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				5.90665,
+				52.128299999999996
+			],
+			"bbox": [
+				5.0093,
+				51.7348,
+				6.804,
+				52.5218
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						5.6113,
+						52.0812
+					],
+					[
+						6.1015,
+						52.1917
+					],
+					[
+						6.5916,
+						52.0132
+					]
+				],
+				"aspect": 1.46
+			}
+		},
+		{
+			"id": "utrecht",
+			"name": "Utrecht",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				5.1663499999999996,
+				52.1122
+			],
+			"bbox": [
+				4.7679,
+				51.9412,
+				5.5648,
+				52.2832
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						4.8725,
+						52.1067
+					],
+					[
+						5.1663,
+						52.116
+					],
+					[
+						5.4602,
+						52.0968
+					]
+				],
+				"aspect": 1.28
+			}
+		},
+		{
+			"id": "zuid-holland",
+			"name": "Zuid-Holland",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				4.596299999999999,
+				51.98715
+			],
+			"bbox": [
+				4.01,
+				51.6379,
+				5.1826,
+				52.3364
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						4.112,
+						51.8293
+					],
+					[
+						4.4325,
+						52.0056
+					],
+					[
+						4.753,
+						51.9922
+					]
+				],
+				"aspect": 0.8
+			}
+		},
+		{
+			"id": "noord-brabant",
+			"name": "Noord-Brabant",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				5.117699999999999,
+				51.521
+			],
+			"bbox": [
+				4.1861,
+				51.2168,
+				6.0493,
+				51.8252
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						4.3693,
+						51.5816
+					],
+					[
+						5.0604,
+						51.6004
+					],
+					[
+						5.7437,
+						51.5159
+					]
+				],
+				"aspect": 2.19
+			}
+		},
+		{
+			"id": "zeeland",
+			"name": "Zeeland",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				3.8152500000000003,
+				51.473749999999995
+			],
+			"bbox": [
+				3.3494,
+				51.2063,
+				4.2811,
+				51.7412
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						3.4102,
+						51.3351
+					],
+					[
+						3.7473,
+						51.298
+					],
+					[
+						4.0887,
+						51.3109
+					]
+				],
+				"aspect": 3.34
+			}
+		},
+		{
+			"id": "limburg",
+			"name": "Limburg",
+			"type": "province",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				5.87235,
+				51.25345
+			],
+			"bbox": [
+				5.5514,
+				50.7475,
+				6.1933,
+				51.7594
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						5.8565,
+						50.8134
+					],
+					[
+						5.834,
+						51.1634
+					],
+					[
+						6.0229,
+						51.4906
+					]
+				],
+				"aspect": 3.23
+			}
+		}
+	],
+	"tourOrder": [
+		"groningen",
+		"friesland",
+		"drenthe",
+		"noord-holland",
+		"flevoland",
+		"overijssel",
+		"gelderland",
+		"utrecht",
+		"zuid-holland",
+		"noord-brabant",
+		"zeeland",
+		"limburg"
+	]
+}

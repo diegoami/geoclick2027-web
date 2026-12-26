@@ -1,0 +1,52 @@
+{
+	"_note": [
+		"Name-facts for Madagascar (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"antananarivo": {
+		"city": {
+			"en": [
+				"\"City of the thousand\", for the thousand soldiers said to have guarded it.",
+				"The Rova, the palace of its kings and queens, stands on its highest hill.",
+				"It spreads over twelve hills that the Merina held sacred."
+			],
+			"it": [
+				"\"Città dei mille\", per i mille soldati che si dice la difendessero.",
+				"Il Rova, il palazzo dei suoi re e delle sue regine, sorge sulla collina più alta.",
+				"Si estende su dodici colline che i merina consideravano sacre."
+			],
+			"de": [
+				"„Stadt der Tausend“, nach den tausend Soldaten, die sie bewacht haben sollen.",
+				"Der Rova, der Palast ihrer Könige und Königinnen, steht auf ihrem höchsten Hügel.",
+				"Sie breitet sich über zwölf Hügel aus, die die Merina für heilig hielten."
+			]
+		}
+	},
+	"antsirabe": {
+		"city": {
+			"en": [
+				"Its Malagasy name means the place of much salt.",
+				"Its thermal springs earned it the nickname Malagasy Vichy.",
+				"Pulled rickshaws, locally called pousse-pousses, are a familiar part of the city."
+			],
+			"it": [
+				"Il suo nome malgascio significa il luogo di molto sale.",
+				"Le sue sorgenti termali le valsero il soprannome di Vichy malgascia.",
+				"I risciò a trazione umana, chiamati localmente pousse-pousses, fanno parte del paesaggio urbano."
+			],
+			"de": [
+				"Ihr madagassischer Name bedeutet Ort mit viel Salz.",
+				"Ihre Thermalquellen brachten ihr den Beinamen madagassisches Vichy ein.",
+				"Von Menschen gezogene Rikschas, vor Ort pousse-pousses genannt, gehören zum Stadtbild."
+			]
+		}
+	},
+	"_sources": {
+		"antsirabe": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Antsirabe"
+			]
+		}
+	}
+}

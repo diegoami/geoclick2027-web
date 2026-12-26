@@ -1,0 +1,931 @@
+{
+	"tumbes": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Piura"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tumbes",
+			"nameDe": "Tumbes",
+			"nameIt": "Tumbes",
+			"population": 109223
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"Its mangrove swamps, protected as a national sanctuary, are the only large ones in Peru.",
+				"At Zorritos, in 1863, one of the first oil wells in South America was drilled."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Le sue mangrovie, protette come santuario nazionale, sono le uniche estese del Perù.",
+				"A Zorritos, nel 1863, fu scavato uno dei primi pozzi di petrolio del Sud America."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, deren Name ungewissen Ursprungs ist.",
+				"Ihre Mangrovensümpfe stehen als nationales Schutzgebiet unter Schutz und sind die einzigen großen in Peru.",
+				"In Zorritos wurde 1863 eine der ersten Ölquellen Südamerikas gebohrt."
+			]
+		}
+	},
+	"loreto": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Amazonas",
+			"Huánuco",
+			"San Martín",
+			"Ucayali"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Iquitos",
+			"nameDe": "Iquitos",
+			"nameIt": "Iquitos",
+			"population": 458729
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Probably named for Our Lady of Loreto, the Italian shrine, through a mission of the same name.",
+				"The largest region of Peru, close to a third of the country, almost all of it rainforest.",
+				"The Amazon takes its name here, where the Marañón and the Ucayali meet."
+			],
+			"it": [
+				"Probabilmente prende il nome dalla Madonna di Loreto, il santuario italiano, attraverso una missione omonima.",
+				"La regione più vasta del Perù, quasi un terzo del paese, e quasi tutta foresta pluviale.",
+				"Il Rio delle Amazzoni prende il suo nome qui, dove si incontrano il Marañón e l’Ucayali."
+			],
+			"de": [
+				"Wahrscheinlich nach Unserer Lieben Frau von Loreto benannt, dem italienischen Wallfahrtsort, über eine gleichnamige Mission.",
+				"Die größte Region Perus, fast ein Drittel des Landes, fast ausschließlich Regenwald.",
+				"Der Amazonas erhält hier seinen Namen, wo Marañón und Ucayali zusammenfließen."
+			]
+		}
+	},
+	"amazonas": {
+		"kind": "region",
+		"borders": [
+			"Cajamarca",
+			"La Libertad",
+			"Loreto",
+			"San Martín"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Leticia",
+			"nameDe": "Leticia",
+			"nameIt": "Leticia",
+			"population": 59575
+		},
+		"peak": {
+			"name": "Cerro Maine Hanari",
+			"elevation": 860
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for the Amazon, which the Spaniard Orellana named after the women warriors of Greek myth, whom he claimed to have fought.",
+				"Kuélap, a fortress of the Chachapoya people on a ridge, has walls up to 19 m high.",
+				"Gocta, one of the tallest waterfalls in the world at about 770 m, was little known outside its valley until 2006."
+			],
+			"it": [
+				"Prende il nome dal Rio delle Amazzoni, che lo spagnolo Orellana chiamò così per le donne guerriere del mito greco, che disse di aver combattuto.",
+				"Kuélap, una fortezza del popolo Chachapoya su un crinale, ha mura alte fino a 19 m.",
+				"Gocta, una delle cascate più alte del mondo con circa 770 m, era poco conosciuta fuori dalla sua valle fino al 2006."
+			],
+			"de": [
+				"Nach dem Amazonas benannt, den der Spanier Orellana nach den Kriegerinnen der griechischen Sage benannte, gegen die er gekämpft zu haben behauptete.",
+				"Kuélap, eine Festung der Chachapoya auf einem Bergrücken, hat bis zu 19 m hohe Mauern.",
+				"Gocta, mit etwa 770 m einer der höchsten Wasserfälle der Welt, war außerhalb seines Tals bis 2006 kaum bekannt."
+			]
+		}
+	},
+	"piura": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Cajamarca",
+			"Lambayeque",
+			"Tumbes"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Piura",
+			"nameDe": "Piura",
+			"nameIt": "Piura",
+			"population": 396932
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Piura’s northern coast includes the beaches of Máncora, Cabo Blanco and El Ñuro.",
+				"Catacaos is one of the region’s craft centres, with workshops and shops along Calle Comercio.",
+				"The region’s archaeological heritage includes Aypate, an Inca complex in the highlands of Ayabaca."
+			],
+			"it": [
+				"La costa settentrionale di Piura comprende le spiagge di Máncora, Cabo Blanco ed El Ñuro.",
+				"Catacaos è uno dei centri artigianali della regione, con botteghe e negozi lungo Calle Comercio.",
+				"Il patrimonio archeologico regionale comprende Aypate, un complesso inca sugli altopiani di Ayabaca."
+			],
+			"de": [
+				"Zu Piuras Nordküste gehören die Strände von Máncora, Cabo Blanco und El Ñuro.",
+				"Catacaos ist eines der Handwerkszentren der Region mit Werkstätten und Geschäften entlang der Calle Comercio.",
+				"Zum archäologischen Erbe der Region gehört Aypate, eine Inka-Anlage im Hochland von Ayabaca."
+			]
+		}
+	},
+	"cajamarca": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Amazonas",
+			"La Libertad",
+			"Lambayeque",
+			"Piura"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Cajamarca",
+			"nameDe": "Cajamarca",
+			"nameIt": "Cajamarca",
+			"population": 142665
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Cumbe Mayo in Cajamarca preserves a pre-Inca aqueduct cut through a landscape of rock formations.",
+				"The Ventanillas de Otuzco are funerary niches carved into volcanic rock.",
+				"The region’s Kuntur Wasi archaeological site preserves evidence of ceremonial architecture and ancient goldworking."
+			],
+			"it": [
+				"Cumbe Mayo, nella regione di Cajamarca, conserva un acquedotto preincaico in un paesaggio di formazioni rocciose.",
+				"Le Ventanillas de Otuzco sono nicchie funerarie scavate nella roccia vulcanica.",
+				"Il sito archeologico regionale di Kuntur Wasi conserva testimonianze di architettura cerimoniale e antica oreficeria."
+			],
+			"de": [
+				"Cumbe Mayo in Cajamarca bewahrt ein vorinkaisches Aquädukt in einer Landschaft markanter Felsformationen.",
+				"Die Ventanillas de Otuzco sind in Vulkangestein gehauene Grabnischen.",
+				"Die archäologische Stätte Kuntur Wasi in der Region bewahrt Zeugnisse von Zeremonialarchitektur und alter Goldschmiedekunst."
+			]
+		}
+	},
+	"lambayeque": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Cajamarca",
+			"La Libertad",
+			"Piura"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Chiclayo",
+			"nameDe": "Chiclayo",
+			"nameIt": "Chiclayo",
+			"population": 596792
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for its town; legend tells of Naylamp, a lord who came by sea with a fleet of rafts and founded a dynasty.",
+				"The tomb of the Lord of Sipán, a Moche ruler buried with gold and silver, was found intact in 1987.",
+				"At Túcume, some 26 adobe pyramids rise from the plain."
+			],
+			"it": [
+				"Prende il nome dalla sua città; la leggenda narra di Naylamp, un signore giunto dal mare con una flotta di zattere che fondò una dinastia.",
+				"La tomba del Signore di Sipán, un sovrano moche sepolto con oro e argento, fu trovata intatta nel 1987.",
+				"A Túcume circa 26 piramidi di mattoni crudi si alzano dalla pianura."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt; die Legende erzählt von Naylamp, einem Herrn, der mit einer Flotte von Flößen über das Meer kam und eine Dynastie gründete.",
+				"Das Grab des Herrn von Sipán, eines Moche-Herrschers, der mit Gold und Silber bestattet wurde, wurde 1987 unversehrt gefunden.",
+				"In Túcume erheben sich etwa 26 Lehmpyramiden aus der Ebene."
+			]
+		}
+	},
+	"san-martin": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Amazonas",
+			"Huánuco",
+			"La Libertad",
+			"Loreto"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Moyobamba",
+			"nameDe": "Moyobamba",
+			"nameIt": "Moyobamba",
+			"population": 47734
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Moyobamba, the capital of San Martín, is known for its orchid nurseries.",
+				"Río Abiseo National Park is a UNESCO World Heritage site combining cloud forests with archaeological remains.",
+				"The pottery traditions of Chazuta form part of Peru’s recognised cultural heritage."
+			],
+			"it": [
+				"Moyobamba, capoluogo di San Martín, è nota per i suoi vivai di orchidee.",
+				"Il Parco nazionale del Río Abiseo è un sito del Patrimonio mondiale UNESCO che unisce foreste nebulose e resti archeologici.",
+				"Le tradizioni ceramiche di Chazuta fanno parte del patrimonio culturale riconosciuto del Perù."
+			],
+			"de": [
+				"Moyobamba, die Hauptstadt von San Martín, ist für ihre Orchideengärtnereien bekannt.",
+				"Der Nationalpark Río Abiseo ist UNESCO-Welterbe und vereint Nebelwälder mit archäologischen Überresten.",
+				"Die Töpfertraditionen von Chazuta gehören zum anerkannten Kulturerbe Perus."
+			]
+		}
+	},
+	"la-libertad": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Amazonas",
+			"Áncash",
+			"Cajamarca",
+			"Huánuco",
+			"Lambayeque",
+			"San Martín"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Trujillo",
+			"nameDe": "Trujillo",
+			"nameIt": "Trujillo",
+			"population": 765171
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Freedom\": Trujillo declared its independence from Spain in December 1820, the first city in Peru to do so.",
+				"Chan Chan, the capital of the Chimú, is the largest adobe city in the Americas and a UNESCO site.",
+				"The Moche built the Huacas of the Sun and the Moon, two great adobe temples, before AD 800."
+			],
+			"it": [
+				"\"La libertà\": Trujillo dichiarò l’indipendenza dalla Spagna nel dicembre 1820, la prima città del Perù a farlo.",
+				"Chan Chan, la capitale dei Chimú, è la più grande città di mattoni crudi delle Americhe e un sito UNESCO.",
+				"I Moche costruirono le Huacas del Sole e della Luna, due grandi templi di mattoni crudi, prima dell’800 d.C."
+			],
+			"de": [
+				"„Freiheit“: Trujillo erklärte im Dezember 1820 seine Unabhängigkeit von Spanien, als erste Stadt Perus.",
+				"Chan Chan, die Hauptstadt der Chimú, ist die größte Lehmziegelstadt Amerikas und ein UNESCO-Welterbe.",
+				"Die Moche bauten vor dem Jahr 800 die Huacas del Sol und de la Luna, zwei große Lehmziegeltempel."
+			]
+		}
+	},
+	"ucayali": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Cusco",
+			"Huánuco",
+			"Junín",
+			"Loreto",
+			"Madre de Dios",
+			"Pasco"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Pucallpa",
+			"nameDe": "Pucallpa",
+			"nameIt": "Pucallpa",
+			"population": 310750
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Ucayali was created as a separate department in 1980 after campaigns for regional autonomy.",
+				"The Shipibo-Konibo people are known for geometric kené designs on textiles and pottery.",
+				"The regional capital, Pucallpa, stands in the Amazonian lowlands beside the Ucayali River."
+			],
+			"it": [
+				"Ucayali fu istituito come dipartimento separato nel 1980 dopo campagne per l’autonomia regionale.",
+				"Il popolo shipibo-konibo è noto per i motivi geometrici kené su tessuti e ceramiche.",
+				"Il capoluogo regionale, Pucallpa, sorge nelle pianure amazzoniche accanto al fiume Ucayali."
+			],
+			"de": [
+				"Ucayali wurde 1980 nach Kampagnen für regionale Eigenständigkeit als eigener Verwaltungsbezirk geschaffen.",
+				"Die Shipibo-Konibo sind für geometrische Kené-Muster auf Textilien und Keramik bekannt.",
+				"Die Regionalhauptstadt Pucallpa liegt im Amazonastiefland am Fluss Ucayali."
+			]
+		}
+	},
+	"ancash": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Huánuco",
+			"La Libertad",
+			"Lima Provincias"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Chimbote",
+			"nameDe": "Chimbote",
+			"nameIt": "Chimbote",
+			"population": 349846
+		},
+		"peak": {
+			"name": "Nevado Huascarán",
+			"elevation": 6768
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Probably from Quechua anqash, \"blue\".",
+				"In the earthquake of 1970, an avalanche off Huascarán buried the town of Yungay.",
+				"Chavín de Huántar, a temple begun around 900 BC with a maze of stone galleries, is a UNESCO site."
+			],
+			"it": [
+				"Probabilmente dal quechua anqash, \"azzurro\".",
+				"Nel terremoto del 1970 una valanga staccatasi dall’Huascarán seppellì la città di Yungay.",
+				"Chavín de Huántar, un tempio iniziato intorno al 900 a.C. con un labirinto di gallerie di pietra, è un sito UNESCO."
+			],
+			"de": [
+				"Wahrscheinlich vom Quechua anqash, „blau“.",
+				"Beim Erdbeben von 1970 begrub eine Lawine vom Huascarán die Stadt Yungay.",
+				"Chavín de Huántar, ein um 900 v. Chr. begonnener Tempel mit einem Labyrinth aus Steingängen, ist ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"huanuco": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Áncash",
+			"La Libertad",
+			"Lima Provincias",
+			"Loreto",
+			"Pasco",
+			"San Martín",
+			"Ucayali"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Huánuco",
+			"nameDe": "Huánuco",
+			"nameIt": "Huánuco",
+			"population": 158145
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Kotosh near Huánuco preserves the Temple of the Crossed Hands, with clay reliefs of paired hands.",
+				"Huánuco Pampa was an Inca administrative centre with hundreds of storage buildings called colcas.",
+				"Tingo María National Park shelters oilbirds in the Cueva de las Lechuzas, despite the cave’s name meaning Cave of the Owls."
+			],
+			"it": [
+				"Kotosh, vicino a Huánuco, conserva il Tempio delle mani incrociate, con rilievi in argilla di coppie di mani.",
+				"Huánuco Pampa era un centro amministrativo inca con centinaia di magazzini chiamati colcas.",
+				"Il Parco nazionale di Tingo María ospita guaciari nella Cueva de las Lechuzas, benché il nome significhi Grotta dei gufi."
+			],
+			"de": [
+				"Kotosh bei Huánuco bewahrt den Tempel der gekreuzten Hände mit Lehmreliefs paariger Hände.",
+				"Huánuco Pampa war ein Verwaltungszentrum der Inka mit Hunderten von Speicherbauten, den Colcas.",
+				"Im Nationalpark Tingo María leben Fettschwalme in der Cueva de las Lechuzas, obwohl der Höhlenname Höhle der Eulen bedeutet."
+			]
+		}
+	},
+	"pasco": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Huánuco",
+			"Junín",
+			"Lima Provincias",
+			"Ucayali"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Cerro de Pasco",
+			"nameDe": "Cerro de Pasco",
+			"nameIt": "Cerro de Pasco",
+			"population": 137232
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Pozuzo in Pasco was settled by Austrian and German immigrants in 1859.",
+				"Huayllay National Sanctuary protects a stone forest of weathered rock formations, many resembling animals.",
+				"Pasco extends from high Andean landscapes into the forests around Oxapampa and Pozuzo."
+			],
+			"it": [
+				"Pozuzo, nella regione di Pasco, fu colonizzata da immigrati austriaci e tedeschi nel 1859.",
+				"Il Santuario nazionale di Huayllay protegge una foresta di formazioni rocciose erose, molte simili ad animali.",
+				"Pasco si estende dai paesaggi delle alte Ande alle foreste intorno a Oxapampa e Pozuzo."
+			],
+			"de": [
+				"Pozuzo in Pasco wurde 1859 von österreichischen und deutschen Einwanderern besiedelt.",
+				"Das nationale Schutzgebiet Huayllay schützt einen Steinwald verwitterter Felsformationen, von denen viele Tieren ähneln.",
+				"Pasco reicht von den Landschaften der Hochanden bis zu den Wäldern um Oxapampa und Pozuzo."
+			]
+		}
+	},
+	"madre-de-dios": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Cusco",
+			"Puno",
+			"Ucayali"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Puerto Maldonado",
+			"nameDe": "Puerto Maldonado",
+			"nameIt": "Puerto Maldonado",
+			"population": 67155
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Named for its river, the \"Mother of God\".",
+				"Part of the Manu National Park, one of the richest places on earth for plant and animal species, is here.",
+				"Illegal gold mining has cleared large stretches of its rainforest."
+			],
+			"it": [
+				"Prende il nome dal suo fiume, la \"Madre di Dio\".",
+				"Qui si trova parte del Parco nazionale del Manu, uno dei luoghi più ricchi al mondo di specie animali e vegetali.",
+				"L’estrazione illegale dell’oro ha distrutto ampi tratti della sua foresta pluviale."
+			],
+			"de": [
+				"Nach ihrem Fluss benannt, der „Mutter Gottes“.",
+				"Hier liegt ein Teil des Manú-Nationalparks, eines der artenreichsten Orte der Erde an Pflanzen und Tieren.",
+				"Illegaler Goldabbau hat weite Flächen ihres Regenwaldes gerodet."
+			]
+		}
+	},
+	"junin": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Ayacucho",
+			"Cusco",
+			"Huancavelica",
+			"Lima Provincias",
+			"Pasco",
+			"Ucayali"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Huancayo",
+			"nameDe": "Huancayo",
+			"nameIt": "Huancayo",
+			"population": 412733
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Named after the battle of Junín of 1824, fought beside the lake of the same name.",
+				"It was a cavalry battle of lances and sabres, said to have been fought without a shot.",
+				"The Central Railway from Lima climbs to about 4,800 m on its way here, one of the highest lines in the world."
+			],
+			"it": [
+				"Prende il nome dalla battaglia di Junín del 1824, combattuta presso il lago omonimo.",
+				"La battaglia fu combattuta dalla cavalleria con lance e sciabole, e si dice senza sparare un colpo.",
+				"La Ferrovia centrale da Lima sale fino a circa 4.800 m per arrivare qui, una delle linee più alte del mondo."
+			],
+			"de": [
+				"Nach der Schlacht von Junín 1824 benannt, die neben dem gleichnamigen See ausgetragen wurde.",
+				"Es war eine Reiterschlacht mit Lanzen und Säbeln, die angeblich ohne einen Schuss geschlagen wurde.",
+				"Die Zentralbahn von Lima steigt auf dem Weg hierher auf etwa 4.800 m an, eine der höchsten Strecken der Welt."
+			]
+		}
+	},
+	"lima-provincias": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Áncash",
+			"Huancavelica",
+			"Huánuco",
+			"Ica",
+			"Junín",
+			"Lima Metropolitana",
+			"Pasco"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Huaura",
+			"nameDe": "Huaura",
+			"nameIt": "Huaura",
+			"population": 40400
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Lima Provincias covers nine provinces outside metropolitan Lima’s separate administration.",
+				"Its regional government is based in Huacho, rather than the national capital.",
+				"Caral in the Supe Valley preserves ancient pyramids and sunken circular plazas at a UNESCO World Heritage site."
+			],
+			"it": [
+				"Lima Provincias comprende nove province esterne all’amministrazione separata di Lima metropolitana.",
+				"Il suo governo regionale ha sede a Huacho, anziché nella capitale nazionale.",
+				"Caral, nella valle del Supe, conserva antiche piramidi e piazze circolari infossate in un sito del Patrimonio mondiale UNESCO."
+			],
+			"de": [
+				"Lima Provincias umfasst neun Provinzen außerhalb der gesonderten Verwaltung von Lima Metropolitana.",
+				"Die Regionalregierung hat ihren Sitz in Huacho statt in der Landeshauptstadt.",
+				"Caral im Supe-Tal bewahrt alte Pyramiden und eingetiefte Rundplätze an einer UNESCO-Welterbestätte."
+			]
+		}
+	},
+	"lima-metropolitana": {
+		"kind": "region",
+		"type": "Captial District",
+		"borders": [
+			"Callao",
+			"Lima Provincias"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Lima",
+			"nameDe": "Lima",
+			"nameIt": "Lima",
+			"population": 8012000
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The capital, whose name comes from the river Rímac, Quechua for \"the one who speaks\", perhaps for an oracle on its banks.",
+				"About a third of all Peruvians live here.",
+				"Pachacamac, a temple city whose oracle drew pilgrims for over a thousand years before the Inca, is within its bounds."
+			],
+			"it": [
+				"La capitale, il cui nome viene dal fiume Rímac, in quechua \"colui che parla\", forse per un oracolo sulle sue rive.",
+				"Qui vive circa un terzo di tutti i peruviani.",
+				"Pachacamac, una città tempio il cui oracolo attirò pellegrini per oltre mille anni prima degli Inca, si trova entro i suoi confini."
+			],
+			"de": [
+				"Die Hauptstadt, deren Name vom Fluss Rímac stammt, Quechua für „der Sprechende“, vielleicht nach einem Orakel an seinen Ufern.",
+				"Etwa ein Drittel aller Peruaner lebt hier.",
+				"Pachacámac, eine Tempelstadt, deren Orakel schon vor den Inka über tausend Jahre lang Pilger anzog, liegt innerhalb ihrer Grenzen."
+			]
+		}
+	},
+	"callao": {
+		"kind": "region",
+		"type": "Departamento",
+		"borders": [
+			"Lima Metropolitana"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Callao",
+			"nameDe": "Callao",
+			"nameIt": "Callao",
+			"population": 876877
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Callao received its title of Constitutional Province by a law of 22 April 1857.",
+				"The region includes offshore islands such as San Lorenzo, Cavinzas and the Palomino islets.",
+				"Its protected Cavinzas and Palomino islands shelter sea lions and Humboldt penguins."
+			],
+			"it": [
+				"Il Callao ricevette il titolo di Provincia costituzionale con una legge del 22 aprile 1857.",
+				"La regione comprende isole al largo della costa come San Lorenzo, Cavinzas e gli isolotti Palomino.",
+				"Le sue isole protette Cavinzas e Palomino ospitano leoni marini e pinguini di Humboldt."
+			],
+			"de": [
+				"Callao erhielt den Titel Verfassungsprovinz durch ein Gesetz vom 22. April 1857.",
+				"Zur Region gehören vorgelagerte Inseln wie San Lorenzo, Cavinzas und die Palomino-Eilande.",
+				"Die geschützten Inseln Cavinzas und Palomino beherbergen Seelöwen und Humboldt-Pinguine."
+			]
+		}
+	},
+	"huancavelica": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Ayacucho",
+			"Ica",
+			"Junín",
+			"Lima Provincias"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Huancavelica",
+			"nameDe": "Huancavelica",
+			"nameIt": "Huancavelica",
+			"population": 44388
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"The Santa Bárbara mine in Huancavelica supplied mercury essential to colonial silver production.",
+				"Huancavelica is one of the Andean regions associated with the acrobatic Scissors Dance.",
+				"The regional capital was founded in 1572 as Villa Rica de Oropesa because of the importance of its mercury deposits."
+			],
+			"it": [
+				"La miniera di Santa Bárbara, nella regione di Huancavelica, forniva mercurio essenziale alla produzione coloniale d’argento.",
+				"Huancavelica è una delle regioni andine legate all’acrobatica Danza delle forbici.",
+				"Il capoluogo regionale fu fondato nel 1572 come Villa Rica de Oropesa per l’importanza dei suoi giacimenti di mercurio."
+			],
+			"de": [
+				"Die Mine Santa Bárbara in Huancavelica lieferte Quecksilber, das für die koloniale Silbergewinnung unerlässlich war.",
+				"Huancavelica gehört zu den Andenregionen, die mit dem akrobatischen Scherentanz verbunden sind.",
+				"Die Regionalhauptstadt wurde 1572 wegen ihrer bedeutenden Quecksilbervorkommen als Villa Rica de Oropesa gegründet."
+			]
+		}
+	},
+	"cusco": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Apurímac",
+			"Arequipa",
+			"Ayacucho",
+			"Junín",
+			"Madre de Dios",
+			"Puno",
+			"Ucayali"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Cusco",
+			"nameDe": "Cusco",
+			"nameIt": "Cusco",
+			"population": 361182
+		},
+		"peak": {
+			"name": "Nevado Auzangate",
+			"elevation": 6372
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Named for its city, the capital of the Inca.",
+				"Machu Picchu, an Inca estate on a mountain ridge, became known to the wider world through Hiram Bingham in 1911.",
+				"Ollantaytambo is still lived in on its Inca street plan."
+			],
+			"it": [
+				"Prende il nome dalla sua città, la capitale degli Inca.",
+				"Machu Picchu, una tenuta inca su un crinale di montagna, fu fatta conoscere al resto del mondo da Hiram Bingham nel 1911.",
+				"Ollantaytambo è ancora abitata secondo la sua pianta urbana inca."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, der Hauptstadt der Inka.",
+				"Machu Picchu, ein Inka-Landgut auf einem Bergrücken, wurde 1911 durch Hiram Bingham weltweit bekannt.",
+				"Ollantaytambo ist bis heute auf seinem inkaischen Stadtgrundriss bewohnt."
+			]
+		}
+	},
+	"ayacucho": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Apurímac",
+			"Arequipa",
+			"Cusco",
+			"Huancavelica",
+			"Ica",
+			"Junín"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ayacucho",
+			"nameDe": "Ayacucho",
+			"nameIt": "Ayacucho",
+			"population": 166314
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Usually read as Quechua for \"corner of the dead\"; the city was called Huamanga until 1825.",
+				"The battle of Ayacucho, in 1824, ended Spanish rule in South America.",
+				"The Shining Path began its armed campaign here in 1980."
+			],
+			"it": [
+				"Interpretato di solito come \"angolo dei morti\" in quechua; la città si chiamò Huamanga fino al 1825.",
+				"La battaglia di Ayacucho, nel 1824, mise fine al dominio spagnolo in Sud America.",
+				"Sendero Luminoso cominciò qui la sua lotta armata nel 1980."
+			],
+			"de": [
+				"Meist als Quechua für „Ecke der Toten“ gedeutet; die Stadt hieß bis 1825 Huamanga.",
+				"Die Schlacht von Ayacucho 1824 beendete die spanische Herrschaft in Südamerika.",
+				"Der Leuchtende Pfad begann hier 1980 seinen bewaffneten Kampf."
+			]
+		}
+	},
+	"apurimac": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Arequipa",
+			"Ayacucho",
+			"Cusco"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Abancay",
+			"nameDe": "Abancay",
+			"nameIt": "Abancay",
+			"population": 55111
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for the river Apurímac, often read as Quechua for \"the great speaker\".",
+				"The Apurímac was long held to carry the most distant source of the Amazon; a study of 2014 put it on the Mantaro instead.",
+				"Choquequirao, an Inca site on a mountain spur, can still only be reached on foot."
+			],
+			"it": [
+				"Prende il nome dal fiume Apurímac, spesso interpretato come \"il grande oratore\" in quechua.",
+				"A lungo si è ritenuto che l’Apurímac portasse le acque della sorgente più lontana del Rio delle Amazzoni; uno studio del 2014 l’ha collocata invece sul Mantaro.",
+				"Choquequirao, un sito inca su uno sperone di montagna, si raggiunge ancora solo a piedi."
+			],
+			"de": [
+				"Nach dem Fluss Apurímac benannt, oft als Quechua für „der große Sprecher“ gedeutet.",
+				"Dem Apurímac wurde lange die am weitesten entfernte Quelle des Amazonas zugeschrieben; eine Studie von 2014 verortete sie stattdessen am Mantaro.",
+				"Choquequirao, eine Inkastätte auf einem Bergsporn, ist noch immer nur zu Fuß erreichbar."
+			]
+		}
+	},
+	"ica": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Arequipa",
+			"Ayacucho",
+			"Huancavelica",
+			"Lima Provincias"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Ica",
+			"nameDe": "Ica",
+			"nameIt": "Ica",
+			"population": 279420
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"The Nazca Lines, figures scratched into the desert and best seen from the air, are a UNESCO site.",
+				"Pisco, the grape brandy, takes its name from the port of Pisco here."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Le linee di Nazca, figure tracciate nel deserto e visibili al meglio dall’alto, sono un sito UNESCO.",
+				"Il pisco, l’acquavite d’uva, prende il nome dal porto di Pisco."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, deren Name ungewissen Ursprungs ist.",
+				"Die Nazca-Linien, in die Wüste gescharrte Figuren, am besten aus der Luft zu sehen, sind ein UNESCO-Welterbe.",
+				"Pisco, der Traubenbrand, trägt den Namen des Hafens Pisco in dieser Region."
+			]
+		}
+	},
+	"puno": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Arequipa",
+			"Cusco",
+			"Madre de Dios",
+			"Moquegua",
+			"Tacna"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Juliaca",
+			"nameDe": "Juliaca",
+			"nameIt": "Juliaca",
+			"population": 245675
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Named for its town, a name of uncertain origin.",
+				"Lake Titicaca, about 3,800 m up, is often called the highest navigable lake in the world.",
+				"The Uros live on floating islands they build from totora reeds."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"Il lago Titicaca, a circa 3.800 m di quota, è spesso chiamato il lago navigabile più alto del mondo.",
+				"Gli Uros vivono su isole galleggianti che costruiscono con le canne di totora."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, deren Name ungewissen Ursprungs ist.",
+				"Der Titicacasee auf etwa 3.800 m Höhe wird oft der höchstgelegene schiffbare See der Welt genannt.",
+				"Die Uros leben auf schwimmenden Inseln, die sie aus Totora-Schilf bauen."
+			]
+		}
+	},
+	"arequipa": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Apurímac",
+			"Ayacucho",
+			"Cusco",
+			"Ica",
+			"Moquegua",
+			"Puno"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Arequipa",
+			"nameDe": "Arequipa",
+			"nameIt": "Arequipa",
+			"population": 815000
+		},
+		"peak": {
+			"name": "Nevado Coropuna",
+			"elevation": 6425
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"The origin of the name is disputed; a legend has an Inca telling his men \"ari, qhipay\", \"yes, stay\".",
+				"The Colca Canyon, where condors ride the air currents, is one of the deepest in the world.",
+				"In 1995 the frozen body of an Inca girl, sacrificed about 500 years ago, was found on the volcano Ampato."
+			],
+			"it": [
+				"L’origine del nome è discussa; secondo una leggenda un Inca disse ai suoi uomini \"ari, qhipay\", \"sì, restate\".",
+				"Il canyon del Colca, dove i condor sfruttano le correnti d’aria, è uno dei più profondi del mondo.",
+				"Nel 1995 sul vulcano Ampato fu trovato il corpo congelato di una ragazza inca, sacrificata circa 500 anni fa."
+			],
+			"de": [
+				"Der Ursprung des Namens ist umstritten; eine Legende lässt einen Inka zu seinen Männern sagen: „ari, qhipay“, „ja, bleibt“.",
+				"Der Colca-Canyon, wo Kondore auf den Luftströmungen segeln, ist einer der tiefsten der Welt.",
+				"1995 wurde am Vulkan Ampato der gefrorene Leichnam eines Inkamädchens gefunden, das vor etwa 500 Jahren geopfert wurde."
+			]
+		}
+	},
+	"moquegua": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Arequipa",
+			"Puno",
+			"Tacna"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Moquegua",
+			"nameDe": "Moquegua",
+			"nameIt": "Moquegua",
+			"population": 54517
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Cerro Baúl in Moquegua preserves a Wari settlement on a flat-topped mountain.",
+				"The regional town of Torata is known for traditional mojinete roofs and colonial stone mills.",
+				"Moquegua’s valleys support wine and pisco production, with a tourist route linking local wineries."
+			],
+			"it": [
+				"Cerro Baúl, nella regione di Moquegua, conserva un insediamento wari su una montagna dalla cima piatta.",
+				"La cittadina regionale di Torata è nota per i tradizionali tetti mojinete e i mulini coloniali in pietra.",
+				"Le valli di Moquegua producono vino e pisco, con un itinerario turistico che collega le cantine locali."
+			],
+			"de": [
+				"Cerro Baúl in Moquegua bewahrt eine Wari-Siedlung auf einem Berg mit flachem Gipfel.",
+				"Die Stadt Torata in der Region ist für traditionelle Mojinete-Dächer und koloniale Steinmühlen bekannt.",
+				"In den Tälern von Moquegua werden Wein und Pisco hergestellt; eine touristische Route verbindet örtliche Weingüter."
+			]
+		}
+	},
+	"tacna": {
+		"kind": "region",
+		"type": "Department",
+		"borders": [
+			"Moquegua",
+			"Puno"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Tacna",
+			"nameDe": "Tacna",
+			"nameIt": "Tacna",
+			"population": 280098
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Miculla in Tacna preserves rock engravings showing people, animals and other motifs.",
+				"The Toquepala caves contain prehistoric paintings of hunting scenes.",
+				"The sanctuary of the Señor de Locumba draws pilgrims for its festival on 14 September."
+			],
+			"it": [
+				"Miculla, nella regione di Tacna, conserva incisioni rupestri raffiguranti persone, animali e altri motivi.",
+				"Le grotte di Toquepala contengono pitture preistoriche con scene di caccia.",
+				"Il santuario del Señor de Locumba richiama pellegrini per la sua festa del 14 settembre."
+			],
+			"de": [
+				"Miculla in Tacna bewahrt Felsritzungen mit Menschen, Tieren und weiteren Motiven.",
+				"Die Höhlen von Toquepala enthalten vorgeschichtliche Malereien mit Jagdszenen.",
+				"Das Heiligtum des Señor de Locumba zieht zu seinem Fest am 14. September Pilger an."
+			]
+		}
+	}
+}

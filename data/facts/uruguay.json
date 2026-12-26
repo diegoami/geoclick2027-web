@@ -1,0 +1,79 @@
+{
+	"_note": [
+		"Name-facts for Uruguay (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"montevideo": {
+		"city": {
+			"en": [
+				"Where the name comes from is disputed; one old reading is \"I see a mountain\", for the hill across its bay.",
+				"Its Rambla runs along the Río de la Plata for more than 20 km.",
+				"Its Palacio Salvo, of 1928, was once the tallest building in South America."
+			],
+			"it": [
+				"Da dove venga il nome è discusso; un’antica lettura è \"vedo un monte\", per la collina di fronte alla baia.",
+				"La sua Rambla corre lungo il Río de la Plata per più di 20 km.",
+				"Il suo Palacio Salvo, del 1928, fu un tempo l’edificio più alto del Sudamerica."
+			],
+			"de": [
+				"Woher der Name kommt, ist umstritten; eine alte Lesart lautet „Ich sehe einen Berg“, nach dem Hügel jenseits ihrer Bucht.",
+				"Ihre Rambla verläuft über mehr als 20 km am Río de la Plata entlang.",
+				"Ihr Palacio Salvo von 1928 war einst das höchste Gebäude Südamerikas."
+			]
+		}
+	},
+	"rivera": {
+		"city": {
+			"en": [
+				"The city honours Bernabé Rivera, while its department honours Fructuoso Rivera.",
+				"Earlier settlement names included Pereira and Ceballos.",
+				"Its International Square marks the open frontier with Brazil's Santana do Livramento."
+			],
+			"it": [
+				"La città onora Bernabé Rivera, mentre il dipartimento onora Fructuoso Rivera.",
+				"Tra i nomi precedenti dell’insediamento figurano Pereira e Ceballos.",
+				"La sua Piazza Internazionale segna la frontiera aperta con Santana do Livramento, in Brasile."
+			],
+			"de": [
+				"Die Stadt ehrt Bernabé Rivera, während ihr Departamento Fructuoso Rivera ehrt.",
+				"Frühere Namen der Siedlung waren Pereira und Ceballos.",
+				"Ihr Internationaler Platz markiert die offene Grenze zum brasilianischen Santana do Livramento."
+			]
+		}
+	},
+	"_sources": {
+		"rivera": {
+			"city": [
+				"https://www.rivera.gub.uy/portal/wp-content/uploads/2023/08/Porqu%C3%A9-invertir-en-Rivera.pdf",
+				"https://en.wikipedia.org/wiki/Rivera"
+			]
+		},
+		"punta-del-este": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Punta_del_Este",
+				"https://gopunta.uy/noticias/2023/04/14/sabias-cual-es-la-historia-detras-de-la-iconica-escultura-la-mano-de-punta-del-este/",
+				"https://en.wikipedia.org/wiki/Casapueblo"
+			]
+		}
+	},
+	"punta-del-este": {
+		"city": {
+			"en": [
+				"Its Spanish name means eastern point.",
+				"The fingers of La Mano rise from Brava Beach; the sculpture was unveiled in 1982.",
+				"Nearby Casapueblo was created by the artist Carlos Páez Vilaró."
+			],
+			"it": [
+				"Il suo nome spagnolo significa punta orientale.",
+				"Le dita della Mano emergono dalla spiaggia Brava; la scultura fu inaugurata nel 1982.",
+				"La vicina Casapueblo fu creata dall’artista Carlos Páez Vilaró."
+			],
+			"de": [
+				"Ihr spanischer Name bedeutet östliche Spitze.",
+				"Die Finger von La Mano ragen aus dem Brava-Strand; die Skulptur wurde 1982 enthüllt.",
+				"Das nahe Casapueblo wurde vom Künstler Carlos Páez Vilaró geschaffen."
+			]
+		}
+	}
+}

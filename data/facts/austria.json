@@ -1,0 +1,391 @@
+{
+	"_note": [
+		"Name-facts for Austria (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"FT-73 added the nine states as \"region\" entries; Wien and Salzburg now have both kinds.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"burgenland": {
+		"region": {
+			"en": [
+				"Named in 1919 for the Hungarian counties it came from, whose German names ended in -burg: Pressburg, Ödenburg, Wieselburg, Eisenburg.",
+				"It passed from Hungary to Austria in 1921, but Sopron, its natural capital, voted to stay Hungarian.",
+				"Joseph Haydn served the Esterházy princes of Eisenstadt for almost thirty years, and is buried in the town."
+			],
+			"it": [
+				"Prende il nome, dal 1919, dalle contee ungheresi da cui proviene, i cui nomi tedeschi finivano in -burg: Pressburg, Ödenburg, Wieselburg, Eisenburg.",
+				"Passò dall’Ungheria all’Austria nel 1921, ma Sopron, il suo capoluogo naturale, votò per restare ungherese.",
+				"Joseph Haydn servì i principi Esterházy di Eisenstadt per quasi trent’anni, ed è sepolto in città."
+			],
+			"de": [
+				"1919 benannt nach den ungarischen Komitaten, aus denen es hervorging, deren deutsche Namen auf -burg endeten: Pressburg, Ödenburg, Wieselburg, Eisenburg.",
+				"Es kam 1921 von Ungarn zu Österreich, doch Ödenburg (Sopron), seine natürliche Hauptstadt, stimmte dafür, ungarisch zu bleiben.",
+				"Joseph Haydn stand fast dreißig Jahre im Dienst der Fürsten Esterházy in Eisenstadt und liegt in der Stadt begraben."
+			]
+		}
+	},
+	"graz": {
+		"city": {
+			"en": [
+				"From Slavic gradec, \"little castle\".",
+				"Its old town is one of the best preserved in central Europe, and a UNESCO site.",
+				"Arnold Schwarzenegger grew up in a village on its edge."
+			],
+			"it": [
+				"Dallo slavo gradec, \"piccolo castello\".",
+				"Il suo centro storico è uno dei meglio conservati dell’Europa centrale, e un sito UNESCO.",
+				"Arnold Schwarzenegger crebbe in un villaggio alle sue porte."
+			],
+			"de": [
+				"Vom slawischen gradec, „kleine Burg“.",
+				"Ihre Altstadt ist eine der am besten erhaltenen Mitteleuropas und UNESCO-Welterbe.",
+				"Arnold Schwarzenegger wuchs in einem Dorf an ihrem Rand auf."
+			]
+		}
+	},
+	"innsbruck": {
+		"city": {
+			"en": [
+				"\"Bridge over the Inn\".",
+				"It hosted the Winter Olympics twice, in 1964 and 1976.",
+				"The Golden Roof, of more than 2,600 gilded copper tiles, was built for Emperor Maximilian I around 1500."
+			],
+			"it": [
+				"\"Ponte sull’Inn\".",
+				"Ha ospitato due volte le Olimpiadi invernali, nel 1964 e nel 1976.",
+				"Il Tettuccio d’oro, fatto di oltre 2.600 tegole di rame dorato, fu costruito per l’imperatore Massimiliano I intorno al 1500."
+			],
+			"de": [
+				"„Brücke über den Inn“.",
+				"Sie war zweimal Gastgeberin der Olympischen Winterspiele, 1964 und 1976.",
+				"Das Goldene Dachl aus mehr als 2.600 vergoldeten Kupferschindeln wurde um 1500 für Kaiser Maximilian I. gebaut."
+			]
+		}
+	},
+	"karnten": {
+		"region": {
+			"en": [
+				"The name is pre-Roman, perhaps Celtic, and its meaning is uncertain.",
+				"In a plebiscite of 1920, its south voted to stay in Austria rather than join the new Kingdom of Serbs, Croats and Slovenes; 10 October is still a holiday.",
+				"A Slovene-speaking minority lives in the south, and the argument over bilingual place signs was settled only in 2011."
+			],
+			"it": [
+				"Il nome è preromano, forse celtico, e il suo significato è incerto.",
+				"In un plebiscito del 1920 il sud votò per restare in Austria invece di unirsi al nuovo Regno dei Serbi, Croati e Sloveni; il 10 ottobre è ancora festa.",
+				"Nel sud vive una minoranza di lingua slovena, e la disputa sui cartelli bilingui fu risolta solo nel 2011."
+			],
+			"de": [
+				"Der Name ist vorrömisch, vielleicht keltisch, und seine Bedeutung ist ungewiss.",
+				"Bei der Volksabstimmung von 1920 stimmte der Süden dafür, bei Österreich zu bleiben, statt dem neuen Königreich der Serben, Kroaten und Slowenen beizutreten; der 10. Oktober ist bis heute ein Feiertag.",
+				"Im Süden lebt eine slowenischsprachige Minderheit, und der Streit um zweisprachige Ortstafeln wurde erst 2011 beigelegt."
+			]
+		}
+	},
+	"linz": {
+		"city": {
+			"en": [
+				"Roman Lentia, a name perhaps from a Celtic word for a bend in the river.",
+				"Johannes Kepler lived here and published his Harmony of the World in 1619.",
+				"Its Ars Electronica festival, held since 1979, is one of the oldest festivals of media art."
+			],
+			"it": [
+				"La romana Lentia, un nome forse da una parola celtica per un’ansa del fiume.",
+				"Qui visse Giovanni Keplero, che vi pubblicò l’Armonia del mondo nel 1619.",
+				"Il suo festival Ars Electronica, che si tiene dal 1979, è uno dei più antichi festival di arte digitale."
+			],
+			"de": [
+				"Das römische Lentia, ein Name vielleicht von einem keltischen Wort für eine Flussbiegung.",
+				"Johannes Kepler lebte hier und veröffentlichte 1619 seine Weltharmonik.",
+				"Ihr Festival Ars Electronica, das seit 1979 stattfindet, gehört zu den ältesten Festivals für Medienkunst."
+			]
+		}
+	},
+	"niederosterreich": {
+		"region": {
+			"en": [
+				"\"Lower Austria\", downstream on the Danube; the name Ostarrîchi, \"the eastern realm\", was first written in 996 for land here.",
+				"Vienna was its capital until 1986, when it chose St. Pölten instead.",
+				"The Wachau, a valley of vineyards and abbeys on the Danube, is a UNESCO site."
+			],
+			"it": [
+				"\"Bassa Austria\", a valle sul Danubio; il nome Ostarrîchi, \"il regno orientale\", fu scritto per la prima volta nel 996 per una terra di qui.",
+				"Vienna fu il suo capoluogo fino al 1986, quando al suo posto fu scelta St. Pölten.",
+				"La Wachau, una valle di vigneti e abbazie sul Danubio, è un sito UNESCO."
+			],
+			"de": [
+				"„Niederösterreich“, donauabwärts; der Name Ostarrîchi, „das östliche Reich“, wurde 996 erstmals für ein Gebiet hier aufgezeichnet.",
+				"Wien war bis 1986 seine Hauptstadt, dann entschied es sich für St. Pölten.",
+				"Die Wachau, ein Tal voller Weinberge und Stifte an der Donau, ist UNESCO-Welterbe."
+			]
+		}
+	},
+	"oberosterreich": {
+		"region": {
+			"en": [
+				"\"Upper Austria\", upstream on the Danube; it was long called the land above the Enns.",
+				"Hallstatt, where salt has been mined since prehistory, gave its name to the Hallstatt culture of the early Iron Age.",
+				"The composer Anton Bruckner was born at Ansfelden in 1824 and is buried under the organ of St Florian’s abbey."
+			],
+			"it": [
+				"\"Alta Austria\", a monte sul Danubio; a lungo fu chiamata la terra sopra l’Enns.",
+				"Hallstatt, dove il sale si estrae dalla preistoria, ha dato il nome alla cultura di Hallstatt della prima età del ferro.",
+				"Il compositore Anton Bruckner nacque ad Ansfelden nel 1824 ed è sepolto sotto l’organo dell’abbazia di Sankt Florian."
+			],
+			"de": [
+				"„Oberösterreich“, donauaufwärts; lange hieß es das Land ob der Enns.",
+				"Hallstatt, wo seit der Vorgeschichte Salz abgebaut wird, gab der Hallstattkultur der frühen Eisenzeit ihren Namen.",
+				"Der Komponist Anton Bruckner wurde 1824 in Ansfelden geboren und liegt unter der Orgel des Stifts St. Florian begraben."
+			]
+		}
+	},
+	"salzburg": {
+		"region": {
+			"en": [
+				"Named for its city, the \"salt castle\"; the salt came from the mines at Hallein, which made its archbishops rich.",
+				"Silent Night was first sung at Oberndorf, on Christmas Eve 1818.",
+				"The Krimml Waterfalls, which drop about 380 m in three steps, are the highest in Austria."
+			],
+			"it": [
+				"Prende il nome dalla sua città, il \"castello del sale\"; il sale veniva dalle miniere di Hallein, che arricchirono i suoi arcivescovi.",
+				"Astro del ciel fu cantata per la prima volta a Oberndorf, la vigilia di Natale del 1818.",
+				"Le cascate di Krimml, che scendono di circa 380 m in tre salti, sono le più alte dell’Austria."
+			],
+			"de": [
+				"Benannt nach seiner Stadt, der „Salzburg“; das Salz kam aus den Bergwerken von Hallein, die seine Erzbischöfe reich machten.",
+				"„Stille Nacht“ wurde am Heiligabend 1818 in Oberndorf zum ersten Mal gesungen.",
+				"Die Krimmler Wasserfälle, die in drei Stufen etwa 380 m tief fallen, sind die höchsten Österreichs."
+			]
+		},
+		"city": {
+			"en": [
+				"\"Salt castle\", for the salt carried down the Salzach.",
+				"Mozart was born here in 1756.",
+				"Ruled by its prince-archbishops until 1803, it became Austrian only in 1816."
+			],
+			"it": [
+				"\"Castello del sale\", per il sale trasportato lungo la Salzach.",
+				"Qui nacque Mozart, nel 1756.",
+				"Governata dai suoi principi arcivescovi fino al 1803, divenne austriaca solo nel 1816."
+			],
+			"de": [
+				"„Salzburg“, nach dem Salz, das auf der Salzach flussabwärts transportiert wurde.",
+				"Mozart wurde hier 1756 geboren.",
+				"Bis 1803 von ihren Fürsterzbischöfen regiert, kam sie erst 1816 zu Österreich."
+			]
+		}
+	},
+	"steiermark": {
+		"region": {
+			"en": [
+				"Named for the town of Steyr, the seat of the counts who first ruled it, though Steyr is now in Upper Austria.",
+				"The white Lipizzaner horses of Vienna’s Spanish Riding School are bred at Piber.",
+				"Its dark green pumpkin seed oil, Kürbiskernöl, has a protected name."
+			],
+			"it": [
+				"Prende il nome dalla città di Steyr, sede dei conti che per primi la governarono, anche se Steyr oggi è nell’Alta Austria.",
+				"I cavalli bianchi lipizzani della Scuola di equitazione spagnola di Vienna sono allevati a Piber.",
+				"Il suo olio di semi di zucca, il Kürbiskernöl, di un verde scurissimo, ha un nome protetto."
+			],
+			"de": [
+				"Benannt nach der Stadt Steyr, dem Sitz der Grafen, die es zuerst regierten, obwohl Steyr heute in Oberösterreich liegt.",
+				"Die weißen Lipizzaner der Spanischen Hofreitschule in Wien werden in Piber gezüchtet.",
+				"Sein dunkelgrünes Kürbiskernöl hat einen geschützten Namen."
+			]
+		}
+	},
+	"tirol": {
+		"region": {
+			"en": [
+				"Named for Tirol Castle, near Merano, which is now in Italy.",
+				"The old land was split in 1919, when South Tyrol went to Italy.",
+				"Swarovski has cut crystal at Wattens since 1895."
+			],
+			"it": [
+				"Prende il nome da Castel Tirolo, vicino a Merano, che oggi è in Italia.",
+				"L’antica regione fu divisa nel 1919, quando l’Alto Adige passò all’Italia.",
+				"La Swarovski taglia cristalli a Wattens dal 1895."
+			],
+			"de": [
+				"Benannt nach Schloss Tirol bei Meran, das heute in Italien liegt.",
+				"Das alte Land wurde 1919 geteilt, als Südtirol an Italien fiel.",
+				"Swarovski schleift seit 1895 in Wattens Kristall."
+			]
+		}
+	},
+	"vorarlberg": {
+		"region": {
+			"en": [
+				"\"In front of the Arlberg\", as seen from Innsbruck and Vienna.",
+				"In 1919 about four in five of its voters chose to join Switzerland, but the Swiss and the Allies said no.",
+				"The Bregenz Festival stages its operas on a floating stage on Lake Constance."
+			],
+			"it": [
+				"\"Davanti all’Arlberg\", visto da Innsbruck e da Vienna.",
+				"Nel 1919 circa quattro elettori su cinque scelsero di unirsi alla Svizzera, ma gli svizzeri e gli Alleati dissero di no.",
+				"Il Festival di Bregenz mette in scena le sue opere su un palco galleggiante sul lago di Costanza."
+			],
+			"de": [
+				"„Vor dem Arlberg“, von Innsbruck und Wien aus gesehen.",
+				"1919 stimmten etwa vier von fünf Wählern dafür, sich der Schweiz anzuschließen, aber die Schweiz und die Alliierten sagten Nein.",
+				"Die Bregenzer Festspiele führen ihre Opern auf einer schwimmenden Bühne im Bodensee auf."
+			]
+		}
+	},
+	"wien": {
+		"region": {
+			"en": [
+				"The city-state takes its name from the Wien river, whose name is probably Celtic.",
+				"It became a state of its own in 1922, when it was separated from Lower Austria.",
+				"About 600 hectares of vineyards lie inside the city, with wine taverns, the Heurigen, to drink the wine in."
+			],
+			"it": [
+				"La città-stato prende il nome dal fiume Wien, il cui nome è probabilmente celtico.",
+				"Divenne un Land a sé nel 1922, quando fu separata dalla Bassa Austria.",
+				"Dentro la città si trovano circa 600 ettari di vigneti, con le osterie del vino, gli Heurigen, dove berlo."
+			],
+			"de": [
+				"Der Stadtstaat verdankt seinen Namen dem Fluss Wien, dessen Name wahrscheinlich keltisch ist.",
+				"Er wurde 1922 ein eigenes Bundesland, als er von Niederösterreich getrennt wurde.",
+				"Rund 600 Hektar Weinberge liegen innerhalb der Stadt, mit Weinschenken, den Heurigen, in denen man den Wein trinkt."
+			]
+		},
+		"city": {
+			"en": [
+				"Named for the Wien river; the Romans had a camp here called Vindobona.",
+				"The Congress of Vienna, in 1814 and 1815, redrew the map of Europe after Napoleon.",
+				"Its coffee houses are on UNESCO’s list of intangible heritage."
+			],
+			"it": [
+				"Prende il nome dal fiume Wien; i Romani vi avevano un accampamento chiamato Vindobona.",
+				"Il Congresso di Vienna, nel 1814 e 1815, ridisegnò la carta d’Europa dopo Napoleone.",
+				"I suoi caffè sono nella lista UNESCO del patrimonio immateriale."
+			],
+			"de": [
+				"Benannt nach dem Fluss Wien; die Römer hatten hier ein Lager namens Vindobona.",
+				"Der Wiener Kongress von 1814 und 1815 zeichnete nach Napoleon die Landkarte Europas neu.",
+				"Ihre Kaffeehäuser stehen auf der UNESCO-Liste des immateriellen Kulturerbes."
+			]
+		}
+	},
+	"_sources": {
+		"vienna:city": [
+			"https://www.wienmuseum.at/roemerzeit",
+			"https://www.wien.info/de/kunst-kultur/ringstrasse/entstehung-der-ringstrasse-345188",
+			"https://www.wiener-staatsoper.at/geschichte/"
+		],
+		"eisenstadt:city": [
+			"https://www.eisenstadt-tourismus.at/hotels-reiseinfos/historisches",
+			"https://www.eisenstadt.gv.at/freizeit/museen-galerien/haydn-denkmal/",
+			"https://www.eisenstadt-tourismus.at/fileadmin/leithaland/dateien/Eisenstadt_A3_S_1_2_4._final.pdf"
+		],
+		"wiener-neustadt:city": [
+			"https://www.wiener-neustadt.at/de/stadt/geschichte",
+			"https://www.milak.at/ausbildung/berichte/absolvententreffen-und-stiftungsfest"
+		],
+		"bregenz:city": [
+			"https://www.bregenz.gv.at/buergerservice/planung-und-bau/projekte-in-bregenz/quartiersentwicklung-leutbuehel/archaeologische-baubetreuung-meilensteine",
+			"https://visitbregenz.com/erleben/stadt-mensch/sehenswuerdigkeiten/martinsturm",
+			"https://www.bregenz.gv.at/rathaus/100-jahre-landeshauptstadt-bregenz"
+		],
+		"klagenfurt:city": [
+			"https://www.klagenfurt.at/stadtinfo/geschichte-persoenlichkeiten/historischer-ueberblick",
+			"https://www.klagenfurt.at/stadtinfo/sehenswuerdigkeiten"
+		]
+	},
+	"vienna": {
+		"city": {
+			"en": [
+				"The Roman legionary camp in today’s central Vienna was called Vindobona.",
+				"Vienna’s Ringstrasse boulevard was officially opened by Emperor Franz Joseph on 1 May 1865.",
+				"The Vienna State Opera opened on 25 May 1869 with Mozart’s Don Giovanni."
+			],
+			"it": [
+				"Il campo legionario romano nel centro dell’odierna Vienna si chiamava Vindobona.",
+				"Il viale Ringstrasse di Vienna fu inaugurato ufficialmente dall’imperatore Francesco Giuseppe il 1º maggio 1865.",
+				"L’Opera di Stato di Vienna fu inaugurata il 25 maggio 1869 con il Don Giovanni di Mozart."
+			],
+			"de": [
+				"Das römische Legionslager im Gebiet der heutigen Wiener Innenstadt hieß Vindobona.",
+				"Die Wiener Ringstraße wurde am 1. Mai 1865 von Kaiser Franz Joseph offiziell eröffnet.",
+				"Die Wiener Staatsoper wurde am 25. Mai 1869 mit Mozarts Don Giovanni eröffnet."
+			]
+		}
+	},
+	"eisenstadt": {
+		"city": {
+			"en": [
+				"Eisenstadt is documented under the historical spelling Eysenstat in 1373.",
+				"Joseph Haydn entered the service of the Esterházy princes in Eisenstadt in 1761.",
+				"Joseph Haydn bought the house now preserved as Eisenstadt’s Haydn House in 1766 and lived there with his wife."
+			],
+			"it": [
+				"Eisenstadt è documentata con la grafia storica Eysenstat nel 1373.",
+				"Joseph Haydn entrò al servizio dei principi Esterházy a Eisenstadt nel 1761.",
+				"Joseph Haydn acquistò nel 1766 la casa oggi conservata come Casa di Haydn a Eisenstadt e vi abitò con la moglie."
+			],
+			"de": [
+				"Eisenstadt ist 1373 unter der historischen Schreibweise Eysenstat belegt.",
+				"Joseph Haydn trat 1761 in Eisenstadt in den Dienst der Fürsten Esterházy.",
+				"Joseph Haydn kaufte 1766 das heutige Haydn-Haus in Eisenstadt und bewohnte es mit seiner Frau."
+			]
+		}
+	},
+	"wiener-neustadt": {
+		"city": {
+			"en": [
+				"Wiener Neustadt appears as Neuenstat, meaning new town, in accounts of its medieval foundation.",
+				"Part of the ransom paid for Richard the Lionheart helped finance the construction of Wiener Neustadt.",
+				"Maria Theresa ordered the establishment of a military academy in Wiener Neustadt’s castle in 1751, and teaching began in 1752."
+			],
+			"it": [
+				"Wiener Neustadt compare come Neuenstat, cioè città nuova, nei resoconti della sua fondazione medievale.",
+				"Parte del riscatto pagato per Riccardo Cuor di Leone contribuì a finanziare la costruzione di Wiener Neustadt.",
+				"Nel 1751 Maria Teresa ordinò l’istituzione di un’accademia militare nel castello di Wiener Neustadt, dove le lezioni iniziarono nel 1752."
+			],
+			"de": [
+				"Wiener Neustadt erscheint in Darstellungen seiner mittelalterlichen Gründung als Neuenstat, also neue Stadt.",
+				"Ein Teil des Lösegeldes für Richard Löwenherz half beim Bau von Wiener Neustadt.",
+				"Maria Theresia ordnete 1751 die Einrichtung einer Militärakademie in der Burg von Wiener Neustadt an, an der 1752 der Unterricht begann."
+			]
+		}
+	},
+	"bregenz": {
+		"city": {
+			"en": [
+				"Bregenz was known in Roman times as Brigantium.",
+				"Bregenz’s Martinsturm received its large wooden dome during rebuilding in 1599–1601 and served as a fire lookout.",
+				"The first Bregenz Festival took place in August 1946, with Mozart’s Bastien und Bastienne performed in the harbour."
+			],
+			"it": [
+				"In epoca romana Bregenz era conosciuta come Brigantium.",
+				"La torre Martinsturm di Bregenz ricevette la grande cupola di legno durante i lavori del 1599–1601 e servì come punto di osservazione antincendio.",
+				"Il primo Festival di Bregenz si svolse nell’agosto 1946, con una rappresentazione di Bastien und Bastienne di Mozart nel porto."
+			],
+			"de": [
+				"Bregenz war in römischer Zeit als Brigantium bekannt.",
+				"Der Bregenzer Martinsturm erhielt beim Umbau von 1599–1601 seine große Holzkuppel und diente als Feuerwache.",
+				"Die ersten Bregenzer Festspiele fanden im August 1946 statt, wobei Mozarts Bastien und Bastienne im Gondelhafen aufgeführt wurde."
+			]
+		}
+	},
+	"klagenfurt": {
+		"city": {
+			"en": [
+				"Klagenfurt’s name is recorded in medieval documents from the 1190s in forms such as Chlagenvurth.",
+				"Klagenfurt’s Lindwurm monument was installed on Neuer Platz in 1593, representing the dragon of the city’s founding legend.",
+				"After the fire of 1514, Emperor Maximilian I transferred Klagenfurt to the Carinthian Estates in 1518, enabling its reconstruction."
+			],
+			"it": [
+				"Il nome di Klagenfurt è attestato in documenti medievali degli anni 1190 con forme come Chlagenvurth.",
+				"Il monumento del Lindwurm di Klagenfurt fu collocato sul Neuer Platz nel 1593 e raffigura il drago della leggenda di fondazione della città.",
+				"Dopo l’incendio del 1514, nel 1518 l’imperatore Massimiliano I cedette Klagenfurt agli Stati della Carinzia, permettendone la ricostruzione."
+			],
+			"de": [
+				"Klagenfurts Name ist in mittelalterlichen Urkunden der 1190er-Jahre in Formen wie Chlagenvurth belegt.",
+				"Das Klagenfurter Lindwurmdenkmal wurde 1593 auf dem Neuen Platz aufgestellt und stellt den Drachen der Stadtgründungssage dar.",
+				"Nach dem Brand von 1514 übergab Kaiser Maximilian I. Klagenfurt 1518 an die Kärntner Landstände und ermöglichte damit den Wiederaufbau."
+			]
+		}
+	}
+}

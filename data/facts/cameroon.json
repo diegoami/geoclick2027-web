@@ -1,0 +1,52 @@
+{
+	"_note": [
+		"Name-facts for Cameroon (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences."
+	],
+	"yaounde": {
+		"city": {
+			"en": [
+				"It grew from a German post of 1889, on a ring of seven hills.",
+				"It became the capital of French Cameroon in 1922.",
+				"A spiral monument celebrates the reunification of French and British Cameroon in 1961."
+			],
+			"it": [
+				"Nacque da un posto tedesco del 1889, su una corona di sette colli.",
+				"Divenne la capitale del Camerun francese nel 1922.",
+				"Un monumento a spirale celebra la riunificazione del Camerun francese e britannico nel 1961."
+			],
+			"de": [
+				"Sie ging aus einem deutschen Posten von 1889 hervor, auf einem Ring von sieben Hügeln.",
+				"Sie wurde 1922 Hauptstadt von Französisch-Kamerun.",
+				"Ein spiralförmiges Denkmal feiert die Wiedervereinigung von Französisch- und Britisch-Kamerun 1961."
+			]
+		}
+	},
+	"douala": {
+		"city": {
+			"en": [
+				"Its name recalls the local Duala people.",
+				"Under German colonial rule it was also called Kamerunstadt, meaning Cameroon City.",
+				"The colonial administration moved its capital from here to Buea in 1902."
+			],
+			"it": [
+				"Il suo nome richiama il popolo locale dei Duala.",
+				"Sotto il dominio coloniale tedesco fu chiamata anche Kamerunstadt, cioè città del Camerun.",
+				"Nel 1902 l’amministrazione coloniale trasferì da qui la capitale a Buea."
+			],
+			"de": [
+				"Ihr Name erinnert an die einheimischen Duala.",
+				"Unter deutscher Kolonialherrschaft hieß sie auch Kamerunstadt.",
+				"Die Kolonialverwaltung verlegte ihre Hauptstadt 1902 von hier nach Buea."
+			]
+		}
+	},
+	"_sources": {
+		"douala": {
+			"city": [
+				"https://en.wikipedia.org/wiki/Douala"
+			]
+		}
+	}
+}

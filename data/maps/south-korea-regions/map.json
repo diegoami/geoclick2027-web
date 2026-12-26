@@ -1,0 +1,623 @@
+{
+	"id": "south-korea-regions",
+	"name": "South Korea — Regions",
+	"country": "South Korea",
+	"attribution": "Natural Earth (public domain), https://www.naturalearthdata.com",
+	"tiles": "tiles.pmtiles",
+	"targets": [
+		{
+			"id": "gangwon",
+			"name": "Gangwon",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				128.21865,
+				37.617999999999995
+			],
+			"bbox": [
+				126.9661,
+				36.6117,
+				129.4712,
+				38.6243
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						127.612,
+						38.2797
+					],
+					[
+						128.3176,
+						37.6274
+					],
+					[
+						129.1628,
+						37.0847
+					]
+				],
+				"aspect": 2.11
+			}
+		},
+		{
+			"id": "seoul",
+			"name": "Seoul",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				126.99289999999999,
+				37.55515
+			],
+			"bbox": [
+				126.7937,
+				37.4295,
+				127.1921,
+				37.6808
+			],
+			"colorIndex": 5,
+			"spine": {
+				"curve": [
+					[
+						126.8679,
+						37.5018
+					],
+					[
+						126.9985,
+						37.5731
+					],
+					[
+						127.1291,
+						37.545
+					]
+				],
+				"aspect": 1.18
+			}
+		},
+		{
+			"id": "gyeonggi",
+			"name": "Gyeonggi",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				127.10015000000001,
+				37.545950000000005
+			],
+			"bbox": [
+				126.3692,
+				36.8789,
+				127.8311,
+				38.213
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						127.0542,
+						37.9825
+					],
+					[
+						127.4204,
+						37.5319
+					],
+					[
+						127.2003,
+						37.0092
+					]
+				],
+				"aspect": 1.45
+			}
+		},
+		{
+			"id": "incheon",
+			"name": "Incheon",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				126.57565,
+				37.46455
+			],
+			"bbox": [
+				126.3555,
+				37.3771,
+				126.7958,
+				37.552
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						126.6154,
+						37.4903
+					],
+					[
+						126.6833,
+						37.4754
+					],
+					[
+						126.7513,
+						37.4465
+					]
+				],
+				"aspect": 0.79
+			}
+		},
+		{
+			"id": "north-chungcheong",
+			"name": "North Chungcheong",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				127.93099999999998,
+				36.59675
+			],
+			"bbox": [
+				127.2117,
+				35.9752,
+				128.6503,
+				37.2183
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						127.6988,
+						36.1417
+					],
+					[
+						127.2897,
+						36.8648
+					],
+					[
+						128.1814,
+						37.045
+					]
+				],
+				"aspect": 1.9
+			}
+		},
+		{
+			"id": "sejong",
+			"name": "Sejong",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				127.22115,
+				36.5664
+			],
+			"bbox": [
+				127.0809,
+				36.4412,
+				127.3614,
+				36.6916
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						127.1025,
+						36.5781
+					],
+					[
+						127.2169,
+						36.5416
+					],
+					[
+						127.3314,
+						36.4961
+					]
+				],
+				"aspect": 1.8
+			}
+		},
+		{
+			"id": "north-gyeongsang",
+			"name": "North Gyeongsang",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				129.3518,
+				36.538
+			],
+			"bbox": [
+				127.8,
+				35.5302,
+				130.9036,
+				37.5458
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						128.0867,
+						36.2677
+					],
+					[
+						128.6935,
+						36.4817
+					],
+					[
+						129.3003,
+						36.2266
+					]
+				],
+				"aspect": 0.83
+			}
+		},
+		{
+			"id": "south-chungcheong",
+			"name": "South Chungcheong",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				126.875,
+				36.497749999999996
+			],
+			"bbox": [
+				126.131,
+				35.9871,
+				127.619,
+				37.0084
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						126.5551,
+						36.8482
+					],
+					[
+						126.8412,
+						36.4697
+					],
+					[
+						127.172,
+						36.1192
+					]
+				],
+				"aspect": 1.68
+			}
+		},
+		{
+			"id": "daejeon",
+			"name": "Daejeon",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				127.35065,
+				36.35615
+			],
+			"bbox": [
+				127.219,
+				36.2332,
+				127.4823,
+				36.4791
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						127.277,
+						36.3945
+					],
+					[
+						127.3667,
+						36.3334
+					],
+					[
+						127.4565,
+						36.3416
+					]
+				],
+				"aspect": 0.97
+			}
+		},
+		{
+			"id": "daegu",
+			"name": "Daegu",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				128.6218,
+				35.8888
+			],
+			"bbox": [
+				128.4813,
+				35.7683,
+				128.7623,
+				36.0093
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						128.536,
+						35.8629
+					],
+					[
+						128.6354,
+						35.9207
+					],
+					[
+						128.7348,
+						35.903
+					]
+				],
+				"aspect": 0.79
+			}
+		},
+		{
+			"id": "north-jeolla",
+			"name": "North Jeolla",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				127.16835,
+				35.7046
+			],
+			"bbox": [
+				126.4182,
+				35.2766,
+				127.9185,
+				36.1326
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						126.6516,
+						35.6193
+					],
+					[
+						127.1229,
+						35.8184
+					],
+					[
+						127.5942,
+						35.6502
+					]
+				],
+				"aspect": 1.08
+			}
+		},
+		{
+			"id": "ulsan",
+			"name": "Ulsan",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				129.23090000000002,
+				35.49895
+			],
+			"bbox": [
+				129.0027,
+				35.3157,
+				129.4591,
+				35.6822
+			],
+			"colorIndex": 2,
+			"spine": {
+				"curve": [
+					[
+						129.064,
+						35.558
+					],
+					[
+						129.2322,
+						35.4696
+					],
+					[
+						129.4004,
+						35.5126
+					]
+				],
+				"aspect": 1.01
+			}
+		},
+		{
+			"id": "south-gyeongsang",
+			"name": "South Gyeongsang",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				128.44315,
+				35.293499999999995
+			],
+			"bbox": [
+				127.6175,
+				34.6999,
+				129.2688,
+				35.8871
+			],
+			"colorIndex": 0,
+			"spine": {
+				"curve": [
+					[
+						127.7776,
+						35.4633
+					],
+					[
+						128.3007,
+						35.168
+					],
+					[
+						128.9016,
+						35.3144
+					]
+				],
+				"aspect": 1.31
+			}
+		},
+		{
+			"id": "gwangju",
+			"name": "Gwangju",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				126.91435,
+				35.20235
+			],
+			"bbox": [
+				126.8229,
+				35.1501,
+				127.0058,
+				35.2546
+			],
+			"colorIndex": 1,
+			"spine": {
+				"curve": [
+					[
+						126.8525,
+						35.2142
+					],
+					[
+						126.9169,
+						35.2067
+					],
+					[
+						126.9813,
+						35.2002
+					]
+				],
+				"aspect": 1.34
+			}
+		},
+		{
+			"id": "busan",
+			"name": "Busan",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				129.08105,
+				35.173249999999996
+			],
+			"bbox": [
+				128.9628,
+				35.0757,
+				129.1993,
+				35.2708
+			],
+			"colorIndex": 3,
+			"spine": {
+				"curve": [
+					[
+						128.9922,
+						35.1498
+					],
+					[
+						129.0663,
+						35.2048
+					],
+					[
+						129.1405,
+						35.2017
+					]
+				],
+				"aspect": 0.87
+			}
+		},
+		{
+			"id": "south-jeolla",
+			"name": "South Jeolla",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				126.96035,
+				34.8757
+			],
+			"bbox": [
+				126.1157,
+				34.2894,
+				127.805,
+				35.462
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						126.516,
+						34.8719
+					],
+					[
+						127.0386,
+						34.9224
+					],
+					[
+						127.5611,
+						35.0357
+					]
+				],
+				"aspect": 1.22
+			}
+		},
+		{
+			"id": "jeju",
+			"name": "Jeju",
+			"type": "region",
+			"tier": 1,
+			"aliases": [],
+			"centroid": [
+				126.55875,
+				33.3821
+			],
+			"bbox": [
+				126.1714,
+				33.2004,
+				126.9461,
+				33.5638
+			],
+			"colorIndex": 4,
+			"spine": {
+				"curve": [
+					[
+						126.2661,
+						33.3176
+					],
+					[
+						126.5543,
+						33.3884
+					],
+					[
+						126.8447,
+						33.4527
+					]
+				],
+				"aspect": 1.9
+			}
+		}
+	],
+	"tourOrder": [
+		"gangwon",
+		"seoul",
+		"gyeonggi",
+		"incheon",
+		"north-chungcheong",
+		"sejong",
+		"north-gyeongsang",
+		"south-chungcheong",
+		"daejeon",
+		"daegu",
+		"north-jeolla",
+		"ulsan",
+		"south-gyeongsang",
+		"gwangju",
+		"busan",
+		"south-jeolla",
+		"jeju"
+	]
+}

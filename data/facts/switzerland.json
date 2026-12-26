@@ -1,0 +1,942 @@
+{
+	"_note": [
+		"Name-facts for Switzerland (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"FT-73 added the twenty-six cantons, each as a \"region\" entry beside the town of the same id (Zürich, Luzern, Bern); the Italian uses the Italian names of the cantons (Svitto, Grigioni, Vallese).",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"aargau": {
+		"region": {
+			"en": [
+				"\"The district of the Aare\", the river that crosses it.",
+				"Habsburg Castle, the seat from which the Habsburg family took its name, stands here.",
+				"The confederates took it from the Habsburgs in 1415; it became a canton of its own only in 1803."
+			],
+			"it": [
+				"\"Il distretto dell’Aare\", il fiume che lo attraversa.",
+				"Qui sorge il castello di Habsburg, la sede da cui la famiglia degli Asburgo prese il nome.",
+				"I confederati lo tolsero agli Asburgo nel 1415; divenne un cantone a sé solo nel 1803."
+			],
+			"de": [
+				"„Der Gau an der Aare“, dem Fluss, der ihn durchquert.",
+				"Hier steht die Habsburg, der Stammsitz, nach dem sich die Familie Habsburg benannte.",
+				"Die Eidgenossen nahmen ihn 1415 den Habsburgern ab; ein eigener Kanton wurde er erst 1803."
+			]
+		}
+	},
+	"appenzell-ausserrhoden": {
+		"region": {
+			"en": [
+				"Outer Rhodes; Appenzell is Latin abbatis cella, \"the abbot’s cell\", for the abbey of St Gallen that owned the land.",
+				"The Protestant half of Appenzell, it split from the Catholic half in 1597.",
+				"Its people voted to abolish their open-air assembly, the Landsgemeinde, in 1997."
+			],
+			"it": [
+				"Appenzello Esterno; Appenzello è il latino abbatis cella, \"la cella dell’abate\", per l’abbazia di San Gallo che possedeva queste terre.",
+				"La metà protestante dell’Appenzello, si separò dalla metà cattolica nel 1597.",
+				"I suoi abitanti votarono l’abolizione della loro assemblea all’aperto, la Landsgemeinde, nel 1997."
+			],
+			"de": [
+				"Ausserrhoden, „äussere Rhoden“; Appenzell ist lateinisch abbatis cella, „die Zelle des Abtes“, nach der Abtei St. Gallen, der das Land gehörte.",
+				"Die reformierte Hälfte von Appenzell trennte sich 1597 von der katholischen.",
+				"Seine Bürger schafften 1997 die Landsgemeinde unter freiem Himmel ab."
+			]
+		}
+	},
+	"appenzell-innerrhoden": {
+		"region": {
+			"en": [
+				"Inner Rhodes: the Rhodes were the old districts of Appenzell, and the inner ones stayed Catholic when the land split in 1597.",
+				"It was the last canton to let women vote, and only because the federal court ordered it to, in 1990.",
+				"Its citizens still meet in the square of Appenzell every April to vote by a show of hands."
+			],
+			"it": [
+				"Appenzello Interno: le Rhoden erano gli antichi distretti dell’Appenzello, e quelli interni rimasero cattolici quando la regione si divise nel 1597.",
+				"Fu l’ultimo cantone a dare il voto alle donne, e solo perché glielo impose il tribunale federale, nel 1990.",
+				"I suoi cittadini si riuniscono ancora ogni aprile nella piazza di Appenzello per votare per alzata di mano."
+			],
+			"de": [
+				"Innerrhoden: Die Rhoden waren die alten Bezirke von Appenzell, und die inneren blieben katholisch, als sich das Land 1597 teilte.",
+				"Es war der letzte Kanton, der Frauen das Stimmrecht gab, und das nur, weil das Bundesgericht es 1990 anordnete.",
+				"Seine Bürger versammeln sich noch heute jedes Jahr im April auf dem Platz von Appenzell und stimmen per Handzeichen ab."
+			]
+		}
+	},
+	"basel": {
+		"city": {
+			"en": [
+				"The Rhine turns north here, where Switzerland, France and Germany meet.",
+				"Its university, founded in 1460, is the oldest in Switzerland.",
+				"Art Basel, one of the world’s great art fairs, has been held here since 1970."
+			],
+			"it": [
+				"Qui il Reno piega verso nord, dove si incontrano Svizzera, Francia e Germania.",
+				"La sua università, fondata nel 1460, è la più antica della Svizzera.",
+				"Art Basel, una delle grandi fiere d’arte del mondo, si tiene qui dal 1970."
+			],
+			"de": [
+				"Hier biegt der Rhein nach Norden ab, wo die Schweiz, Frankreich und Deutschland zusammenstossen.",
+				"Ihre 1460 gegründete Universität ist die älteste der Schweiz.",
+				"Die Art Basel, eine der grossen Kunstmessen der Welt, findet hier seit 1970 statt."
+			]
+		}
+	},
+	"basel-landschaft": {
+		"region": {
+			"en": [
+				"Basel Country: the countryside that broke away from the city of Basel in 1833.",
+				"Augusta Raurica, at Augst, is one of the best-preserved Roman towns north of the Alps.",
+				"At carnival, Liestal carries huge burning brooms through its old town in the Chienbäse parade."
+			],
+			"it": [
+				"Basilea Campagna: la campagna che si staccò dalla città di Basilea nel 1833.",
+				"Augusta Raurica, ad Augst, è una delle città romane meglio conservate a nord delle Alpi.",
+				"A carnevale, Liestal porta enormi scope in fiamme attraverso il centro storico nella sfilata del Chienbäse."
+			],
+			"de": [
+				"Basel-Landschaft: das Land, das sich 1833 von der Stadt Basel abspaltete.",
+				"Augusta Raurica in Augst ist eine der am besten erhaltenen römischen Städte nördlich der Alpen.",
+				"An der Fasnacht tragen die Liestaler beim Chienbäse-Umzug riesige brennende Besen durch ihre Altstadt."
+			]
+		}
+	},
+	"basel-stadt": {
+		"region": {
+			"en": [
+				"Basel City: in 1833 the town and its countryside split into two half-cantons after a short civil war.",
+				"It is the smallest canton by area.",
+				"Its carnival begins at four in the morning with the Morgestraich, when the town’s lights go out and the drummers march; it is on UNESCO’s list."
+			],
+			"it": [
+				"Basilea Città: nel 1833 la città e la sua campagna si divisero in due semicantoni dopo una breve guerra civile.",
+				"È il cantone più piccolo per superficie.",
+				"Il suo carnevale comincia alle quattro del mattino con il Morgestraich, quando le luci della città si spengono e sfilano i tamburini; è nella lista UNESCO."
+			],
+			"de": [
+				"Basel-Stadt: 1833 trennten sich Stadt und Landschaft nach einem kurzen Bürgerkrieg in zwei Halbkantone.",
+				"Es ist flächenmässig der kleinste Kanton.",
+				"Seine Fasnacht beginnt um vier Uhr morgens mit dem Morgestraich, wenn in der Stadt die Lichter ausgehen und die Trommler marschieren; sie steht auf der UNESCO-Liste."
+			]
+		}
+	},
+	"bern": {
+		"region": {
+			"en": [
+				"The canton takes its name from its city, and its bear from the legend of how the city was named.",
+				"It speaks two languages: German, and French in the Bernese Jura; Biel/Bienne is bilingual down to its street signs.",
+				"Emmental cheese, with its holes, is named for the Emme valley here."
+			],
+			"it": [
+				"Il cantone prende il nome dalla sua città, e il suo orso dalla leggenda sul nome della città.",
+				"Parla due lingue: il tedesco, e il francese nel Giura bernese; Biel/Bienne è bilingue fino ai cartelli stradali.",
+				"L’Emmental, il formaggio con i buchi, prende il nome dalla valle dell’Emme."
+			],
+			"de": [
+				"Der Kanton hat seinen Namen von seiner Stadt und seinen Bären von der Legende, wie die Stadt zu ihrem Namen kam.",
+				"Er ist zweisprachig: Deutsch und Französisch im Berner Jura; Biel/Bienne ist bis hin zu den Strassenschildern zweisprachig.",
+				"Der Emmentaler mit seinen Löchern ist hier nach dem Tal der Emme benannt."
+			]
+		},
+		"city": {
+			"en": [
+				"By legend its founder named it for the first animal he killed in the woods, a bear, and bears are still kept in the town.",
+				"Albert Einstein wrote his papers of 1905 while living here.",
+				"Officially it is not the capital but the \"federal city\"."
+			],
+			"it": [
+				"Secondo la leggenda il fondatore le diede il nome del primo animale che uccise nei boschi, un orso, e in città si tengono ancora degli orsi.",
+				"Albert Einstein scrisse qui i suoi articoli del 1905.",
+				"Ufficialmente non è la capitale ma la \"città federale\"."
+			],
+			"de": [
+				"Der Legende nach nannte ihr Gründer sie nach dem ersten Tier, das er im Wald erlegte, einem Bären, und noch heute werden in der Stadt Bären gehalten.",
+				"Albert Einstein schrieb seine Arbeiten von 1905, während er hier lebte.",
+				"Offiziell ist sie nicht die Hauptstadt, sondern die „Bundesstadt“."
+			]
+		}
+	},
+	"fribourg": {
+		"region": {
+			"en": [
+				"\"Free town\": it was founded in 1157 by Berthold IV of Zähringen.",
+				"It lies across the language border, and its capital speaks both French and German.",
+				"Gruyère cheese is named for the little town of Gruyères."
+			],
+			"it": [
+				"\"Città libera\": fu fondata nel 1157 da Bertoldo IV di Zähringen.",
+				"Si trova a cavallo del confine linguistico, e il suo capoluogo parla sia francese sia tedesco.",
+				"Il formaggio Gruyère prende il nome dalla cittadina di Gruyères."
+			],
+			"de": [
+				"„Freie Stadt“: Sie wurde 1157 von Berthold IV. von Zähringen gegründet.",
+				"Er liegt auf der Sprachgrenze, und seine Hauptstadt spricht Französisch und Deutsch.",
+				"Der Gruyère-Käse ist nach dem Städtchen Greyerz (Gruyères) benannt."
+			]
+		},
+		"city": {
+			"en": [
+				"Duke Berthold IV of Zähringen founded Fribourg in 1157.",
+				"Fribourg’s St Nicholas Cathedral was built in stages during the thirteenth to fifteenth centuries.",
+				"Polish artist Józef Mehoffer designed stained-glass windows for Fribourg’s St Nicholas Cathedral between 1895 and 1936."
+			],
+			"it": [
+				"Il duca Berthold IV di Zähringen fondò Friburgo nel 1157.",
+				"La cattedrale di San Nicola a Friburgo fu costruita in più fasi tra il XIII e il XV secolo.",
+				"L’artista polacco Józef Mehoffer progettò vetrate per la cattedrale di San Nicola a Friburgo tra il 1895 e il 1936."
+			],
+			"de": [
+				"Herzog Berthold IV. von Zähringen gründete Freiburg im Üechtland 1157.",
+				"Freiburgs St.-Niklaus-Kathedrale wurde in mehreren Etappen vom dreizehnten bis zum fünfzehnten Jahrhundert erbaut.",
+				"Der polnische Künstler Józef Mehoffer entwarf zwischen 1895 und 1936 Glasfenster für Freiburgs St.-Niklaus-Kathedrale."
+			]
+		}
+	},
+	"geneva": {
+		"city": {
+			"en": [
+				"The Red Cross was founded here in 1863.",
+				"At CERN, on its edge, the World Wide Web was invented in 1989.",
+				"John Calvin made it the heart of the Protestant Reformation in the 16th century."
+			],
+			"it": [
+				"Qui fu fondata la Croce Rossa, nel 1863.",
+				"Al CERN, alle sue porte, fu inventato il World Wide Web nel 1989.",
+				"Giovanni Calvino ne fece il cuore della Riforma protestante nel Cinquecento."
+			],
+			"de": [
+				"Das Rote Kreuz wurde hier 1863 gegründet.",
+				"Am CERN am Stadtrand wurde 1989 das World Wide Web erfunden.",
+				"Johannes Calvin machte sie im 16. Jahrhundert zum Herzen der protestantischen Reformation."
+			]
+		}
+	},
+	"geneve": {
+		"region": {
+			"en": [
+				"Genava in Caesar’s time, a Celtic name probably meaning a river mouth, where the Rhône leaves the lake.",
+				"It joined the Swiss Confederation only in 1815.",
+				"Every December the Escalade remembers the night in 1602 when the town beat off an attack by Savoy."
+			],
+			"it": [
+				"Genava ai tempi di Cesare, un nome celtico che probabilmente indica una foce, dove il Rodano esce dal lago.",
+				"Entrò nella Confederazione svizzera solo nel 1815.",
+				"Ogni dicembre l’Escalade ricorda la notte del 1602 in cui la città respinse un attacco dei Savoia."
+			],
+			"de": [
+				"Zu Caesars Zeit Genava, ein keltischer Name, der wahrscheinlich Flussmündung bedeutet, dort, wo die Rhone den See verlässt.",
+				"Er trat der Schweizerischen Eidgenossenschaft erst 1815 bei.",
+				"Jedes Jahr im Dezember erinnert die Escalade an die Nacht des Jahres 1602, in der die Stadt einen Angriff Savoyens abwehrte."
+			]
+		}
+	},
+	"glarus": {
+		"region": {
+			"en": [
+				"The name is of uncertain origin; its flag shows Saint Fridolin, the monk said to have brought Christianity here.",
+				"Its citizens meet every May in the square of Glarus to vote by a show of hands.",
+				"In 2011 it merged its 25 municipalities into three."
+			],
+			"it": [
+				"Il nome è di origine incerta; la sua bandiera mostra san Fridolino, il monaco che vi avrebbe portato il cristianesimo.",
+				"I suoi cittadini si riuniscono ogni maggio nella piazza di Glarona per votare per alzata di mano.",
+				"Nel 2011 ha fuso i suoi 25 comuni in tre."
+			],
+			"de": [
+				"Der Name ist von ungewisser Herkunft; seine Flagge zeigt den heiligen Fridolin, den Mönch, der das Christentum hierhergebracht haben soll.",
+				"Seine Bürger versammeln sich jeden Mai auf dem Platz von Glarus und stimmen per Handzeichen ab.",
+				"2011 legte er seine 25 Gemeinden zu drei Gemeinden zusammen."
+			]
+		}
+	},
+	"graubunden": {
+		"region": {
+			"en": [
+				"Named for the Grey League, one of the three leagues that joined to form it.",
+				"The only canton with three official languages: German, Romansh and Italian.",
+				"The Swiss National Park, created in 1914, was the first national park in the Alps."
+			],
+			"it": [
+				"Prende il nome dalla Lega Grigia, una delle tre leghe che si unirono per formarlo.",
+				"L’unico cantone con tre lingue ufficiali: tedesco, romancio e italiano.",
+				"Il Parco nazionale svizzero, creato nel 1914, fu il primo parco nazionale delle Alpi."
+			],
+			"de": [
+				"Benannt nach dem Grauen Bund, einem der drei Bünde, die sich zu ihm zusammenschlossen.",
+				"Der einzige Kanton mit drei Amtssprachen: Deutsch, Rätoromanisch und Italienisch.",
+				"Der 1914 gegründete Schweizerische Nationalpark war der erste Nationalpark der Alpen."
+			]
+		}
+	},
+	"jura": {
+		"region": {
+			"en": [
+				"Named for the Jura mountains, a name probably from a Celtic word for forest.",
+				"The newest canton, split from Bern in 1979 after a long campaign and a series of votes.",
+				"Porrentruy was the seat of the prince-bishops of Basel from the 1520s until the French Revolution."
+			],
+			"it": [
+				"Prende il nome dai monti del Giura, un nome che viene probabilmente da una parola celtica per \"foresta\".",
+				"Il cantone più giovane, staccatosi da Berna nel 1979 dopo una lunga lotta e una serie di votazioni.",
+				"Porrentruy fu la sede dei principi vescovi di Basilea dagli anni Venti del Cinquecento fino alla Rivoluzione francese."
+			],
+			"de": [
+				"Benannt nach dem Juragebirge, dessen Name wahrscheinlich von einem keltischen Wort für Wald kommt.",
+				"Der jüngste Kanton, 1979 nach langem Kampf und einer Reihe von Abstimmungen von Bern abgetrennt.",
+				"Pruntrut war von den 1520er-Jahren bis zur Französischen Revolution der Sitz der Fürstbischöfe von Basel."
+			]
+		}
+	},
+	"lausanne": {
+		"city": {
+			"en": [
+				"Lausanne’s Vidy quarter preserves the remains of Roman Lousonna.",
+				"Pope Gregory X consecrated Lausanne Cathedral in 1275.",
+				"The International Olympic Committee established its headquarters in Lausanne in 1915."
+			],
+			"it": [
+				"Il quartiere di Vidy a Losanna conserva i resti della Lousonna romana.",
+				"Papa Gregorio X consacrò la cattedrale di Losanna nel 1275.",
+				"Il Comitato Olimpico Internazionale stabilì la propria sede a Losanna nel 1915."
+			],
+			"de": [
+				"Lausannes Stadtteil Vidy bewahrt die Überreste des römischen Lousonna.",
+				"Papst Gregor X. weihte die Kathedrale von Lausanne im Jahr 1275.",
+				"Das Internationale Olympische Komitee richtete 1915 seinen Hauptsitz in Lausanne ein."
+			]
+		}
+	},
+	"lugano": {
+		"city": {
+			"en": [
+				"Lugano’s Santa Maria degli Angioli contains a large Renaissance fresco of Christ’s Passion and Crucifixion.",
+				"Lugano’s LAC arts and culture centre opened in 2015.",
+				"The Monte San Salvatore funicular from nearby Paradiso began public service in 1890."
+			],
+			"it": [
+				"Santa Maria degli Angioli a Lugano conserva un grande affresco rinascimentale della Passione e Crocifissione di Cristo.",
+				"Il centro d’arte e cultura LAC di Lugano aprì nel 2015.",
+				"La funicolare del Monte San Salvatore dalla vicina Paradiso iniziò il servizio pubblico nel 1890."
+			],
+			"de": [
+				"Luganos Kirche Santa Maria degli Angioli bewahrt ein großes Renaissancefresko mit Christi Passion und Kreuzigung.",
+				"Luganos Kunst- und Kulturzentrum LAC eröffnete 2015.",
+				"Die Standseilbahn auf den Monte San Salvatore vom nahen Paradiso nahm 1890 den öffentlichen Betrieb auf."
+			]
+		}
+	},
+	"luzern": {
+		"region": {
+			"en": [
+				"The origin of the name is uncertain; the story of a lantern, Latin lucerna, guiding boats is a legend.",
+				"In 1332 it became the first town to join the Confederation.",
+				"At Sempach, in 1386, the confederates defeated and killed Duke Leopold III of Austria."
+			],
+			"it": [
+				"L’origine del nome è incerta; la storia di una lanterna, in latino lucerna, che guidava le barche è una leggenda.",
+				"Nel 1332 fu la prima città a entrare nella Confederazione.",
+				"A Sempach, nel 1386, i confederati sconfissero e uccisero il duca Leopoldo III d’Austria."
+			],
+			"de": [
+				"Der Ursprung des Namens ist ungewiss; die Geschichte von einer Laterne, lateinisch lucerna, die den Booten den Weg wies, ist eine Legende.",
+				"1332 war sie die erste Stadt, die der Eidgenossenschaft beitrat.",
+				"Bei Sempach besiegten die Eidgenossen 1386 Herzog Leopold III. von Österreich und töteten ihn."
+			]
+		},
+		"city": {
+			"en": [
+				"Much of Lucerne’s fourteenth-century Chapel Bridge was rebuilt after a fire in 1993.",
+				"Lucerne’s Lion Monument, inaugurated in 1821, commemorates Swiss Guards killed in Paris in 1792.",
+				"Lucerne’s Spreuer Bridge preserves seventeenth-century paintings of the Dance of Death."
+			],
+			"it": [
+				"Gran parte del ponte della Cappella di Lucerna, di origine trecentesca, fu ricostruita dopo un incendio nel 1993.",
+				"Il Monumento del Leone di Lucerna, inaugurato nel 1821, ricorda le Guardie svizzere uccise a Parigi nel 1792.",
+				"Il ponte Spreuer di Lucerna conserva dipinti secenteschi della Danza macabra."
+			],
+			"de": [
+				"Große Teile von Luzerns Kapellbrücke aus dem vierzehnten Jahrhundert wurden nach einem Brand von 1993 wiederaufgebaut.",
+				"Luzerns 1821 eingeweihtes Löwendenkmal erinnert an die 1792 in Paris getöteten Schweizergardisten.",
+				"Luzerns Spreuerbrücke bewahrt Totentanzgemälde aus dem siebzehnten Jahrhundert."
+			]
+		}
+	},
+	"neuchatel": {
+		"region": {
+			"en": [
+				"\"New castle\", for the castle built above the lake around 1000.",
+				"It was a Swiss canton and a principality of the King of Prussia at the same time, until 1848; Prussia gave up its claim in 1857.",
+				"Le Corbusier was born in the watchmaking town of La Chaux-de-Fonds in 1887."
+			],
+			"it": [
+				"\"Castello nuovo\", per il castello costruito sopra il lago intorno all’anno Mille.",
+				"Fu allo stesso tempo cantone svizzero e principato del re di Prussia fino al 1848; la Prussia rinunciò alle sue pretese nel 1857.",
+				"Le Corbusier nacque nel 1887 a La Chaux-de-Fonds, città di orologiai."
+			],
+			"de": [
+				"„Neue Burg“, nach der Burg, die um das Jahr 1000 über dem See gebaut wurde.",
+				"Bis 1848 war er zugleich ein Schweizer Kanton und ein Fürstentum des Königs von Preussen; Preussen gab seinen Anspruch 1857 auf.",
+				"Le Corbusier wurde 1887 in der Uhrmacherstadt La Chaux-de-Fonds geboren."
+			]
+		},
+		"city": {
+			"en": [
+				"Neuchâtel’s name first appears in a written document from 1011.",
+				"The painted funerary monument to the counts of Neuchâtel in the Collégiale was begun in 1372.",
+				"The Centre Dürrenmatt Neuchâtel opened in 2000, combining the writer’s former home with a museum designed by Mario Botta."
+			],
+			"it": [
+				"Il nome di Neuchâtel compare per la prima volta in un documento scritto del 1011.",
+				"Il monumento funerario dipinto dei conti di Neuchâtel nella Collégiale fu iniziato nel 1372.",
+				"Il Centre Dürrenmatt Neuchâtel aprì nel 2000, unendo l’ex casa dello scrittore a un museo progettato da Mario Botta."
+			],
+			"de": [
+				"Neuenburgs Name erscheint erstmals in einem Schriftstück von 1011.",
+				"Das bemalte Grabdenkmal der Grafen von Neuenburg in der Collégiale wurde 1372 begonnen.",
+				"Das Centre Dürrenmatt Neuchâtel eröffnete 2000 und verbindet das frühere Wohnhaus des Schriftstellers mit einem von Mario Botta entworfenen Museum."
+			]
+		}
+	},
+	"nidwalden": {
+		"region": {
+			"en": [
+				"\"Below the forest\", one of the two halves of old Unterwalden.",
+				"In 1798 its people resisted the French invasion, and hundreds died when the French took Stans.",
+				"Pilatus has built aircraft at Stans since 1939."
+			],
+			"it": [
+				"\"Sotto il bosco\", una delle due metà dell’antico Unterwalden.",
+				"Nel 1798 i suoi abitanti resistettero all’invasione francese, e centinaia morirono quando i Francesi presero Stans.",
+				"La Pilatus costruisce aerei a Stans dal 1939."
+			],
+			"de": [
+				"„Unterhalb des Waldes“, eine der beiden Hälften des alten Unterwalden.",
+				"1798 leisteten seine Bewohner der französischen Invasion Widerstand, und Hunderte starben, als die Franzosen Stans einnahmen.",
+				"Pilatus baut seit 1939 in Stans Flugzeuge."
+			]
+		}
+	},
+	"obwalden": {
+		"region": {
+			"en": [
+				"\"Above the forest\", the other half of old Unterwalden.",
+				"Niklaus von Flüe, the hermit who became Switzerland’s patron saint, lived at Flüeli-Ranft.",
+				"The White Book of Sarnen, written around 1470, holds the oldest known account of William Tell."
+			],
+			"it": [
+				"\"Sopra il bosco\", l’altra metà dell’antico Unterwalden.",
+				"Nicolao della Flüe, l’eremita divenuto patrono della Svizzera, visse a Flüeli-Ranft.",
+				"Il Libro bianco di Sarnen, scritto intorno al 1470, contiene il più antico racconto noto di Guglielmo Tell."
+			],
+			"de": [
+				"„Oberhalb des Waldes“, die andere Hälfte des alten Unterwalden.",
+				"Niklaus von Flüe, der Einsiedler, der zum Schutzpatron der Schweiz wurde, lebte in Flüeli-Ranft.",
+				"Das Weisse Buch von Sarnen, um 1470 geschrieben, enthält den ältesten bekannten Bericht über Wilhelm Tell."
+			]
+		}
+	},
+	"schaffhausen": {
+		"region": {
+			"en": [
+				"Probably \"the boat houses\", where boats were unloaded before the Rhine Falls.",
+				"The Rhine Falls, just below the town, are the largest plain waterfall in Europe by volume of water.",
+				"On 1 April 1944 American bombers hit the town by mistake, killing about 40 people."
+			],
+			"it": [
+				"Probabilmente \"le case delle barche\", dove le barche venivano scaricate prima delle cascate del Reno.",
+				"Le cascate del Reno, poco sotto la città, sono le più grandi cascate di pianura d’Europa per portata d’acqua.",
+				"Il 1º aprile 1944 bombardieri americani colpirono la città per errore, uccidendo una quarantina di persone."
+			],
+			"de": [
+				"Wahrscheinlich „die Schiffshäuser“, wo die Boote vor dem Rheinfall ausgeladen wurden.",
+				"Der Rheinfall, unmittelbar unterhalb der Stadt, ist nach Wassermenge der grösste Flachlandwasserfall Europas.",
+				"Am 1. April 1944 trafen amerikanische Bomber die Stadt irrtümlich und töteten rund 40 Menschen."
+			]
+		},
+		"city": {
+			"en": [
+				"The consecration of a chapel at Schaffhausen in 1049 marks the foundation of All Saints Abbey.",
+				"Schaffhausen’s circular Munot fortress was built between 1564 and 1589.",
+				"Tobias Stimmer painted the Renaissance façade of Schaffhausen’s House zum Ritter between 1568 and 1570."
+			],
+			"it": [
+				"La consacrazione di una cappella a Sciaffusa nel 1049 segna la fondazione dell’abbazia di Ognissanti.",
+				"La fortezza circolare Munot di Sciaffusa fu costruita tra il 1564 e il 1589.",
+				"Tobias Stimmer dipinse la facciata rinascimentale della Casa del Cavaliere a Sciaffusa tra il 1568 e il 1570."
+			],
+			"de": [
+				"Die Weihe einer Kapelle in Schaffhausen im Jahr 1049 gilt als Gründungsakt der Abtei zu Allerheiligen.",
+				"Schaffhausens Rundfestung Munot wurde zwischen 1564 und 1589 erbaut.",
+				"Tobias Stimmer bemalte die Renaissancefassade von Schaffhausens Haus zum Ritter zwischen 1568 und 1570."
+			]
+		}
+	},
+	"schwyz": {
+		"region": {
+			"en": [
+				"It gave its name and its flag to the whole country: Schweiz, Switzerland.",
+				"The Federal Charter of 1291, the founding pact of the Confederation, is kept in its town of Schwyz.",
+				"Victorinox has made Swiss Army knives at Ibach since 1884."
+			],
+			"it": [
+				"Ha dato il nome e la bandiera all’intero paese: Schweiz, la Svizzera.",
+				"Il Patto federale del 1291, l’atto fondativo della Confederazione, è conservato nella sua città di Svitto.",
+				"La Victorinox produce coltellini svizzeri a Ibach dal 1884."
+			],
+			"de": [
+				"Es gab dem ganzen Land seinen Namen und seine Flagge: Schweiz.",
+				"Der Bundesbrief von 1291, der Gründungsvertrag der Eidgenossenschaft, wird in seiner Stadt Schwyz aufbewahrt.",
+				"Victorinox stellt seit 1884 in Ibach Schweizer Taschenmesser her."
+			]
+		}
+	},
+	"solothurn": {
+		"region": {
+			"en": [
+				"From the Roman Salodurum, a name of Celtic origin.",
+				"The eleventh canton to join, in 1481, it loves the number: its cathedral has eleven altars and eleven bells.",
+				"From 1530 to 1792 it was the seat of the French ambassadors to the Swiss."
+			],
+			"it": [
+				"Dalla romana Salodurum, un nome di origine celtica.",
+				"Undicesimo cantone a entrare nella Confederazione, nel 1481, ama quel numero: la sua cattedrale ha undici altari e undici campane.",
+				"Dal 1530 al 1792 fu la sede degli ambasciatori di Francia presso gli svizzeri."
+			],
+			"de": [
+				"Vom römischen Salodurum, einem Namen keltischen Ursprungs.",
+				"Als elfter Kanton 1481 beigetreten, liebt er diese Zahl: Seine Kathedrale hat elf Altäre und elf Glocken.",
+				"Von 1530 bis 1792 war er der Sitz der französischen Gesandten bei den Eidgenossen."
+			]
+		},
+		"city": {
+			"en": [
+				"Solothurn was known in Roman times as Salodurum.",
+				"French royal ambassadors used Solothurn as their Swiss seat until 1792.",
+				"Solothurn’s present St Ursus Cathedral was built between 1762 and 1773."
+			],
+			"it": [
+				"Soletta era conosciuta in epoca romana come Salodurum.",
+				"Gli ambasciatori del re di Francia ebbero la loro sede svizzera a Soletta fino al 1792.",
+				"L’attuale cattedrale di Sant’Orso a Soletta fu costruita tra il 1762 e il 1773."
+			],
+			"de": [
+				"Solothurn war in römischer Zeit als Salodurum bekannt.",
+				"Die französischen königlichen Gesandten hatten bis 1792 ihren Schweizer Sitz in Solothurn.",
+				"Solothurns heutige St.-Ursen-Kathedrale wurde zwischen 1762 und 1773 erbaut."
+			]
+		}
+	},
+	"st-gallen": {
+		"region": {
+			"en": [
+				"Named for Saint Gall, an Irish monk who built a hermitage here in 612.",
+				"The abbey that grew from it, with its library of medieval manuscripts, is a UNESCO site.",
+				"Its embroidery and lace have been sold to the fashion houses of Paris since the 19th century."
+			],
+			"it": [
+				"Prende il nome da san Gallo, un monaco irlandese che vi costruì un eremo nel 612.",
+				"L’abbazia che ne nacque, con la sua biblioteca di manoscritti medievali, è un sito UNESCO.",
+				"I suoi ricami e i suoi pizzi si vendono alle case di moda di Parigi dall’Ottocento."
+			],
+			"de": [
+				"Benannt nach dem heiligen Gallus, einem irischen Mönch, der hier 612 eine Einsiedelei gründete.",
+				"Die daraus gewachsene Abtei mit ihrer Bibliothek mittelalterlicher Handschriften ist UNESCO-Welterbe.",
+				"Seine Stickereien und Spitzen werden seit dem 19. Jahrhundert an die Modehäuser von Paris verkauft."
+			]
+		}
+	},
+	"thurgau": {
+		"region": {
+			"en": [
+				"Named for the river Thur: a Gau was a district.",
+				"The Swiss confederates took it from the Habsburgs in 1460 and ruled it as a subject land until 1798.",
+				"Its apple orchards earned it the nickname Mostindien, \"cider India\"."
+			],
+			"it": [
+				"Prende il nome dal fiume Thur: un Gau era un distretto.",
+				"I confederati svizzeri lo tolsero agli Asburgo nel 1460 e lo governarono come baliaggio fino al 1798.",
+				"I suoi meleti gli sono valsi il soprannome di Mostindien, \"l’India del sidro\"."
+			],
+			"de": [
+				"Benannt nach dem Fluss Thur: Ein Gau war ein Bezirk.",
+				"Die Eidgenossen nahmen ihn 1460 den Habsburgern ab und herrschten bis 1798 als Untertanenland über ihn.",
+				"Seine Apfelplantagen trugen ihm den Spitznamen Mostindien ein."
+			]
+		}
+	},
+	"ticino": {
+		"region": {
+			"en": [
+				"Named for the river Ticino, which runs through it to Lake Maggiore.",
+				"The confederates took its valleys between the 15th and 16th centuries and ruled them as subject lands until 1798.",
+				"At Monte Verità, above Ascona, a colony of vegetarians, dancers and artists gathered from 1900."
+			],
+			"it": [
+				"Prende il nome dal fiume Ticino, che lo attraversa fino al Lago Maggiore.",
+				"I confederati conquistarono le sue valli tra il Quattrocento e il Cinquecento e le governarono come baliaggi fino al 1798.",
+				"Al Monte Verità, sopra Ascona, dal 1900 si riunì una colonia di vegetariani, danzatori e artisti."
+			],
+			"de": [
+				"Benannt nach dem Fluss Ticino (Tessin), der durch das Land zum Lago Maggiore fliesst.",
+				"Die Eidgenossen nahmen seine Täler zwischen dem 15. und 16. Jahrhundert und herrschten bis 1798 als Untertanenland über sie.",
+				"Auf dem Monte Verità oberhalb von Ascona versammelte sich ab 1900 eine Kolonie von Vegetariern, Tänzern und Künstlern."
+			]
+		}
+	},
+	"uri": {
+		"region": {
+			"en": [
+				"The name is often linked to the aurochs, the wild ox whose head is on its flag, but the derivation is uncertain.",
+				"In the legend, William Tell shot the apple from his son’s head at Altdorf.",
+				"The Gotthard Base Tunnel, opened in 2016 and 57 km long, begins at Erstfeld."
+			],
+			"it": [
+				"Il nome è spesso collegato all’uro, il bue selvatico la cui testa è sulla sua bandiera, ma l’etimologia è incerta.",
+				"Nella leggenda, Guglielmo Tell colpì la mela sulla testa del figlio ad Altdorf.",
+				"La galleria di base del San Gottardo, aperta nel 2016 e lunga 57 km, comincia a Erstfeld."
+			],
+			"de": [
+				"Der Name wird oft mit dem Auerochsen in Verbindung gebracht, dem Wildrind, dessen Kopf auf der Flagge steht, aber die Herleitung ist ungewiss.",
+				"Der Legende nach schoss Wilhelm Tell in Altdorf den Apfel vom Kopf seines Sohnes.",
+				"Der 2016 eröffnete, 57 km lange Gotthard-Basistunnel beginnt in Erstfeld."
+			]
+		}
+	},
+	"valais": {
+		"region": {
+			"en": [
+				"From Latin vallis, \"valley\": the upper valley of the Rhône.",
+				"The Matterhorn was first climbed in 1865; four of the seven climbers fell to their deaths on the way down.",
+				"The monks of the Great St Bernard hospice bred the St Bernard dog to find travellers lost in the snow."
+			],
+			"it": [
+				"Dal latino vallis, \"valle\": l’alta valle del Rodano.",
+				"Il Cervino fu scalato per la prima volta nel 1865; quattro dei sette alpinisti morirono precipitando durante la discesa.",
+				"I monaci dell’ospizio del Gran San Bernardo allevarono il cane San Bernardo per ritrovare i viaggiatori dispersi nella neve."
+			],
+			"de": [
+				"Vom lateinischen vallis, „Tal“: das obere Rhonetal.",
+				"Das Matterhorn wurde 1865 zum ersten Mal bestiegen; vier der sieben Bergsteiger stürzten beim Abstieg in den Tod.",
+				"Die Mönche des Hospizes auf dem Grossen St. Bernhard züchteten den Bernhardiner, um im Schnee verirrte Reisende zu finden."
+			]
+		}
+	},
+	"vaud": {
+		"region": {
+			"en": [
+				"The name, Waadt in German, is of uncertain origin; Bern ruled the land from 1536 until 1798.",
+				"The vineyard terraces of Lavaux, above Lake Geneva, are a UNESCO site.",
+				"Charlie Chaplin lived at Corsier-sur-Vevey from 1953 until his death, and is buried there."
+			],
+			"it": [
+				"Il nome, Waadt in tedesco, è di origine incerta; Berna governò queste terre dal 1536 al 1798.",
+				"I vigneti a terrazze di Lavaux, sopra il lago di Ginevra, sono un sito UNESCO.",
+				"Charlie Chaplin visse a Corsier-sur-Vevey dal 1953 fino alla morte, e vi è sepolto."
+			],
+			"de": [
+				"Der Name, deutsch Waadt, ist von ungewisser Herkunft; Bern beherrschte das Land von 1536 bis 1798.",
+				"Die Rebterrassen des Lavaux oberhalb des Genfersees sind UNESCO-Welterbe.",
+				"Charlie Chaplin lebte ab 1953 bis zu seinem Tod in Corsier-sur-Vevey und liegt dort begraben."
+			]
+		}
+	},
+	"zug": {
+		"region": {
+			"en": [
+				"Probably from a fishing word, Zug, a haul of the net.",
+				"Its low taxes have drawn so many companies, lately in cryptocurrency, that it is called Crypto Valley.",
+				"Its cherries go into kirsch and into the Zuger Kirschtorte, a cake soaked in it."
+			],
+			"it": [
+				"Probabilmente da una parola dei pescatori, Zug, una tirata di rete.",
+				"Le sue tasse basse hanno attirato così tante aziende, di recente nelle criptovalute, che lo chiamano Crypto Valley.",
+				"Le sue ciliegie finiscono nel kirsch e nella Zuger Kirschtorte, una torta imbevuta di questo liquore."
+			],
+			"de": [
+				"Wahrscheinlich von einem Fischerwort, Zug, ein Zug des Netzes.",
+				"Seine niedrigen Steuern haben so viele Unternehmen angezogen, zuletzt aus dem Kryptobereich, dass er „Crypto Valley“ genannt wird.",
+				"Seine Kirschen gehen in den Kirsch und in die Zuger Kirschtorte, einen damit getränkten Kuchen."
+			]
+		},
+		"city": {
+			"en": [
+				"Zug’s Zytturm originally served as a town gate and watchtower.",
+				"The astronomical clock on Zug’s Zytturm shows the weekday, month, moon phase and leap year.",
+				"Zug’s late Gothic town hall was built between 1505 and 1509."
+			],
+			"it": [
+				"Lo Zytturm di Zugo serviva originariamente come porta cittadina e torre di avvistamento.",
+				"L’orologio astronomico dello Zytturm di Zugo indica il giorno della settimana, il mese, la fase lunare e l’anno bisestile.",
+				"Il municipio tardogotico di Zugo fu costruito tra il 1505 e il 1509."
+			],
+			"de": [
+				"Zugs Zytturm diente ursprünglich als Stadttor und Wachturm.",
+				"Die astronomische Uhr an Zugs Zytturm zeigt Wochentag, Monat, Mondphase und Schaltjahr an.",
+				"Zugs spätgotisches Rathaus wurde zwischen 1505 und 1509 erbaut."
+			]
+		}
+	},
+	"zurich": {
+		"region": {
+			"en": [
+				"Named for its city, the Roman Turicum, a name probably older than the Romans.",
+				"It joined the Swiss Confederation in 1351.",
+				"More people live here than in any other canton, about one Swiss in six."
+			],
+			"it": [
+				"Prende il nome dalla sua città, la romana Turicum, un nome probabilmente più antico dei Romani.",
+				"Entrò nella Confederazione svizzera nel 1351.",
+				"Qui vive più gente che in qualsiasi altro cantone, circa uno svizzero su sei."
+			],
+			"de": [
+				"Benannt nach seiner Stadt, dem römischen Turicum, einem Namen, der wahrscheinlich älter ist als die Römer.",
+				"Er trat 1351 der Schweizerischen Eidgenossenschaft bei.",
+				"Hier leben mehr Menschen als in jedem anderen Kanton, etwa jeder sechste Schweizer."
+			]
+		},
+		"city": {
+			"en": [
+				"Roman Turicum.",
+				"Huldrych Zwingli began the Swiss Reformation here in 1519.",
+				"The Dada movement was born at its Cabaret Voltaire in 1916."
+			],
+			"it": [
+				"La romana Turicum.",
+				"Qui Huldrych Zwingli avviò la Riforma svizzera nel 1519.",
+				"Il movimento dada nacque al suo Cabaret Voltaire nel 1916."
+			],
+			"de": [
+				"Das römische Turicum.",
+				"Huldrych Zwingli begann hier 1519 die Schweizer Reformation.",
+				"Die Dada-Bewegung entstand 1916 in ihrem Cabaret Voltaire."
+			]
+		}
+	},
+	"_sources": {
+		"luzern:city": [
+			"https://www.luzern.com/en/the-city/sights/top-sights/lucernes-landmarks-the-chapel-bridge-and-its-water-tower",
+			"https://www.luzern.com/en/the-city/sights/top-sights/lion-monument",
+			"https://www.luzern.com/en/poi/spreuer-bridges"
+		],
+		"lausanne:city": [
+			"https://www.lausanne-tourisme.ch/fr/evenement/lousonna/",
+			"https://www.cathedrale-lausanne.ch/fr/histoire/histoire/",
+			"https://www.olympics.com/ioc/news/olympic-rings-unveiled-in-lausanne-to-celebrate-city-s-longstanding-ties-to-the-olympic-movement"
+		],
+		"lugano:city": [
+			"https://www.luganoregion.com/en/commons/details/Church-of-S-Maria-degli-Angeli-Lugano/2682.html?itemId=2682",
+			"https://www.luganolac.ch/it/lac/about/storia",
+			"https://www.montesansalvatore.ch/wp-content/uploads/2026/02/2026-FSS-prospetto-A5-Storia-ING.pdf"
+		],
+		"schaffhausen:city": [
+			"https://www.ref-sh.ch/kg/kirchgemeindeverband/bericht/10598",
+			"https://munot.ch/wehrbau-und-statussymbol/",
+			"https://allerheiligen.ch/wp-content/uploads/2022/05/ENGLISCHKLEINOK_Broschuere_20.05.2010.pdf"
+		],
+		"frauenfeld:city": [
+			"https://www.frauenfeld.ch/portraet/geschichte/geschichte.html/104",
+			"https://www.vitrosearch.ch/de/buildings/2653402"
+		],
+		"saint-gallen:city": [
+			"https://www.stiftsbezirk.ch/de/zeitstrahl",
+			"https://stiftsbezirk.ch/de/stiftsbibliothek/geschichte"
+		],
+		"aarau:city": [
+			"https://blog.nationalmuseum.ch/en/2018/05/when-aarau-became-the-capital-city/",
+			"https://www.aarauinfo.ch/story/aarau-die-stadt-der-schoenen-giebel",
+			"https://www.ag.ch/de/medien/medienmitteilungen?mm=naturama-in-der-spitzengruppe-der-naturmuseen-21586702-dbca-4287-be22-f5831e4f1ab2_de"
+		],
+		"herisau:city": [
+			"https://api.isos.bak.admin.ch/ob/410/doc/ISOS_0410.pdf",
+			"https://ref-hinterland.ch/de/ueber-uns/unsere-kirchen/kirche-herisau.html",
+			"https://www.deutsche-biographie.de/gnd118628860.html"
+		],
+		"solothurn:city": [
+			"https://www.solothurn-city.ch/en/discover-solothurn/why-solothurn/stories-about-solothurn/history-of-solothurn",
+			"https://www.solothurn-city.ch/en/attractions/st.-ursus-cathedral-584e978961"
+		],
+		"zug:city": [
+			"https://www.zug-tourismus.ch/en/zytturm/",
+			"https://www.myswitzerland.com/en/experiences/rathaus-zug/"
+		],
+		"biel:city": [
+			"https://www.biel-bienne.ch/fr/bilinguisme.html/742",
+			"https://vintagewatchstraps.com/omega.php",
+			"https://www.fhs.swiss/eng/2019_10_24_02_Swatch.html"
+		],
+		"neuchatel:city": [
+			"https://www.neuchatelville.ch/sortir-et-decouvrir/visiter-neuchatel/reperes-historiques",
+			"https://www.cdn.ch/de/das-centre"
+		],
+		"chur:city": [
+			"https://www.archiv-bistum-chur.ch/hintergruende.htm",
+			"https://www.rhb.ch/it/medien/medienmitteilungen/50-jahre-bernina-express/"
+		],
+		"fribourg:city": [
+			"https://www.ville-fribourg.ch/histoire-de-fribourg",
+			"https://fribourg.ch/wp-content/uploads/2021/11/Sites-sacres-fribourgeois_EN-1.pdf",
+			"https://up-decanat-fribourg.ch/patrimoine/paroisse-saint-nicolas-/-saint-paul/cathedrale-saint-nicolas"
+		],
+		"sion:city": [
+			"https://hls-dhs-dss.ch/de/articles/002802/2017-11-16/",
+			"https://orgueancien-valere.ch/orgue/",
+			"https://www.tourbillon.ch/english/history/"
+		],
+		"bellinzona:city": [
+			"https://whc.unesco.org/en/list/884",
+			"https://www.bellinzona.ch/Benvenuti-a-Bellinzona-inglese-English-00ac5f00?MasterId=32412"
+		]
+	},
+	"frauenfeld": {
+		"city": {
+			"en": [
+				"Frauenfeld’s name first appears in a document from 1246.",
+				"The wooden beams in Frauenfeld Castle’s tower date its construction to around 1230.",
+				"Frauenfeld Castle was restored in 1959–1960 and fitted out as the Historical Museum of Thurgau."
+			],
+			"it": [
+				"Il nome di Frauenfeld compare per la prima volta in un documento del 1246.",
+				"Le travi lignee della torre del castello di Frauenfeld ne datano la costruzione intorno al 1230.",
+				"Il castello di Frauenfeld fu restaurato nel 1959–1960 e allestito come Museo storico della Turgovia."
+			],
+			"de": [
+				"Frauenfelds Name erscheint erstmals in einer Urkunde von 1246.",
+				"Die Holzbalken im Turm von Schloss Frauenfeld datieren dessen Bau auf etwa 1230.",
+				"Schloss Frauenfeld wurde 1959–1960 restauriert und als Historisches Museum Thurgau eingerichtet."
+			]
+		}
+	},
+	"saint-gallen": {
+		"city": {
+			"en": [
+				"St Gallen’s monastic tradition began with the hermitage of Gallus in 612.",
+				"St Gallen’s Abbey Library preserves a monastery plan drawn around 820.",
+				"The present Baroque hall of St Gallen’s Abbey Library was completed in 1767."
+			],
+			"it": [
+				"La tradizione monastica di San Gallo iniziò con l’eremo di Gallo nel 612.",
+				"La Biblioteca abbaziale di San Gallo conserva un progetto di monastero disegnato intorno all’820.",
+				"L’attuale sala barocca della Biblioteca abbaziale di San Gallo fu completata nel 1767."
+			],
+			"de": [
+				"St. Gallens Klostertradition begann 612 mit der Einsiedelei des Gallus.",
+				"Die St. Galler Stiftsbibliothek bewahrt einen um 820 gezeichneten Klosterplan.",
+				"Der heutige Barocksaal der St. Galler Stiftsbibliothek wurde 1767 fertiggestellt."
+			]
+		}
+	},
+	"aarau": {
+		"city": {
+			"en": [
+				"Aarau briefly served as the capital of the Helvetic Republic in 1798.",
+				"Aarau’s old town is known for painted and carved roof eaves called Dachhimmel.",
+				"Aarau’s Naturama natural-history museum opened in 2002."
+			],
+			"it": [
+				"Aarau fu per breve tempo capitale della Repubblica Elvetica nel 1798.",
+				"Il centro storico di Aarau è noto per le gronde dipinte e intagliate chiamate Dachhimmel.",
+				"Il museo di storia naturale Naturama di Aarau aprì nel 2002."
+			],
+			"de": [
+				"Aarau war 1798 für kurze Zeit Hauptstadt der Helvetischen Republik.",
+				"Aaraus Altstadt ist für bemalte und geschnitzte Dachuntersichten bekannt, die Dachhimmel heißen.",
+				"Aaraus Naturmuseum Naturama eröffnete 2002."
+			]
+		}
+	},
+	"herisau": {
+		"city": {
+			"en": [
+				"Herisau was recorded as Herinisauva in 837.",
+				"Herisau’s parish church was rebuilt in late Gothic style between 1516 and 1520.",
+				"Writer Robert Walser lived at Herisau from 1933 until his death in 1956."
+			],
+			"it": [
+				"Herisau fu menzionata come Herinisauva nell’837.",
+				"La chiesa parrocchiale di Herisau fu ricostruita in stile tardogotico tra il 1516 e il 1520.",
+				"Lo scrittore Robert Walser visse a Herisau dal 1933 fino alla morte nel 1956."
+			],
+			"de": [
+				"Herisau wurde 837 als Herinisauva erwähnt.",
+				"Herisaus Pfarrkirche wurde zwischen 1516 und 1520 im spätgotischen Stil neu erbaut.",
+				"Der Schriftsteller Robert Walser lebte von 1933 bis zu seinem Tod 1956 in Herisau."
+			]
+		}
+	},
+	"biel": {
+		"city": {
+			"en": [
+				"Biel is the city’s German name and Bienne its French name; both languages are official.",
+				"The Brandt brothers moved the business that became Omega to Biel/Bienne in 1880.",
+				"Swatch’s new headquarters in Biel/Bienne opened in 2019 to a design by Shigeru Ban."
+			],
+			"it": [
+				"Biel è il nome tedesco della città e Bienne quello francese; entrambe le lingue sono ufficiali.",
+				"I fratelli Brandt trasferirono a Biel/Bienne nel 1880 l’attività che sarebbe diventata Omega.",
+				"La nuova sede della Swatch a Biel/Bienne aprì nel 2019 su progetto di Shigeru Ban."
+			],
+			"de": [
+				"Biel ist der deutsche und Bienne der französische Stadtname; beide Sprachen sind amtlich.",
+				"Die Brüder Brandt verlegten den Betrieb, aus dem Omega hervorging, 1880 nach Biel/Bienne.",
+				"Swatchs neuer Hauptsitz in Biel/Bienne eröffnete 2019 nach einem Entwurf von Shigeru Ban."
+			]
+		}
+	},
+	"chur": {
+		"city": {
+			"en": [
+				"Chur’s Latin name was Curia.",
+				"The earliest documentary evidence for a bishop of Chur dates from 451.",
+				"The Bernina Express name was introduced in 1973 for the rail service from Chur to Tirano."
+			],
+			"it": [
+				"Il nome latino di Coira era Curia.",
+				"La prima testimonianza documentaria di un vescovo di Coira risale al 451.",
+				"Il nome Bernina Express fu introdotto nel 1973 per il servizio ferroviario da Coira a Tirano."
+			],
+			"de": [
+				"Churs lateinischer Name war Curia.",
+				"Der älteste urkundliche Nachweis eines Churer Bischofs stammt von 451.",
+				"Der Name Bernina Express wurde 1973 für die Bahnverbindung von Chur nach Tirano eingeführt."
+			]
+		}
+	},
+	"sion": {
+		"city": {
+			"en": [
+				"Sion’s Latin name was Sedunum.",
+				"The organ in Sion’s Valère basilica was probably built between 1435 and 1437.",
+				"Sion’s Tourbillon Castle was devastated by the town fire of 1788 and was never rebuilt."
+			],
+			"it": [
+				"Il nome latino di Sion era Sedunum.",
+				"L’organo della basilica di Valère a Sion fu probabilmente costruito tra il 1435 e il 1437.",
+				"Il castello di Tourbillon a Sion fu devastato dall’incendio cittadino del 1788 e non fu più ricostruito."
+			],
+			"de": [
+				"Sittens lateinischer Name war Sedunum.",
+				"Die Orgel in Sittens Basilika Valeria wurde vermutlich zwischen 1435 und 1437 gebaut.",
+				"Sittens Schloss Tourbillon wurde beim Stadtbrand von 1788 zerstört und nie wiederaufgebaut."
+			]
+		}
+	},
+	"bellinzona": {
+		"city": {
+			"en": [
+				"Bellinzona’s medieval fortifications were built to control passage through the Ticino valley.",
+				"Bellinzona’s three castles and defensive walls entered the UNESCO World Heritage List in 2000.",
+				"Bellinzona became the permanent capital of Ticino in 1878."
+			],
+			"it": [
+				"Le fortificazioni medievali di Bellinzona furono costruite per controllare il passaggio nella valle del Ticino.",
+				"I tre castelli e le mura difensive di Bellinzona entrarono nella Lista del patrimonio mondiale dell’UNESCO nel 2000.",
+				"Bellinzona divenne la capitale permanente del Ticino nel 1878."
+			],
+			"de": [
+				"Bellinzonas mittelalterliche Befestigungen wurden gebaut, um den Durchgang durch das Tessintal zu kontrollieren.",
+				"Bellinzonas drei Burgen und Wehrmauern wurden 2000 in die UNESCO-Welterbeliste aufgenommen.",
+				"Bellinzona wurde 1878 ständiger Hauptort des Tessins."
+			]
+		}
+	}
+}

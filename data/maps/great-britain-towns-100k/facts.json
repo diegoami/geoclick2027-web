@@ -1,0 +1,940 @@
+{
+	"aberdeen": {
+		"kind": "city",
+		"population": 189364,
+		"populationRank": 32,
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"Mouth of the Don\" — aber is a Brittonic word for a river mouth, the same element as in Aberystwyth and Abergavenny.",
+				"It is built almost entirely of granite quarried at Rubislaw, once the biggest man-made hole in Europe.",
+				"North Sea oil came ashore here from 1975 and turned a fishing port into Europe’s offshore capital."
+			],
+			"it": [
+				"\"Foce del Don\": aber è una parola brittonica per la foce di un fiume, lo stesso elemento di Aberystwyth e Abergavenny.",
+				"È costruita quasi interamente con granito cavato a Rubislaw, un tempo il più grande buco scavato dall’uomo in Europa.",
+				"Dal 1975 il petrolio del Mare del Nord arrivò a terra qui e fece di un porto peschereccio la capitale europea dell’offshore."
+			],
+			"de": [
+				"„Mündung des Don“ – aber ist ein britannisches Wort für eine Flussmündung, dasselbe Element wie in Aberystwyth und Abergavenny.",
+				"Sie ist fast vollständig aus Granit gebaut, der bei Rubislaw abgebaut wurde, einst dem größten von Menschen gemachten Loch Europas.",
+				"Das Nordseeöl kam hier ab 1975 an Land und machte aus einem Fischereihafen die Offshore-Hauptstadt Europas."
+			]
+		}
+	},
+	"dundee": {
+		"kind": "city",
+		"population": 151592,
+		"populationRank": 34,
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from Gaelic dùn, a fort, plus a personal name or a word for fire.",
+				"It was built on jute, jam and journalism: the jute came from Bengal, the marmalade was invented here, and the Beano is still published in the town.",
+				"Scott’s Antarctic ship Discovery was built here and is moored on its waterfront."
+			],
+			"it": [
+				"Probabilmente dal gaelico dùn, \"forte\", più un nome di persona o una parola che significa fuoco.",
+				"Si è fatta su iuta, marmellata e giornalismo: la iuta arrivava dal Bengala, la marmellata d’arance fu inventata qui, e il Beano si pubblica ancora in città.",
+				"La Discovery, la nave antartica di Scott, fu costruita qui ed è ormeggiata sul suo lungomare."
+			],
+			"de": [
+				"Wahrscheinlich vom gälischen dùn, einer Festung, plus einem Personennamen oder einem Wort für Feuer.",
+				"Sie wurde auf Jute, Marmelade und Journalismus aufgebaut: Die Jute kam aus Bengalen, die Orangenmarmelade wurde hier erfunden, und der „Beano“ erscheint noch heute in der Stadt.",
+				"Scotts Antarktisschiff Discovery wurde hier gebaut und liegt an ihrer Uferpromenade."
+			]
+		}
+	},
+	"edinburgh": {
+		"kind": "city",
+		"population": 504966,
+		"populationRank": 13,
+		"coastal": true,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Probably from Brittonic Din Eidyn, \"the fort of Eidyn\", with the Old English burh replacing din.",
+				"Its old and new towns are together a UNESCO site, the new one laid out on a grid in 1767.",
+				"Its festival is the largest arts festival in the world, and the castle sits on a plug of extinct volcano."
+			],
+			"it": [
+				"Probabilmente dal brittonico Din Eidyn, \"il forte di Eidyn\", con l’antico inglese burh al posto di din.",
+				"La sua città vecchia e la sua città nuova sono insieme patrimonio UNESCO; la nuova fu tracciata a scacchiera nel 1767.",
+				"Il suo festival è il più grande festival artistico del mondo, e il castello sorge sul camino di un vulcano spento."
+			],
+			"de": [
+				"Wahrscheinlich vom britannischen Din Eidyn, „die Festung des Eidyn“, wobei das altenglische burh din ersetzte.",
+				"Alt- und Neustadt sind zusammen eine UNESCO-Stätte, die Neustadt 1767 im Raster angelegt.",
+				"Ihr Festival ist das größte Kunstfestival der Welt, und die Burg sitzt auf dem Pfropfen eines erloschenen Vulkans."
+			]
+		}
+	},
+	"glasgow": {
+		"kind": "city",
+		"population": 1160000,
+		"populationRank": 6,
+		"population1950": 1755000,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"From Brittonic glas cau, \"green hollow\" — the green place by the Molendinar burn.",
+				"Its Clyde shipyards built a fifth of the world’s ships by 1900, including the Queen Mary.",
+				"Charles Rennie Mackintosh’s buildings made it a capital of art nouveau, and it was the second city of the empire."
+			],
+			"it": [
+				"Dal brittonico glas cau, \"conca verde\": il luogo verde lungo il torrente Molendinar.",
+				"Nel 1900 i suoi cantieri sul Clyde costruivano già un quinto delle navi del mondo; da lì uscì anche la Queen Mary.",
+				"Gli edifici di Charles Rennie Mackintosh ne fecero una capitale dell’art nouveau, e fu la seconda città dell’impero."
+			],
+			"de": [
+				"Vom britannischen glas cau, „grüne Mulde“ – der grüne Ort am Molendinar Burn.",
+				"Ihre Werften am Clyde bauten bis 1900 ein Fünftel der Schiffe der Welt, darunter die Queen Mary.",
+				"Die Bauten von Charles Rennie Mackintosh machten sie zu einer Hauptstadt des Jugendstils, und sie war die zweite Stadt des Empire."
+			]
+		}
+	},
+	"newcastle-upon-tyne": {
+		"kind": "city",
+		"population": 882000,
+		"populationRank": 7,
+		"population1950": 909000,
+		"region": "Tyne and Wear",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"The castle was new in 1080, when William the Conqueror’s son built it — it has been called new ever since.",
+				"Hadrian’s Wall runs through the city, and the Romans had a bridge here first.",
+				"Its Tyne Bridge of 1928 was the model for the Sydney Harbour Bridge, built by the same firm."
+			],
+			"it": [
+				"Il castello era nuovo nel 1080, quando lo costruì il figlio di Guglielmo il Conquistatore: da allora è rimasto \"nuovo\".",
+				"Il Vallo di Adriano attraversa la città, e il primo ponte qui lo costruirono i Romani.",
+				"Il suo Tyne Bridge del 1928 fece da modello al Sydney Harbour Bridge, costruito dalla stessa impresa."
+			],
+			"de": [
+				"Die Burg war 1080 neu, als der Sohn Wilhelms des Eroberers sie baute – und gilt seither als neu.",
+				"Der Hadrianswall verläuft durch die Stadt, und die Römer hatten hier zuerst eine Brücke.",
+				"Ihre Tyne Bridge von 1928 war das Vorbild für die Sydney Harbour Bridge, die von derselben Firma gebaut wurde."
+			]
+		}
+	},
+	"sunderland": {
+		"kind": "city",
+		"population": 452934,
+		"populationRank": 17,
+		"region": "Tyne and Wear",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"From \"sundered land\" — land separated from an estate, or from the monastery across the river.",
+				"It was the largest shipbuilding town in the world in the 1800s, building a quarter of British tonnage.",
+				"The Venerable Bede began his monastic life at Monkwearmouth here, and its glassmakers taught the craft to England."
+			],
+			"it": [
+				"Da \"sundered land\", terra separata: staccata da una tenuta, o dal monastero sull’altra riva del fiume.",
+				"Nell’Ottocento fu la più grande città cantieristica del mondo, e costruiva un quarto del tonnellaggio britannico.",
+				"Il Venerabile Beda cominciò qui la vita monastica, a Monkwearmouth, e i suoi vetrai insegnarono il mestiere all’Inghilterra."
+			],
+			"de": [
+				"Von „sundered land“ – von einem Gut abgetrenntes Land oder vom Kloster auf der anderen Flussseite.",
+				"Im 19. Jahrhundert war sie die größte Schiffbaustadt der Welt und baute ein Viertel des britischen Schiffsraums.",
+				"Der Ehrwürdige Beda begann sein Klosterleben hier in Monkwearmouth, und ihre Glasmacher brachten England das Handwerk bei."
+			]
+		}
+	},
+	"middlesbrough": {
+		"kind": "city",
+		"population": 416042,
+		"populationRank": 20,
+		"region": "Stockton-on-Tees",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"The middle fortified place\" — probably a monastic site halfway between Durham and Whitby.",
+				"Its iron built the Sydney Harbour Bridge, and Captain Cook was born nearby.",
+				"Its Transporter Bridge carries a gondola across the Tees, one of very few still working anywhere."
+			],
+			"it": [
+				"\"Il luogo fortificato di mezzo\": probabilmente un sito monastico a metà strada tra Durham e Whitby.",
+				"Il suo ferro servì a costruire il Sydney Harbour Bridge, e il capitano Cook nacque poco lontano.",
+				"Il suo ponte trasbordatore porta una gondola da una riva all’altra del Tees, ed è uno dei pochissimi ancora in funzione al mondo."
+			],
+			"de": [
+				"„Der mittlere befestigte Ort“ – wahrscheinlich eine Klosterstätte auf halbem Weg zwischen Durham und Whitby.",
+				"Ihr Eisen baute die Sydney Harbour Bridge, und Captain Cook wurde in der Nähe geboren.",
+				"Ihre Transporter Bridge trägt eine Gondel über den Tees, eine von sehr wenigen noch betriebenen weltweit."
+			]
+		}
+	},
+	"york": {
+		"kind": "city",
+		"population": 158947,
+		"populationRank": 33,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Norse Jórvík, from Roman Eboracum, probably \"place of the yews\".",
+				"It was the Viking capital of England for nearly a century, and its streets still end in -gate, Norse for a street.",
+				"Its Minster has the largest expanse of medieval stained glass in the world, and Constantine was proclaimed emperor here in 306."
+			],
+			"it": [
+				"Il norreno Jórvík, dal romano Eboracum, probabilmente \"luogo dei tassi\".",
+				"Fu la capitale vichinga d’Inghilterra per quasi un secolo, e le sue strade finiscono ancora in -gate, in norreno \"strada\".",
+				"La sua cattedrale, il Minster, ha la più vasta superficie di vetrate medievali del mondo, e qui Costantino fu proclamato imperatore nel 306."
+			],
+			"de": [
+				"Nordisch Jórvík, vom römischen Eboracum, wahrscheinlich „Ort der Eiben“.",
+				"Sie war fast ein Jahrhundert lang die Wikingerhauptstadt Englands, und ihre Straßen enden noch immer auf -gate, nordisch für Straße.",
+				"Ihr Münster hat die größte Fläche mittelalterlicher Glasfenster der Welt, und Konstantin wurde hier 306 zum Kaiser ausgerufen."
+			]
+		}
+	},
+	"blackpool": {
+		"kind": "city",
+		"population": 272792,
+		"populationRank": 27,
+		"region": "Lancashire",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"From a black pool — a peaty drainage channel that ran into the sea.",
+				"Its tower, opened 1894, was modelled on the Eiffel Tower at half the height.",
+				"Britain’s first electric street lighting ran here in 1879, which grew into the autumn Illuminations."
+			],
+			"it": [
+				"Da una pozza nera: un canale di scolo torboso che sfociava in mare.",
+				"La sua torre, inaugurata nel 1894, ricalca la Torre Eiffel ma è alta la metà.",
+				"Qui nel 1879 si accese la prima illuminazione stradale elettrica della Gran Bretagna, da cui nacquero le Illuminations d’autunno."
+			],
+			"de": [
+				"Von einem schwarzen Teich – einem torfigen Abflusskanal, der ins Meer mündete.",
+				"Ihr Turm, 1894 eröffnet, war dem Eiffelturm nachempfunden, in halber Höhe.",
+				"Die erste elektrische Straßenbeleuchtung Großbritanniens brannte 1879 hier, woraus die herbstlichen Illuminations wurden."
+			]
+		}
+	},
+	"bradford": {
+		"kind": "city",
+		"population": 501700,
+		"populationRank": 15,
+		"region": "West Yorkshire",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"The broad ford\" over the Bradford Beck.",
+				"It was the wool capital of the world, and its Little Germany district was built by German-Jewish textile merchants.",
+				"It is a UNESCO City of Film, the first in the world, and holds the National Science and Media Museum."
+			],
+			"it": [
+				"\"Il guado largo\" sul Bradford Beck.",
+				"Fu la capitale mondiale della lana, e il suo quartiere Little Germany fu costruito da mercanti tessili ebrei tedeschi.",
+				"È Città del Cinema UNESCO, la prima al mondo, e ospita il National Science and Media Museum."
+			],
+			"de": [
+				"„Die breite Furt“ über den Bradford Beck.",
+				"Sie war die Wollhauptstadt der Welt, und ihr Viertel Little Germany wurde von deutsch-jüdischen Textilkaufleuten gebaut.",
+				"Sie ist eine UNESCO-Stadt des Films, die erste weltweit, und beherbergt das National Science and Media Museum."
+			]
+		}
+	},
+	"leeds": {
+		"kind": "city",
+		"population": 1529000,
+		"populationRank": 4,
+		"population1950": 1692000,
+		"region": "West Yorkshire",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Loidis, the name of a Brittonic kingdom or district.",
+				"Its 1816 Leeds and Liverpool Canal and its mills made it a centre of ready-made clothing.",
+				"Louis Le Prince shot what is probably the world’s first moving film on Leeds Bridge in 1888, then vanished from a train."
+			],
+			"it": [
+				"Da Loidis, il nome di un regno o di un distretto brittonico.",
+				"Il canale Leeds-Liverpool, del 1816, e le sue fabbriche tessili ne fecero un centro dell’abbigliamento confezionato.",
+				"Nel 1888 Louis Le Prince girò sul Leeds Bridge quello che è probabilmente il primo filmato della storia, poi scomparve da un treno."
+			],
+			"de": [
+				"Von Loidis, dem Namen eines britannischen Königreichs oder Distrikts.",
+				"Ihr Leeds-and-Liverpool-Kanal von 1816 und ihre Mühlen machten sie zu einem Zentrum der Konfektionskleidung.",
+				"Louis Le Prince drehte 1888 auf der Leeds Bridge wahrscheinlich den ersten Film der Welt mit bewegten Bildern und verschwand dann aus einem Zug."
+			]
+		}
+	},
+	"kingston-upon-hull": {
+		"kind": "city",
+		"population": 302296,
+		"populationRank": 25,
+		"coastal": true,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"\"The king’s town on the Hull\" — Edward I bought it in 1293 and renamed it.",
+				"William Wilberforce, who led the campaign against the slave trade, was born and elected here.",
+				"Its telephone boxes are cream, not red, because it kept its own municipal phone company."
+			],
+			"it": [
+				"\"La città del re sull’Hull\": Edoardo I la comprò nel 1293 e le cambiò nome.",
+				"William Wilberforce, che guidò la campagna contro la tratta degli schiavi, nacque e fu eletto qui.",
+				"Le sue cabine telefoniche sono color crema, non rosse, perché la città ha conservato una propria compagnia telefonica municipale."
+			],
+			"de": [
+				"„Die Stadt des Königs am Hull“ – Eduard I. kaufte sie 1293 und benannte sie um.",
+				"William Wilberforce, der die Kampagne gegen den Sklavenhandel anführte, wurde hier geboren und gewählt.",
+				"Ihre Telefonzellen sind cremefarben, nicht rot, weil sie ihre eigene städtische Telefongesellschaft behielt."
+			]
+		}
+	},
+	"manchester": {
+		"kind": "city",
+		"population": 2230000,
+		"populationRank": 3,
+		"population1950": 2422000,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Roman Mamucium, probably \"breast-shaped hill\", plus the -chester that marks a Roman camp.",
+				"The first industrial city in the world, built on cotton, and called Cottonopolis.",
+				"The atom was first split here by Rutherford, and the first stored-program computer ran in the university in 1948."
+			],
+			"it": [
+				"Dal romano Mamucium, probabilmente \"collina a forma di seno\", più il -chester che indica un accampamento romano.",
+				"La prima città industriale del mondo, costruita sul cotone e soprannominata Cottonopolis.",
+				"Qui Rutherford scisse per primo l’atomo, e nel 1948 all’università girò il primo computer a programma memorizzato."
+			],
+			"de": [
+				"Vom römischen Mamucium, wahrscheinlich „brustförmiger Hügel“, plus dem -chester, das ein römisches Lager bezeichnet.",
+				"Die erste Industriestadt der Welt, auf Baumwolle gebaut und „Cottonopolis“ genannt.",
+				"Hier spaltete Rutherford erstmals das Atom, und der erste Computer mit gespeichertem Programm lief 1948 an der Universität."
+			]
+		}
+	},
+	"liverpool": {
+		"kind": "city",
+		"population": 811000,
+		"populationRank": 10,
+		"population1950": 1382000,
+		"region": "Merseyside",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Probably from \"liver\", a thick or muddy pool — the bird on the city arms is a later invention to fit the name.",
+				"It handled about 40% of the world’s trade at its peak, including a large share of the transatlantic slave trade.",
+				"Its waterfront was a UNESCO site until 2021, and the Beatles formed in the city in 1960."
+			],
+			"it": [
+				"Probabilmente da \"liver\", una pozza densa o fangosa: l’uccello dello stemma cittadino è un’invenzione successiva, fatta per accordarsi al nome.",
+				"Al suo apice gestiva circa il 40% del commercio mondiale, compresa una larga parte della tratta atlantica degli schiavi.",
+				"Il suo lungomare fu patrimonio UNESCO fino al 2021, e i Beatles si formarono in città nel 1960."
+			],
+			"de": [
+				"Wahrscheinlich von „liver“, einem dicken oder schlammigen Teich – der Vogel im Stadtwappen ist eine spätere Erfindung, die zum Namen passen sollte.",
+				"Auf ihrem Höhepunkt wickelte sie etwa 40 % des Welthandels ab, darunter einen großen Teil des transatlantischen Sklavenhandels.",
+				"Ihre Uferzone war bis 2021 eine UNESCO-Stätte, und die Beatles gründeten sich 1960 in der Stadt."
+			]
+		}
+	},
+	"sheffield": {
+		"kind": "city",
+		"population": 1292900,
+		"populationRank": 5,
+		"region": "South Yorkshire",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"Open land by the river Sheaf\" — sheaf is from an Old English word meaning to divide.",
+				"Crucible steel and then stainless steel were both invented here, in 1740 and 1913.",
+				"It is the greenest large city in England, with over two million trees and a third of it inside the Peak District."
+			],
+			"it": [
+				"\"Terreno aperto presso il fiume Sheaf\": sheaf viene da una parola dell’antico inglese che significa dividere.",
+				"Qui furono inventati sia l’acciaio al crogiolo sia l’acciaio inossidabile, nel 1740 e nel 1913.",
+				"È la grande città più verde d’Inghilterra, con oltre due milioni di alberi e un terzo del territorio dentro il Peak District."
+			],
+			"de": [
+				"„Offenes Land am Fluss Sheaf“ – sheaf kommt von einem altenglischen Wort mit der Bedeutung „teilen“.",
+				"Tiegelstahl und später rostfreier Stahl wurden beide hier erfunden, 1740 und 1913.",
+				"Sie ist Englands grünste Großstadt, mit über zwei Millionen Bäumen und einem Drittel ihrer Fläche im Peak District."
+			]
+		}
+	},
+	"stoke-on-trent": {
+		"kind": "city",
+		"population": 390801,
+		"populationRank": 21,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Stoke is Old English stoc, a place or dependent settlement — one of the commonest names in England.",
+				"It is six towns federated in 1910, which is why it has no single centre; Arnold Bennett called them the Five Towns.",
+				"Wedgwood, Spode and Minton all potted here, and bone china was invented in the town."
+			],
+			"it": [
+				"Stoke è l’antico inglese stoc, un luogo o un insediamento dipendente: uno dei toponimi più comuni d’Inghilterra.",
+				"Sono sei città federate nel 1910, ed è per questo che non ha un centro unico; Arnold Bennett le chiamava le Cinque Città.",
+				"Wedgwood, Spode e Minton lavoravano tutti qui la ceramica, e in città fu inventata la porcellana bone china."
+			],
+			"de": [
+				"Stoke ist altenglisch stoc, ein Ort oder eine abhängige Siedlung – einer der häufigsten Namen in England.",
+				"Sie besteht aus sechs Städten, die 1910 zusammengeschlossen wurden, weshalb sie kein einheitliches Zentrum hat; Arnold Bennett nannte sie die Five Towns.",
+				"Wedgwood, Spode und Minton töpferten hier alle, und Knochenporzellan wurde in der Stadt erfunden."
+			]
+		}
+	},
+	"nottingham": {
+		"kind": "city",
+		"population": 825600,
+		"populationRank": 9,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"From Snotingaham, \"the homestead of Snot’s people\" — the Normans dropped the S because they found it hard to say.",
+				"The Robin Hood story is set in its sheriff’s county, and the castle stands on caves cut into sandstone.",
+				"There are over 800 of those caves under the city, the largest such network in Britain."
+			],
+			"it": [
+				"Da Snotingaham, \"la fattoria della gente di Snot\": i Normanni tolsero la S perché la trovavano difficile da pronunciare.",
+				"La leggenda di Robin Hood è ambientata nella contea del suo sceriffo, e il castello sorge su grotte scavate nell’arenaria.",
+				"Sotto la città si contano oltre 800 grotte scavate nell’arenaria, la rete più estesa di questo tipo in Gran Bretagna."
+			],
+			"de": [
+				"Von Snotingaham, „die Siedlung von Snots Leuten“ – die Normannen ließen das S weg, weil sie es schwer aussprechen konnten.",
+				"Die Robin-Hood-Sage spielt in der Grafschaft ihres Sheriffs, und die Burg steht auf in den Sandstein geschlagenen Höhlen.",
+				"Es gibt über 800 dieser Höhlen unter der Stadt, das größte derartige Netz Großbritanniens."
+			]
+		}
+	},
+	"norwich": {
+		"kind": "city",
+		"population": 190756,
+		"populationRank": 31,
+		"region": "Norfolk",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The \"north wic\" — wic being a trading settlement, the same element as in Ipswich and Greenwich.",
+				"It was England’s second city for centuries and has more medieval churches than any city north of the Alps.",
+				"It is a UNESCO City of Literature and had Britain’s first provincial public library."
+			],
+			"it": [
+				"Il \"north wic\": wic era un insediamento commerciale, lo stesso elemento di Ipswich e Greenwich.",
+				"Per secoli fu la seconda città d’Inghilterra e ha più chiese medievali di qualsiasi altra città a nord delle Alpi.",
+				"È Città della Letteratura UNESCO ed ebbe la prima biblioteca pubblica di provincia della Gran Bretagna."
+			],
+			"de": [
+				"Das „nördliche wic“ – wic ist eine Handelssiedlung, dasselbe Element wie in Ipswich und Greenwich.",
+				"Sie war jahrhundertelang Englands zweite Stadt und hat mehr mittelalterliche Kirchen als jede Stadt nördlich der Alpen.",
+				"Sie ist eine UNESCO-Stadt der Literatur und hatte Großbritanniens erste öffentliche Bibliothek außerhalb Londons."
+			]
+		}
+	},
+	"leicester": {
+		"kind": "city",
+		"population": 457983,
+		"populationRank": 16,
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"From the Ligore people plus the Roman -cester — \"the Roman fort of the Ligore\".",
+				"Richard III was buried here after Bosworth and found under a car park in 2012.",
+				"It is one of the most diverse cities in Britain and holds the largest Diwali celebration outside India."
+			],
+			"it": [
+				"Dal popolo dei Ligore più il -cester romano: \"il forte romano dei Ligore\".",
+				"Riccardo III fu sepolto qui dopo Bosworth e ritrovato sotto un parcheggio nel 2012.",
+				"È una delle città più multiculturali della Gran Bretagna e ospita la più grande festa di Diwali fuori dall’India."
+			],
+			"de": [
+				"Vom Volk der Ligore plus dem römischen -cester – „die römische Festung der Ligore“.",
+				"Richard III. wurde nach Bosworth hier begraben und 2012 unter einem Parkplatz gefunden.",
+				"Sie ist eine der vielfältigsten Städte Großbritanniens und feiert das größte Diwali-Fest außerhalb Indiens."
+			]
+		}
+	},
+	"peterborough": {
+		"kind": "city",
+		"population": 140141,
+		"populationRank": 36,
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"St Peter’s borough\", after the monastery dedicated to him.",
+				"Its cathedral holds the grave of Catherine of Aragon, and Mary Queen of Scots was buried there before being moved.",
+				"Flag Fen nearby is a Bronze Age wooden causeway preserved in the peat since about 1300 BC."
+			],
+			"it": [
+				"\"Il borgo di San Pietro\", dal monastero a lui dedicato.",
+				"La sua cattedrale custodisce la tomba di Caterina d’Aragona, e vi fu sepolta anche Maria Stuarda prima di essere traslata.",
+				"Flag Fen, qui vicino, è una strada rialzata in legno dell’età del bronzo, conservata nella torba dal 1300 a.C. circa."
+			],
+			"de": [
+				"„Die Stadt des heiligen Petrus“ – nach dem ihm geweihten Kloster.",
+				"Ihre Kathedrale birgt das Grab Katharinas von Aragon, und Maria Stuart wurde dort begraben, bevor man sie umbettete.",
+				"Flag Fen in der Nähe ist ein bronzezeitlicher hölzerner Dammweg, der seit etwa 1300 v. Chr. im Torf erhalten ist."
+			]
+		}
+	},
+	"birmingham": {
+		"kind": "city",
+		"population": 2285000,
+		"populationRank": 2,
+		"population1950": 2229000,
+		"region": "West Midlands",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"The homestead of Beorma’s people\" — a personal name plus -ing and -ham.",
+				"It had more canal miles than Venice at its peak, built to move coal and iron.",
+				"The Lunar Society met here and included Boulton, Watt, Priestley and Darwin’s grandfather."
+			],
+			"it": [
+				"\"La fattoria della gente di Beorma\": un nome di persona più -ing e -ham.",
+				"Al suo apice aveva più chilometri di canali di Venezia, scavati per trasportare carbone e ferro.",
+				"Qui si riuniva la Lunar Society, di cui facevano parte Boulton, Watt, Priestley e il nonno di Darwin."
+			],
+			"de": [
+				"„Die Siedlung von Beormas Leuten“ – ein Personenname plus -ing und -ham.",
+				"Auf ihrem Höhepunkt hatte sie mehr Kanalkilometer als Venedig, gebaut, um Kohle und Eisen zu befördern.",
+				"Die Lunar Society traf sich hier und zählte Boulton, Watt, Priestley und Darwins Großvater zu ihren Mitgliedern."
+			]
+		}
+	},
+	"coventry": {
+		"kind": "city",
+		"population": 388271,
+		"populationRank": 22,
+		"region": "West Midlands",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Probably \"Cofa’s tree\" — a personal name plus a tree marking a meeting place.",
+				"Lady Godiva is said to have ridden through it naked to protest her husband’s taxes.",
+				"Its cathedral was destroyed in 1940 and the ruins left beside the new one, which made the city a symbol of reconciliation."
+			],
+			"it": [
+				"Probabilmente \"l’albero di Cofa\": un nome di persona più un albero che segnava un luogo di riunione.",
+				"Si dice che Lady Godiva l’abbia attraversata a cavallo nuda per protestare contro le tasse del marito.",
+				"La sua cattedrale fu distrutta nel 1940 e le rovine furono lasciate accanto a quella nuova, facendo della città un simbolo di riconciliazione."
+			],
+			"de": [
+				"Wahrscheinlich „Cofas Baum“ – ein Personenname plus ein Baum, der einen Versammlungsort markierte.",
+				"Lady Godiva soll nackt durch die Stadt geritten sein, um gegen die Steuern ihres Mannes zu protestieren.",
+				"Ihre Kathedrale wurde 1940 zerstört und die Ruine neben der neuen belassen, was die Stadt zu einem Symbol der Versöhnung machte."
+			]
+		}
+	},
+	"cambridge": {
+		"kind": "city",
+		"population": 128488,
+		"populationRank": 37,
+		"region": "Cambridgeshire",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"The bridge over the Granta\" — the river’s name later changed to the Cam to match the town, not the other way round.",
+				"Its university was founded in 1209 by scholars fleeing Oxford after a dispute with townspeople.",
+				"The structure of DNA was worked out here in 1953, and the university has produced more Nobel laureates than most countries."
+			],
+			"it": [
+				"\"Il ponte sul Granta\": più tardi il fiume cambiò nome in Cam per accordarsi alla città, non il contrario.",
+				"La sua università fu fondata nel 1209 da studiosi fuggiti da Oxford dopo una lite con gli abitanti.",
+				"Qui nel 1953 fu scoperta la struttura del DNA, e l’università ha avuto più premi Nobel della maggior parte dei paesi."
+			],
+			"de": [
+				"„Die Brücke über die Granta“ – der Name des Flusses wurde später zu Cam, um zur Stadt zu passen, nicht umgekehrt.",
+				"Ihre Universität wurde 1209 von Gelehrten gegründet, die nach einem Streit mit den Stadtbewohnern aus Oxford flohen.",
+				"Die Struktur der DNA wurde 1953 hier aufgeklärt, und die Universität hat mehr Nobelpreisträger hervorgebracht als die meisten Länder."
+			]
+		}
+	},
+	"ipswich": {
+		"kind": "city",
+		"population": 143767,
+		"populationRank": 35,
+		"region": "Suffolk",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Gipe’s wic\" — a trading settlement, and one of the oldest continuously occupied English towns, from about 600.",
+				"Thomas Wolsey, Henry VIII’s cardinal, was born here as a butcher’s son.",
+				"Constable painted the Suffolk countryside around it, and the area is still called Constable Country."
+			],
+			"it": [
+				"\"Il wic di Gipe\": un insediamento commerciale, e una delle città inglesi abitate senza interruzione da più tempo, dal 600 circa.",
+				"Thomas Wolsey, il cardinale di Enrico VIII, nacque qui, figlio di un macellaio.",
+				"Constable dipinse le campagne del Suffolk qui attorno, e la zona si chiama ancora Constable Country."
+			],
+			"de": [
+				"„Gipes wic“ – eine Handelssiedlung und eine der am längsten ununterbrochen bewohnten englischen Städte, seit etwa 600.",
+				"Thomas Wolsey, Heinrichs VIII. Kardinal, wurde hier als Sohn eines Metzgers geboren.",
+				"Constable malte die Landschaft von Suffolk um die Stadt, und die Gegend heißt noch heute Constable Country."
+			]
+		}
+	},
+	"luton": {
+		"kind": "city",
+		"population": 235958,
+		"populationRank": 29,
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"\"Farm on the river Lea\" — Lea plus tun, a settlement.",
+				"It made straw hats for two centuries, which is why its football club is nicknamed the Hatters.",
+				"Vauxhall built cars here from 1905, and its airport is one of London’s busiest."
+			],
+			"it": [
+				"\"Fattoria sul fiume Lea\": Lea più tun, un insediamento.",
+				"Per due secoli fabbricò cappelli di paglia, ed è per questo che la sua squadra di calcio è soprannominata the Hatters, \"i cappellai\".",
+				"La Vauxhall vi costruì automobili dal 1905, e il suo aeroporto è uno dei più trafficati di Londra."
+			],
+			"de": [
+				"„Gehöft am Fluss Lea“ – Lea plus tun, eine Siedlung.",
+				"Zwei Jahrhunderte lang stellte sie Strohhüte her, weshalb ihr Fußballklub „die Hutmacher“ genannt wird.",
+				"Vauxhall baute hier ab 1905 Autos, und ihr Flughafen gehört zu den verkehrsreichsten Londons."
+			]
+		}
+	},
+	"oxford": {
+		"kind": "city",
+		"population": 192796,
+		"populationRank": 30,
+		"region": "Oxfordshire",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"The ford for oxen\" over the Thames.",
+				"Its university is the oldest in the English-speaking world, teaching since at least 1096.",
+				"The Bodleian is entitled to a copy of every book published in Britain, and Tolkien and Lewis wrote in its pubs."
+			],
+			"it": [
+				"\"Il guado dei buoi\" sul Tamigi.",
+				"La sua università è la più antica del mondo anglofono, e vi si insegna almeno dal 1096.",
+				"La Bodleian ha diritto a una copia di ogni libro pubblicato in Gran Bretagna, e Tolkien e Lewis scrivevano nei suoi pub."
+			],
+			"de": [
+				"„Die Furt für Ochsen“ über die Themse.",
+				"Ihre Universität ist die älteste der englischsprachigen Welt und lehrt seit mindestens 1096.",
+				"Die Bodleian Library hat Anspruch auf ein Exemplar jedes in Großbritannien veröffentlichten Buches, und Tolkien und Lewis schrieben in ihren Pubs."
+			]
+		}
+	},
+	"swansea": {
+		"kind": "city",
+		"population": 294339,
+		"populationRank": 26,
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Probably Norse Sveinn’s ey, \"Sveinn’s island\"; in Welsh it is Abertawe, \"mouth of the Tawe\".",
+				"It smelted most of the world’s copper in the 1800s and was called Copperopolis.",
+				"Dylan Thomas was born here and called it an ugly, lovely town."
+			],
+			"it": [
+				"Probabilmente il norreno Sveinn’s ey, \"l’isola di Sveinn\"; in gallese è Abertawe, \"foce del Tawe\".",
+				"Nell’Ottocento fondeva la maggior parte del rame del mondo, e la chiamavano Copperopolis.",
+				"Dylan Thomas nacque qui e la definì una città brutta e adorabile."
+			],
+			"de": [
+				"Wahrscheinlich nordisch Sveinns ey, „Sveinns Insel“; auf Walisisch heißt sie Abertawe, „Mündung des Tawe“.",
+				"Sie verhüttete im 19. Jahrhundert den größten Teil des Kupfers der Welt und wurde „Copperopolis“ genannt.",
+				"Dylan Thomas wurde hier geboren und nannte sie eine hässliche, liebenswerte Stadt."
+			]
+		}
+	},
+	"southend-on-sea": {
+		"kind": "city",
+		"population": 618386,
+		"populationRank": 11,
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"The \"south end\" of the village of Prittlewell, which it long ago outgrew.",
+				"Its pier is the longest pleasure pier in the world at 2.15 km, with its own railway.",
+				"It became a city in 2022, in tribute to its murdered MP."
+			],
+			"it": [
+				"L’\"estremità sud\" del villaggio di Prittlewell, ormai da tempo molto più grande del villaggio stesso.",
+				"Il suo molo, lungo 2,15 km e con una propria ferrovia, è il pontile da passeggio più lungo del mondo.",
+				"È diventata città nel 2022, in omaggio al suo deputato assassinato."
+			],
+			"de": [
+				"Das „Südende“ des Dorfes Prittlewell, dem sie längst entwachsen ist.",
+				"Ihr Pier ist mit 2,15 km der längste Vergnügungspier der Welt, mit eigener Eisenbahn.",
+				"2022 wurde sie zur Stadt erhoben, zum Gedenken an ihren ermordeten Abgeordneten."
+			]
+		}
+	},
+	"london": {
+		"kind": "city",
+		"population": 8567000,
+		"populationRank": 1,
+		"population1950": 8361000,
+		"region": "Westminster",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Londinium is pre-Roman and unexplained; the best guess is a Brittonic name about the unfordable river.",
+				"It was the largest city in the world from about 1825 to 1925, and about 300 languages are spoken in it.",
+				"Its Underground, opened 1863, was the first in the world, and the 1666 fire destroyed 13,200 houses."
+			],
+			"it": [
+				"Londinium è preromano e senza spiegazione; l’ipotesi migliore è un nome brittonico legato al fiume che non si può guadare.",
+				"Fu la città più grande del mondo all’incirca dal 1825 al 1925, e vi si parlano circa 300 lingue.",
+				"La sua metropolitana, aperta nel 1863, fu la prima del mondo, e l’incendio del 1666 distrusse 13.200 case."
+			],
+			"de": [
+				"Londinium ist vorrömisch und ungeklärt; die beste Vermutung ist ein britannischer Name, der sich auf den nicht durchwatbaren Fluss bezieht.",
+				"Von etwa 1825 bis 1925 war sie die größte Stadt der Welt, und in ihr werden etwa 300 Sprachen gesprochen.",
+				"Ihre 1863 eröffnete U-Bahn war die erste der Welt, und das Feuer von 1666 zerstörte 13.200 Häuser."
+			]
+		}
+	},
+	"cardiff": {
+		"kind": "city",
+		"population": 861400,
+		"populationRank": 8,
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Welsh Caerdydd, probably \"the fort on the Taff\" — caer is a fort, the same word as in Caernarfon.",
+				"It was the largest coal port in the world by 1913, shipping what the valleys dug.",
+				"Its Coal Exchange saw the world’s first recorded million-pound deal, in 1904."
+			],
+			"it": [
+				"In gallese Caerdydd, probabilmente \"il forte sul Taff\": caer è un forte, la stessa parola di Caernarfon.",
+				"Nel 1913 era il più grande porto carbonifero del mondo, e spediva ciò che le valli estraevano.",
+				"Nella sua Borsa del carbone si concluse, nel 1904, il primo affare da un milione di sterline mai registrato al mondo."
+			],
+			"de": [
+				"Walisisch Caerdydd, wahrscheinlich „die Burg am Taff“ – caer ist eine Burg, dasselbe Wort wie in Caernarfon.",
+				"Bis 1913 war es der größte Kohlehafen der Welt und verschiffte, was die Täler förderten.",
+				"An ihrer Coal Exchange wurde 1904 das erste verzeichnete Millionen-Pfund-Geschäft der Welt abgeschlossen."
+			]
+		}
+	},
+	"reading": {
+		"kind": "city",
+		"population": 369804,
+		"populationRank": 24,
+		"region": "Oxfordshire",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"The people of Reada\" — a personal name meaning the red one.",
+				"Oscar Wilde was imprisoned in its gaol and wrote The Ballad of Reading Gaol about it.",
+				"The oldest known English song, Sumer Is Icumen In, was written down at its abbey about 1250."
+			],
+			"it": [
+				"\"La gente di Reada\": un nome di persona che significa \"il rosso\".",
+				"Oscar Wilde fu rinchiuso nel suo carcere e ne scrisse nella Ballata del carcere di Reading.",
+				"La più antica canzone inglese conosciuta, Sumer Is Icumen In, fu trascritta nella sua abbazia verso il 1250."
+			],
+			"de": [
+				"„Die Leute des Reada“ – ein Personenname mit der Bedeutung „der Rote“.",
+				"Oscar Wilde saß in ihrem Gefängnis ein und schrieb darüber „Die Ballade vom Zuchthaus zu Reading“.",
+				"Das älteste bekannte englische Lied, „Sumer Is Icumen In“, wurde um 1250 in ihrer Abtei aufgeschrieben."
+			]
+		}
+	},
+	"bristol": {
+		"kind": "city",
+		"population": 553528,
+		"populationRank": 12,
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"From Brycgstow, \"the place at the bridge\" — the local accent added the final L.",
+				"Its merchants financed a large share of the transatlantic slave trade, which the city has been reckoning with publicly.",
+				"Brunel built the Clifton Suspension Bridge and the SS Great Britain here, and Cabot sailed from it in 1497."
+			],
+			"it": [
+				"Da Brycgstow, \"il luogo presso il ponte\": la L finale l’ha aggiunta l’accento locale.",
+				"I suoi mercanti finanziarono una larga parte della tratta atlantica degli schiavi, con cui la città sta facendo i conti pubblicamente.",
+				"Qui Brunel costruì il Clifton Suspension Bridge e la SS Great Britain, e da qui Giovanni Caboto salpò nel 1497."
+			],
+			"de": [
+				"Von Brycgstow, „der Ort an der Brücke“ – der örtliche Akzent fügte das abschließende L hinzu.",
+				"Ihre Kaufleute finanzierten einen großen Teil des transatlantischen Sklavenhandels, womit sich die Stadt öffentlich auseinandersetzt.",
+				"Brunel baute hier die Clifton Suspension Bridge und die SS Great Britain, und Cabot segelte 1497 von hier ab."
+			]
+		}
+	},
+	"southampton": {
+		"kind": "city",
+		"population": 384417,
+		"populationRank": 23,
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"The \"south hamtun\", to distinguish it from Northampton — hamtun is a home farm or settlement.",
+				"The Titanic sailed from here in 1912, and about a third of those who died came from the town.",
+				"It was the main embarkation port for D-Day and still handles most British cruise traffic."
+			],
+			"it": [
+				"La \"south hamtun\", per distinguerla da Northampton: hamtun è una fattoria padronale o un insediamento.",
+				"Il Titanic salpò da qui nel 1912, e circa un terzo di chi morì veniva dalla città.",
+				"Fu il principale porto d’imbarco del D-Day e gestisce ancora la maggior parte del traffico crocieristico britannico."
+			],
+			"de": [
+				"Das „südliche hamtun“, zur Unterscheidung von Northampton – hamtun ist ein Gutshof oder eine Siedlung.",
+				"Die Titanic fuhr 1912 von hier ab, und etwa ein Drittel der Toten stammte aus der Stadt.",
+				"Sie war der wichtigste Einschiffungshafen für den D-Day und wickelt noch immer den größten Teil des britischen Kreuzfahrtverkehrs ab."
+			]
+		}
+	},
+	"brighton": {
+		"kind": "city",
+		"population": 503008,
+		"populationRank": 14,
+		"region": "Brighton and Hove",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"From Beorhthelm’s tun, a personal name plus a settlement — worn down to Brighthelmstone and then Brighton.",
+				"The Prince Regent built the Royal Pavilion here in Indian and Chinese style, finished in 1823.",
+				"The railway from London in 1841 made it the first mass seaside resort in the world."
+			],
+			"it": [
+				"Da Beorhthelm’s tun, un nome di persona più un insediamento, consumato dal tempo in Brighthelmstone e poi in Brighton.",
+				"Qui il Principe Reggente fece costruire il Royal Pavilion in stile indiano e cinese, terminato nel 1823.",
+				"La ferrovia da Londra, nel 1841, ne fece la prima località balneare di massa del mondo."
+			],
+			"de": [
+				"Von Beorhthelms tun, einem Personennamen plus einer Siedlung – abgeschliffen zu Brighthelmstone und dann Brighton.",
+				"Der Prinzregent ließ hier den Royal Pavilion im indischen und chinesischen Stil bauen, fertiggestellt 1823.",
+				"Die Eisenbahn von London machte sie 1841 zum ersten Massenbadeort der Welt."
+			]
+		}
+	},
+	"portsmouth": {
+		"kind": "city",
+		"population": 442252,
+		"populationRank": 18,
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"The mouth of the harbour\" — port plus mouth, straightforwardly.",
+				"HMS Victory sits in its dockyard, the oldest commissioned warship in the world, alongside the raised Mary Rose.",
+				"Dickens was born here, and it is the only island city in the United Kingdom."
+			],
+			"it": [
+				"\"La bocca del porto\": port più mouth, senza giri di parole.",
+				"Nel suo arsenale c’è l’HMS Victory, la più antica nave da guerra ancora in servizio al mondo, accanto alla Mary Rose riportata a galla.",
+				"Qui nacque Dickens, ed è l’unica città-isola del Regno Unito."
+			],
+			"de": [
+				"„Die Mündung des Hafens“ – port plus mouth, ganz geradeheraus.",
+				"HMS Victory liegt in ihrer Werft, das älteste noch in Dienst gestellte Kriegsschiff der Welt, neben der gehobenen Mary Rose.",
+				"Dickens wurde hier geboren, und sie ist die einzige Inselstadt des Vereinigten Königreichs."
+			]
+		}
+	},
+	"bournemouth": {
+		"kind": "city",
+		"population": 426945,
+		"populationRank": 19,
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"The mouth of the bourne\" — a bourne is a small stream.",
+				"It was empty heathland until 1810, when one man built a house there as a health resort.",
+				"Mary Shelley is buried in the town, with the heart of Percy Bysshe Shelley reportedly in the grave."
+			],
+			"it": [
+				"\"La foce del bourne\": un bourne è un piccolo ruscello.",
+				"Era una brughiera deserta fino al 1810, quando un uomo vi costruì una casa come luogo di cura.",
+				"Mary Shelley è sepolta in città, e nella sua tomba ci sarebbe il cuore di Percy Bysshe Shelley."
+			],
+			"de": [
+				"„Die Mündung des Bourne“ – ein Bourne ist ein kleiner Bach.",
+				"Bis 1810 war es leeres Heideland, bis ein einzelner Mann dort ein Haus als Kurort baute.",
+				"Mary Shelley ist in der Stadt begraben, und im Grab soll sich auch das Herz von Percy Bysshe Shelley befinden."
+			]
+		}
+	},
+	"exeter": {
+		"kind": "city",
+		"population": 113118,
+		"populationRank": 38,
+		"region": "Devon",
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"From the river Exe plus the Roman -cester — \"the fort on the Exe\".",
+				"Its underground medieval passages, built to carry fresh water, can still be walked.",
+				"Its cathedral has the longest uninterrupted medieval vaulted ceiling in the world, 96 m."
+			],
+			"it": [
+				"Dal fiume Exe più il -cester romano: \"il forte sull’Exe\".",
+				"I suoi passaggi sotterranei medievali, costruiti per portare acqua potabile, si possono ancora percorrere.",
+				"La sua cattedrale ha la volta medievale ininterrotta più lunga del mondo, 96 m."
+			],
+			"de": [
+				"Vom Fluss Exe plus dem römischen -cester – „die Festung an der Exe“.",
+				"Ihre unterirdischen mittelalterlichen Gänge, gebaut, um Frischwasser zu führen, können noch begangen werden.",
+				"Ihre Kathedrale hat mit 96 m das längste ununterbrochene mittelalterliche Gewölbe der Welt."
+			]
+		}
+	},
+	"plymouth": {
+		"kind": "city",
+		"population": 247297,
+		"populationRank": 28,
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"\"The mouth of the Plym.\"",
+				"The Mayflower sailed from here in 1620, and Drake played bowls on the Hoe as the Armada approached.",
+				"It was bombed flat in 1941 and rebuilt on a modernist plan by Patrick Abercrombie."
+			],
+			"it": [
+				"\"La foce del Plym.\"",
+				"Il Mayflower salpò da qui nel 1620, e Drake giocava a bocce sullo Hoe mentre l’Armada si avvicinava.",
+				"Fu rasa al suolo dalle bombe nel 1941 e ricostruita secondo un piano modernista di Patrick Abercrombie."
+			],
+			"de": [
+				"„Die Mündung des Plym.“",
+				"Die Mayflower segelte 1620 von hier ab, und Drake spielte auf dem Hoe Bowls, als die Armada nahte.",
+				"Sie wurde 1941 flachgebombt und nach einem modernistischen Plan von Patrick Abercrombie wieder aufgebaut."
+			]
+		}
+	}
+}

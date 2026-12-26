@@ -1,0 +1,889 @@
+{
+	"_note": [
+		"Name-facts for South Africa (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"FT-73 added the nine provinces (\"region\") and the towns of south-africa-towns-100k (\"city\"). Several towns were renamed after 1994; the sentences give the old name where it helps.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"benoni": {
+		"city": {
+			"en": [
+				"Benoni was named by surveyor Johan Rissik in 1881, using the Hebrew expression son of my sorrow.",
+				"The actress Charlize Theron was born in Benoni in 1975.",
+				"Benoni Museum occupies a former clinic and preserves local mining history and African musical instruments."
+			],
+			"it": [
+				"Benoni fu chiamata così dall’agrimensore Johan Rissik nel 1881, usando l’espressione ebraica figlio del mio dolore.",
+				"L’attrice Charlize Theron nacque a Benoni nel 1975.",
+				"Il Benoni Museum occupa un’ex clinica e conserva la storia mineraria locale e strumenti musicali africani."
+			],
+			"de": [
+				"Benoni wurde 1881 vom Landvermesser Johan Rissik mit dem hebräischen Ausdruck Sohn meines Kummers benannt.",
+				"Die Schauspielerin Charlize Theron wurde 1975 in Benoni geboren.",
+				"Das Benoni Museum nutzt eine ehemalige Klinik und bewahrt die örtliche Bergbaugeschichte und afrikanische Musikinstrumente."
+			]
+		}
+	},
+	"bethal": {
+		"city": {
+			"en": [
+				"Bethal combines the names Elizabeth and Alida, the wives of the owners of the founding farm Blesbokspruit.",
+				"Bethal’s museum occupies the former magistrate’s office, built in 1910.",
+				"The Nomoya Masilela Museum in Bethal honours a schoolgirl killed by apartheid security forces in 1985 and other liberation activists."
+			],
+			"it": [
+				"Bethal unisce i nomi Elizabeth e Alida, mogli dei proprietari della fattoria originaria Blesbokspruit.",
+				"Il museo di Bethal occupa l’ex ufficio del magistrato, costruito nel 1910.",
+				"Il Nomoya Masilela Museum di Bethal rende omaggio a una studentessa uccisa dalle forze di sicurezza dell’apartheid nel 1985 e ad altri attivisti della liberazione."
+			],
+			"de": [
+				"Bethal verbindet die Namen Elizabeth und Alida, der Ehefrauen der Besitzer der Gründungsfarm Blesbokspruit.",
+				"Bethals Museum nutzt das ehemalige Amtsgebäude des Magistrats von 1910.",
+				"Das Nomoya Masilela Museum in Bethal erinnert an eine 1985 von Apartheid-Sicherheitskräften getötete Schülerin und weitere Befreiungsaktivisten."
+			]
+		}
+	},
+	"bhisho": {
+		"city": {
+			"en": [
+				"Bhisho takes its name from the Buffalo River and means buffalo in isiXhosa.",
+				"Formerly the capital of the apartheid homeland Ciskei, Bhisho became the seat of the Eastern Cape government.",
+				"On 7 September 1992, Ciskei soldiers killed 28 marchers at Bhisho in a massacre during protests against the homeland government."
+			],
+			"it": [
+				"Bhisho prende il nome dal fiume Buffalo e significa bufalo in isiXhosa.",
+				"Già capitale del bantustan del Ciskei imposto dall’apartheid, Bhisho divenne la sede del governo del Capo Orientale.",
+				"Il 7 settembre 1992 i soldati del Ciskei uccisero 28 manifestanti a Bhisho in un massacro durante proteste contro il governo del bantustan."
+			],
+			"de": [
+				"Bhisho ist nach dem Buffalo River benannt und bedeutet auf isiXhosa Büffel.",
+				"Bhisho war früher Hauptstadt des Apartheid-Homelands Ciskei und wurde Sitz der Regierung der Ostkap-Provinz.",
+				"Am 7. September 1992 töteten Soldaten der Ciskei in Bhisho bei Protesten gegen die Homeland-Regierung 28 Demonstranten in einem Massaker."
+			]
+		}
+	},
+	"bloemfontein": {
+		"city": {
+			"en": [
+				"\"Fountain of flowers\".",
+				"J. R. R. Tolkien was born here in 1892.",
+				"The country’s Supreme Court of Appeal sits here."
+			],
+			"it": [
+				"\"Fontana di fiori\".",
+				"Qui nacque J. R. R. Tolkien, nel 1892.",
+				"Qui ha sede la Corte suprema d’appello del paese."
+			],
+			"de": [
+				"„Blumenquelle“.",
+				"J. R. R. Tolkien wurde hier 1892 geboren.",
+				"Das Oberste Berufungsgericht des Landes tagt hier."
+			]
+		}
+	},
+	"brits": {
+		"city": {
+			"en": [
+				"Brits was founded in 1924 on the farm Roodekopjes and named after its owner, Gert Brits.",
+				"The nearby Hartbeespoort Dam was completed in 1923 to supply an irrigation scheme in the Brits district.",
+				"Oukasie residents resisted apartheid plans to remove their community from Brits to distant resettlement townships."
+			],
+			"it": [
+				"Brits fu fondata nel 1924 sulla fattoria Roodekopjes e prese il nome dal proprietario Gert Brits.",
+				"La vicina diga di Hartbeespoort fu completata nel 1923 per alimentare un sistema d’irrigazione nel distretto di Brits.",
+				"Gli abitanti di Oukasie si opposero ai piani dell’apartheid di trasferire la loro comunità da Brits in lontani insediamenti di reinsediamento."
+			],
+			"de": [
+				"Brits wurde 1924 auf der Farm Roodekopjes gegründet und nach deren Besitzer Gert Brits benannt.",
+				"Der nahe Hartbeespoort-Damm wurde 1923 zur Versorgung eines Bewässerungssystems im Bezirk Brits fertiggestellt.",
+				"Oukasies Einwohner widersetzten sich Apartheidplänen, ihre Gemeinde aus Brits in entfernte Umsiedlungssiedlungen zu verlegen."
+			]
+		}
+	},
+	"cape-town": {
+		"city": {
+			"en": [
+				"Founded in 1652 by the Dutch East India Company as a station to supply its ships.",
+				"Table Mountain, flat-topped, rises right behind it.",
+				"Nelson Mandela was held for 18 years on Robben Island, in its bay."
+			],
+			"it": [
+				"Fondata nel 1652 dalla Compagnia olandese delle Indie orientali come stazione di rifornimento per le sue navi.",
+				"La Table Mountain, dalla cima piatta, si alza proprio alle sue spalle.",
+				"Nelson Mandela fu rinchiuso per 18 anni a Robben Island, nella sua baia."
+			],
+			"de": [
+				"1652 von der Niederländischen Ostindien-Kompanie als Versorgungsstation für ihre Schiffe gegründet.",
+				"Der Tafelberg mit seinem flachen Gipfel erhebt sich unmittelbar hinter ihr.",
+				"Nelson Mandela wurde 18 Jahre lang auf Robben Island in ihrer Bucht festgehalten."
+			]
+		}
+	},
+	"durban": {
+		"city": {
+			"en": [
+				"Named for Sir Benjamin D’Urban, governor of the Cape Colony, in 1835.",
+				"It has one of the largest communities of Indian origin outside India.",
+				"Bunny chow, a hollowed loaf filled with curry, was invented here."
+			],
+			"it": [
+				"Prende il nome da Sir Benjamin D’Urban, governatore della Colonia del Capo, nel 1835.",
+				"Ha una delle più grandi comunità di origine indiana fuori dall’India.",
+				"Il bunny chow, una pagnotta svuotata e riempita di curry, è nato qui."
+			],
+			"de": [
+				"1835 nach Sir Benjamin D’Urban benannt, dem Gouverneur der Kapkolonie.",
+				"Sie hat eine der größten Gemeinden indischer Herkunft außerhalb Indiens.",
+				"Bunny Chow, ein ausgehöhltes Brot mit Currygericht, wurde hier erfunden."
+			]
+		}
+	},
+	"east-london": {
+		"city": {
+			"en": [
+				"East London was officially renamed KuGompo City in 2026.",
+				"The East London Museum preserves the coelacanth caught nearby in 1938 that showed the supposedly extinct fish had survived.",
+				"The East London Museum preserves human footprints discovered at Nahoon Point in 1964 and dated to about 124,000 years ago."
+			],
+			"it": [
+				"East London fu ufficialmente rinominata KuGompo City nel 2026.",
+				"L’East London Museum conserva il celacanto pescato nelle vicinanze nel 1938, che dimostrò la sopravvivenza di un pesce ritenuto estinto.",
+				"L’East London Museum conserva impronte umane scoperte a Nahoon Point nel 1964 e datate a circa 124.000 anni fa."
+			],
+			"de": [
+				"East London wurde 2026 offiziell in KuGompo City umbenannt.",
+				"Das East London Museum bewahrt den 1938 in der Nähe gefangenen Quastenflosser, der zeigte, dass der für ausgestorben gehaltene Fisch überlebt hatte.",
+				"Das East London Museum bewahrt 1964 am Nahoon Point entdeckte menschliche Fußspuren, die auf etwa 124.000 Jahre datiert wurden."
+			]
+		}
+	},
+	"eastern-cape": {
+		"region": {
+			"en": [
+				"The eastern part of the old Cape Province, created in 1994 together with the former homelands of Transkei and Ciskei.",
+				"Nelson Mandela was born at Mvezo, a village here, in 1918.",
+				"For about a century, from 1779, the Xhosa fought nine frontier wars here against the colonists."
+			],
+			"it": [
+				"La parte orientale dell’antica Provincia del Capo, creata nel 1994 insieme agli ex homeland del Transkei e del Ciskei.",
+				"Nelson Mandela nacque nel 1918 a Mvezo, un villaggio della provincia.",
+				"Per circa un secolo, dal 1779, gli Xhosa combatterono qui nove guerre di frontiera contro i coloni."
+			],
+			"de": [
+				"Der östliche Teil der alten Kapprovinz, 1994 zusammen mit den ehemaligen Homelands Transkei und Ciskei geschaffen.",
+				"Nelson Mandela wurde 1918 in Mvezo geboren, einem Dorf in der Provinz.",
+				"Etwa ein Jahrhundert lang, ab 1779, führten die Xhosa hier neun Grenzkriege gegen die Kolonisten."
+			]
+		}
+	},
+	"free-state": {
+		"region": {
+			"en": [
+				"From the Orange Free State, a Boer republic from 1854 to 1902, named for the Orange river.",
+				"The Orange river itself was named in the 1770s for the Dutch House of Orange.",
+				"The Vredefort crater, some two billion years old, is the largest known impact structure on Earth and a UNESCO site."
+			],
+			"it": [
+				"Dallo Stato Libero dell’Orange, una repubblica boera dal 1854 al 1902, che prendeva il nome dal fiume Orange.",
+				"Il fiume Orange stesso fu chiamato così negli anni Settanta del Settecento in onore della casa d’Orange olandese.",
+				"Il cratere di Vredefort, vecchio di circa due miliardi di anni, è la più grande struttura da impatto conosciuta sulla Terra e un sito UNESCO."
+			],
+			"de": [
+				"Nach dem Oranje-Freistaat benannt, einer Burenrepublik von 1854 bis 1902, die ihren Namen vom Fluss Oranje hatte.",
+				"Der Oranje selbst wurde in den 1770er-Jahren nach dem niederländischen Haus Oranien benannt.",
+				"Der Vredefort-Krater, rund zwei Milliarden Jahre alt, ist die größte bekannte Impaktstruktur der Erde und ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"gauteng": {
+		"region": {
+			"en": [
+				"Sesotho for \"place of gold\", for the gold of the Witwatersrand.",
+				"The smallest province by area, and the one with the most people.",
+				"The Cradle of Humankind, with the caves of Sterkfontein, has given up some of the oldest fossils of human ancestors, and is a UNESCO site."
+			],
+			"it": [
+				"In sesotho \"luogo dell’oro\", per l’oro del Witwatersrand.",
+				"La provincia più piccola per superficie, e la più popolosa.",
+				"La Culla dell’umanità, con le grotte di Sterkfontein, ha restituito alcuni dei più antichi fossili di antenati dell’uomo, ed è un sito UNESCO."
+			],
+			"de": [
+				"Sesotho für „Ort des Goldes“, nach dem Gold des Witwatersrand.",
+				"Die flächenmäßig kleinste Provinz, und die mit den meisten Einwohnern.",
+				"Die Wiege der Menschheit mit den Höhlen von Sterkfontein hat einige der ältesten Fossilien menschlicher Vorfahren hervorgebracht und ist ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"george": {
+		"city": {
+			"en": [
+				"George was proclaimed George Town in 1811 and named after King George III.",
+				"George Museum documents the region’s timber industry and the lives of its woodcutters.",
+				"George’s Transnet Transport Museum preserves Emil Kessler, a steam locomotive that entered service on the Witwatersrand in 1889."
+			],
+			"it": [
+				"George fu proclamata George Town nel 1811 e prese il nome da re Giorgio III.",
+				"Il George Museum documenta l’industria del legname della regione e la vita dei suoi boscaioli.",
+				"Il Transnet Transport Museum di George conserva Emil Kessler, una locomotiva a vapore entrata in servizio nel Witwatersrand nel 1889."
+			],
+			"de": [
+				"George wurde 1811 als George Town proklamiert und nach König Georg III. benannt.",
+				"Das George Museum dokumentiert die Holzindustrie der Region und das Leben ihrer Holzfäller.",
+				"Georges Transnet Transport Museum bewahrt Emil Kessler, eine 1889 am Witwatersrand in Dienst gestellte Dampflokomotive."
+			]
+		}
+	},
+	"gqeberha": {
+		"city": {
+			"en": [
+				"The Xhosa name of the river that runs through it; the town was Port Elizabeth until 2021.",
+				"Rufane Donkin named Port Elizabeth in 1820 after his late wife.",
+				"British settlers who landed here in 1820 were among the first large groups of English speakers in South Africa."
+			],
+			"it": [
+				"Il nome xhosa del fiume che la attraversa; la città si chiamò Port Elizabeth fino al 2021.",
+				"Rufane Donkin la chiamò Port Elizabeth nel 1820 in memoria della moglie scomparsa.",
+				"I coloni britannici sbarcati qui nel 1820 furono tra i primi grandi gruppi di anglofoni in Sudafrica."
+			],
+			"de": [
+				"Der Xhosa-Name des Flusses, der durch sie fließt; die Stadt hieß bis 2021 Port Elizabeth.",
+				"Rufane Donkin gab der Stadt 1820 den Namen Port Elizabeth, nach seiner verstorbenen Frau.",
+				"Britische Siedler, die 1820 hier landeten, gehörten zu den ersten großen Gruppen englischer Muttersprachler in Südafrika."
+			]
+		}
+	},
+	"johannesburg": {
+		"city": {
+			"en": [
+				"Probably named for two officials who were both called Johannes, though which ones is still argued.",
+				"It was founded in 1886, when gold was found on the Witwatersrand.",
+				"Vilakazi Street in Soweto was home to two Nobel Peace laureates, Nelson Mandela and Desmond Tutu."
+			],
+			"it": [
+				"Probabilmente prende il nome da due funzionari che si chiamavano entrambi Johannes, anche se su chi fossero si discute ancora.",
+				"Fu fondata nel 1886, quando fu scoperto l’oro sul Witwatersrand.",
+				"In Vilakazi Street, a Soweto, abitarono due premi Nobel per la pace, Nelson Mandela e Desmond Tutu."
+			],
+			"de": [
+				"Wahrscheinlich nach zwei Beamten benannt, die beide Johannes hießen, obwohl noch gestritten wird, welche es waren.",
+				"Sie wurde 1886 gegründet, als am Witwatersrand Gold gefunden wurde.",
+				"In der Vilakazi Street in Soweto lebten zwei Friedensnobelpreisträger, Nelson Mandela und Desmond Tutu."
+			]
+		}
+	},
+	"kariega": {
+		"city": {
+			"en": [
+				"Uitenhage was officially renamed Kariega in 2021.",
+				"The first Volkswagen Beetle built at Kariega’s car plant rolled off the production line on 31 August 1951.",
+				"Kariega’s Drostdy building was erected in 1809 during Jacob Glen Cuyler’s term as local magistrate."
+			],
+			"it": [
+				"Uitenhage fu ufficialmente rinominata Kariega nel 2021.",
+				"Il primo Maggiolino Volkswagen costruito nello stabilimento automobilistico di Kariega uscì dalla linea di produzione il 31 agosto 1951.",
+				"L’edificio Drostdy di Kariega fu eretto nel 1809 durante il mandato di Jacob Glen Cuyler come magistrato locale."
+			],
+			"de": [
+				"Uitenhage wurde 2021 offiziell in Kariega umbenannt.",
+				"Der erste im Autowerk Kariega gebaute Volkswagen Käfer lief am 31. August 1951 vom Band.",
+				"Kariega erhielt 1809 das Drostdy-Gebäude während Jacob Glen Cuylers Amtszeit als örtlicher Magistrat."
+			]
+		}
+	},
+	"kimberley": {
+		"city": {
+			"en": [
+				"Named for Lord Kimberley, Britain’s colonial secretary, in 1873.",
+				"The Big Hole, a diamond mine dug largely by hand, is one of the largest hand-dug holes in the world.",
+				"In 1882 it became one of the first towns in the world with electric street lights."
+			],
+			"it": [
+				"Prende il nome da Lord Kimberley, ministro britannico delle colonie, nel 1873.",
+				"Il Big Hole, una miniera di diamanti scavata in gran parte a mano, è una delle più grandi buche scavate a mano del mondo.",
+				"Nel 1882 divenne una delle prime città al mondo con l’illuminazione stradale elettrica."
+			],
+			"de": [
+				"1873 nach Lord Kimberley benannt, dem britischen Kolonialminister.",
+				"Das Big Hole, ein weitgehend von Hand gegrabenes Diamantenbergwerk, ist eines der größten von Hand gegrabenen Löcher der Welt.",
+				"1882 wurde sie eine der ersten Städte der Welt mit elektrischer Straßenbeleuchtung."
+			]
+		}
+	},
+	"klerksdorp": {
+		"city": {
+			"en": [
+				"Klerksdorp was named after Jacob de Clercq, the area’s first magistrate.",
+				"Gold discovered in 1886 brought rapid growth to Klerksdorp.",
+				"Klerksdorp Museum occupies a sandstone prison built in 1891 and used to hold prisoners until 1973."
+			],
+			"it": [
+				"Klerksdorp prese il nome da Jacob de Clercq, il primo magistrato della zona.",
+				"La scoperta dell’oro nel 1886 portò una rapida crescita a Klerksdorp.",
+				"Il Klerksdorp Museum occupa una prigione in arenaria costruita nel 1891 e utilizzata per detenuti fino al 1973."
+			],
+			"de": [
+				"Klerksdorp wurde nach Jacob de Clercq, dem ersten Magistrat der Gegend, benannt.",
+				"Der Goldfund von 1886 brachte Klerksdorp rasches Wachstum.",
+				"Das Klerksdorp Museum nutzt ein 1891 gebautes Sandsteingefängnis, in dem bis 1973 Gefangene untergebracht waren."
+			]
+		}
+	},
+	"komani": {
+		"city": {
+			"en": [
+				"Queenstown was officially renamed Komani in 2016, taking the name of the local river.",
+				"Komani’s central hexagon was designed as a defensive refuge, although it was never used for that purpose.",
+				"Komani’s town hall dates from 1882, with a clock tower added in 1897 for Queen Victoria’s Diamond Jubilee."
+			],
+			"it": [
+				"Queenstown fu ufficialmente rinominata Komani nel 2016, riprendendo il nome del fiume locale.",
+				"L’esagono centrale di Komani fu progettato come rifugio difensivo, anche se non venne mai utilizzato a tale scopo.",
+				"Il municipio di Komani risale al 1882, con una torre dell’orologio aggiunta nel 1897 per il giubileo di diamante della regina Vittoria."
+			],
+			"de": [
+				"Queenstown wurde 2016 offiziell in Komani umbenannt und übernahm den Namen des örtlichen Flusses.",
+				"Komanis zentrales Sechseck wurde als Verteidigungszuflucht geplant, aber nie für diesen Zweck genutzt.",
+				"Komanis Rathaus stammt von 1882; sein Uhrturm wurde 1897 zum diamantenen Thronjubiläum Königin Victorias ergänzt."
+			]
+		}
+	},
+	"kroonstad": {
+		"city": {
+			"en": [
+				"One explanation of Kroonstad’s name links it to Kroondrift, a ford named after a horse called Kroon.",
+				"Kroonstad briefly became the Orange Free State’s capital in 1900 after British forces occupied Bloemfontein.",
+				"Coert Steynberg’s statue of Sarel Cilliers was unveiled outside Kroonstad’s Dutch Reformed mother church in December 1950."
+			],
+			"it": [
+				"Una spiegazione del nome Kroonstad lo collega a Kroondrift, un guado chiamato così da un cavallo di nome Kroon.",
+				"Kroonstad divenne brevemente capitale dello Stato Libero dell’Orange nel 1900, dopo l’occupazione britannica di Bloemfontein.",
+				"La statua di Sarel Cilliers di Coert Steynberg fu inaugurata davanti alla chiesa madre riformata olandese di Kroonstad nel dicembre 1950."
+			],
+			"de": [
+				"Eine Erklärung verbindet Kroonstads Namen mit Kroondrift, einer nach einem Pferd namens Kroon benannten Furt.",
+				"Kroonstad wurde 1900 kurzzeitig Hauptstadt des Oranje-Freistaats, nachdem britische Truppen Bloemfontein besetzt hatten.",
+				"Coert Steynbergs Statue von Sarel Cilliers wurde im Dezember 1950 vor Kroonstads niederländisch-reformierter Mutterkirche enthüllt."
+			]
+		}
+	},
+	"kwazulu-natal": {
+		"region": {
+			"en": [
+				"KwaZulu is \"place of the Zulu\"; Natal is the name Vasco da Gama gave the coast when he sailed past on Christmas Day 1497.",
+				"At Isandlwana, in 1879, a Zulu army defeated a British force.",
+				"The uKhahlamba-Drakensberg Park, with thousands of San rock paintings, is a UNESCO site."
+			],
+			"it": [
+				"KwaZulu è il \"luogo degli Zulu\"; Natal è il nome che Vasco da Gama diede alla costa quando la costeggiò il giorno di Natale del 1497.",
+				"A Isandlwana, nel 1879, un esercito zulu sconfisse una forza britannica.",
+				"Il parco uKhahlamba-Drakensberg, con migliaia di pitture rupestri dei San, è un sito UNESCO."
+			],
+			"de": [
+				"KwaZulu bedeutet „Ort der Zulu“; Natal ist der Name, den Vasco da Gama der Küste gab, als er am Weihnachtstag 1497 vorbeisegelte.",
+				"Bei Isandlwana besiegte 1879 ein Zulu-Heer eine britische Truppe.",
+				"Der uKhahlamba-Drakensberg-Park mit Tausenden von Felsmalereien der San ist ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"limpopo": {
+		"region": {
+			"en": [
+				"Named for the Limpopo river, a name of uncertain origin; until 2003 the province was called Northern Province.",
+				"Mapungubwe was the centre of a kingdom in the 13th century; a small golden rhinoceros was found in one of its graves.",
+				"The Balobedu people are led by a Rain Queen, Modjadji, believed to have the power to bring rain."
+			],
+			"it": [
+				"Prende il nome dal fiume Limpopo, un nome di origine incerta; fino al 2003 la provincia si chiamava Provincia del Nord.",
+				"Mapungubwe fu il centro di un regno nel XIII secolo; in una delle sue tombe fu trovato un piccolo rinoceronte d’oro.",
+				"Il popolo Balobedu è guidato da una Regina della pioggia, Modjadji, a cui si attribuisce il potere di portare la pioggia."
+			],
+			"de": [
+				"Nach dem Fluss Limpopo benannt, ein Name ungewissen Ursprungs; bis 2003 hieß die Provinz Nordprovinz.",
+				"Mapungubwe war im 13. Jahrhundert das Zentrum eines Königreichs; in einem seiner Gräber wurde ein kleines goldenes Nashorn gefunden.",
+				"Die Balobedu werden von einer Regenkönigin geführt, Modjadji, der man die Fähigkeit zuschreibt, Regen zu bringen."
+			]
+		}
+	},
+	"mahikeng": {
+		"city": {
+			"en": [
+				"Tswana for \"place of stones\"; the British spelled it Mafeking.",
+				"During the Boer War it was besieged for 217 days; its defender, Robert Baden-Powell, later founded the Scouts.",
+				"The British governed the Bechuanaland Protectorate from here, outside its own borders, until 1965."
+			],
+			"it": [
+				"In tswana \"luogo delle pietre\"; i Britannici lo scrivevano Mafeking.",
+				"Durante la guerra anglo-boera fu assediata per 217 giorni; il suo difensore, Robert Baden-Powell, fondò poi gli Scout.",
+				"I Britannici governarono da qui il protettorato del Bechuanaland, fuori dai suoi confini, fino al 1965."
+			],
+			"de": [
+				"Tswana für „Ort der Steine“; die Briten schrieben den Namen Mafeking.",
+				"Im Burenkrieg wurde sie 217 Tage lang belagert; ihr Verteidiger Robert Baden-Powell gründete später die Pfadfinder.",
+				"Die Briten regierten das Protektorat Betschuanaland bis 1965 von hier aus, außerhalb seiner eigenen Grenzen."
+			]
+		}
+	},
+	"mbombela": {
+		"city": {
+			"en": [
+				"The city formerly called Nelspruit was officially renamed Mbombela in 2009.",
+				"Mbombela Stadium’s roof is supported by eighteen giraffe-shaped columns, while its seats form a zebra-stripe pattern.",
+				"The Lowveld National Botanical Garden in Mbombela established South Africa’s first cycad gene bank."
+			],
+			"it": [
+				"La città un tempo chiamata Nelspruit fu ufficialmente rinominata Mbombela nel 2009.",
+				"Il tetto dello stadio Mbombela è sostenuto da diciotto colonne a forma di giraffa, mentre i sedili formano un motivo a strisce di zebra.",
+				"Il Lowveld National Botanical Garden di Mbombela istituì la prima banca genetica sudafricana delle cicadee."
+			],
+			"de": [
+				"Die früher Nelspruit genannte Stadt wurde 2009 offiziell in Mbombela umbenannt.",
+				"Das Dach des Mbombela-Stadions wird von achtzehn giraffenförmigen Säulen getragen; seine Sitze bilden ein Zebrastreifenmuster.",
+				"Der Lowveld National Botanical Garden in Mbombela richtete Südafrikas erste Genbank für Palmfarne ein."
+			]
+		}
+	},
+	"middelburg": {
+		"city": {
+			"en": [
+				"Middelburg in Mpumalanga was founded as Nasareth in 1864 and received its present name in 1872.",
+				"Middelburg’s Dutch Reformed White Church was built in 1890.",
+				"The British operated a concentration camp at Middelburg during the South African War of 1899–1902."
+			],
+			"it": [
+				"Middelburg nel Mpumalanga fu fondata come Nasareth nel 1864 e ricevette il nome attuale nel 1872.",
+				"La Chiesa Bianca riformata olandese di Middelburg fu costruita nel 1890.",
+				"I britannici gestirono un campo di concentramento a Middelburg durante la guerra sudafricana del 1899–1902."
+			],
+			"de": [
+				"Middelburg in Mpumalanga wurde 1864 als Nasareth gegründet und erhielt 1872 seinen heutigen Namen.",
+				"Middelburgs niederländisch-reformierte Weiße Kirche wurde 1890 gebaut.",
+				"Die Briten betrieben während des Südafrikanischen Krieges von 1899–1902 ein Konzentrationslager in Middelburg."
+			]
+		}
+	},
+	"mpumalanga": {
+		"region": {
+			"en": [
+				"\"Where the sun rises\", for its place in the east of the country.",
+				"The southern half of the Kruger National Park, opened in 1926, is here.",
+				"The Barberton Makhonjwa Mountains hold some of the oldest rocks on Earth, about 3.5 billion years old, and are a UNESCO site."
+			],
+			"it": [
+				"\"Dove sorge il sole\", per la sua posizione nell’est del paese.",
+				"Qui si trova la metà meridionale del Parco nazionale Kruger, aperto nel 1926.",
+				"I monti Barberton Makhonjwa contengono alcune delle rocce più antiche della Terra, di circa 3,5 miliardi di anni, e sono un sito UNESCO."
+			],
+			"de": [
+				"„Wo die Sonne aufgeht“, nach ihrer Lage im Osten des Landes.",
+				"Die südliche Hälfte des 1926 eröffneten Krüger-Nationalparks liegt hier.",
+				"Die Barberton-Makhonjwa-Berge bergen einige der ältesten Gesteine der Erde, etwa 3,5 Milliarden Jahre alt, und sind ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"mthatha": {
+		"city": {
+			"en": [
+				"Formerly written Umtata, Mthatha adopted its current official spelling in 2004 and shares its name with the local river.",
+				"Mthatha was the capital of Transkei, an apartheid homeland, from 1976 to 1994.",
+				"The Nelson Mandela Museum’s Bhunga Building in Mthatha displays gifts presented to Mandela by South Africans and international donors."
+			],
+			"it": [
+				"Precedentemente scritto Umtata, Mthatha adottò la grafia ufficiale attuale nel 2004 e condivide il nome con il fiume locale.",
+				"Mthatha fu la capitale del Transkei, un bantustan dell’apartheid, dal 1976 al 1994.",
+				"Il Bhunga Building del Nelson Mandela Museum a Mthatha espone doni offerti a Mandela da sudafricani e donatori internazionali."
+			],
+			"de": [
+				"Das früher Umtata geschriebene Mthatha erhielt 2004 seine heutige amtliche Schreibweise und teilt seinen Namen mit dem örtlichen Fluss.",
+				"Mthatha war von 1976 bis 1994 Hauptstadt der Transkei, eines Apartheid-Homelands.",
+				"Das Bhunga Building des Nelson Mandela Museum in Mthatha zeigt Geschenke, die Mandela von Südafrikanern und internationalen Spendern erhielt."
+			]
+		}
+	},
+	"north-west": {
+		"region": {
+			"en": [
+				"Named simply for its place on the map.",
+				"Much of it was Bophuthatswana, a homeland declared independent under apartheid and recognised by no other country.",
+				"The Pilanesberg game reserve lies inside the ring of an ancient extinct volcano."
+			],
+			"it": [
+				"Prende il nome semplicemente dalla sua posizione sulla carta.",
+				"Gran parte del suo territorio era il Bophuthatswana, un homeland dichiarato indipendente durante l’apartheid e non riconosciuto da nessun altro paese.",
+				"La riserva faunistica del Pilanesberg si trova dentro l’anello di un antico vulcano spento."
+			],
+			"de": [
+				"Einfach nach ihrer Lage auf der Karte benannt.",
+				"Ein großer Teil von ihr war Bophuthatswana, ein unter der Apartheid für unabhängig erklärtes Homeland, das kein anderes Land anerkannte.",
+				"Das Wildreservat Pilanesberg liegt im Ring eines uralten erloschenen Vulkans."
+			]
+		}
+	},
+	"northern-cape": {
+		"region": {
+			"en": [
+				"The northern part of the old Cape Province, which was split in three in 1994.",
+				"The largest province, with the fewest people.",
+				"After winter rains, the semi-desert of Namaqualand is covered with wild flowers."
+			],
+			"it": [
+				"La parte settentrionale dell’antica Provincia del Capo, divisa in tre nel 1994.",
+				"La provincia più vasta, e la meno popolata.",
+				"Dopo le piogge invernali il semideserto del Namaqualand si copre di fiori selvatici."
+			],
+			"de": [
+				"Der nördliche Teil der alten Kapprovinz, die 1994 dreigeteilt wurde.",
+				"Die flächenmäßig größte Provinz, mit den wenigsten Einwohnern.",
+				"Nach den Winterregen ist die Halbwüste von Namaqualand mit Wildblumen bedeckt."
+			]
+		}
+	},
+	"paarl": {
+		"city": {
+			"en": [
+				"Dutch for \"pearl\", for the granite domes above the town that shine after rain.",
+				"The movement to write Afrikaans as a language of its own began here in 1875, and a monument to the language stands above the town.",
+				"Nelson Mandela walked free from the Victor Verster prison, near the town, in 1990."
+			],
+			"it": [
+				"In olandese \"perla\", per le cupole di granito sopra la città che brillano dopo la pioggia.",
+				"Il movimento per scrivere l’afrikaans come lingua a sé nacque qui nel 1875, e un monumento alla lingua sovrasta la città.",
+				"Nel 1990 Nelson Mandela uscì libero dalla prigione Victor Verster, vicino alla città."
+			],
+			"de": [
+				"Niederländisch für „Perle“, nach den Granitkuppen über der Stadt, die nach Regen glänzen.",
+				"Die Bewegung, Afrikaans als eigene Sprache zu schreiben, begann hier 1875, und ein Denkmal für die Sprache steht über der Stadt.",
+				"Nelson Mandela kam 1990 aus dem Gefängnis Victor Verster in der Nähe der Stadt frei."
+			]
+		}
+	},
+	"pietermaritzburg": {
+		"city": {
+			"en": [
+				"Named for two Voortrekker leaders, Piet Retief and Gerrit Maritz.",
+				"In 1893 the young Gandhi was thrown off a train at its station for sitting in a whites-only carriage.",
+				"The Comrades Marathon, about 90 km, has been run between it and Durban since 1921."
+			],
+			"it": [
+				"Prende il nome da due capi dei Voortrekker, Piet Retief e Gerrit Maritz.",
+				"Nel 1893 il giovane Gandhi fu fatto scendere da un treno nella sua stazione perché sedeva in una carrozza riservata ai bianchi.",
+				"La Comrades Marathon, di circa 90 km, si corre fra la città e Durban dal 1921."
+			],
+			"de": [
+				"Nach zwei Anführern der Voortrekker benannt, Piet Retief und Gerrit Maritz.",
+				"1893 wurde der junge Gandhi an ihrem Bahnhof aus einem Zug geworfen, weil er in einem Abteil nur für Weiße saß.",
+				"Der Comrades Marathon, rund 90 km, wird seit 1921 zwischen ihr und Durban gelaufen."
+			]
+		}
+	},
+	"polokwane": {
+		"city": {
+			"en": [
+				"Polokwane means place of safety in Northern Sotho; the city was renamed from Pietersburg in 2003.",
+				"Polokwane’s Peter Mokaba Stadium hosted matches of the 2010 football World Cup.",
+				"The Hugh Exton Photographic Museum preserves glass negatives of the city taken between 1892 and 1945."
+			],
+			"it": [
+				"Polokwane significa luogo sicuro in sotho settentrionale; la città fu rinominata da Pietersburg nel 2003.",
+				"Lo stadio Peter Mokaba di Polokwane ospitò partite dei Mondiali di calcio del 2010.",
+				"L’Hugh Exton Photographic Museum conserva negativi su vetro della città realizzati tra il 1892 e il 1945."
+			],
+			"de": [
+				"Polokwane bedeutet auf Nordsotho Ort der Sicherheit; die Stadt wurde 2003 von Pietersburg umbenannt.",
+				"Polokwanes Peter-Mokaba-Stadion war Austragungsort der Fußballweltmeisterschaft 2010.",
+				"Das Hugh Exton Photographic Museum bewahrt zwischen 1892 und 1945 entstandene Glasnegative der Stadt."
+			]
+		}
+	},
+	"potchefstroom": {
+		"city": {
+			"en": [
+				"Potchefstroom’s name combines Potgieter, chef meaning leader, and stroom meaning stream, referring to the Mooi River.",
+				"Founded in 1838, Potchefstroom became the first capital of the Boer South African Republic.",
+				"North-West University’s botanical garden in Potchefstroom began as a teaching garden for plant specimens in 1962."
+			],
+			"it": [
+				"Il nome Potchefstroom unisce Potgieter, chef (capo) e stroom (corso d’acqua), in riferimento al fiume Mooi.",
+				"Fondata nel 1838, Potchefstroom divenne la prima capitale della Repubblica Sudafricana boera.",
+				"Il giardino botanico della North-West University a Potchefstroom nacque nel 1962 come giardino didattico per esemplari vegetali."
+			],
+			"de": [
+				"Potchefstrooms Name verbindet Potgieter, chef (Anführer) und stroom (Strom), in Bezug auf den Fluss Mooi.",
+				"Das 1838 gegründete Potchefstroom wurde die erste Hauptstadt der burischen Südafrikanischen Republik.",
+				"Der botanische Garten der North-West University in Potchefstroom entstand 1962 als Lehrgarten für Pflanzenmaterial."
+			]
+		}
+	},
+	"pretoria": {
+		"city": {
+			"en": [
+				"Named for Andries Pretorius, a leader of the Voortrekkers.",
+				"Its jacaranda trees turn it purple every October.",
+				"Nelson Mandela was sworn in as president at its Union Buildings in 1994."
+			],
+			"it": [
+				"Prende il nome da Andries Pretorius, un capo dei Voortrekker.",
+				"I suoi jacaranda la tingono di viola ogni ottobre.",
+				"Nelson Mandela giurò come presidente ai suoi Union Buildings nel 1994."
+			],
+			"de": [
+				"Nach Andries Pretorius benannt, einem Anführer der Voortrekker.",
+				"Ihre Jacaranda-Bäume färben sie jeden Oktober violett.",
+				"Nelson Mandela wurde 1994 bei den Union Buildings der Stadt als Präsident vereidigt."
+			]
+		}
+	},
+	"rustenburg": {
+		"city": {
+			"en": [
+				"Afrikaans for \"town of rest\".",
+				"It lies on the Bushveld Complex, the source of most of the world’s platinum.",
+				"Paul Kruger, president of the Boer republic, farmed at Boekenhoutfontein nearby."
+			],
+			"it": [
+				"In afrikaans \"città del riposo\".",
+				"Sorge sul Complesso del Bushveld, da cui viene gran parte del platino del mondo.",
+				"Paul Kruger, presidente della repubblica boera, aveva la sua fattoria a Boekenhoutfontein, poco lontano."
+			],
+			"de": [
+				"Afrikaans für „Stadt der Ruhe“.",
+				"Sie liegt auf dem Bushveld-Komplex, der Quelle des größten Teils des Platins der Welt.",
+				"Paul Kruger, Präsident der Burenrepublik, bewirtschaftete in der Nähe die Farm Boekenhoutfontein."
+			]
+		}
+	},
+	"springs": {
+		"city": {
+			"en": [
+				"Springs developed on land registered as The Springs in 1884, probably named for its water sources.",
+				"Springs grew through coal mining from the late 1880s and later through gold mining.",
+				"Springs’s Art Deco Central Fire Station opened in 1938."
+			],
+			"it": [
+				"Springs si sviluppò su terreni registrati come The Springs nel 1884, probabilmente chiamati così per le sorgenti d’acqua.",
+				"Springs crebbe grazie all’estrazione del carbone dalla fine degli anni Ottanta dell’Ottocento e successivamente a quella dell’oro.",
+				"La caserma centrale dei pompieri di Springs, in stile Art Déco, aprì nel 1938."
+			],
+			"de": [
+				"Springs entstand auf 1884 als The Springs registriertem Land, das wahrscheinlich nach seinen Wasserquellen benannt wurde.",
+				"Springs wuchs seit den späten 1880er Jahren durch Kohlebergbau und später durch Goldbergbau.",
+				"Springs’ zentrale Feuerwache im Art-déco-Stil eröffnete 1938."
+			]
+		}
+	},
+	"thohoyandou": {
+		"city": {
+			"en": [
+				"Thohoyandou means head of the elephant in Tshivenda.",
+				"Thohoyandou was the capital of Venda, an apartheid homeland whose claimed independence lacked international recognition.",
+				"The University of Venda opened in Thohoyandou in 1982."
+			],
+			"it": [
+				"Thohoyandou significa testa dell’elefante in tshivenda.",
+				"Thohoyandou era la capitale del Venda, un bantustan dell’apartheid la cui proclamata indipendenza non ebbe riconoscimento internazionale.",
+				"L’Università del Venda aprì a Thohoyandou nel 1982."
+			],
+			"de": [
+				"Thohoyandou bedeutet auf Tshivenda Kopf des Elefanten.",
+				"Thohoyandou war die Hauptstadt Vendas, eines Apartheid-Homelands, dessen erklärte Unabhängigkeit international nicht anerkannt wurde.",
+				"Die Universität Venda wurde 1982 in Thohoyandou eröffnet."
+			]
+		}
+	},
+	"vereeniging": {
+		"city": {
+			"en": [
+				"Dutch for \"union\", from the name of the coal company that founded it.",
+				"The peace that ended the Boer War in 1902 bears its name: the delegates met here, though it was signed in Pretoria.",
+				"At Sharpeville, nearby, police shot dead 69 protesters on 21 March 1960; the day is now Human Rights Day."
+			],
+			"it": [
+				"In olandese \"unione\", dal nome della compagnia carbonifera che la fondò.",
+				"La pace che nel 1902 mise fine alla guerra anglo-boera porta il suo nome: i delegati si riunirono qui, anche se fu firmata a Pretoria.",
+				"A Sharpeville, poco lontano, il 21 marzo 1960 la polizia uccise 69 manifestanti; quel giorno oggi è la Giornata dei diritti umani."
+			],
+			"de": [
+				"Niederländisch für „Vereinigung“, nach dem Namen der Kohlegesellschaft, die sie gründete.",
+				"Der Friede, der den Burenkrieg 1902 beendete, trägt ihren Namen: Die Delegierten trafen sich hier, auch wenn er in Pretoria unterzeichnet wurde.",
+				"In Sharpeville in der Nähe erschoss die Polizei am 21. März 1960 insgesamt 69 Demonstranten; dieser Tag ist heute Südafrikas Tag der Menschenrechte."
+			]
+		}
+	},
+	"vryheid": {
+		"city": {
+			"en": [
+				"Vryheid means freedom in Afrikaans, expressing the aspirations of the founders of the New Republic.",
+				"Vryheid was the capital of the small Boer New Republic from 1884 until its incorporation into the South African Republic in 1888.",
+				"The local community restored Vryheid’s 1885 Raadsaal and reopened it in 2025."
+			],
+			"it": [
+				"Vryheid significa libertà in afrikaans ed esprime le aspirazioni dei fondatori della Nuova Repubblica.",
+				"Vryheid fu la capitale della piccola Nuova Repubblica boera dal 1884 fino all’incorporazione nella Repubblica Sudafricana nel 1888.",
+				"La comunità locale restaurò la Raadsaal di Vryheid del 1885 e la riaprì nel 2025."
+			],
+			"de": [
+				"Vryheid bedeutet auf Afrikaans Freiheit und drückt die Hoffnungen der Gründer der Neuen Republik aus.",
+				"Vryheid war von 1884 bis zur Eingliederung in die Südafrikanische Republik 1888 Hauptstadt der kleinen burischen Neuen Republik.",
+				"Die örtliche Gemeinschaft restaurierte Vryheids Raadsaal von 1885 und eröffnete ihn 2025 wieder."
+			]
+		}
+	},
+	"welkom": {
+		"city": {
+			"en": [
+				"Welkom means welcome in Afrikaans and was taken from the name of the farm on which the city developed.",
+				"Welkom was planned from 1947 as a new town serving the Free State goldfields.",
+				"Welkom’s road network was deliberately designed around traffic circles."
+			],
+			"it": [
+				"Welkom significa benvenuto in afrikaans e fu ripreso dal nome della fattoria su cui si sviluppò la città.",
+				"Welkom fu pianificata dal 1947 come nuova città al servizio dei giacimenti d’oro del Free State.",
+				"La rete stradale di Welkom fu progettata deliberatamente intorno alle rotatorie."
+			],
+			"de": [
+				"Welkom bedeutet auf Afrikaans Willkommen und wurde vom Namen der Farm übernommen, auf der die Stadt entstand.",
+				"Welkom wurde ab 1947 als neue Stadt für die Goldfelder des Freistaats geplant.",
+				"Welkoms Straßennetz wurde gezielt um Kreisverkehre herum entworfen."
+			]
+		}
+	},
+	"western-cape": {
+		"region": {
+			"en": [
+				"Named for the Cape of Good Hope, so called by the king of Portugal after Bartolomeu Dias rounded it in 1488.",
+				"Its fynbos is the heart of the Cape Floral Kingdom, the smallest of the world’s six plant kingdoms and one of the richest.",
+				"The first wine at the Cape was pressed in 1659."
+			],
+			"it": [
+				"Prende il nome dal Capo di Buona Speranza, chiamato così dal re del Portogallo dopo che Bartolomeu Dias lo ebbe doppiato nel 1488.",
+				"Il suo fynbos è il cuore del Regno floristico del Capo, il più piccolo dei sei regni floristici del mondo e uno dei più ricchi.",
+				"Il primo vino del Capo fu spremuto nel 1659."
+			],
+			"de": [
+				"Nach dem Kap der Guten Hoffnung benannt, so vom König von Portugal genannt, nachdem Bartolomeu Dias es 1488 umrundet hatte.",
+				"Ihr Fynbos ist das Herz des Kapländischen Florenreiches, des kleinsten der sechs Florenreiche der Welt und eines der reichsten.",
+				"Der erste Wein am Kap wurde 1659 gekeltert."
+			]
+		}
+	},
+	"worcester": {
+		"city": {
+			"en": [
+				"Worcester was named for the Marquess of Worcester, brother of Cape governor Lord Charles Somerset.",
+				"KWV’s Worcester brandy cellar contains 102 pot stills.",
+				"Worcester’s Karoo Desert National Botanical Garden moved to its present site in 1945 and conserves plants from arid southern African regions."
+			],
+			"it": [
+				"Worcester prese il nome dal marchese di Worcester, fratello del governatore del Capo Lord Charles Somerset.",
+				"La distilleria di brandy KWV di Worcester contiene 102 alambicchi discontinui.",
+				"Il Karoo Desert National Botanical Garden di Worcester si trasferì nel sito attuale nel 1945 e conserva piante delle regioni aride dell’Africa australe."
+			],
+			"de": [
+				"Worcester wurde nach dem Marquess of Worcester, dem Bruder des Kapgouverneurs Lord Charles Somerset, benannt.",
+				"KWVs Weinbrandkellerei in Worcester enthält 102 Brennblasen.",
+				"Worcesters Karoo Desert National Botanical Garden zog 1945 an seinen heutigen Standort und bewahrt Pflanzen aus den Trockengebieten des südlichen Afrika."
+			]
+		}
+	},
+	"_sources": {
+		"thohoyandou:city": [
+			"https://univendspace.univen.ac.za/server/api/core/bitstreams/0de63417-018d-4319-85c8-ec7bb5786db2/content",
+			"https://sahistory.org.za/place/venda",
+			"https://www.univen.ac.za/about/"
+		],
+		"polokwane:city": [
+			"https://www.polokwane.gov.za/wp-content/uploads/2023/07/Visitors-Guide.pdf",
+			"https://www.plus.fifa.com/en/content/france-v-mexico-group-a-2010-fifa-world-cup-south-africa-highlights/b57055da-932d-4068-8154-d0383f6b054f"
+		],
+		"mbombela:city": [
+			"https://www.gov.za/news/media-statements/minister-lulama-xingwana-approves-name-changes-16-oct-2009",
+			"https://www.mbombelastadium.com/general-info/",
+			"https://www.sanbi.org/gardens/lowveld/tours/cycads/"
+		],
+		"brits:city": [
+			"https://www.madibeng.gov.za/wp-content/uploads/2024/03/Madibeng-Annual-Report-2022-2023.pdf",
+			"https://www.dws.gov.za/Projects/wueew/documents/agri/Hartbeespoort%20WMP_Final.pdf",
+			"https://www.sahistory.org.za/sites/default/files/archive-files/ChOct89.1024.8196.000.028.Oct1989.5.pdf"
+		],
+		"middelburg:city": [
+			"https://www.mpumalanga.com/places-to-go/cultural-heartland/middelburg",
+			"https://sahris-bucket.s3.af-south-1.amazonaws.com/web%20folders/live%20site/media/heritage-reports/docs/2025-08/Annex%20G%20-%20Chertan_Heritage%20Impact%20Assessment.pdf?VersionId=ocwqqd95C0hDquExhLn5j_rArHaT4JRA"
+		],
+		"benoni:city": [
+			"https://www.statssa.gov.za/?id=11268&page_id=4286",
+			"https://www.biography.com/actors/charlize-theron",
+			"https://www.ekurhuleni.gov.za/press-releases/lifestyle/heritage-d77/a-closer-look-at-benoni-museum/"
+		],
+		"springs:city": [
+			"https://sahistory.org.za/place/springs",
+			"https://www.ekurhuleni.gov.za/wp-content/uploads/2021/10/Springs-CBD-Precinct-Plan_Draft-Development-Framework_Nov-2018_Low-res.pdf"
+		],
+		"bethal:city": [
+			"https://sahistory.org.za/place/bethal",
+			"https://www.sa-venues.com/things-to-do/mpumalanga/nomoya-masilela-museum/",
+			"https://museums.mpg.gov.za/nomoya-museum/"
+		],
+		"potchefstroom:city": [
+			"https://www.statssa.gov.za/?id=11133&page_id=4286",
+			"https://sahistory.org.za/dated-event/andries-hendrik-potgieter-establishes-town-potchefstroom",
+			"https://sahistory.org.za/article/colonial-history-rustenburg",
+			"https://natural-sciences.nwu.ac.za/sites/natural-sciences.nwu.ac.za/files/files/uesm/ENVIRA/Winter2023/Oom%20Bert%20Ubbink.pdf"
+		],
+		"klerksdorp:city": [
+			"https://www.statssa.gov.za/?id=11145&page_id=4286",
+			"https://www.matlosana.gov.za/museum.html"
+		],
+		"kroonstad:city": [
+			"https://www.statssa.gov.za/?id=7282&page_id=4286",
+			"https://sahistory.org.za/sites/default/files/archive-files/encyclopedia_of_the_boer_war_martin_marix_evans.pdf",
+			"https://repository.up.ac.za/bitstreams/48e7d9ca-490c-4b95-a44c-1df7f7b00715/download",
+			"https://www.ufs.ac.za/docs/librariesprovider43/archive-for-contemporary-affairs-%28previously-known-as-inch%29-documents/cultural-collection/pellissier-sh-pv210-new.pdf?sfvrsn=7107bd21_2"
+		],
+		"vryheid:city": [
+			"https://languagecentre.sun.ac.za/wp-content/uploads/2021/01/SaPlaceNamesDictionary1987.pdf",
+			"https://vryheidtourism.co.za/vryheid-at-a-glance",
+			"https://www.battlefieldsroute.co.za/placecategory/museums/",
+			"https://www.citizen.co.za/northern-natal-news/news-headlines/local-news/2025/10/01/community-restores-1885-nieuwe-republiek-raadsaal-in-vryheid/"
+		],
+		"welkom:city": [
+			"https://www.statssa.gov.za/?id=7140&page_id=4286",
+			"https://sahistory.org.za/place/welkom"
+		],
+		"mthatha:city": [
+			"https://www.dsac.gov.za/sites/default/files/List%20of%20approved%20names%202016.pdf",
+			"https://www.statssa.gov.za/?id=5198&page_id=4286",
+			"https://www.nelsonmandelamuseum.org.za/bhunga-building-offering/"
+		],
+		"komani:city": [
+			"https://www.dsac.gov.za/sites/default/files/List%20of%20approved%20names%202016.pdf",
+			"https://sahistory.org.za/place/queenstown-now-known-komani"
+		],
+		"bhisho:city": [
+			"https://www.statssa.gov.za/?id=380&page_id=4286",
+			"https://sahistory.org.za/dated-event/bisho-massacre-occurs",
+			"https://www.justice.gov.za/trc/hrvtrans/bisho1/day1.htm"
+		],
+		"east-london:city": [
+			"https://www.gov.za/sites/default/files/gcis_document/202602/54101gon7111.pdf",
+			"https://www.gov.za/news/media-statements/police-respond-bomb-threat-king-phalo-airport-21-oct-2026",
+			"https://elmuseum.za.org/about-us/",
+			"https://www.archaeology.org.za/sites/default/files/attachments/publications/2021/04/26/The%20Digging%20Stick%20April%202021%20Final.pdf"
+		],
+		"worcester:city": [
+			"https://www.statssa.gov.za/?id=130&page_id=4286",
+			"https://kwv.co.za/experience-kwv/kwv-events-brandy-blending-session/",
+			"https://www.sanbi.org/gardens/karoo-desert/history/",
+			"https://www.sanbi.org/gardens/karoo-desert/visitor-information/information/"
+		],
+		"kariega:city": [
+			"https://www.gov.za/news/media-statements/sport-arts-and-culture-transformation-our-heritage-landscape-25-feb-2021",
+			"https://www.vw.co.za/en/volkswagen-experience/newsroom/plant-kariega-celebrates-3-million-vehicles-built-locally.html",
+			"https://www.nmbt.co.za/uploads/1/files/doc_nmbt_visitors_guide_20192.pdf"
+		],
+		"george:city": [
+			"https://www.statssa.gov.za/?id=239&page_id=4286",
+			"https://www.george.gov.za/wp-content/uploads/2024/04/George-Wilderness-Uniondale-Tourism-Digital-Brochure.pdf",
+			"https://www.georgeherald.com/News/Article/Local-News/nostalgic-journey-by-rail-and-car-20170711"
+		]
+	}
+}

@@ -1,0 +1,127 @@
+{
+	"uppsala": {
+		"kind": "city",
+		"population": 133117,
+		"populationRank": 4,
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Upper halls\" — the high seat of the old kings, as against a lower Sala downstream.",
+				"Gamla Uppsala's royal burial mounds are from the 500s, and the pagan temple beside them was described by a German chronicler in 1070.",
+				"Its university, 1477, is the oldest in Scandinavia, and Linnaeus taught here — his garden is still planted to his own plan."
+			],
+			"it": [
+				"\"Sale alte\": la sede elevata degli antichi re, in contrapposizione a una Sala più in basso, a valle.",
+				"I tumuli reali di Gamla Uppsala risalgono al VI secolo, e il tempio pagano che sorgeva accanto fu descritto da un cronista tedesco nel 1070.",
+				"La sua università, del 1477, è la più antica della Scandinavia, e qui insegnò Linneo: il suo giardino è ancora piantato secondo il disegno che ne fece lui stesso."
+			],
+			"de": [
+				"„Obere Hallen“ – der hohe Sitz der alten Könige, im Gegensatz zu einem weiter flussabwärts gelegenen Sala.",
+				"Die königlichen Grabhügel von Gamla Uppsala stammen aus dem 6. Jahrhundert, und der heidnische Tempel daneben wurde 1070 von einem deutschen Chronisten beschrieben.",
+				"Ihre Universität, 1477 gegründet, ist die älteste Skandinaviens, und Linné lehrte hier – sein Garten wird noch immer nach seinem eigenen Plan bepflanzt."
+			]
+		}
+	},
+	"vasteras": {
+		"kind": "city",
+		"population": 107194,
+		"populationRank": 5,
+		"region": "Västmanland",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Western Aros\" — aros is a river mouth, so the name is the western river mouth, against Uppsala’s eastern one.",
+				"ASEA, which became ABB, was based here from 1890 and made the town an electrical engineering centre.",
+				"Its Anundshög is Sweden’s largest burial mound, with stone ship settings beside it."
+			],
+			"it": [
+				"\"Aros occidentale\": aros è una foce di fiume, quindi il nome significa la foce occidentale, in contrapposizione a quella orientale di Uppsala.",
+				"L’ASEA, poi diventata ABB, ebbe qui la sua sede dal 1890 e fece della città un centro dell’ingegneria elettrica.",
+				"Il suo Anundshög è il più grande tumulo funerario della Svezia, affiancato da navi di pietra."
+			],
+			"de": [
+				"„Westliches Aros“ – aros ist eine Flussmündung, der Name bedeutet also die westliche Flussmündung, im Gegensatz zu Uppsalas östlicher.",
+				"ASEA, das zu ABB wurde, hatte hier ab 1890 seinen Sitz und machte die Stadt zu einem Zentrum der Elektrotechnik.",
+				"Ihr Anundshög ist Schwedens größter Grabhügel, mit Steinschiffssetzungen daneben."
+			]
+		}
+	},
+	"stockholm": {
+		"kind": "city",
+		"population": 1264000,
+		"populationRank": 1,
+		"population1950": 741000,
+		"capitalOf": "country",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Log islet\" — stock, a log, plus holme, an islet: the city began on a fortified island in 1252.",
+				"It is built on fourteen islands where Lake Mälaren meets the Baltic, and its archipelago has about 30,000 more.",
+				"The Vasa, a warship that sank on her maiden voyage in 1628, was raised in 1961 and is 98% original timber."
+			],
+			"it": [
+				"\"Isolotto del tronco\": stock è il tronco, holme l’isolotto, e la città nacque su un’isola fortificata nel 1252.",
+				"È costruita su quattordici isole dove il lago Mälaren incontra il Baltico, e il suo arcipelago ne conta altre 30.000 circa.",
+				"Il Vasa, nave da guerra affondata durante il viaggio inaugurale nel 1628, fu recuperato nel 1961 e il suo legno è originale al 98%."
+			],
+			"de": [
+				"„Baumstamm-Eiland“ – stock, ein Baumstamm, plus holme, ein Eiland: Die Stadt begann 1252 auf einer befestigten Insel.",
+				"Sie ist auf vierzehn Inseln gebaut, wo der Mälarsee auf die Ostsee trifft, und ihr Schärengarten hat etwa 30.000 weitere.",
+				"Die Vasa, ein Kriegsschiff, das 1628 auf seiner Jungfernfahrt sank, wurde 1961 gehoben und besteht zu 98 % aus Originalholz."
+			]
+		}
+	},
+	"goteborg": {
+		"kind": "city",
+		"population": 537797,
+		"populationRank": 2,
+		"region": "Västra Götaland",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"\"Fortress of the Geats\" — Göta plus borg, founded in 1621 by Gustav II Adolf with Dutch engineers, which is why it has canals.",
+				"Volvo was founded here in 1927, and the name is Latin for \"I roll\".",
+				"Its Liseberg is the largest amusement park in Scandinavia, and the city holds Sweden’s biggest port."
+			],
+			"it": [
+				"\"Fortezza dei Geati\", da Göta più borg: fu fondata nel 1621 da Gustavo II Adolfo con ingegneri olandesi, ed è per questo che ha i canali.",
+				"Qui nel 1927 nacque la Volvo, il cui nome in latino significa \"io rotolo\".",
+				"Il suo Liseberg è il più grande parco divertimenti della Scandinavia, e la città ha il maggior porto della Svezia."
+			],
+			"de": [
+				"„Burg der Götar“ – Göta plus borg, 1621 von Gustav II. Adolf mit niederländischen Ingenieuren gegründet, weshalb es Kanäle hat.",
+				"Volvo wurde 1927 hier gegründet, und der Name ist lateinisch für „ich rolle“.",
+				"Sein Liseberg ist der größte Vergnügungspark Skandinaviens, und die Stadt hat Schwedens größten Hafen."
+			]
+		}
+	},
+	"malmo": {
+		"kind": "city",
+		"population": 269349,
+		"populationRank": 3,
+		"region": "Skåne",
+		"coastal": true,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Probably from malm, a sandy or gravelly ground, plus haug, a mound.",
+				"Danish until 1658, and now joined to Copenhagen by the Öresund bridge, which becomes a tunnel halfway across.",
+				"Its Turning Torso, twisting 90 degrees over 54 floors, was the tallest building in Scandinavia when finished."
+			],
+			"it": [
+				"Probabilmente da malm, terreno sabbioso o ghiaioso, più haug, un tumulo.",
+				"Danese fino al 1658, oggi è collegata a Copenaghen dal ponte dell’Öresund, che a metà percorso diventa un tunnel.",
+				"Il suo Turning Torso, che ruota di 90 gradi su 54 piani, al suo completamento era l’edificio più alto della Scandinavia."
+			],
+			"de": [
+				"Wahrscheinlich aus malm („sandiger oder kiesiger Boden“) und haug („Hügel“).",
+				"Bis 1658 dänisch und heute durch die Öresundbrücke mit Kopenhagen verbunden, die auf halbem Weg zum Tunnel wird.",
+				"Ihr Turning Torso, der sich über 54 Stockwerke um 90 Grad dreht, war bei seiner Fertigstellung das höchste Gebäude Skandinaviens."
+			]
+		}
+	}
+}

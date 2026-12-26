@@ -1,0 +1,422 @@
+/* Global styles, imported once by routes/+layout.svelte.
+ *
+ * MapLibre popups (GC-022). These have to be global: MapLibre mounts popups
+ * straight into the map container, outside every component's scoped DOM. They
+ * used to be copied byte-for-byte into each view that opens a popup; this is
+ * now the one copy.
+ *
+ * - .geoclick-popup: the target name in explore (MapView) and the tour
+ *   (TourView). A region's name in any view adds .geoclick-region-name
+ *   (FT-74, further down).
+ * - .geoclick-solved-popup: labels on solved targets in the quiz (QuizView) and
+ *   the overview (OverviewView). Adding .revealed gives a quiz target that was
+ *   given away after too many misses the muted gold label.
+ */
+.geoclick-popup .maplibregl-popup-content,
+.geoclick-solved-popup .maplibregl-popup-content {
+	font-family: system-ui, sans-serif;
+	/* rem, not px (FT-02): follows the browser's own font-size setting, like
+	 * the rest of the app's text. 13px at the default 16px; was a fixed 11px. */
+	font-size: 0.8125rem;
+	font-weight: 600;
+	padding: 1px 6px;
+	border-radius: 5px;
+	background: var(--gc-label-bg, rgba(31, 61, 42, 0.65));
+	color: var(--gc-on-strong, #ffffff);
+	box-shadow: none;
+	/* Labels never take pointer input (FT-18): a drag or pinch that starts on
+	 * a name moves the map, and a click or tap reaches the region under it.
+	 * MapLibre ignores gestures that begin on a popup, so on a phone, where
+	 * names cover much of the map, panning often did nothing. Hover and tap
+	 * magnify are worked out by position instead (labelMagnify.ts). */
+	pointer-events: none;
+}
+.geoclick-popup .maplibregl-popup-tip,
+.geoclick-solved-popup .maplibregl-popup-tip {
+	display: none;
+}
+/* Explore/tour names are bolder than solved labels. This reproduces the
+ * <strong> they were wrapped in before popups switched to setText():
+ * `bolder` than 600 computes to 900. */
+.geoclick-popup .maplibregl-popup-content {
+	font-weight: 900;
+}
+.geoclick-solved-popup.revealed .maplibregl-popup-content {
+	background: var(--gc-revealed-bg, rgba(95, 65, 27, 0.65));
+}
+
+/* Hover to magnify (FT-02). A name you point at grows to 20px, goes nearly
+ * opaque, and rises above its neighbours - so a crowded or small label can be
+ * read without zooming the map. font-size rather than transform: scale keeps
+ * the text crisp, and the label stays pinned to its point because MapLibre
+ * positions it by its anchor, not its size. Quiz drags hold pointer capture on
+ * the slip, so labels don't balloon under a slip being dragged. */
+.geoclick-popup .maplibregl-popup-content,
+.geoclick-solved-popup .maplibregl-popup-content {
+	transition:
+		font-size 120ms ease-out,
+		padding 120ms ease-out;
+}
+/* Magnified: under the mouse pointer (.is-hovered, FT-02), or tapped on a
+ * touch screen (.is-magnified, FT-03). labelMagnify.ts sets both, from the
+ * pointer's position: a :hover rule can't fire on a label that takes no
+ * pointer input (FT-18). Same look. */
+.geoclick-popup .maplibregl-popup-content:is(.is-hovered, .is-magnified),
+.geoclick-solved-popup .maplibregl-popup-content:is(.is-hovered, .is-magnified) {
+	font-size: 1.25rem;
+	padding: 2px 9px;
+	background: var(--gc-label-bg, rgba(31, 61, 42, 0.92));
+}
+.geoclick-solved-popup.revealed .maplibregl-popup-content:is(.is-hovered, .is-magnified) {
+	background: var(--gc-revealed-bg, rgba(95, 65, 27, 0.92));
+}
+.maplibregl-popup:has(> .maplibregl-popup-content:is(.is-hovered, .is-magnified)) {
+	z-index: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+	.geoclick-popup .maplibregl-popup-content,
+	.geoclick-solved-popup .maplibregl-popup-content {
+		transition: none;
+	}
+}
+
+/* MapLibre's zoom and compass buttons are 29x29, under the 44px a finger
+ * wants (review F8, FT-32). The buttons grow; their icons are background
+ * images at a fixed size, so the glyphs stay as they were. They sit in a
+ * stack with no gaps, so growing the box is the only honest way to do it -
+ * an invisible overlay would have to overlap its neighbours. */
+/* Named by their own classes, not just "a button in the group": MapLibre
+ * styles them with that exact selector and its stylesheet loads after this
+ * one, so an equally specific rule here would lose. */
+.maplibregl-ctrl-group button.maplibregl-ctrl-zoom-in,
+.maplibregl-ctrl-group button.maplibregl-ctrl-zoom-out,
+.maplibregl-ctrl-group button.maplibregl-ctrl-compass {
+	width: 40px;
+	height: 40px;
+}
+
+/* Names never overlap (FT-23, labelCollision.ts). A name with no room left
+ * keeps its place in the DOM - that is how the next pass measures it again -
+ * but is not drawn. visibility, not display: a label with no box could never
+ * be measured, so it would flicker back on the very next frame. */
+.maplibregl-popup.is-crowded {
+	visibility: hidden;
+}
+
+/* The retention map's labels (FT-22, MapView.svelte): every name the player
+ * has placed cleanly at least once, drawn as strongly as they know it. Three
+ * steps of the same label, so the map reads at a glance: solid for a name
+ * placed right three times in a row, lighter for twice, faint for once.
+ * Names never placed cleanly aren't drawn at all. */
+.geoclick-retention.retention-nearly .maplibregl-popup-content {
+	font-size: 0.75rem;
+	opacity: 0.72;
+}
+.geoclick-retention.retention-seen .maplibregl-popup-content {
+	font-size: 0.7rem;
+	opacity: 0.62;
+}
+/* Pointing at or tapping a faint name brings it fully forward (FT-02/FT-03),
+ * so a half-learned name can still be read. */
+.geoclick-retention .maplibregl-popup-content:is(.is-hovered, .is-magnified) {
+	opacity: 1;
+}
+
+/* The Terrain layer's names (FT-33, terrainLayer.ts): ranges, deserts, seas
+ * and the like. Deliberately unlike every other label on the map - no box,
+ * letter-spaced, brown for land and blue for water, the way a physical atlas
+ * writes them - so a background name is never mistaken for a target's name.
+ * They also lose every collision (labelCollision.ts gives them a negative
+ * priority), so a region's own name always wins the space. */
+.geoclick-terrain-label .maplibregl-popup-content {
+	padding: 0;
+	background: none;
+	border: none;
+	box-shadow: none;
+	color: #8a7a55;
+	font-family: system-ui, sans-serif;
+	font-size: 0.6875rem;
+	font-weight: 600;
+	font-style: italic;
+	letter-spacing: 0.06em;
+	text-shadow:
+		0 0 3px #f0ead9,
+		0 0 3px #f0ead9;
+	white-space: nowrap;
+	/* No pointer input, like every other label (FT-18): a click on "Balkan
+	 * Pen." is a click on the country under it, and the cursor stays the
+	 * map's, not a text cursor. */
+	pointer-events: none;
+}
+.geoclick-terrain-label .maplibregl-popup-tip {
+	display: none;
+}
+
+/* A peak's name carries its height (FT-37), so it needs to read as a fact
+ * about a point rather than a region's name: upright, not italic, and a
+ * shade darker than a range's name. */
+.geoclick-terrain-peaks .maplibregl-popup-content {
+	color: #6f5a3c;
+	font-style: normal;
+	letter-spacing: 0.02em;
+}
+/* A great circle is a fact about the whole map, not a place on it - set
+ * small, spaced out and faint, the way an atlas prints it along the line. */
+.geoclick-terrain-lines .maplibregl-popup-content {
+	color: #8a8168;
+	font-size: 0.625rem;
+	font-style: normal;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+
+/* A name the player asked for by tapping it, rather than one they have
+ * earned (FT-39). Full strength like a known name - they asked for it - but
+ * outlined in the app's accent so the map still distinguishes "I put this
+ * here" from "I learned this". */
+.geoclick-retention.retention-asked .maplibregl-popup-content {
+	background: var(--gc-accent, rgba(181, 105, 31, 0.9));
+}
+
+/* Region names drawn along the region (FT-66, stretchedNames.ts): capitals
+ * spaced out along the shape, as an atlas writes a territory. An SVG overlay
+ * over the map canvas and under the popups; it takes no pointer input, like
+ * every label (FT-18). Dark ink with a light halo instead of the popup's box -
+ * a box cannot follow a curve. The same four strengths as the popups (FT-22). */
+.geoclick-stretched {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	overflow: visible;
+	pointer-events: none;
+}
+.geoclick-stretched text {
+	font-family: Georgia, 'Times New Roman', serif;
+	font-weight: 600;
+	fill: var(--gc-map-ink, rgba(31, 61, 42, 0.9));
+	stroke: var(--gc-halo, rgba(255, 255, 255, 0.8));
+	stroke-width: 3px;
+	stroke-linejoin: round;
+	paint-order: stroke;
+	transform-box: fill-box;
+	transform-origin: center;
+	transition: transform 120ms ease-out;
+}
+.geoclick-stretched text.retention-nearly {
+	opacity: 0.72;
+}
+.geoclick-stretched text.retention-seen {
+	opacity: 0.62;
+}
+/* Darker than the accent (#34): at 13 px the accent's 4.2:1 on white is
+ * under WCAG's 4.5:1; this is about 5.8:1. The fallback below uses it too, so
+ * a name asked for is one colour whichever way it is drawn. */
+.geoclick-stretched text.retention-asked {
+	fill: var(--gc-map-asked, rgb(150, 85, 20));
+}
+/* Magnified (FT-02/FT-03): a stretched name is already as big as its region
+ * allows, so it comes forward - full strength, a touch larger - rather than
+ * growing out of its region. */
+.geoclick-stretched text:is(.is-hovered, .is-magnified) {
+	opacity: 1;
+	transform: scale(1.08);
+}
+/* A region's name set straight (#34 on Explore, FT-74 everywhere else): the
+ * stretched name's smaller sibling - the same serif capitals, ink and halo -
+ * rather than a box in another typeface, so the two read as one system at
+ * two sizes, as an atlas sets big and small territories. Explore's fallback
+ * names, and the Quiz's, Overview's and Tour's region names, all carry
+ * .geoclick-region-name; the tier sizes and strengths above still apply.
+ * Town names keep the pill beside their dot (FT-24). Upright serif, where
+ * terrain names are italic sans, keeps the two apart. The :is() keeps the
+ * weight the Explore-only selector had, above the tiers' own rules. */
+:is(.geoclick-retention, .geoclick-solved-popup, .geoclick-popup).geoclick-region-name
+	.maplibregl-popup-content {
+	padding: 0;
+	border-radius: 0;
+	background: none;
+	color: var(--gc-map-ink, rgba(31, 61, 42, 0.9));
+	font-family: Georgia, 'Times New Roman', serif;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.015em;
+	text-shadow:
+		0 0 2px var(--gc-halo, rgba(255, 255, 255, 0.9)),
+		0 0 3px var(--gc-halo, rgba(255, 255, 255, 0.8));
+}
+/* Rivers use stronger ink and a small halo; placement prefers clear space beside the course. */
+.geoclick-river-map
+	:is(.geoclick-retention, .geoclick-solved-popup, .geoclick-popup).geoclick-region-name
+	.maplibregl-popup-content {
+	color: var(--gc-river-ink, #103f68);
+	font-weight: 700;
+	text-shadow:
+		0 0 2px var(--gc-halo, #fff),
+		0 0 4px var(--gc-halo, #fff);
+}
+html[data-scheme='contrast'] .geoclick-river-map {
+	--gc-river-ink: #fff;
+}
+.geoclick-retention.geoclick-region-name.retention-asked .maplibregl-popup-content {
+	background: none;
+	color: var(--gc-map-asked, rgb(150, 85, 20));
+}
+/* A Quiz name given away after too many misses: its brown box becomes brown
+ * ink, still apart from a name placed right (the green-grey above). */
+.geoclick-solved-popup.geoclick-region-name.revealed .maplibregl-popup-content {
+	color: var(--gc-map-revealed, rgb(120, 78, 28));
+}
+/* Magnified, it grows like any name; with no box to darken, a wider halo
+ * keeps it clear of the map under it. */
+:is(.geoclick-retention, .geoclick-solved-popup, .geoclick-popup).geoclick-region-name
+	.maplibregl-popup-content:is(.is-hovered, .is-magnified) {
+	padding: 0;
+	background: none;
+	text-shadow:
+		0 0 2px var(--gc-halo, #ffffff),
+		0 0 4px var(--gc-halo, #ffffff),
+		0 0 6px var(--gc-halo, rgba(255, 255, 255, 0.8));
+}
+
+/* The map's credit line sits above whatever covers the bottom of the map -
+ * the Quiz's tray, the Tour's controls - rather than on the names in it
+ * (mapBottomOverlay.ts publishes the height; 0 when nothing covers it).
+ * Qualified by the map so it outranks maplibre-gl.css's own bottom: 0. */
+.maplibregl-map .maplibregl-ctrl-bottom-right,
+.maplibregl-map .maplibregl-ctrl-bottom-left {
+	bottom: var(--map-bottom-overlay, 0px);
+}
+
+/* The popup a stretched name stands in for: kept, so the name can fall back
+ * to it the moment the stretched one stops fitting, but not drawn. */
+.maplibregl-popup:has(> .maplibregl-popup-content.is-stretched) {
+	display: none;
+}
+
+/* The toolbar of the start screen and its pages (FT-82, #91), after the
+ * owner's card games (Discola's .topbar): one slim bar, actions as outline
+ * icons with their names in aria-label and title. The buttons are 44px, not
+ * the games' 38, because Geoclick is played on a tablet. */
+.gc-bar {
+	margin-top: calc(env(safe-area-inset-top, 0px) + 1.6rem);
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	min-height: 52px;
+	padding: 4px clamp(8px, 3vw, 1.5rem);
+	background: var(--gc-surface, rgba(255, 255, 255, 0.72));
+	/* A floating bar inside the page's margin rather than edge to edge: the
+	 * map screens use the full viewport. */
+	border: 1px solid rgba(17, 24, 21, 0.12);
+	border-radius: 12px;
+	box-shadow: 0 1px 6px rgba(17, 24, 21, 0.06);
+	font-family: system-ui, sans-serif;
+}
+.gc-bar .gc-wordmark {
+	margin: 0;
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: 1.3rem;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	line-height: 1;
+	color: var(--gc-text, #1c2b22);
+}
+.gc-tools {
+	display: flex;
+	align-items: center;
+	gap: 0.15rem;
+}
+.gc-bar .gc-tools:last-child {
+	margin-left: auto;
+}
+.gc-tool {
+	position: relative;
+	width: 44px;
+	height: 44px;
+	display: grid;
+	place-items: center;
+	padding: 0;
+	border: 0;
+	border-radius: 8px;
+	background: transparent;
+	color: var(--gc-text, #2c3a33);
+	text-decoration: none;
+	cursor: pointer;
+}
+.gc-tool:hover {
+	background: var(--gc-accent-soft, rgba(181, 105, 31, 0.12));
+}
+.gc-tool:focus-visible {
+	outline: 2px solid var(--gc-accent, #b5691f);
+	outline-offset: -2px;
+}
+.gc-tool:disabled {
+	cursor: default;
+	opacity: 0.4;
+	background: transparent;
+}
+.gc-tool[aria-pressed='true'] {
+	background: var(--gc-accent, #b06a2f);
+	color: var(--gc-on-strong, #ffffff);
+}
+.gc-tool svg {
+	width: 22px;
+	height: 22px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 1.7;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+/* A count on an icon: how many maps "My maps" holds. */
+.gc-tool .gc-count {
+	position: absolute;
+	top: 4px;
+	right: 2px;
+	min-width: 16px;
+	padding: 0 4px;
+	border-radius: 999px;
+	background: var(--gc-accent, #b5691f);
+	color: var(--gc-on-strong, #ffffff);
+	font-size: 0.65rem;
+	font-weight: 700;
+	line-height: 16px;
+}
+/* The Map / List pair reads as one control. */
+.gc-toggle {
+	display: flex;
+	padding: 2px;
+	border: 1px solid var(--gc-border, rgba(44, 58, 51, 0.25));
+	border-radius: 10px;
+}
+.gc-toggle .gc-tool {
+	width: 40px;
+	height: 40px;
+}
+
+body:has([data-map-fit-root]) {
+	margin: 0;
+}
+@media (max-width: 48rem) {
+	.gc-bar:has(.gc-toggle) {
+		justify-content: space-between;
+		margin-top: env(safe-area-inset-top, 0px);
+		flex-wrap: wrap;
+		gap: 0.2rem;
+		padding: 0.3rem;
+	}
+	.gc-bar .gc-wordmark {
+		font-size: 1.05rem;
+	}
+	.gc-toggle .gc-tool[aria-pressed='true'] {
+		display: flex;
+		align-items: center;
+		width: auto;
+		padding-inline: 0.45rem;
+		gap: 0.25rem;
+	}
+	.gc-toggle .gc-tool[aria-pressed='true']::after {
+		content: attr(aria-label);
+	}
+}

@@ -1,0 +1,1155 @@
+{
+	"ardabil": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"East Azerbaijan",
+			"Gilan",
+			"Zanjan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ardabil",
+			"nameDe": "Ardabil",
+			"nameIt": "Ardabil",
+			"population": 414603
+		},
+		"peak": {
+			"name": "Sabalon Kuh",
+			"elevation": 4814
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Ardabil Province bears the name of its capital, recorded as Ardavil in the medieval geography Hudud al-Alam.",
+				"Sareyn in Ardabil Province is a spa town whose hot mineral springs attract visitors seeking traditional bathing treatments.",
+				"The Sheikh Safi al-din shrine ensemble in Ardabil Province entered UNESCO’s World Heritage List in 2010."
+			],
+			"it": [
+				"La provincia di Ardabil porta il nome del suo capoluogo, registrato come Ardavil nell’opera geografica medievale Hudud al-Alam.",
+				"Sareyn, nella provincia di Ardabil, è una località termale le cui sorgenti minerali calde attirano visitatori interessati alle cure tradizionali con i bagni.",
+				"Il complesso del santuario dello sceicco Safi al-din nella provincia di Ardabil entrò nella Lista del Patrimonio Mondiale dell’UNESCO nel 2010."
+			],
+			"de": [
+				"Die Provinz Ardabil trägt den Namen ihrer Hauptstadt, die im mittelalterlichen geografischen Werk Hudud al-Alam als Ardavil erscheint.",
+				"Sareyn in der Provinz Ardabil ist ein Kurort, dessen heiße Mineralquellen Besucher für traditionelle Badekuren anziehen.",
+				"Das Heiligtumsensemble von Scheich Safi al-din in der Provinz Ardabil wurde 2010 in die UNESCO-Welterbeliste aufgenommen."
+			]
+		}
+	},
+	"east-azerbaijan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Ardabil",
+			"West Azerbaijan",
+			"Zanjan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Tabriz",
+			"nameDe": "Täbris",
+			"nameIt": "Tabriz",
+			"population": 1413000
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Azerbaijan comes from Atropates, a Persian governor who held the land after Alexander’s conquest.",
+				"At Kandovan, people still live in homes carved into cones of volcanic rock.",
+				"The Armenian monastery of Saint Stephen, near Jolfa, is part of a UNESCO site."
+			],
+			"it": [
+				"Azerbaigian viene da Atropate, un governatore persiano che tenne queste terre dopo la conquista di Alessandro.",
+				"A Kandovan la gente vive ancora in case scavate in coni di roccia vulcanica.",
+				"Il monastero armeno di Santo Stefano, vicino a Jolfa, fa parte di un sito UNESCO."
+			],
+			"de": [
+				"Aserbaidschan kommt von Atropates, einem persischen Statthalter, der das Land nach Alexanders Eroberung hielt.",
+				"In Kandovan leben die Menschen noch immer in Häusern, die in Kegel aus Vulkangestein gehauen sind.",
+				"Das armenische Kloster des heiligen Stephan bei Dscholfa ist Teil eines UNESCO-Welterbes."
+			]
+		}
+	},
+	"west-azerbaijan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"East Azerbaijan",
+			"Kurdistan",
+			"Zanjan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Urmia",
+			"nameDe": "Urmia",
+			"nameIt": "Urmia",
+			"population": 577307
+		},
+		"peak": {
+			"name": "Cheekha Dar",
+			"elevation": 3611
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"The western half of Iranian Azerbaijan, with Azerbaijani Turks in its north and Kurds in its south.",
+				"Lake Urmia, once the largest lake in the Middle East, has shrunk dramatically since the 1990s.",
+				"Takht-e Soleyman, a Sasanian sanctuary around a crater lake with one of the great fire temples of Zoroastrianism, is a UNESCO site."
+			],
+			"it": [
+				"La metà occidentale dell’Azerbaigian iraniano, con turchi azeri al nord e curdi al sud.",
+				"Il lago di Urmia, un tempo il più grande del Medio Oriente, si è ridotto drasticamente dagli anni Novanta.",
+				"Takht-e Soleyman, un santuario sasanide intorno a un lago di cratere con uno dei grandi templi del fuoco zoroastriani, è un sito UNESCO."
+			],
+			"de": [
+				"Die westliche Hälfte des iranischen Aserbaidschan, mit aserbaidschanischen Türken im Norden und Kurden im Süden.",
+				"Der Urmiasee, einst der größte See im Nahen Osten, ist seit den 1990er-Jahren dramatisch geschrumpft.",
+				"Tacht-e Soleiman, ein sasanidisches Heiligtum um einen Kratersee mit einem der großen Feuertempel des Zoroastrismus, ist ein UNESCO-Welterbe."
+			]
+		}
+	},
+	"gilan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Ardabil",
+			"Mazandaran",
+			"Qazvin",
+			"Zanjan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Rasht",
+			"nameDe": "Rasht",
+			"nameIt": "Rasht",
+			"population": 594590
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for the Gelae, a people who lived here in antiquity.",
+				"In the village of Masuleh, houses are stacked up the hillside so that one roof is the next house’s yard.",
+				"Tea was first planted here around 1900, brought from India by Kashef al-Saltaneh."
+			],
+			"it": [
+				"Prende il nome dai Geli, un popolo che viveva qui nell’antichità.",
+				"Nel villaggio di Masuleh le case sono impilate sul pendio, così che il tetto di una fa da cortile alla successiva.",
+				"Il tè fu piantato qui per la prima volta intorno al 1900, portato dall’India da Kashef al-Saltaneh."
+			],
+			"de": [
+				"Nach den Gelai benannt, einem Volk, das hier in der Antike lebte.",
+				"Im Dorf Masuleh sind die Häuser den Hang hinauf gestapelt, sodass ein Dach der Hof des nächsten Hauses ist.",
+				"Tee wurde hier um 1900 zum ersten Mal angepflanzt; Kashef al-Saltaneh hatte ihn aus Indien mitgebracht."
+			]
+		}
+	},
+	"north-khorasan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Golestan",
+			"Razavi Khorasan",
+			"Semnan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Bojnurd",
+			"nameDe": "Bodschnurd",
+			"nameIt": "Bojnurd",
+			"population": 208582
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"North Khorasan was created in 2004 from historical Khorasan, whose name refers to the rising sun or the east.",
+				"Kurdish communities around Bojnurd and Shirvan include descendants of tribes relocated to Khorasan under the Safavids.",
+				"Esfarayen hosts traditional bachokheh wrestling contests, in which competitors wear a strong jacket called a chukha."
+			],
+			"it": [
+				"Il Khorasan settentrionale fu creato nel 2004 dal Khorasan storico, il cui nome richiama il sole nascente o l’oriente.",
+				"Le comunità curde intorno a Bojnurd e Shirvan comprendono discendenti di tribù trasferite nel Khorasan sotto i Safavidi.",
+				"Esfarayen ospita gare tradizionali di lotta bachokheh, in cui i concorrenti indossano una robusta giacca chiamata chukha."
+			],
+			"de": [
+				"Nord-Chorasan entstand 2004 aus dem historischen Chorasan, dessen Name auf die aufgehende Sonne oder den Osten verweist.",
+				"Zu den kurdischen Gemeinschaften um Bojnurd und Shirvan gehören Nachfahren von Stämmen, die unter den Safawiden nach Chorasan umgesiedelt wurden.",
+				"In Esfarayen finden traditionelle Bachokheh-Ringkämpfe statt, bei denen die Teilnehmer eine feste Jacke namens Chukha tragen."
+			]
+		}
+	},
+	"golestan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Mazandaran",
+			"North Khorasan",
+			"Semnan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Gorgan",
+			"nameDe": "Gorgan",
+			"nameIt": "Gorgan",
+			"population": 281023
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"\"The rose garden\"; it was split from Mazandaran in 1997.",
+				"The Turkmen of its northern plain still breed horses and weave carpets of their own style.",
+				"The Great Wall of Gorgan, built of brick under the Sasanians, runs for about 200 km."
+			],
+			"it": [
+				"\"Il roseto\"; fu separata dal Mazandaran nel 1997.",
+				"I turkmeni della sua pianura settentrionale allevano ancora cavalli e tessono tappeti di stile proprio.",
+				"La Grande muraglia di Gorgan, costruita in mattoni sotto i Sasanidi, corre per circa 200 km."
+			],
+			"de": [
+				"„Der Rosengarten“; sie wurde 1997 von Mazandaran abgetrennt.",
+				"Die Turkmenen ihrer nördlichen Ebene züchten noch immer Pferde und weben Teppiche in ihrem eigenen Stil.",
+				"Die Große Mauer von Gorgan, unter den Sasaniden aus Backstein errichtet, verläuft über etwa 200 km."
+			]
+		}
+	},
+	"zanjan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Ardabil",
+			"East Azerbaijan",
+			"Gilan",
+			"Hamadan",
+			"Kurdistan",
+			"Qazvin",
+			"West Azerbaijan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Zanjan",
+			"nameDe": "Zandschan",
+			"nameIt": "Zanjan",
+			"population": 357471
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Named for its city, a name of uncertain origin.",
+				"The dome of Soltaniyeh, built for the Mongol ruler Oljeitu around 1310, is one of the largest brick domes in the world.",
+				"In the salt mine of Chehrabad, the bodies of miners killed in collapses have been found preserved by the salt."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"La cupola di Soltaniyeh, costruita per il sovrano mongolo Oljeitu intorno al 1310, è una delle più grandi cupole in mattoni del mondo.",
+				"Nella miniera di sale di Chehrabad sono stati trovati i corpi di minatori morti nei crolli, conservati dal sale."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Die Kuppel von Soltaniyeh, um 1310 für den mongolischen Herrscher Öldscheitü erbaut, ist eine der größten Backsteinkuppeln der Welt.",
+				"Im Salzbergwerk von Tschehrabad fand man die vom Salz konservierten Leichen von Bergleuten, die bei Einstürzen ums Leben gekommen waren."
+			]
+		}
+	},
+	"mazandaran": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Alborz",
+			"Gilan",
+			"Golestan",
+			"Qazvin",
+			"Semnan",
+			"Tehran"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Sari",
+			"nameDe": "Sāri",
+			"nameIt": "Sari",
+			"population": 271467
+		},
+		"peak": {
+			"name": "Mount Damavand",
+			"elevation": 5610
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Mazandaran was historically known as Tabaristan, a region whose boundaries differed from those of the modern province.",
+				"Parts of Mazandaran’s Hyrcanian forests belong to a UNESCO World Heritage property protecting ancient temperate broad-leaved forest ecosystems.",
+				"The Veresk Bridge carries the Trans-Iranian Railway through Mazandaran’s mountains."
+			],
+			"it": [
+				"Il Mazandaran era storicamente conosciuto come Tabaristan, una regione dai confini diversi da quelli della provincia moderna.",
+				"Parti delle foreste ircaniche del Mazandaran appartengono a un sito del Patrimonio Mondiale dell’UNESCO che protegge antichi ecosistemi forestali temperati di latifoglie.",
+				"Il ponte di Veresk permette alla ferrovia transiraniana di attraversare i monti del Mazandaran."
+			],
+			"de": [
+				"Mazandaran war historisch als Tabaristan bekannt, eine Region mit anderen Grenzen als die heutige Provinz.",
+				"Teile von Mazandarans hyrkanischen Wäldern gehören zu einer UNESCO-Welterbestätte zum Schutz alter gemäßigter Laubwaldökosysteme.",
+				"Die Veresk-Brücke führt die Transiranische Eisenbahn durch die Berge Mazandarans."
+			]
+		}
+	},
+	"qazvin": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Alborz",
+			"Gilan",
+			"Hamadan",
+			"Markazi",
+			"Mazandaran",
+			"Zanjan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Qazvin",
+			"nameDe": "Qazvin",
+			"nameIt": "Qazvin",
+			"population": 464551
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Qazvin Province, named for its capital, became a separate province in 1997.",
+				"Hasan Sabbah took control of Alamut Castle in present-day Qazvin Province in 1090 and made it a base of the Nizari Ismailis.",
+				"The Chehel Sotoun pavilion in Qazvin preserves Safavid architecture and displays Persian calligraphy."
+			],
+			"it": [
+				"La provincia di Qazvin, che prende il nome dal suo capoluogo, divenne una provincia autonoma nel 1997.",
+				"Hasan Sabbah prese il controllo del castello di Alamut, nell’attuale provincia di Qazvin, nel 1090 e ne fece una base degli ismailiti nizariti.",
+				"Il padiglione Chehel Sotoun di Qazvin conserva l’architettura safavide ed espone opere di calligrafia persiana."
+			],
+			"de": [
+				"Die nach ihrer Hauptstadt benannte Provinz Qazvin wurde 1997 zu einer eigenen Provinz.",
+				"Hasan Sabbah übernahm 1090 die Burg Alamut in der heutigen Provinz Qazvin und machte sie zu einem Stützpunkt der nizaritischen Ismailiten.",
+				"Der Pavillon Chehel Sotoun in Qazvin bewahrt safawidische Architektur und zeigt persische Kalligrafie."
+			]
+		}
+	},
+	"alborz": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Markazi",
+			"Mazandaran",
+			"Qazvin",
+			"Tehran"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Karaj",
+			"nameDe": "Karadsch",
+			"nameIt": "Karaj",
+			"population": 1423000
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Alborz Province takes its name from the Alborz Mountains and was separated from Tehran Province in 2010.",
+				"Karaj’s Shah Abbasi Bridge preserves a structure rebuilt during the Safavid period.",
+				"Karaj’s Shah Abbasi caravanserai was built during the reign of the Safavid shah Soleiman and later served as a military base and agricultural school."
+			],
+			"it": [
+				"La provincia di Alborz prende il nome dai monti Alborz e fu separata dalla provincia di Teheran nel 2010.",
+				"Il ponte Shah Abbasi di Karaj conserva una struttura ricostruita in epoca safavide.",
+				"Il caravanserraglio Shah Abbasi di Karaj fu costruito durante il regno dello scià safavide Soleiman e in seguito servì come base militare e scuola agraria."
+			],
+			"de": [
+				"Die Provinz Alborz ist nach dem Alborz-Gebirge benannt und wurde 2010 von der Provinz Teheran abgetrennt.",
+				"Die Shah-Abbasi-Brücke in Karaj bewahrt eine während der Safawidenzeit erneuerte Konstruktion.",
+				"Die Shah-Abbasi-Karawanserei in Karaj entstand unter dem safawidischen Schah Soleiman und diente später als Militärstützpunkt und Landwirtschaftsschule."
+			]
+		}
+	},
+	"semnan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Golestan",
+			"Isfahan",
+			"Mazandaran",
+			"North Khorasan",
+			"Qom",
+			"Razavi Khorasan",
+			"Tehran",
+			"Yazd"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Shahrud",
+			"nameDe": "Schahrud",
+			"nameIt": "Shahrud",
+			"population": 131889
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Named for its city, a name of uncertain origin.",
+				"The Tarikhaneh mosque at Damghan, of the 8th century, is one of the oldest in Iran.",
+				"Iran launches its rockets from a spaceport in the desert here."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"La moschea Tarikhaneh di Damghan, dell’VIII secolo, è una delle più antiche dell’Iran.",
+				"L’Iran lancia i suoi razzi da una base spaziale nel deserto della provincia."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Die Tarichane-Moschee in Damghan aus dem 8. Jahrhundert ist eine der ältesten Irans.",
+				"In der Wüste der Provinz liegt ein Weltraumbahnhof, von dem Iran seine Raketen startet."
+			]
+		}
+	},
+	"kurdistan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hamadan",
+			"Kermanshah",
+			"West Azerbaijan",
+			"Zanjan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Sanandaj",
+			"nameDe": "Sanandadsch",
+			"nameIt": "Sanandaj",
+			"population": 349176
+		},
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Kurdistan means land of the Kurds.",
+				"The stepped villages and agricultural terraces of Hawraman in Kurdistan Province form part of a UNESCO World Heritage cultural landscape shared with Kermanshah Province.",
+				"Sanandaj in Kurdistan Province joined UNESCO’s Creative Cities Network for music in 2019, reflecting traditions including the daf frame drum."
+			],
+			"it": [
+				"Kurdistan significa terra dei curdi.",
+				"I villaggi a gradoni e i terrazzamenti agricoli dell’Hawraman nella provincia del Kurdistan fanno parte di un paesaggio culturale del Patrimonio Mondiale dell’UNESCO condiviso con la provincia di Kermanshah.",
+				"Sanandaj, nella provincia del Kurdistan, entrò nella Rete delle Città Creative dell’UNESCO per la musica nel 2019, esprimendo tradizioni che comprendono il tamburo a cornice daf."
+			],
+			"de": [
+				"Kurdistan bedeutet Land der Kurden.",
+				"Die Stufendörfer und landwirtschaftlichen Terrassen von Hawraman in der Provinz Kurdistan gehören zu einer UNESCO-Kulturlandschaft, die sich auch in die Provinz Kermanshah erstreckt.",
+				"Sanandaj in der Provinz Kurdistan wurde 2019 UNESCO-Kreativstadt der Musik und vertritt dabei Traditionen wie die Rahmentrommel Daf."
+			]
+		}
+	},
+	"tehran": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Alborz",
+			"Markazi",
+			"Mazandaran",
+			"Qom",
+			"Semnan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Tehran",
+			"nameDe": "Teheran",
+			"nameIt": "Teheran",
+			"population": 7873000
+		},
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Tehran Province is named for its capital, which developed from a settlement near the older city of Rey.",
+				"The early-twelfth-century Fars-nama praises pomegranates from Tehran, providing an early written reference to the settlement.",
+				"Golestan Palace in Tehran became a Qajar royal residence whose nineteenth-century decoration combines Persian craftsmanship with European influences."
+			],
+			"it": [
+				"La provincia di Teheran prende il nome dal suo capoluogo, sviluppatosi da un insediamento vicino alla più antica città di Rey.",
+				"Il Fars-nama degli inizi del XII secolo elogia i melograni di Teheran, offrendo un’antica testimonianza scritta dell’insediamento.",
+				"Il Palazzo Golestan di Teheran divenne una residenza reale qajara, le cui decorazioni ottocentesche combinano l’artigianato persiano con influenze europee."
+			],
+			"de": [
+				"Die Provinz Teheran ist nach ihrer Hauptstadt benannt, die aus einer Siedlung nahe der älteren Stadt Rey hervorging.",
+				"Das Fars-nama aus dem frühen zwölften Jahrhundert lobt Teherans Granatäpfel und liefert damit eine frühe schriftliche Erwähnung der Siedlung.",
+				"Der Golestan-Palast in Teheran wurde zu einer königlichen Residenz der Kadscharen, deren Ausstattung aus dem 19. Jahrhundert persisches Handwerk mit europäischen Einflüssen verbindet."
+			]
+		}
+	},
+	"razavi-khorasan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"North Khorasan",
+			"Semnan",
+			"South Khorasan",
+			"Yazd"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Mashhad",
+			"nameDe": "Maschhad",
+			"nameIt": "Mashhad",
+			"population": 2469000
+		},
+		"peak": {
+			"name": "Kuh-e Siah Khvani",
+			"elevation": 3314
+		},
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"\"Razavi\" is for Imam Reza, the eighth imam of Shia Islam, whose shrine is at Mashhad.",
+				"Ferdowsi, the poet of the Shahnameh, is buried at Tus.",
+				"Most of the world’s saffron is grown in Khorasan."
+			],
+			"it": [
+				"\"Razavi\" si riferisce all’imam Reza, l’ottavo imam dell’islam sciita, il cui santuario è a Mashhad.",
+				"Ferdowsi, il poeta dello Shahnameh, è sepolto a Tus.",
+				"La maggior parte dello zafferano del mondo si coltiva nel Khorasan."
+			],
+			"de": [
+				"„Razavi“ geht auf Imam Reza zurück, den achten Imam des schiitischen Islam, dessen Schrein in Maschhad liegt.",
+				"Ferdowsi, der Dichter des Schahname, ist in Tus begraben.",
+				"Der größte Teil des Safrans der Welt wird in Chorasan angebaut."
+			]
+		}
+	},
+	"hamadan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Kermanshah",
+			"Kurdistan",
+			"Lorestan",
+			"Markazi",
+			"Qazvin",
+			"Zanjan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Hamadan",
+			"nameDe": "Hamadan",
+			"nameIt": "Hamadan",
+			"population": 528256
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for Hamadan, the Ecbatana of the Greeks, capital of the Medes.",
+				"In the Ali Sadr cave, visitors travel by boat along underground lakes.",
+				"At Ganjnameh, inscriptions of Darius I and Xerxes are carved into the rock in three languages."
+			],
+			"it": [
+				"Prende il nome da Hamadan, l’Ecbatana dei Greci, capitale dei Medi.",
+				"Nella grotta di Ali Sadr i visitatori si muovono in barca lungo laghi sotterranei.",
+				"A Ganjnameh iscrizioni di Dario I e di Serse sono scolpite nella roccia in tre lingue."
+			],
+			"de": [
+				"Nach Hamadan benannt, dem Ekbatana der Griechen, Hauptstadt der Meder.",
+				"In der Ali-Sadr-Höhle fahren Besucher mit dem Boot über unterirdische Seen.",
+				"In Gandschname sind Inschriften von Darius I. und Xerxes in drei Sprachen in den Fels gemeißelt."
+			]
+		}
+	},
+	"qom": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Isfahan",
+			"Markazi",
+			"Semnan",
+			"Tehran"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Qom",
+			"nameDe": "Ghom",
+			"nameIt": "Qom",
+			"population": 973000
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Qom Province is named after its capital; the law approving its separation from Tehran Province was passed in 1996.",
+				"The shrine of Fatima Masumeh in Qom Province honours the sister of Imam Reza and has shaped the city’s pilgrimage traditions.",
+				"Qom Province is known for sohan, a sweet made in local workshops and sold in several varieties."
+			],
+			"it": [
+				"La provincia di Qom prende il nome dal capoluogo; una legge del 1996 ne approvò la separazione dalla provincia di Teheran.",
+				"Il santuario di Fatima Masumeh nella provincia di Qom onora la sorella dell’imam Reza e ha plasmato le tradizioni di pellegrinaggio della città.",
+				"La provincia di Qom è conosciuta per il sohan, un dolce prodotto nei laboratori locali e venduto in diverse varietà."
+			],
+			"de": [
+				"Die Provinz Qom ist nach ihrer Hauptstadt benannt; ein 1996 verabschiedetes Gesetz genehmigte ihre Trennung von der Provinz Teheran.",
+				"Das Heiligtum der Fatima Masuma in der Provinz Qom ehrt die Schwester von Imam Reza und prägte die Wallfahrtstraditionen der Stadt.",
+				"Die Provinz Qom ist für Sohan bekannt, eine in örtlichen Werkstätten hergestellte und in mehreren Varianten verkaufte Süßigkeit."
+			]
+		}
+	},
+	"markazi": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Alborz",
+			"Hamadan",
+			"Isfahan",
+			"Lorestan",
+			"Qazvin",
+			"Qom",
+			"Tehran"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Arak",
+			"nameDe": "Arak",
+			"nameIt": "Arak",
+			"population": 503647
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Markazi means central in Persian.",
+				"Farahan in Markazi Province is associated with carpets bearing the Sarouk design, named after a local village.",
+				"The archaeological site of Khorheh near Mahallat preserves two stone columns with Ionic-style capitals."
+			],
+			"it": [
+				"Markazi significa centrale in persiano.",
+				"Il Farahan nella provincia di Markazi è associato ai tappeti con il motivo Sarouk, che prende il nome da un villaggio locale.",
+				"Il sito archeologico di Khorheh presso Mahallat conserva due colonne di pietra con capitelli di stile ionico."
+			],
+			"de": [
+				"Markazi bedeutet auf Persisch zentral.",
+				"Farahan in der Provinz Markazi ist mit Teppichen im Sarouk-Muster verbunden, das nach einem örtlichen Dorf benannt ist.",
+				"Die archäologische Stätte Khorheh bei Mahallat bewahrt zwei Steinsäulen mit Kapitellen im ionischen Stil."
+			]
+		}
+	},
+	"kermanshah": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hamadan",
+			"Ilam",
+			"Kurdistan",
+			"Lorestan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Kermanshah",
+			"nameDe": "Kermānschāh",
+			"nameIt": "Kermanshah",
+			"population": 828313
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Kermanshah Province was officially called Bakhtaran after the 1979 revolution before its historical name was restored in the early 1990s.",
+				"Darius I’s inscription at Bisotun in Kermanshah Province records his victories in Old Persian, Elamite and Babylonian and helped scholars decipher cuneiform.",
+				"Taq-e Bostan in Kermanshah Province preserves Sasanian rock reliefs, including scenes of royal hunting and investiture."
+			],
+			"it": [
+				"La provincia di Kermanshah fu chiamata ufficialmente Bakhtaran dopo la rivoluzione del 1979, prima del ripristino del nome storico agli inizi degli anni Novanta.",
+				"L’iscrizione di Dario I a Bisotun, nella provincia di Kermanshah, racconta le sue vittorie in antico persiano, elamico e babilonese e aiutò gli studiosi a decifrare il cuneiforme.",
+				"Taq-e Bostan, nella provincia di Kermanshah, conserva rilievi rupestri sasanidi, comprese scene di caccia e investitura reale."
+			],
+			"de": [
+				"Die Provinz Kermanshah hieß nach der Revolution von 1979 amtlich Bakhtaran, bevor ihr historischer Name Anfang der 1990er-Jahre wiederhergestellt wurde.",
+				"Die Inschrift von Darius I. in Bisotun in der Provinz Kermanshah schildert seine Siege auf Altpersisch, Elamisch und Babylonisch und half bei der Entzifferung der Keilschrift.",
+				"Taq-e Bostan in der Provinz Kermanshah bewahrt sasanidische Felsreliefs, darunter Szenen königlicher Jagd und Investitur."
+			]
+		}
+	},
+	"lorestan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hamadan",
+			"Ilam",
+			"Isfahan",
+			"Kermanshah",
+			"Khuzestan",
+			"Markazi"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Khorramabad",
+			"nameDe": "Chorramabad",
+			"nameIt": "Khorramabad",
+			"population": 375198
+		},
+		"peak": {
+			"name": "Kuh-e Garin",
+			"elevation": 3630
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Lorestan means land of the Lurs.",
+				"The Iron Age metalwork known as Luristan bronzes includes decorated weapons and horse equipment from a historical region spanning modern Lorestan and Ilam.",
+				"Falak-ol-Aflak Castle in Khorramabad was historically known as Shapur Khast Castle before its present name became common in Qajar times."
+			],
+			"it": [
+				"Lorestan significa terra dei Luri.",
+				"La produzione metallurgica dell’età del ferro conosciuta come bronzi del Luristan comprende armi decorate e finimenti per cavalli provenienti da una regione storica estesa tra gli attuali Lorestan e Ilam.",
+				"Il castello Falak-ol-Aflak di Khorramabad era storicamente conosciuto come castello di Shapur Khast prima che il nome attuale si diffondesse in epoca qajara."
+			],
+			"de": [
+				"Lorestan bedeutet Land der Luren.",
+				"Die als Luristan-Bronzen bekannten Metallarbeiten der Eisenzeit umfassen verzierte Waffen und Pferdegeschirr aus einer historischen Region, die das heutige Lorestan und Ilam einschloss.",
+				"Die Burg Falak-ol-Aflak in Khorramabad hieß historisch Shapur-Khast-Burg, bevor ihr heutiger Name in der Kadscharenzeit gebräuchlich wurde."
+			]
+		}
+	},
+	"ilam": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Kermanshah",
+			"Khuzestan",
+			"Lorestan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Ilam",
+			"nameDe": "Ilam",
+			"nameIt": "Ilam",
+			"population": 152894
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"The territory of Ilam Province was historically known as Poshtkuh-e Lorestan before the Pahlavi-era adoption of the name Ilam.",
+				"Vali Castle and Falahati Palace in Ilam are monuments of the Qajar period.",
+				"The archaeological mound of Ali Kosh near Dehloran in Ilam Province preserves evidence of Neolithic settlement."
+			],
+			"it": [
+				"Il territorio della provincia di Ilam era storicamente conosciuto come Poshtkuh-e Lorestan prima dell’adozione del nome Ilam in epoca pahlavi.",
+				"Il castello Vali e il palazzo Falahati a Ilam sono monumenti dell’epoca qajara.",
+				"La collina archeologica di Ali Kosh presso Dehloran, nella provincia di Ilam, conserva testimonianze di un insediamento neolitico."
+			],
+			"de": [
+				"Das Gebiet der Provinz Ilam war historisch als Poshtkuh-e Lorestan bekannt, bevor in der Pahlavi-Zeit der Name Ilam eingeführt wurde.",
+				"Die Vali-Burg und der Falahati-Palast in Ilam sind Bauwerke aus der Kadscharenzeit.",
+				"Der archäologische Hügel Ali Kosh bei Dehloran in der Provinz Ilam bewahrt Zeugnisse einer neolithischen Siedlung."
+			]
+		}
+	},
+	"isfahan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Chaharmahal and Bakhtiari",
+			"Fars",
+			"Khuzestan",
+			"Kohgiluyeh and Boyer-Ahmad",
+			"Lorestan",
+			"Markazi",
+			"Qom",
+			"Semnan",
+			"Yazd"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Isfahan",
+			"nameDe": "Isfahan",
+			"nameIt": "Esfahan",
+			"population": 1628000
+		},
+		"peak": {
+			"name": "Kuh-e Dinar",
+			"elevation": 4409
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The name Isfahan appears as Spahan in Sasanian inscriptions describing a province, before it became established as a city name.",
+				"Abyaneh in Isfahan Province is known for houses coated in red earth.",
+				"Kashan in Isfahan Province maintains rose-growing and rose-water-making traditions celebrated at an annual festival."
+			],
+			"it": [
+				"Il nome Isfahan compare come Spahan nelle iscrizioni sasanidi che descrivono una provincia, prima di affermarsi come nome di una città.",
+				"Abyaneh, nella provincia di Isfahan, è conosciuta per le case rivestite di terra rossa.",
+				"Kashan, nella provincia di Isfahan, conserva tradizioni di coltivazione delle rose e produzione di acqua di rose celebrate in una festa annuale."
+			],
+			"de": [
+				"Der Name Isfahan erscheint als Spahan in sasanidischen Inschriften für eine Provinz, bevor er sich als Stadtname durchsetzte.",
+				"Abyaneh in der Provinz Isfahan ist für seine mit roter Erde verputzten Häuser bekannt.",
+				"Kashan in der Provinz Isfahan bewahrt Traditionen des Rosenanbaus und der Rosenwasserherstellung, die bei einem jährlichen Fest gefeiert werden."
+			]
+		}
+	},
+	"yazd": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Fars",
+			"Isfahan",
+			"Kerman",
+			"Razavi Khorasan",
+			"Semnan",
+			"South Khorasan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Yazd",
+			"nameDe": "Yazd",
+			"nameIt": "Yazd",
+			"population": 477905
+		},
+		"peak": {
+			"name": "Kuh-e Nay Band",
+			"elevation": 2960
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Yazd Province bears the name of its capital, whose name is possibly connected with the Sasanian king Yazdegerd I.",
+				"The Zoroastrian shrine of Chak Chak near Ardakan in Yazd Province attracts an annual pilgrimage in mid-June.",
+				"Meybod in Yazd Province maintains the craft of zilu weaving, using cotton yarn to make patterned floor coverings."
+			],
+			"it": [
+				"La provincia di Yazd porta il nome del suo capoluogo, il cui nome potrebbe essere collegato al re sasanide Yazdegerd I.",
+				"Il santuario zoroastriano di Chak Chak presso Ardakan, nella provincia di Yazd, attira un pellegrinaggio annuale a metà giugno.",
+				"Meybod, nella provincia di Yazd, conserva l’arte della tessitura degli zilu, usando filati di cotone per realizzare tappeti decorati."
+			],
+			"de": [
+				"Die Provinz Yazd trägt den Namen ihrer Hauptstadt, der möglicherweise mit dem sasanidischen König Yazdegerd I. zusammenhängt.",
+				"Das zoroastrische Heiligtum Chak Chak bei Ardakan in der Provinz Yazd zieht alljährlich Mitte Juni Pilger an.",
+				"Meybod in der Provinz Yazd bewahrt das Zilu-Webhandwerk, bei dem gemusterte Bodenbeläge aus Baumwollgarn entstehen."
+			]
+		}
+	},
+	"south-khorasan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Kerman",
+			"Razavi Khorasan",
+			"Sistan and Baluchestan",
+			"Yazd"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Birjand",
+			"nameDe": "Birdschand",
+			"nameIt": "Birjand",
+			"population": 324703
+		},
+		"position": "east",
+		"hooks": {
+			"en": [
+				"South Khorasan was created in 2004 from Khorasan, a historical name referring to the rising sun or the east.",
+				"Akbariyeh Garden in Birjand is one of the nine gardens inscribed in UNESCO’s Persian Garden World Heritage property.",
+				"Qaen in South Khorasan is associated with saffron growing, whose autumn harvest involves gathering the crocus flowers."
+			],
+			"it": [
+				"Il Khorasan meridionale fu creato nel 2004 dal Khorasan, un nome storico che richiama il sole nascente o l’oriente.",
+				"Il giardino Akbariyeh di Birjand è uno dei nove giardini iscritti nel sito del Patrimonio Mondiale dell’UNESCO dedicato al giardino persiano.",
+				"Qaen, nel Khorasan meridionale, è associata alla coltivazione dello zafferano, il cui raccolto autunnale prevede la raccolta dei fiori di croco."
+			],
+			"de": [
+				"Süd-Chorasan entstand 2004 aus Chorasan, einem historischen Namen mit Bezug auf die aufgehende Sonne oder den Osten.",
+				"Der Akbariyeh-Garten in Birjand ist einer der neun Gärten der UNESCO-Welterbestätte Persischer Garten.",
+				"Qaen in Süd-Chorasan ist mit dem Safrananbau verbunden, bei dessen Herbsternte die Krokusblüten gepflückt werden."
+			]
+		}
+	},
+	"chaharmahal-and-bakhtiari": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Isfahan",
+			"Khuzestan",
+			"Kohgiluyeh and Boyer-Ahmad"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Shahrekord",
+			"nameDe": "Schahr-e Kord",
+			"nameIt": "Shahrekord",
+			"population": 129153
+		},
+		"peak": {
+			"name": "Zard Kuh",
+			"elevation": 4548
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Chaharmahal means four regions, referring to historical districts, while Bakhtiari names the province’s tribal community.",
+				"Bakhtiari pastoral traditions include seasonal migration between summer grazing grounds around Shahrekord and winter quarters in Khuzestan.",
+				"Chaleshtar in Chaharmahal and Bakhtiari maintains a traditional padlock-making craft, with locks sometimes used as protective talismans."
+			],
+			"it": [
+				"Chaharmahal significa quattro regioni e si riferisce a distretti storici, mentre Bakhtiari indica la comunità tribale della provincia.",
+				"Le tradizioni pastorali bakhtiari comprendono migrazioni stagionali tra i pascoli estivi intorno a Shahrekord e le sedi invernali nel Khuzestan.",
+				"Chaleshtar, nella provincia di Chaharmahal e Bakhtiari, conserva l’arte tradizionale di fabbricare lucchetti, talvolta usati come talismani protettivi."
+			],
+			"de": [
+				"Chaharmahal bedeutet vier Regionen und verweist auf historische Bezirke, während Bakhtiari die Stammesgemeinschaft der Provinz bezeichnet.",
+				"Zu den Hirtentraditionen der Bachtiaren gehören saisonale Wanderungen zwischen Sommerweiden um Shahrekord und Winterquartieren in Khuzestan.",
+				"Chaleshtar in der Provinz Chaharmahal und Bakhtiari bewahrt das traditionelle Vorhängeschlosshandwerk, dessen Erzeugnisse auch als schützende Talismane dienten."
+			]
+		}
+	},
+	"khuzestan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bushehr",
+			"Chaharmahal and Bakhtiari",
+			"Ilam",
+			"Isfahan",
+			"Kohgiluyeh and Boyer-Ahmad",
+			"Lorestan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Ahvaz",
+			"nameDe": "Ahvaz",
+			"nameIt": "Ahvaz",
+			"population": 996000
+		},
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Probably \"the land of the Khuz\", an old name for the people of Susa.",
+				"Susa, capital of the Elamites and later of the Persian kings, is a UNESCO site.",
+				"The ziggurat of Chogha Zanbil, of the 13th century BC, is one of the few that survive outside Mesopotamia."
+			],
+			"it": [
+				"Probabilmente \"la terra degli Khuz\", un antico nome per il popolo di Susa.",
+				"Susa, capitale degli Elamiti e poi dei re persiani, è un sito UNESCO.",
+				"Lo ziggurat di Chogha Zanbil, del XIII secolo a.C., è uno dei pochi sopravvissuti fuori dalla Mesopotamia."
+			],
+			"de": [
+				"Wahrscheinlich „das Land der Khuz“, ein alter Name für die Bewohner von Susa.",
+				"Susa, Hauptstadt der Elamer und später der persischen Könige, ist ein UNESCO-Welterbe.",
+				"Die Zikkurat von Tschogha Zanbil aus dem 13. Jahrhundert v. Chr. ist eine der wenigen, die außerhalb Mesopotamiens erhalten sind."
+			]
+		}
+	},
+	"kohgiluyeh-and-boyer-ahmad": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bushehr",
+			"Chaharmahal and Bakhtiari",
+			"Fars",
+			"Isfahan",
+			"Khuzestan"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Yasuj",
+			"nameDe": "Yasudsch",
+			"nameIt": "Yasuj",
+			"population": 96786
+		},
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Kohgiluyeh and Boyer-Ahmad combines the historical regional name Kohgiluyeh with that of the Boyer-Ahmadi tribal group.",
+				"The Boyer-Ahmadi communities speak a Luri variety belonging to the Southwestern Iranian language group.",
+				"Dogur Dopa near Shush village in Kohgiluyeh and Boyer-Ahmad consists of two limestone pillars whose original function remains debated."
+			],
+			"it": [
+				"Kohgiluyeh e Boyer-Ahmad unisce il nome della regione storica del Kohgiluyeh a quello del gruppo tribale Boyer-Ahmadi.",
+				"Le comunità Boyer-Ahmadi parlano una varietà luri appartenente al gruppo delle lingue iraniche sudoccidentali.",
+				"Dogur Dopa, presso il villaggio di Shush nel Kohgiluyeh e Boyer-Ahmad, consiste in due pilastri calcarei la cui funzione originaria rimane discussa."
+			],
+			"de": [
+				"Kohgiluyeh und Boyer-Ahmad verbindet den historischen Regionalnamen Kohgiluyeh mit dem Namen der Stammesgruppe Boyer-Ahmadi.",
+				"Die Boyer-Ahmadi sprechen eine Luri-Varietät aus der Gruppe der südwestiranischen Sprachen.",
+				"Dogur Dopa beim Dorf Shush in Kohgiluyeh und Boyer-Ahmad besteht aus zwei Kalksteinpfeilern, deren ursprüngliche Funktion umstritten ist."
+			]
+		}
+	},
+	"fars": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bushehr",
+			"Hormozgan",
+			"Isfahan",
+			"Kerman",
+			"Kohgiluyeh and Boyer-Ahmad",
+			"Yazd"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Shiraz",
+			"nameDe": "Schiras",
+			"nameIt": "Shiraz",
+			"population": 1240000
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Pars, the land of the Persians, gave its name to Persia and to the Persian language, Farsi.",
+				"Persepolis, the ceremonial capital of Darius and his successors, was burned by Alexander in 330 BC.",
+				"The tomb of Cyrus the Great stands at Pasargadae."
+			],
+			"it": [
+				"Pars, la terra dei Persiani, ha dato il nome alla Persia e alla lingua persiana, il farsi.",
+				"Persepoli, la capitale cerimoniale di Dario e dei suoi successori, fu incendiata da Alessandro nel 330 a.C.",
+				"La tomba di Ciro il Grande si trova a Pasargade."
+			],
+			"de": [
+				"Pars, das Land der Perser, gab Persien und der persischen Sprache, Farsi, ihren Namen.",
+				"Persepolis, die Zeremonialhauptstadt von Darius und seinen Nachfolgern, wurde 330 v. Chr. von Alexander niedergebrannt.",
+				"Das Grab von Kyros dem Großen steht in Pasargadae."
+			]
+		}
+	},
+	"kerman": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Fars",
+			"Hormozgan",
+			"Sistan and Baluchestan",
+			"South Khorasan",
+			"Yazd"
+		],
+		"coastal": false,
+		"largestCity": {
+			"name": "Kerman",
+			"nameDe": "Kerman",
+			"nameIt": "Kerman",
+			"population": 577514
+		},
+		"peak": {
+			"name": "Kuh-e Hezar",
+			"elevation": 4465
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Named for its city, a name of uncertain origin.",
+				"The mud-brick citadel of Bam was largely destroyed in the earthquake of 2003, which killed about 26,000 people.",
+				"Satellites have measured some of the hottest ground temperatures on Earth in the Lut desert."
+			],
+			"it": [
+				"Prende il nome dalla sua città, un nome di origine incerta.",
+				"La cittadella di mattoni crudi di Bam fu in gran parte distrutta dal terremoto del 2003, che uccise circa 26.000 persone.",
+				"I satelliti hanno misurato nel deserto del Lut alcune delle temperature del suolo più alte della Terra."
+			],
+			"de": [
+				"Nach ihrer Stadt benannt, ein Name ungewissen Ursprungs.",
+				"Die Lehmziegelzitadelle von Bam wurde beim Erdbeben von 2003, das etwa 26.000 Menschen tötete, großenteils zerstört.",
+				"Satelliten haben in der Wüste Lut einige der höchsten Bodentemperaturen der Erde gemessen."
+			]
+		}
+	},
+	"bushehr": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Fars",
+			"Hormozgan",
+			"Khuzestan",
+			"Kohgiluyeh and Boyer-Ahmad"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Bushehr",
+			"nameDe": "Buschehr",
+			"nameIt": "Bushehr",
+			"population": 169060
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for its port, a name of uncertain origin.",
+				"Siraf was one of the great ports of the Gulf around the 10th century, trading as far as China.",
+				"Iran’s first nuclear power station, near Bushehr, began supplying power in 2011."
+			],
+			"it": [
+				"Prende il nome dal suo porto, un nome di origine incerta.",
+				"Siraf fu uno dei grandi porti del Golfo intorno al X secolo, con commerci fino in Cina.",
+				"La prima centrale nucleare dell’Iran, vicino a Bushehr, cominciò a produrre energia nel 2011."
+			],
+			"de": [
+				"Nach ihrem Hafen benannt, ein Name ungewissen Ursprungs.",
+				"Siraf war um das 10. Jahrhundert einer der großen Häfen am Golf und handelte bis nach China.",
+				"Irans erstes Kernkraftwerk bei Buschehr nahm 2011 die Stromlieferung auf."
+			]
+		}
+	},
+	"sistan-and-baluchestan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Hormozgan",
+			"Kerman",
+			"South Khorasan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Zahedan",
+			"nameDe": "Zahedan",
+			"nameIt": "Zahedan",
+			"population": 598887
+		},
+		"peak": {
+			"name": "Kuh-e Taftan",
+			"elevation": 3941
+		},
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Sistan derives from Sakastan, land of the Saka, while Baluchestan is named for the Baluch people.",
+				"At Shahr-i Sokhta in Sistan and Baluchestan, archaeologists found a prosthetic eye in a grave dated to about 2900–2800 BC.",
+				"Baluch embroidery in Sistan and Baluchestan decorates clothing with geometric patterns, often using vivid orange and red."
+			],
+			"it": [
+				"Sistan deriva da Sakastan, terra dei Saka, mentre il Belucistan prende il nome dal popolo beluci.",
+				"A Shahr-i Sokhta, nel Sistan e Belucistan, gli archeologi hanno trovato una protesi oculare in una tomba datata intorno al 2900–2800 a.C.",
+				"Il ricamo beluci del Sistan e Belucistan decora gli abiti con motivi geometrici, usando spesso arancione e rosso vivaci."
+			],
+			"de": [
+				"Sistan geht auf Sakastan, Land der Saka, zurück, während Belutschistan nach den Belutschen benannt ist.",
+				"In Shahr-i Sokhta in Sistan und Belutschistan fanden Archäologen eine Augenprothese in einem Grab aus der Zeit um 2900–2800 vor Christus.",
+				"Belutschische Stickereien in Sistan und Belutschistan schmücken Kleidung mit geometrischen Mustern, häufig in kräftigem Orange und Rot."
+			]
+		}
+	},
+	"hormozgan": {
+		"kind": "region",
+		"type": "Province",
+		"borders": [
+			"Bushehr",
+			"Fars",
+			"Kerman",
+			"Sistan and Baluchestan"
+		],
+		"coastal": true,
+		"largestCity": {
+			"name": "Bandar Abbas",
+			"nameDe": "Bandar Abbas",
+			"nameIt": "Bandar Abbas",
+			"population": 461499
+		},
+		"peak": {
+			"name": "Kuh-e Fareghan",
+			"elevation": 3240
+		},
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Named for Hormuz, the island and the strait.",
+				"The Portuguese held the island of Hormuz from 1507 until Shah Abbas took it with English help in 1622.",
+				"About a fifth of the world’s oil passes through the Strait of Hormuz."
+			],
+			"it": [
+				"Prende il nome da Hormuz, l’isola e lo stretto.",
+				"I Portoghesi tennero l’isola di Hormuz dal 1507 finché Abbas il Grande non la prese con l’aiuto inglese nel 1622.",
+				"Circa un quinto del petrolio mondiale passa per lo stretto di Hormuz."
+			],
+			"de": [
+				"Nach Hormus benannt, der Insel und der Meerenge.",
+				"Die Portugiesen beherrschten die Insel Hormus von 1507 an, bis Schah Abbas sie 1622 mit englischer Hilfe einnahm.",
+				"Etwa ein Fünftel des weltweit gehandelten Erdöls wird durch die Straße von Hormus transportiert."
+			]
+		}
+	}
+}

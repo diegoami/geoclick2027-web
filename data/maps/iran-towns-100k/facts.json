@@ -1,0 +1,1401 @@
+{
+	"khvoy": {
+		"kind": "city",
+		"population": 202728,
+		"populationRank": 36,
+		"region": "West Azarbaijan",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Khvoy was recorded as Khowayy by ninth-century geographers and is also commonly written Khoy.",
+				"A tomb in Khvoy is traditionally associated with Shams of Tabriz, the spiritual teacher of Rumi.",
+				"Thirteenth-century accounts describe Khvoy as a walled city producing silk goods."
+			],
+			"it": [
+				"Khvoy fu registrata come Khowayy dai geografi del IX secolo ed è comunemente scritta anche Khoy.",
+				"Una tomba di Khvoy è tradizionalmente associata a Shams di Tabriz, il maestro spirituale di Rumi.",
+				"Le testimonianze del XIII secolo descrivono Khvoy come una città fortificata che produceva manufatti di seta."
+			],
+			"de": [
+				"Khvoy wurde von Geografen des neunten Jahrhunderts als Khowayy verzeichnet und wird häufig auch Khoy geschrieben.",
+				"Ein Grab in Khvoy wird traditionell mit Schams von Täbris verbunden, dem spirituellen Lehrer Rumis.",
+				"Berichte aus dem 13. Jahrhundert beschreiben Khvoy als ummauerte Stadt mit einer Produktion von Seidenwaren."
+			]
+		}
+	},
+	"ahar": {
+		"kind": "city",
+		"population": 103639,
+		"populationRank": 56,
+		"region": "East Azarbaijan",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Ahar is recorded under its present name by medieval geographers including Yaqut.",
+				"Shah Abbas I patronised the shrine of Sheikh Shihab al-Din in Ahar and visited it in 1605 and 1611–1612.",
+				"Ahar’s Friday Mosque underwent documented repairs in 1614–1615, 1643–1644 and 1803–1804."
+			],
+			"it": [
+				"Ahar è registrata con il nome attuale dai geografi medievali, tra cui Yaqut.",
+				"Lo scià Abbas I patrocinò il santuario dello sceicco Shihab al-Din ad Ahar e lo visitò nel 1605 e nel 1611–1612.",
+				"La moschea del venerdì di Ahar fu sottoposta a restauri documentati nel 1614–1615, nel 1643–1644 e nel 1803–1804."
+			],
+			"de": [
+				"Ahar wird von mittelalterlichen Geografen wie Yaqut unter seinem heutigen Namen erwähnt.",
+				"Schah Abbas I. förderte das Heiligtum von Scheich Shihab al-Din in Ahar und besuchte es 1605 und 1611–1612.",
+				"Die Freitagsmoschee von Ahar wurde nachweislich 1614–1615, 1643–1644 und 1803–1804 instand gesetzt."
+			]
+		}
+	},
+	"ardabil": {
+		"kind": "city",
+		"population": 414603,
+		"populationRank": 20,
+		"region": "Ardebil",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Ardabil appears as Ardavil in the medieval geographical work Hudud al-Alam.",
+				"Ardabil’s shrine of Sheikh Safi al-din, an ancestor of the Safavid shahs, is a UNESCO World Heritage site.",
+				"The Ardabil Carpet, dated 1539–1540 and believed to have been commissioned for Sheikh Safi’s shrine, is preserved in London’s Victoria and Albert Museum."
+			],
+			"it": [
+				"Ardabil compare come Ardavil nell’opera geografica medievale Hudud al-Alam.",
+				"Il santuario di Ardabil dello sceicco Safi al-din, antenato degli scià safavidi, è un sito del Patrimonio Mondiale dell’UNESCO.",
+				"Il tappeto di Ardabil, datato 1539–1540 e ritenuto commissionato per il santuario dello sceicco Safi, è conservato al Victoria and Albert Museum di Londra."
+			],
+			"de": [
+				"Ardabil erscheint im mittelalterlichen geografischen Werk Hudud al-Alam als Ardavil.",
+				"Ardabils Heiligtum von Scheich Safi al-din, einem Vorfahren der safawidischen Schahs, gehört zum UNESCO-Welterbe.",
+				"Der auf 1539–1540 datierte Ardabil-Teppich, vermutlich für Scheich Safis Heiligtum in Auftrag gegeben, wird im Londoner Victoria and Albert Museum bewahrt."
+			]
+		}
+	},
+	"tabriz": {
+		"kind": "city",
+		"population": 1413000,
+		"populationRank": 5,
+		"population1950": 235000,
+		"region": "East Azarbaijan",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Its covered bazaar, one of the largest in the world, is a UNESCO site.",
+				"It was the capital of the Mongol Ilkhans and then of the first Safavid shahs.",
+				"It was a centre of the Constitutional Revolution of 1905 to 1911."
+			],
+			"it": [
+				"Il suo bazar coperto, uno dei più grandi del mondo, è un sito UNESCO.",
+				"Fu la capitale degli Ilkhanidi mongoli e poi dei primi scià safavidi.",
+				"Fu un centro della rivoluzione costituzionale dal 1905 al 1911."
+			],
+			"de": [
+				"Ihr überdachter Basar, einer der größten der Welt, ist ein UNESCO-Welterbe.",
+				"Sie war die Hauptstadt der mongolischen Ilchane und dann der ersten safawidischen Schahs.",
+				"Sie war ein Zentrum der Konstitutionellen Revolution von 1905 bis 1911."
+			]
+		}
+	},
+	"urmia": {
+		"kind": "city",
+		"population": 577307,
+		"populationRank": 13,
+		"region": "West Azarbaijan",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Urmia was officially known as Rezaieh before its older name was restored in 1979.",
+				"Urmia was an important centre of Assyrian Christian life, with nineteenth-century missions establishing schools and printing houses.",
+				"Urmia’s Seh Gonbadan tower preserves an inscription dating its construction to the sixth century of the Islamic calendar."
+			],
+			"it": [
+				"Urmia era ufficialmente conosciuta come Rezaieh prima del ripristino del nome precedente nel 1979.",
+				"Urmia fu un importante centro della vita cristiana assira, con missioni ottocentesche che fondarono scuole e tipografie.",
+				"La torre Seh Gonbadan di Urmia conserva un’iscrizione che ne data la costruzione al VI secolo del calendario islamico."
+			],
+			"de": [
+				"Urmia hieß amtlich Rezaieh, bevor 1979 sein älterer Name wiederhergestellt wurde.",
+				"Urmia war ein wichtiges Zentrum des assyrischen Christentums, in dem Missionen im 19. Jahrhundert Schulen und Druckereien gründeten.",
+				"Urmias Turm Seh Gonbadan bewahrt eine Inschrift, die seine Errichtung ins sechste Jahrhundert des islamischen Kalenders datiert."
+			]
+		}
+	},
+	"bojnurd": {
+		"kind": "city",
+		"population": 208582,
+		"populationRank": 35,
+		"region": "North Khorasan",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Bojnurd was written Bujnurd in travel accounts around 1900 and became the capital of North Khorasan in 2004.",
+				"Bojnurd’s Mofakham Mirror House was a Qajar administrative building decorated with mirror work and ornamental tiles.",
+				"Bojnurd was rebuilt on a modern street grid after destructive earthquakes in 1896 and 1929."
+			],
+			"it": [
+				"Bojnurd era scritta Bujnurd nei resoconti di viaggio intorno al 1900 e divenne il capoluogo del Khorasan settentrionale nel 2004.",
+				"La Casa degli Specchi Mofakham di Bojnurd era un edificio amministrativo qajaro decorato con specchi e piastrelle ornamentali.",
+				"Bojnurd fu ricostruita con una moderna rete stradale a griglia dopo i terremoti distruttivi del 1896 e del 1929."
+			],
+			"de": [
+				"Bojnurd wurde in Reiseberichten um 1900 als Bujnurd geschrieben und wurde 2004 Hauptstadt von Nord-Chorasan.",
+				"Das Mofakham-Spiegelhaus in Bojnurd war ein Verwaltungsbau der Kadscharenzeit mit Spiegeldekorationen und Zierfliesen.",
+				"Bojnurd wurde nach den zerstörerischen Erdbeben von 1896 und 1929 mit einem modernen Straßenraster wiederaufgebaut."
+			]
+		}
+	},
+	"maragheh": {
+		"kind": "city",
+		"population": 151385,
+		"populationRank": 47,
+		"region": "East Azarbaijan",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"The medieval geographer Yaqut recorded an older name of Maragheh as Afrazahrud.",
+				"Hulagu funded Maragheh’s observatory, established in 1259 under the astronomer Nasir al-Din Tusi.",
+				"Maragheh served as a summer capital of the Mongol Ilkhanid rulers."
+			],
+			"it": [
+				"Il geografo medievale Yaqut registrò un nome precedente di Maragheh come Afrazahrud.",
+				"Hulagu finanziò l’osservatorio di Maragheh, fondato nel 1259 sotto la direzione dell’astronomo Nasir al-Din Tusi.",
+				"Maragheh fu una capitale estiva dei sovrani mongoli ilkhanidi."
+			],
+			"de": [
+				"Der mittelalterliche Geograf Yaqut überlieferte Afrazahrud als älteren Namen von Maragheh.",
+				"Hülegü finanzierte das 1259 unter dem Astronomen Nasir al-Din Tusi gegründete Observatorium von Maragheh.",
+				"Maragheh diente den mongolischen Ilchanen als Sommerhauptstadt."
+			]
+		}
+	},
+	"rasht": {
+		"kind": "city",
+		"population": 594590,
+		"populationRank": 11,
+		"region": "Gilan",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Rasht appears under the spelling Resht on a 1917 map held by the Library of Congress.",
+				"Rasht joined UNESCO’s Creative Cities Network for gastronomy in 2015.",
+				"Rasht’s traditional bazaar has open streets protected by canopies rather than the continuous vaulted roofs common in many Iranian bazaars."
+			],
+			"it": [
+				"Rasht compare con la grafia Resht in una carta del 1917 conservata alla Biblioteca del Congresso degli Stati Uniti.",
+				"Rasht entrò nella Rete delle Città Creative dell’UNESCO per la gastronomia nel 2015.",
+				"Il bazar tradizionale di Rasht ha vie aperte protette da tettoie anziché dalle coperture a volta continue comuni in molti bazar iraniani."
+			],
+			"de": [
+				"Rasht erscheint auf einer Karte von 1917 in der Library of Congress unter der Schreibweise Resht.",
+				"Rasht wurde 2015 in das UNESCO-Netzwerk der Kreativstädte für Gastronomie aufgenommen.",
+				"Rashts traditioneller Basar besitzt offene Straßen mit Vordächern anstelle der durchgehenden Gewölbedächer vieler iranischer Basare."
+			]
+		}
+	},
+	"gonbad-e-kavus": {
+		"kind": "city",
+		"population": 159982,
+		"populationRank": 43,
+		"region": "Golestan",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Gonbad-e Kavus takes its name from the tower of Qabus, commemorating the Ziyarid ruler Qabus ibn Voshmgir in an inscription dated 1006.",
+				"The Gonbad-e Qabus tower has an unglazed brick shaft based on a ten-pointed star plan and capped by a conical roof.",
+				"The Gonbad-e Qabus tower entered UNESCO’s World Heritage List in 2012."
+			],
+			"it": [
+				"Gonbad-e Kavus prende il nome dalla torre di Qabus, che commemora il sovrano ziyaride Qabus ibn Voshmgir con un’iscrizione datata 1006.",
+				"La torre Gonbad-e Qabus ha un fusto di mattoni non smaltati con pianta a stella a dieci punte e copertura conica.",
+				"La torre Gonbad-e Qabus entrò nella Lista del Patrimonio Mondiale dell’UNESCO nel 2012."
+			],
+			"de": [
+				"Gonbad-e Kavus ist nach dem Turm des Qabus benannt, dessen Inschrift von 1006 an den ziyaridischen Herrscher Qabus ibn Voshmgir erinnert.",
+				"Der Turm Gonbad-e Qabus besitzt einen Schaft aus unglasierten Ziegeln auf einem zehnzackigen Sternengrundriss mit einem Kegeldach.",
+				"Der Turm Gonbad-e Qabus wurde 2012 in die UNESCO-Welterbeliste aufgenommen."
+			]
+		}
+	},
+	"quchan": {
+		"kind": "city",
+		"population": 145531,
+		"populationRank": 48,
+		"region": "Razavi Khorasan",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Quchan’s rebuilt settlement was initially named Nasseriyeh after Naser al-Din Shah, before becoming better known as New Quchan.",
+				"Quchan’s Kurdish communities include descendants of tribes settled in Khorasan under the Safavids.",
+				"After the destructive earthquake of 1895, survivors rebuilt Quchan east of the old town with broad streets and spacious bazaars."
+			],
+			"it": [
+				"Il nuovo insediamento di Quchan fu inizialmente chiamato Nasseriyeh in onore di Naser al-Din Shah, prima di diventare più noto come Nuova Quchan.",
+				"Le comunità curde di Quchan comprendono discendenti di tribù insediate nel Khorasan sotto i Safavidi.",
+				"Dopo il terremoto distruttivo del 1895, i sopravvissuti ricostruirono Quchan a est della città vecchia con strade ampie e grandi bazar."
+			],
+			"de": [
+				"Quchans neu errichtete Siedlung hieß zunächst Nasseriyeh nach Naser al-Din Schah, bevor sie als Neu-Quchan bekannter wurde.",
+				"Zu Quchans kurdischen Gemeinschaften gehören Nachfahren von Stämmen, die unter den Safawiden in Chorasan angesiedelt wurden.",
+				"Nach dem zerstörerischen Erdbeben von 1895 errichteten Überlebende Quchan östlich der Altstadt neu, mit breiten Straßen und geräumigen Basaren."
+			]
+		}
+	},
+	"gorgan": {
+		"kind": "city",
+		"population": 281023,
+		"populationRank": 27,
+		"region": "Golestan",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Modern Gorgan was formerly called Astarabad and received the name of the historical province and its older, separate capital under Reza Shah.",
+				"Gorgan’s Palace Museum occupies a former Pahlavi royal residence built on the foundations of a Safavid structure.",
+				"The Amir Latifi House in Gorgan, once the residence of a late-Qajar governor, now houses a handicrafts museum."
+			],
+			"it": [
+				"L’odierna Gorgan si chiamava Astarabad e sotto Reza Shah ricevette il nome della provincia storica e della sua più antica capitale, situata altrove.",
+				"Il Museo del Palazzo di Gorgan occupa un’ex residenza reale pahlavi costruita sulle fondamenta di una struttura safavide.",
+				"La casa Amir Latifi di Gorgan, già residenza di un governatore della tarda epoca qajara, ospita oggi un museo dell’artigianato."
+			],
+			"de": [
+				"Das heutige Gorgan hieß früher Astarabad und erhielt unter Reza Schah den Namen der historischen Provinz und ihrer älteren, getrennt gelegenen Hauptstadt.",
+				"Gorgans Palastmuseum befindet sich in einer ehemaligen königlichen Pahlavi-Residenz auf den Fundamenten eines safawidischen Bauwerks.",
+				"Das Amir-Latifi-Haus in Gorgan, einst Wohnsitz eines Gouverneurs der späten Kadscharenzeit, beherbergt heute ein Handwerksmuseum."
+			]
+		}
+	},
+	"mahabad": {
+		"kind": "city",
+		"population": 162434,
+		"populationRank": 42,
+		"region": "West Azarbaijan",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Mahabad was formerly known as Sauj Bulaq, also called Sablakh in Kurdish.",
+				"Mahabad was the centre of a short-lived Kurdish republic proclaimed in January 1946 and ended by the Iranian army’s return that December.",
+				"Kurdish halparke dancing in Mahabad accompanies ceremonies with traditional instruments including flutes and the surna."
+			],
+			"it": [
+				"Mahabad era precedentemente conosciuta come Sauj Bulaq, chiamata anche Sablakh in curdo.",
+				"Mahabad fu il centro di una repubblica curda di breve durata, proclamata nel gennaio 1946 e terminata con il ritorno dell’esercito iraniano nel dicembre dello stesso anno.",
+				"La danza curda halparke a Mahabad accompagna le cerimonie con strumenti tradizionali, tra cui flauti e surna."
+			],
+			"de": [
+				"Mahabad hieß früher Sauj Bulaq und wurde auf Kurdisch auch Sablakh genannt.",
+				"Mahabad war das Zentrum einer kurzlebigen kurdischen Republik, die im Januar 1946 ausgerufen wurde und mit der Rückkehr der iranischen Armee im Dezember endete.",
+				"Der kurdische Halparke-Tanz begleitet in Mahabad Zeremonien mit traditionellen Instrumenten wie Flöten und Surna."
+			]
+		}
+	},
+	"zanjan": {
+		"kind": "city",
+		"population": 357471,
+		"populationRank": 23,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Zanjan is the Arabic-adapted form of the older name Zangan.",
+				"Zanjan maintains traditional crafts including knife-making, copperworking and silver filigree.",
+				"Zanjan’s Rakhtshooy Khaneh was built as a sheltered public laundry for women and later became an ethnographic museum."
+			],
+			"it": [
+				"Zanjan è la forma adattata all’arabo del nome precedente Zangan.",
+				"Zanjan conserva mestieri tradizionali che comprendono la fabbricazione di coltelli, la lavorazione del rame e la filigrana d’argento.",
+				"Il Rakhtshooy Khaneh di Zanjan fu costruito come lavatoio pubblico coperto per le donne e in seguito divenne un museo etnografico."
+			],
+			"de": [
+				"Zanjan ist die an das Arabische angepasste Form des älteren Namens Zangan.",
+				"Zanjan bewahrt traditionelle Handwerke wie Messerschmiedekunst, Kupferverarbeitung und Silberfiligran.",
+				"Zanjans Rakhtshooy Khaneh entstand als überdachte öffentliche Wäscherei für Frauen und wurde später zum Volkskundemuseum."
+			]
+		}
+	},
+	"sari": {
+		"kind": "city",
+		"population": 271467,
+		"populationRank": 28,
+		"region": "Mazandaran",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Sari appears in medieval geographical writing under the form Sariya.",
+				"Sari’s Kolbadi House is a Qajar residence with coloured sash windows that was converted into a museum.",
+				"Sari’s Fazeli House combines residential sections from the Qajar and Pahlavi periods, with patterned brickwork decorating its courtyard."
+			],
+			"it": [
+				"Sari compare negli scritti geografici medievali nella forma Sariya.",
+				"La casa Kolbadi di Sari è una residenza qajara con finestre a saliscendi colorate, trasformata in museo.",
+				"La casa Fazeli di Sari comprende sezioni residenziali delle epoche qajara e pahlavi, con murature decorative in mattoni nel cortile."
+			],
+			"de": [
+				"Sari erscheint in mittelalterlichen geografischen Schriften in der Form Sariya.",
+				"Das Kolbadi-Haus in Sari ist eine kadscharische Residenz mit farbigen Schiebefenstern, die zu einem Museum umgewandelt wurde.",
+				"Das Fazeli-Haus in Sari vereint Wohnbereiche aus der Kadscharen- und Pahlavi-Zeit mit gemustertem Ziegelmauerwerk im Hof."
+			]
+		}
+	},
+	"amol": {
+		"kind": "city",
+		"population": 221650,
+		"populationRank": 34,
+		"region": "Mazandaran",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Amol’s name has been tentatively connected with the ancient Amardoi people.",
+				"The historian and Quran commentator al-Tabari was born in Amol around 839–840.",
+				"Medieval Amol was known for producing textiles and carpets, with its silks particularly praised by geographical writers."
+			],
+			"it": [
+				"Il nome di Amol è stato collegato in via ipotetica all’antico popolo degli Amardoi.",
+				"Lo storico e commentatore del Corano al-Tabari nacque ad Amol intorno all’839–840.",
+				"Amol medievale era conosciuta per la produzione di tessuti e tappeti, con sete particolarmente lodate dagli scrittori di geografia."
+			],
+			"de": [
+				"Amols Name wurde versuchsweise mit dem antiken Volk der Amardoi in Verbindung gebracht.",
+				"Der Historiker und Korankommentator al-Tabari wurde um 839–840 in Amol geboren.",
+				"Das mittelalterliche Amol war für Textilien und Teppiche bekannt, wobei geografische Autoren besonders seine Seidenstoffe lobten."
+			]
+		}
+	},
+	"shahrud": {
+		"kind": "city",
+		"population": 131889,
+		"populationRank": 49,
+		"region": "Semnan",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Shahrud has also been recorded under the name Emamshahr.",
+				"Shahrud’s former municipal building, built in 1928, was converted into a museum with archaeological and ethnographic collections.",
+				"The Yaghmaei House in Shahrud was built by an architect from Yazd and incorporates a windcatcher beside its courtyard rooms."
+			],
+			"it": [
+				"Shahrud è stata registrata anche con il nome Emamshahr.",
+				"L’ex edificio municipale di Shahrud, costruito nel 1928, fu trasformato in un museo con collezioni archeologiche ed etnografiche.",
+				"La casa Yaghmaei di Shahrud fu costruita da un architetto di Yazd e comprende una torre del vento accanto alle stanze che circondano il cortile."
+			],
+			"de": [
+				"Shahrud wurde auch unter dem Namen Emamshahr verzeichnet.",
+				"Shahruds ehemaliges Verwaltungsgebäude von 1928 wurde zu einem Museum mit archäologischen und volkskundlichen Sammlungen umgewandelt.",
+				"Das Yaghmaei-Haus in Shahrud wurde von einem Architekten aus Yazd erbaut und besitzt einen Windfänger neben den Hofräumen."
+			]
+		}
+	},
+	"mashhad": {
+		"kind": "city",
+		"population": 2469000,
+		"populationRank": 2,
+		"population1950": 173000,
+		"region": "Razavi Khorasan",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Mashhad means place of martyrdom, referring to Imam Reza, whose tomb gave the growing city its name.",
+				"Gowhar Shad, wife of the Timurid ruler Shahrukh, funded Mashhad’s Goharshad Mosque, whose foundation inscription is dated 1418.",
+				"The naqqara-khana tradition at Mashhad’s Imam Reza shrine uses long trumpets and kettledrums for ceremonial music."
+			],
+			"it": [
+				"Mashhad significa luogo del martirio e si riferisce all’imam Reza, la cui tomba diede il nome alla città che vi si sviluppò.",
+				"Gowhar Shad, moglie del sovrano timuride Shahrukh, finanziò la moschea Goharshad di Mashhad, la cui iscrizione di fondazione è datata 1418.",
+				"La tradizione della naqqara-khana nel santuario dell’imam Reza a Mashhad usa lunghe trombe e timpani per la musica cerimoniale."
+			],
+			"de": [
+				"Mashhad bedeutet Ort des Martyriums und bezieht sich auf Imam Reza, dessen Grab der heranwachsenden Stadt ihren Namen gab.",
+				"Gowhar Shad, die Frau des timuridischen Herrschers Shahrukh, finanzierte Mashhads Goharshad-Moschee, deren Stiftungsinschrift auf 1418 datiert ist.",
+				"Die Naqqara-Khana-Tradition am Imam-Reza-Heiligtum in Mashhad verwendet lange Trompeten und Kesselpauken für Zeremonialmusik."
+			]
+		}
+	},
+	"qazvin": {
+		"kind": "city",
+		"population": 464551,
+		"populationRank": 17,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Qazvin’s name may preserve the name of the ancient Caspian people, although the connection is uncertain.",
+				"Qazvin served as the Safavid capital from 1548 until Shah Abbas I moved the court to Isfahan in the late sixteenth century.",
+				"Qazvin’s Chehel Sotoun pavilion belonged to the Safavid palace complex and underwent major interior changes during the Qajar period."
+			],
+			"it": [
+				"Il nome di Qazvin potrebbe conservare quello dell’antico popolo dei Caspi, anche se il collegamento è incerto.",
+				"Qazvin fu capitale safavide dal 1548 fino al trasferimento della corte a Isfahan da parte dello scià Abbas I alla fine del Cinquecento.",
+				"Il padiglione Chehel Sotoun di Qazvin apparteneva al complesso del palazzo safavide e subì importanti modifiche interne in epoca qajara."
+			],
+			"de": [
+				"Qazvins Name bewahrt möglicherweise den Namen des antiken Volkes der Kaspier, doch ist die Verbindung unsicher.",
+				"Qazvin war von 1548 bis zur Verlegung des Hofes nach Isfahan durch Schah Abbas I. im späten 16. Jahrhundert safawidische Hauptstadt.",
+				"Qazvins Pavillon Chehel Sotoun gehörte zum safawidischen Palastkomplex und wurde im Inneren während der Kadscharenzeit stark verändert."
+			]
+		}
+	},
+	"sabzevar": {
+		"kind": "city",
+		"population": 226183,
+		"populationRank": 32,
+		"region": "Razavi Khorasan",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Sabzevar was historically also called Bayhaq, a name properly belonging to the wider rural district around the town.",
+				"Sabzevar became the seat of the Sarbadar rulers in the fourteenth century.",
+				"Medieval geographers described Sabzevar’s market centre as covered with timber arches and noted its silk textiles."
+			],
+			"it": [
+				"Sabzevar era storicamente chiamata anche Bayhaq, un nome propriamente riferito al più ampio distretto rurale intorno alla città.",
+				"Sabzevar divenne la sede dei sovrani sarbadar nel Trecento.",
+				"I geografi medievali descrivevano il centro del mercato di Sabzevar come coperto da archi di legno e ne segnalavano i tessuti di seta."
+			],
+			"de": [
+				"Sabzevar wurde historisch auch Bayhaq genannt, obwohl dieser Name eigentlich den größeren ländlichen Bezirk um die Stadt bezeichnete.",
+				"Sabzevar wurde im 14. Jahrhundert zum Sitz der Sarbadar-Herrscher.",
+				"Mittelalterliche Geografen beschrieben Sabzevars Marktzentrum mit Holzbögen als Überdachung und erwähnten seine Seidentextilien."
+			]
+		}
+	},
+	"neyshabur": {
+		"kind": "city",
+		"population": 221700,
+		"populationRank": 33,
+		"region": "Razavi Khorasan",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"From Nev-Shapur, \"the good work of Shapur\", for the Sasanian king who founded it.",
+				"Omar Khayyam, poet and mathematician, and the mystic poet Attar are buried here.",
+				"Its turquoise mines have been worked for thousands of years."
+			],
+			"it": [
+				"Da Nev-Shapur, \"la buona opera di Shapur\", per il re sasanide che la fondò.",
+				"Qui sono sepolti Omar Khayyam, poeta e matematico, e il poeta mistico Attar.",
+				"Le sue miniere di turchese sono sfruttate da migliaia di anni."
+			],
+			"de": [
+				"Von Nev-Schapur, „das gute Werk Schapurs“, nach dem sasanidischen König, der sie gründete.",
+				"Omar Chayyam, Dichter und Mathematiker, und der mystische Dichter Attar sind hier begraben.",
+				"Ihre Türkisminen werden seit Tausenden von Jahren abgebaut."
+			]
+		}
+	},
+	"karaj": {
+		"kind": "city",
+		"population": 1423000,
+		"populationRank": 4,
+		"population1950": 7000,
+		"region": "Tehran",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Karaj’s name is also written Kerej or Karadj.",
+				"The reception room of Karaj’s Soleymaniyeh Palace was decorated with two large paintings by Abdollah Khan Naqqashbashi depicting the shah and his relatives.",
+				"A farming school was established in the gardens and surviving buildings of Karaj’s Soleymaniyeh Palace in 1917."
+			],
+			"it": [
+				"Il nome di Karaj è scritto anche Kerej o Karadj.",
+				"La sala di ricevimento del palazzo Soleymaniyeh di Karaj fu decorata con due grandi dipinti di Abdollah Khan Naqqashbashi raffiguranti lo scià e i suoi parenti.",
+				"Una scuola agraria fu istituita nei giardini e negli edifici superstiti del palazzo Soleymaniyeh di Karaj nel 1917."
+			],
+			"de": [
+				"Karajs Name wird auch Kerej oder Karadj geschrieben.",
+				"Der Empfangsraum des Soleymaniyeh-Palastes in Karaj wurde mit zwei großen Gemälden von Abdollah Khan Naqqashbashi geschmückt, die den Schah und seine Angehörigen zeigen.",
+				"In den Gärten und erhaltenen Gebäuden des Soleymaniyeh-Palastes in Karaj wurde 1917 eine Landwirtschaftsschule eingerichtet."
+			]
+		}
+	},
+	"tehran": {
+		"kind": "city",
+		"population": 7873000,
+		"populationRank": 1,
+		"population1950": 1041000,
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"The capital since 1786, under the Qajar dynasty.",
+				"The Alborz mountains rise over its north, with ski slopes within an hour of the city.",
+				"The Azadi Tower, built in 1971, is the symbol of the city."
+			],
+			"it": [
+				"La capitale dal 1786, sotto la dinastia Qajar.",
+				"I monti Elburz si alzano sopra la sua parte nord, con piste da sci a un’ora dalla città.",
+				"La torre Azadi, costruita nel 1971, è il simbolo della città."
+			],
+			"de": [
+				"Die Hauptstadt seit 1786, unter der Kadscharen-Dynastie.",
+				"Im Norden der Stadt erhebt sich das Alborz-Gebirge, mit Skipisten keine Stunde von der Stadt entfernt.",
+				"Der Azadi-Turm, 1971 erbaut, ist das Wahrzeichen der Stadt."
+			]
+		}
+	},
+	"semnan": {
+		"kind": "city",
+		"population": 124826,
+		"populationRank": 52,
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Semnan is recorded as Simnan in medieval accounts of the historical province of Qumis.",
+				"Semnan’s Qajar Arg Gate displays colourful tiles depicting Rostam’s battle with the White Demon from the Shahnameh.",
+				"The traditional game of tipcat, played by striking a wooden peg with a bat, has been recorded in Semnan under the local name halakuta."
+			],
+			"it": [
+				"Semnan è registrata come Simnan nei resoconti medievali della provincia storica di Qumis.",
+				"La porta Arg di Semnan, di epoca qajara, mostra piastrelle colorate raffiguranti la battaglia di Rostam contro il Demone Bianco dello Shahnameh.",
+				"Il gioco tradizionale della lippa, in cui si colpisce un piccolo pezzo di legno con un bastone, è stato documentato a Semnan con il nome locale halakuta."
+			],
+			"de": [
+				"Semnan erscheint als Simnan in mittelalterlichen Berichten über die historische Provinz Qumis.",
+				"Semnans Arg-Tor aus der Kadscharenzeit zeigt farbige Fliesen mit Rostams Kampf gegen den Weißen Dämon aus dem Schahname.",
+				"Das traditionelle Schlagspiel, bei dem ein Holzpflock mit einem Stock geschlagen wird, wurde in Semnan unter dem örtlichen Namen Halakuta dokumentiert."
+			]
+		}
+	},
+	"varamin": {
+		"kind": "city",
+		"population": 179603,
+		"populationRank": 37,
+		"region": "Tehran",
+		"coastal": false,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Varamin’s name appears in tenth-century geographical texts describing a large village in the Rey region.",
+				"Varamin’s Friday Mosque was built between 1322 and 1326 under Ilkhanid rule, with four iwans arranged around a courtyard.",
+				"The Emamzadeh Yahya shrine in Varamin once had lustre tiles dated to 1262–1263, many of which were later removed from the building."
+			],
+			"it": [
+				"Il nome di Varamin compare nei testi geografici del X secolo che descrivono un grande villaggio nella regione di Rey.",
+				"La moschea del venerdì di Varamin fu costruita tra il 1322 e il 1326 sotto il dominio ilkhanide, con quattro iwan disposti intorno a un cortile.",
+				"Il santuario Emamzadeh Yahya di Varamin aveva piastrelle a lustro datate 1262–1263, molte delle quali furono successivamente rimosse dall’edificio."
+			],
+			"de": [
+				"Varamins Name erscheint in geografischen Texten des zehnten Jahrhunderts als Bezeichnung eines großen Dorfes in der Region Rey.",
+				"Varamins Freitagsmoschee entstand zwischen 1322 und 1326 unter den Ilchanen mit vier Iwanen um einen Innenhof.",
+				"Das Emamzadeh-Yahya-Heiligtum in Varamin besaß Lüsterfliesen mit Datierungen von 1262–1263, von denen viele später aus dem Gebäude entfernt wurden."
+			]
+		}
+	},
+	"sanandaj": {
+		"kind": "city",
+		"population": 349176,
+		"populationRank": 24,
+		"region": "Kordestan",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Sanandaj, known as Sna or Sine in Kurdish, developed as a seat of the Ardalan governors in the seventeenth century.",
+				"Sanandaj joined UNESCO’s Creative Cities Network for music in 2019, with the daf frame drum central to its musical heritage.",
+				"Sanandaj’s Khosroabad mansion served the Ardalan rulers and preserves stucco decoration, ornamental brickwork and coloured sash windows."
+			],
+			"it": [
+				"Sanandaj, conosciuta come Sna o Sine in curdo, si sviluppò come sede dei governatori Ardalan nel Seicento.",
+				"Sanandaj entrò nella Rete delle Città Creative dell’UNESCO per la musica nel 2019, con il tamburo a cornice daf al centro del suo patrimonio musicale.",
+				"La dimora Khosroabad di Sanandaj servì i sovrani Ardalan e conserva decorazioni in stucco, murature ornamentali in mattoni e finestre a saliscendi colorate."
+			],
+			"de": [
+				"Sanandaj, auf Kurdisch Sna oder Sine genannt, entwickelte sich im 17. Jahrhundert zum Sitz der Ardalan-Gouverneure.",
+				"Sanandaj wurde 2019 UNESCO-Kreativstadt der Musik, wobei die Rahmentrommel Daf eine zentrale Rolle in seinem musikalischen Erbe spielt.",
+				"Das Khosroabad-Anwesen in Sanandaj diente den Ardalan-Herrschern und bewahrt Stuck, Ziegelornamente und farbige Schiebefenster."
+			]
+		}
+	},
+	"torbat-e-jam": {
+		"kind": "city",
+		"population": 104578,
+		"populationRank": 55,
+		"region": "Razavi Khorasan",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Torbat-e Jam means the tomb of Jam, referring to the Sufi Sheikh Ahmad-e Jam, around whose burial place the town developed.",
+				"Torbat-e Jam is associated with dotar music and local stick-dancing traditions.",
+				"The Kermani Mosque in Torbat-e Jam’s Ahmad-e Jam shrine complex preserves an elaborately carved stucco prayer niche in the Ilkhanid style."
+			],
+			"it": [
+				"Torbat-e Jam significa la tomba di Jam e si riferisce al sufi Sheikh Ahmad-e Jam, intorno al cui luogo di sepoltura si sviluppò la città.",
+				"Torbat-e Jam è associata alla musica del dotar e alle tradizioni locali di danza con i bastoni.",
+				"La moschea Kermani nel complesso del santuario di Ahmad-e Jam a Torbat-e Jam conserva una nicchia di preghiera in stucco finemente intagliato di stile ilkhanide."
+			],
+			"de": [
+				"Torbat-e Jam bedeutet Grab des Jam und bezieht sich auf den Sufi-Scheich Ahmad-e Jam, um dessen Grabstätte die Stadt entstand.",
+				"Torbat-e Jam ist mit Dotar-Musik und örtlichen Stocktanztraditionen verbunden.",
+				"Die Kermani-Moschee im Ahmad-e-Jam-Heiligtum von Torbat-e Jam bewahrt eine aufwendig geschnitzte Gebetsnische aus Stuck im ilchanischen Stil."
+			]
+		}
+	},
+	"kashmar": {
+		"kind": "city",
+		"population": 157135,
+		"populationRank": 44,
+		"region": "Razavi Khorasan",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Kashmar was previously known as Torshiz before receiving its present name in the Pahlavi period.",
+				"Zoroastrian tradition connects the famous cypress of the historical Kashmar area with Zoroaster and King Vishtaspa.",
+				"The political cleric Hasan Modarres was murdered in police custody in Kashmar in 1937."
+			],
+			"it": [
+				"Kashmar era precedentemente conosciuta come Torshiz prima di ricevere il nome attuale in epoca pahlavi.",
+				"La tradizione zoroastriana collega il celebre cipresso dell’area storica di Kashmar a Zoroastro e al re Vishtaspa.",
+				"Il religioso e politico Hasan Modarres fu assassinato mentre era sotto custodia della polizia a Kashmar nel 1937."
+			],
+			"de": [
+				"Kashmar hieß früher Torshiz, bevor es in der Pahlavi-Zeit seinen heutigen Namen erhielt.",
+				"Die zoroastrische Überlieferung verbindet die berühmte Zypresse des historischen Gebiets Kashmar mit Zarathustra und König Vishtaspa.",
+				"Der politische Geistliche Hasan Modarres wurde 1937 in Polizeigewahrsam in Kashmar ermordet."
+			]
+		}
+	},
+	"saveh": {
+		"kind": "city",
+		"population": 175533,
+		"populationRank": 39,
+		"region": "Markazi",
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Saveh appears as Sava in medieval Persian geographical writing.",
+				"Marco Polo recorded a tradition identifying Saveh as the burial place of the Three Magi.",
+				"Saveh’s Friday Mosque preserves prayer niches with Kufic inscriptions and later Safavid decoration."
+			],
+			"it": [
+				"Saveh compare come Sava negli scritti geografici persiani medievali.",
+				"Marco Polo riportò una tradizione che identificava Saveh come luogo di sepoltura dei tre Magi.",
+				"La moschea del venerdì di Saveh conserva nicchie di preghiera con iscrizioni cufiche e successive decorazioni safavidi."
+			],
+			"de": [
+				"Saveh erscheint in mittelalterlichen persischen geografischen Schriften als Sava.",
+				"Marco Polo überlieferte eine Tradition, die Saveh als Begräbnisort der Heiligen Drei Könige identifizierte.",
+				"Savehs Freitagsmoschee bewahrt Gebetsnischen mit kufischen Inschriften und späterer safawidischer Dekoration."
+			]
+		}
+	},
+	"hamadan": {
+		"kind": "city",
+		"population": 528256,
+		"populationRank": 14,
+		"coastal": false,
+		"position": "north-west",
+		"hooks": {
+			"en": [
+				"Hamadan’s name is recorded as Hamgmatana in Darius I’s Bisotun inscription and as Ecbatana by classical Greek authors.",
+				"The physician and philosopher Avicenna is buried in Hamadan.",
+				"A Jewish shrine in Hamadan is traditionally regarded by Persian Jews as the tomb of Esther and Mordecai."
+			],
+			"it": [
+				"Il nome di Hamadan è registrato come Hamgmatana nell’iscrizione di Dario I a Bisotun e come Ecbatana dagli autori greci classici.",
+				"Il medico e filosofo Avicenna è sepolto a Hamadan.",
+				"Un santuario ebraico di Hamadan è tradizionalmente considerato dagli ebrei persiani la tomba di Ester e Mardocheo."
+			],
+			"de": [
+				"Hamadans Name erscheint als Hamgmatana in der Bisotun-Inschrift von Darius I. und als Ekbatana bei klassischen griechischen Autoren.",
+				"Der Arzt und Philosoph Avicenna ist in Hamadan begraben.",
+				"Ein jüdisches Heiligtum in Hamadan gilt persischen Juden traditionell als Grab von Esther und Mordechai."
+			]
+		}
+	},
+	"qom": {
+		"kind": "city",
+		"population": 973000,
+		"populationRank": 8,
+		"population1950": 78000,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Qom’s name forms the title of the Tarikh-e Qom, a local history compiled in the late tenth century.",
+				"Qom’s shrine of Fatima Masumeh honours the sister of Imam Reza and is a centre of Shia pilgrimage.",
+				"Abd al-Karim Haeri settled in Qom in 1922 and reorganised religious teaching through restored madrasas, a regular curriculum and student stipends."
+			],
+			"it": [
+				"Il nome di Qom forma il titolo del Tarikh-e Qom, una storia locale compilata alla fine del X secolo.",
+				"Il santuario di Fatima Masumeh a Qom onora la sorella dell’imam Reza ed è un centro di pellegrinaggio sciita.",
+				"Abd al-Karim Haeri si stabilì a Qom nel 1922 e riorganizzò l’insegnamento religioso restaurando madrase, regolarizzando il programma di studi e istituendo sussidi per gli studenti."
+			],
+			"de": [
+				"Qoms Name bildet den Titel des Tarikh-e Qom, einer im späten zehnten Jahrhundert verfassten Lokalgeschichte.",
+				"Das Fatima-Masuma-Heiligtum in Qom ehrt die Schwester von Imam Reza und ist ein Zentrum schiitischer Wallfahrt.",
+				"Abd al-Karim Haeri ließ sich 1922 in Qom nieder und ordnete den religiösen Unterricht durch restaurierte Medresen, einen geregelten Lehrplan und Stipendien neu."
+			]
+		}
+	},
+	"kermanshah": {
+		"kind": "city",
+		"population": 828313,
+		"populationRank": 9,
+		"population1950": 97000,
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Kermanshah was officially called Bakhtaran after the 1979 revolution before its historical name was restored in the early 1990s.",
+				"Taq-e Bostan in Kermanshah preserves Sasanian rock reliefs showing royal hunting and investiture scenes.",
+				"Kermanshah’s Tekyeh Moaven al-Molk is decorated with tiles depicting the Karbala story alongside Persian kings and imagery inspired by Persepolis."
+			],
+			"it": [
+				"Kermanshah fu chiamata ufficialmente Bakhtaran dopo la rivoluzione del 1979, prima del ripristino del nome storico agli inizi degli anni Novanta.",
+				"Taq-e Bostan a Kermanshah conserva rilievi rupestri sasanidi raffiguranti scene di caccia e investitura reale.",
+				"Il Tekyeh Moaven al-Molk di Kermanshah è decorato con piastrelle raffiguranti la storia di Karbala accanto a re persiani e immagini ispirate a Persepoli."
+			],
+			"de": [
+				"Kermanshah hieß nach der Revolution von 1979 amtlich Bakhtaran, bevor sein historischer Name Anfang der 1990er-Jahre wiederhergestellt wurde.",
+				"Taq-e Bostan in Kermanshah bewahrt sasanidische Felsreliefs mit königlichen Jagd- und Investiturszenen.",
+				"Kermanshahs Tekyeh Moaven al-Molk ist mit Fliesen geschmückt, die die Geschichte von Kerbela neben persischen Königen und von Persepolis angeregten Motiven darstellen."
+			]
+		}
+	},
+	"malayer": {
+		"kind": "city",
+		"population": 176573,
+		"populationRank": 38,
+		"region": "Hamadan",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Malayer was formerly known as Dowlatabad.",
+				"The World Crafts Council recognises Malayer as a World Craft City for carved wooden furniture.",
+				"Malayer is known for its grapes and raisins, alongside its traditional woodworking crafts."
+			],
+			"it": [
+				"Malayer era precedentemente conosciuta come Dowlatabad.",
+				"Il Consiglio Mondiale dell’Artigianato riconosce Malayer come Città Mondiale dell’Artigianato per i mobili in legno intagliato.",
+				"Malayer è conosciuta per l’uva e l’uvetta, oltre che per i mestieri tradizionali della lavorazione del legno."
+			],
+			"de": [
+				"Malayer hieß früher Dowlatabad.",
+				"Der World Crafts Council erkennt Malayer als Weltstadt des Kunsthandwerks für geschnitzte Holzmöbel an.",
+				"Malayer ist neben seinem traditionellen Holzhandwerk für Trauben und Rosinen bekannt."
+			]
+		}
+	},
+	"arak": {
+		"kind": "city",
+		"population": 503647,
+		"populationRank": 15,
+		"region": "Markazi",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Arak was formerly officially named Sultanabad, while Arak was already its popular name.",
+				"Arak’s carpet industry expanded in the late nineteenth century through export trade, including the activities of Ziegler and Company.",
+				"Arak’s Four Seasons Bath takes its name from tile paintings representing the seasons and now serves as a museum."
+			],
+			"it": [
+				"Arak si chiamava ufficialmente Sultanabad, mentre Arak era già il nome usato dalla popolazione.",
+				"L’industria dei tappeti di Arak si ampliò alla fine dell’Ottocento grazie al commercio d’esportazione, comprese le attività della Ziegler e Compagnia.",
+				"Il Bagno delle Quattro Stagioni di Arak prende il nome dalle pitture su piastrelle che rappresentano le stagioni e oggi ospita un museo."
+			],
+			"de": [
+				"Arak hieß früher amtlich Sultanabad, während Arak bereits der volkstümliche Name war.",
+				"Araks Teppichindustrie wuchs im späten 19. Jahrhundert durch den Exporthandel, unter anderem durch die Tätigkeit von Ziegler und Company.",
+				"Araks Vier-Jahreszeiten-Bad ist nach Fliesenmalereien der Jahreszeiten benannt und dient heute als Museum."
+			]
+		}
+	},
+	"kashan": {
+		"kind": "city",
+		"population": 250000,
+		"populationRank": 30,
+		"region": "Esfahan",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"The Persian word for glazed tile, kashi, comes from the town’s name.",
+				"In the Fin Garden, the reforming minister Amir Kabir was put to death in 1852.",
+				"The villages around Qamsar distil rosewater every May."
+			],
+			"it": [
+				"La parola persiana per piastrella smaltata, kashi, viene dal nome della città.",
+				"Nel giardino di Fin fu messo a morte nel 1852 il ministro riformatore Amir Kabir.",
+				"I villaggi intorno a Qamsar distillano acqua di rose ogni maggio."
+			],
+			"de": [
+				"Das persische Wort für glasierte Fliese, kashi, kommt vom Namen der Stadt.",
+				"Im Fin-Garten wurde der Reformminister Amir Kabir 1852 hingerichtet.",
+				"In den Dörfern um Qamsar wird jedes Jahr im Mai Rosenwasser destilliert."
+			]
+		}
+	},
+	"borujerd": {
+		"kind": "city",
+		"population": 251958,
+		"populationRank": 29,
+		"region": "Lorestan",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Borujerd appears on Qajar coins with the honorific Dar al-Surur.",
+				"Borujerd maintains the craft of varsho, working nickel silver into metalware.",
+				"Borujerd became a major garrison under Qajar rulers seeking control over the western tribal districts."
+			],
+			"it": [
+				"Borujerd compare sulle monete qajare con il titolo onorifico Dar al-Surur.",
+				"Borujerd conserva l’arte del varsho, lavorando l’alpacca per produrre oggetti metallici.",
+				"Borujerd divenne un’importante guarnigione sotto i sovrani qajari che cercavano di controllare i distretti tribali occidentali."
+			],
+			"de": [
+				"Borujerd erscheint auf kadscharischen Münzen mit dem Ehrentitel Dar al-Surur.",
+				"Borujerd bewahrt das Varsho-Handwerk, bei dem Metallwaren aus Neusilber gefertigt werden.",
+				"Borujerd wurde unter den Kadscharen zu einer bedeutenden Garnison zur Kontrolle der westlichen Stammesgebiete."
+			]
+		}
+	},
+	"ilam": {
+		"kind": "city",
+		"population": 152894,
+		"populationRank": 46,
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Ilam was formerly known as Hosaynabad-e Vali and received its present name in 1936.",
+				"Vali Castle in Ilam was built as a fortified seat of the local governors during the Qajar period.",
+				"Ilam’s Falahati Palace, built for governor Gholamreza Khan in 1908, was converted into an agricultural museum in 2011."
+			],
+			"it": [
+				"Ilam era precedentemente conosciuta come Hosaynabad-e Vali e ricevette il nome attuale nel 1936.",
+				"Il castello Vali di Ilam fu costruito come sede fortificata dei governatori locali in epoca qajara.",
+				"Il palazzo Falahati di Ilam, costruito per il governatore Gholamreza Khan nel 1908, fu trasformato in museo dell’agricoltura nel 2011."
+			],
+			"de": [
+				"Ilam hieß früher Hosaynabad-e Vali und erhielt seinen heutigen Namen 1936.",
+				"Die Vali-Burg in Ilam entstand in der Kadscharenzeit als befestigter Sitz der örtlichen Gouverneure.",
+				"Ilams Falahati-Palast, 1908 für Gouverneur Gholamreza Khan errichtet, wurde 2011 in ein Landwirtschaftsmuseum umgewandelt."
+			]
+		}
+	},
+	"khorramabad": {
+		"kind": "city",
+		"population": 375198,
+		"populationRank": 21,
+		"region": "Lorestan",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Khorramabad is a Persian name meaning a pleasant or flourishing settlement.",
+				"Khorramabad’s Falak-ol-Aflak Castle has served as a military headquarters and prison and now houses archaeological and ethnographic museums.",
+				"Khorramabad was a capital of the atabegs of Little Lorestan from the twelfth to the late sixteenth century."
+			],
+			"it": [
+				"Khorramabad è un nome persiano che significa insediamento piacevole o fiorente.",
+				"Il castello Falak-ol-Aflak di Khorramabad servì come quartier generale militare e prigione e oggi ospita musei archeologici ed etnografici.",
+				"Khorramabad fu una capitale degli atabeg del Piccolo Lorestan dal XII alla fine del XVI secolo."
+			],
+			"de": [
+				"Khorramabad ist ein persischer Name mit der Bedeutung angenehme oder blühende Siedlung.",
+				"Die Burg Falak-ol-Aflak in Khorramabad diente als Militärhauptquartier und Gefängnis und beherbergt heute archäologische und volkskundliche Museen.",
+				"Khorramabad war vom zwölften bis ins späte 16. Jahrhundert eine Hauptstadt der Atabegs von Klein-Lorestan."
+			]
+		}
+	},
+	"birjand": {
+		"kind": "city",
+		"population": 324703,
+		"populationRank": 25,
+		"region": "South Khorasan",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Birjand appears as Berjand in the fourteenth-century geography of Hamdallah Mustawfi.",
+				"Birjand’s Akbariyeh Garden is a component of UNESCO’s Persian Garden World Heritage property.",
+				"Birjand’s Kolah Farangi citadel has a hexagonal plan and a distinctive white conical upper structure."
+			],
+			"it": [
+				"Birjand compare come Berjand nell’opera geografica del XIV secolo di Hamdallah Mustawfi.",
+				"Il giardino Akbariyeh di Birjand è una componente del sito del Patrimonio Mondiale dell’UNESCO dedicato al giardino persiano.",
+				"La cittadella Kolah Farangi di Birjand ha una pianta esagonale e una caratteristica struttura superiore bianca e conica."
+			],
+			"de": [
+				"Birjand erscheint als Berjand im geografischen Werk Hamdallah Mustawfis aus dem 14. Jahrhundert.",
+				"Birjands Akbariyeh-Garten gehört zur UNESCO-Welterbestätte Persischer Garten.",
+				"Die Kolah-Farangi-Zitadelle in Birjand besitzt einen sechseckigen Grundriss und einen markanten weißen kegelförmigen Oberbau."
+			]
+		}
+	},
+	"isfahan": {
+		"kind": "city",
+		"population": 1628000,
+		"populationRank": 3,
+		"population1950": 184000,
+		"region": "Esfahan",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"A Safavid saying calls it \"half the world\".",
+				"Shah Abbas made it his capital in 1598 and built its great square, Naqsh-e Jahan, now a UNESCO site.",
+				"The Si-o-se Pol, \"the bridge of thirty-three arches\", crosses the Zayandeh Rud."
+			],
+			"it": [
+				"Un detto dell’epoca safavide la chiama \"metà del mondo\".",
+				"Abbas il Grande ne fece la sua capitale nel 1598 e vi costruì la grande piazza Naqsh-e Jahan, oggi sito UNESCO.",
+				"Il Si-o-se Pol, \"il ponte dei trentatré archi\", attraversa lo Zayandeh Rud."
+			],
+			"de": [
+				"Ein safawidisches Sprichwort nennt sie „die halbe Welt“.",
+				"Schah Abbas machte sie 1598 zu seiner Hauptstadt und ließ ihren großen Platz Naqsch-e Dschahan anlegen, heute ein UNESCO-Welterbe.",
+				"Die Si-o-se Pol, „die Brücke der dreiunddreißig Bögen“, überquert den Zayandeh Rud."
+			]
+		}
+	},
+	"khomeini-shahr": {
+		"kind": "city",
+		"population": 437138,
+		"populationRank": 19,
+		"region": "Esfahan",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Khomeini Shahr was previously called Homayunshahr and was renamed after Ayatollah Khomeini following the 1979 revolution.",
+				"The communities of Khouzan, Foroushan and Varnosfaderan formed the basis of Khomeini Shahr’s urban settlement.",
+				"The Qajar-era Sartip Sedehi House in Khomeini Shahr preserves stucco, mirror work, carved wood and coloured sash windows."
+			],
+			"it": [
+				"Khomeini Shahr si chiamava precedentemente Homayunshahr e fu ribattezzata in onore dell’ayatollah Khomeini dopo la rivoluzione del 1979.",
+				"Le comunità di Khouzan, Foroushan e Varnosfaderan formarono la base dell’insediamento urbano di Khomeini Shahr.",
+				"La casa Sartip Sedehi di Khomeini Shahr, di epoca qajara, conserva stucchi, specchi, legno intagliato e finestre a saliscendi colorate."
+			],
+			"de": [
+				"Khomeini Shahr hieß früher Homayunshahr und wurde nach der Revolution von 1979 nach Ayatollah Khomeini benannt.",
+				"Die Gemeinschaften Khouzan, Foroushan und Varnosfaderan bildeten die Grundlage der städtischen Siedlung Khomeini Shahr.",
+				"Das Sartip-Sedehi-Haus aus der Kadscharenzeit in Khomeini Shahr bewahrt Stuck, Spiegelarbeiten, Holzschnitzereien und farbige Schiebefenster."
+			]
+		}
+	},
+	"dezful": {
+		"kind": "city",
+		"population": 315482,
+		"populationRank": 26,
+		"region": "Khuzestan",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Dezful’s name is linked to a Sasanian bridge and the fortress built to defend it.",
+				"Dezful suffered repeated Iraqi missile attacks during the Iran–Iraq War of 1980–1988.",
+				"Dezful has a historical reputation for making fine reed pens for calligraphy."
+			],
+			"it": [
+				"Il nome di Dezful è collegato a un ponte sasanide e alla fortezza costruita per difenderlo.",
+				"Dezful subì ripetuti attacchi missilistici iracheni durante la guerra Iran–Iraq del 1980–1988.",
+				"Dezful gode di una reputazione storica per la produzione di pregiati calami di canna per la calligrafia."
+			],
+			"de": [
+				"Dezfuls Name ist mit einer sasanidischen Brücke und der zu ihrer Verteidigung errichteten Festung verbunden.",
+				"Dezful erlitt im Iran-Irak-Krieg von 1980–1988 wiederholt irakische Raketenangriffe.",
+				"Dezful ist historisch für die Herstellung feiner Schilfrohrfedern für die Kalligrafie bekannt."
+			]
+		}
+	},
+	"shahrekord": {
+		"kind": "city",
+		"population": 129153,
+		"populationRank": 50,
+		"region": "Chahar Mahall and Bakhtiari",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Shahrekord was formerly known as Dehkord.",
+				"Shahrekord’s Archaeology Museum occupies the former Parhizgar Bath and displays Neolithic stone and bone tools excavated in the province.",
+				"Kakoli is among the traditional baked sweets associated with Shahrekord."
+			],
+			"it": [
+				"Shahrekord era precedentemente conosciuta come Dehkord.",
+				"Il Museo Archeologico di Shahrekord occupa l’ex bagno Parhizgar ed espone utensili neolitici in pietra e osso rinvenuti nella provincia.",
+				"Il kakoli è tra i dolci tradizionali da forno associati a Shahrekord."
+			],
+			"de": [
+				"Shahrekord hieß früher Dehkord.",
+				"Das Archäologische Museum von Shahrekord befindet sich im ehemaligen Parhizgar-Bad und zeigt in der Provinz ausgegrabene neolithische Stein- und Knochenwerkzeuge.",
+				"Kakoli gehört zu den traditionellen süßen Backwaren von Shahrekord."
+			]
+		}
+	},
+	"shahreza": {
+		"kind": "city",
+		"population": 118301,
+		"populationRank": 54,
+		"region": "Esfahan",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Shahreza was formerly known as Qomsheh before its Pahlavi-era renaming.",
+				"Shahreza’s potters decorate white-bodied ceramics with black plant, fish and bird motifs under transparent blue-green or clear glazes.",
+				"In Shahreza’s forty-one-pulpits ritual, participants visit sacred places and light candles on the day before Ashura."
+			],
+			"it": [
+				"Shahreza era precedentemente conosciuta come Qomsheh prima del cambiamento di nome in epoca pahlavi.",
+				"I ceramisti di Shahreza decorano ceramiche a impasto bianco con motivi neri di piante, pesci e uccelli sotto smalti trasparenti verde-azzurri o incolori.",
+				"Nel rito dei quarantuno pulpiti di Shahreza, i partecipanti visitano luoghi sacri e accendono candele il giorno prima dell’Ashura."
+			],
+			"de": [
+				"Shahreza hieß vor seiner Umbenennung in der Pahlavi-Zeit Qomsheh.",
+				"Shahrezas Töpfer verzieren weißtonige Keramik mit schwarzen Pflanzen-, Fisch- und Vogelmotiven unter transparenten blaugrünen oder farblosen Glasuren.",
+				"Beim Ritual der einundvierzig Kanzeln in Shahreza besuchen die Teilnehmer heilige Orte und entzünden am Tag vor Aschura Kerzen."
+			]
+		}
+	},
+	"masjed-soleyman": {
+		"kind": "city",
+		"population": 153663,
+		"populationRank": 45,
+		"region": "Khuzestan",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Masjed Soleyman means Solomon’s mosque, a name associated with ancient temple ruins near the oilfield.",
+				"Oil was struck at Masjed Soleyman on 26 May 1908, beginning the development of Iran’s commercial petroleum industry.",
+				"Masjed Soleyman’s Well Number One is preserved as a museum site with historic drilling equipment."
+			],
+			"it": [
+				"Masjed Soleyman significa moschea di Salomone, un nome associato alle rovine di un antico tempio presso il giacimento petrolifero.",
+				"Il petrolio fu trovato a Masjed Soleyman il 26 maggio 1908, avviando lo sviluppo dell’industria petrolifera commerciale iraniana.",
+				"Il Pozzo Numero Uno di Masjed Soleyman è conservato come sito museale con attrezzature storiche di perforazione."
+			],
+			"de": [
+				"Masjed Soleyman bedeutet Salomons Moschee, ein Name, der mit antiken Tempelruinen beim Ölfeld verbunden ist.",
+				"Am 26. Mai 1908 wurde in Masjed Soleyman Erdöl gefunden, womit die Entwicklung der kommerziellen iranischen Erdölindustrie begann.",
+				"Bohrloch Nummer Eins in Masjed Soleyman ist als Museumsstätte mit historischen Bohrgeräten erhalten."
+			]
+		}
+	},
+	"yazd": {
+		"kind": "city",
+		"population": 477905,
+		"populationRank": 16,
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Yazd’s name is possibly connected with the Sasanian king Yazdegerd I, though the derivation is uncertain.",
+				"Yazd’s UNESCO-listed earthen old town uses windcatchers, courtyards and thick walls to create cooler indoor conditions.",
+				"Yazd’s Zoroastrian Fire Temple guards a sacred flame traditionally said to have been kept burning for centuries."
+			],
+			"it": [
+				"Il nome di Yazd potrebbe essere collegato al re sasanide Yazdegerd I, ma la derivazione è incerta.",
+				"Il centro storico in terra cruda di Yazd, iscritto dall’UNESCO, usa torri del vento, cortili e muri spessi per creare ambienti interni più freschi.",
+				"Il Tempio del Fuoco zoroastriano di Yazd custodisce una fiamma sacra che, secondo la tradizione, arde ininterrottamente da secoli."
+			],
+			"de": [
+				"Yazds Name hängt möglicherweise mit dem sasanidischen König Yazdegerd I. zusammen, doch ist die Herleitung unsicher.",
+				"Yazds UNESCO-geschützte Lehmaltstadt nutzt Windfänger, Höfe und dicke Mauern, um kühlere Innenräume zu schaffen.",
+				"Yazds zoroastrischer Feuertempel bewahrt eine heilige Flamme, die der Überlieferung nach seit Jahrhunderten ununterbrochen brennt."
+			]
+		}
+	},
+	"ahvaz": {
+		"kind": "city",
+		"population": 996000,
+		"populationRank": 7,
+		"population1950": 85000,
+		"region": "Khuzestan",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Ahvaz takes its name from the ancient Khuzi people, who also gave their name to Khuzestan.",
+				"Ahvaz’s White Bridge was built in the 1930s with two large steel arches across the Karun.",
+				"The Lashkar Abad quarter of Ahvaz is known for its falafel shops."
+			],
+			"it": [
+				"Ahvaz prende il nome dall’antico popolo dei Khuzi, che diede il nome anche al Khuzestan.",
+				"Il Ponte Bianco di Ahvaz fu costruito negli anni Trenta con due grandi archi d’acciaio sopra il Karun.",
+				"Il quartiere Lashkar Abad di Ahvaz è conosciuto per le sue botteghe di falafel."
+			],
+			"de": [
+				"Ahvaz ist nach dem antiken Volk der Khuzi benannt, das auch Khuzestan seinen Namen gab.",
+				"Die Weiße Brücke von Ahvaz wurde in den 1930er-Jahren mit zwei großen Stahlbögen über den Karun gebaut.",
+				"Das Viertel Lashkar Abad in Ahvaz ist für seine Falafelläden bekannt."
+			]
+		}
+	},
+	"zabol": {
+		"kind": "city",
+		"population": 233968,
+		"populationRank": 31,
+		"region": "Sistan and Baluchestan",
+		"coastal": false,
+		"position": "east",
+		"hooks": {
+			"en": [
+				"Zabol was formerly known as Nusratabad, as recorded in an Iranian foreign-ministry notice announcing the name change.",
+				"Zabol’s anthropology museum occupies a former British consulate building.",
+				"Zabol’s seasonal Levar wind is traditionally known as the 120-day wind, although its duration varies."
+			],
+			"it": [
+				"Zabol era precedentemente conosciuta come Nusratabad, come documenta una nota del ministero degli Esteri iraniano che annunciava il cambiamento di nome.",
+				"Il museo antropologico di Zabol occupa un ex edificio del consolato britannico.",
+				"Il vento stagionale Levar di Zabol è tradizionalmente chiamato vento dei centoventi giorni, anche se la sua durata varia."
+			],
+			"de": [
+				"Zabol hieß früher Nusratabad, wie eine Mitteilung des iranischen Außenministeriums über die Umbenennung belegt.",
+				"Das Volkskundemuseum von Zabol befindet sich in einem ehemaligen britischen Konsulatsgebäude.",
+				"Zabols saisonaler Levar-Wind heißt traditionell Wind der hundertzwanzig Tage, obwohl seine Dauer schwankt."
+			]
+		}
+	},
+	"abadan": {
+		"kind": "city",
+		"population": 370180,
+		"populationRank": 22,
+		"region": "Khuzestan",
+		"coastal": false,
+		"position": "south-west",
+		"hooks": {
+			"en": [
+				"Abadan’s name appears in the Arabic form Abbadan in the ninth-century geography of Ibn Khordadbeh.",
+				"Abadan’s oil refinery opened in 1912, supplied by a pipeline from the Khuzestan oilfields.",
+				"Abadan’s Armenian Surp Karapet Church was reconstructed after suffering severe damage during the Iran–Iraq War."
+			],
+			"it": [
+				"Il nome di Abadan compare nella forma araba Abbadan nell’opera geografica del IX secolo di Ibn Khordadbeh.",
+				"La raffineria di petrolio di Abadan aprì nel 1912, rifornita da un oleodotto dai giacimenti del Khuzestan.",
+				"La chiesa armena Surp Karapet di Abadan fu ricostruita dopo aver subito gravi danni durante la guerra Iran–Iraq."
+			],
+			"de": [
+				"Abadans Name erscheint in der arabischen Form Abbadan im geografischen Werk Ibn Khordadbehs aus dem neunten Jahrhundert.",
+				"Abadans Erdölraffinerie wurde 1912 eröffnet und über eine Pipeline aus den Ölfeldern Khuzestans versorgt.",
+				"Abadans armenische Surp-Karapet-Kirche wurde nach schweren Schäden im Iran-Irak-Krieg wiederaufgebaut."
+			]
+		}
+	},
+	"kerman": {
+		"kind": "city",
+		"population": 577514,
+		"populationRank": 12,
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Early Muslim geographers knew Kerman as Bardasir or Gowashir, forms derived from the older name Beh-Ardashir.",
+				"Kerman’s Ganjali Khan complex was built under a Safavid governor and includes a square, bazaar, bathhouse, mosque and mint.",
+				"Kerman’s knotted-pile carpets are associated with fine down wool and vibrant colours produced by skilled local dyers."
+			],
+			"it": [
+				"I primi geografi musulmani conoscevano Kerman come Bardasir o Gowashir, forme derivate dal nome precedente Beh-Ardashir.",
+				"Il complesso Ganjali Khan di Kerman fu costruito sotto un governatore safavide e comprende una piazza, un bazar, un bagno, una moschea e una zecca.",
+				"I tappeti annodati di Kerman sono associati a lana finissima e colori vivaci prodotti da abili tintori locali."
+			],
+			"de": [
+				"Frühe muslimische Geografen kannten Kerman als Bardasir oder Gowashir, Formen des älteren Namens Beh-Ardashir.",
+				"Kermans Ganjali-Khan-Komplex entstand unter einem safawidischen Gouverneur und umfasst einen Platz, Basar, ein Badehaus, eine Moschee und eine Münzstätte.",
+				"Kermans Knüpfteppiche sind mit feiner Flaumwolle und leuchtenden Farben geschickter örtlicher Färber verbunden."
+			]
+		}
+	},
+	"marvdasht": {
+		"kind": "city",
+		"population": 125000,
+		"populationRank": 51,
+		"region": "Fars",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Modern Marvdasht shares its name with the historical plain recorded as Merdasht by nineteenth-century travellers.",
+				"Modern Marvdasht developed around a sugar factory established in the mid-1930s.",
+				"Persepolis near Marvdasht was founded by Darius I in 518 BC and preserves the monumental remains of Achaemenid royal architecture."
+			],
+			"it": [
+				"La moderna Marvdasht condivide il nome con la pianura storica registrata come Merdasht dai viaggiatori dell’Ottocento.",
+				"La moderna Marvdasht si sviluppò intorno a uno zuccherificio fondato a metà degli anni Trenta.",
+				"Persepoli, presso Marvdasht, fu fondata da Dario I nel 518 a.C. e conserva resti monumentali dell’architettura reale achemenide."
+			],
+			"de": [
+				"Das moderne Marvdasht teilt seinen Namen mit der historischen Ebene, die Reisende des 19. Jahrhunderts als Merdasht bezeichneten.",
+				"Das moderne Marvdasht entwickelte sich um eine Mitte der 1930er-Jahre gegründete Zuckerfabrik.",
+				"Persepolis bei Marvdasht wurde 518 vor Christus von Darius I. gegründet und bewahrt monumentale Reste achämenidischer Königsarchitektur."
+			]
+		}
+	},
+	"shiraz": {
+		"kind": "city",
+		"population": 1240000,
+		"populationRank": 6,
+		"population1950": 128000,
+		"region": "Fars",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Hafez and Saadi, two of Persia’s greatest poets, are buried here.",
+				"Karim Khan Zand made it the capital of Iran in the 18th century.",
+				"The Nasir-ol-Molk mosque is called the Pink Mosque for the coloured light of its windows in the morning."
+			],
+			"it": [
+				"Qui sono sepolti Hafez e Saadi, due dei più grandi poeti persiani.",
+				"Karim Khan Zand ne fece la capitale dell’Iran nel Settecento.",
+				"La moschea Nasir-ol-Molk è chiamata la Moschea rosa per la luce colorata delle sue vetrate al mattino."
+			],
+			"de": [
+				"Hafis und Saadi, zwei der größten Dichter Persiens, sind hier begraben.",
+				"Karim Khan Zand machte sie im 18. Jahrhundert zur Hauptstadt Irans.",
+				"Die Nasir-ol-Molk-Moschee wird die Rosa Moschee genannt, nach dem farbigen Licht ihrer Fenster am Morgen."
+			]
+		}
+	},
+	"zahedan": {
+		"kind": "city",
+		"population": 598887,
+		"populationRank": 10,
+		"region": "Sistan and Baluchestan",
+		"coastal": false,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Zahedan was formerly called Duzdap, as recorded in British consular reports and an Iranian notice announcing the name change.",
+				"Zahedan was connected by rail with British Baluchistan in the early twentieth century.",
+				"A British consular diary records the celebration of Guru Gobind Singh’s birthday at Zahedan’s Sikh gurdwara in December 1930."
+			],
+			"it": [
+				"Zahedan si chiamava precedentemente Duzdap, come documentano i rapporti consolari britannici e una nota iraniana che annunciava il cambiamento di nome.",
+				"Zahedan fu collegata per ferrovia al Belucistan britannico agli inizi del Novecento.",
+				"Un diario consolare britannico documenta la celebrazione del compleanno di Guru Gobind Singh nel gurdwara sikh di Zahedan nel dicembre 1930."
+			],
+			"de": [
+				"Zahedan hieß früher Duzdap, wie britische Konsularberichte und eine iranische Mitteilung über die Umbenennung belegen.",
+				"Zahedan wurde im frühen 20. Jahrhundert durch eine Eisenbahn mit Britisch-Belutschistan verbunden.",
+				"Ein britisches Konsulartagebuch dokumentiert die Feier von Guru Gobind Singhs Geburtstag in Zahedans Sikh-Gurdwara im Dezember 1930."
+			]
+		}
+	},
+	"sirjan": {
+		"kind": "city",
+		"population": 175000,
+		"populationRank": 40,
+		"region": "Kerman",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Modern Sirjan grew from the settlement of Saidabad, established in the 1790s, rather than on the exact site of ancient Sirjan.",
+				"The World Crafts Council recognises Sirjan as a World Craft City for kilim weaving.",
+				"Sirjan’s Chopoghi windcatcher survives from a Pahlavi-era house and uses bent brick tubes to channel cooling air indoors."
+			],
+			"it": [
+				"La moderna Sirjan si sviluppò dall’insediamento di Saidabad, fondato negli anni Novanta del Settecento, anziché nel sito esatto dell’antica Sirjan.",
+				"Il Consiglio Mondiale dell’Artigianato riconosce Sirjan come Città Mondiale dell’Artigianato per la tessitura dei kilim.",
+				"La torre del vento Chopoghi di Sirjan sopravvive da una casa di epoca pahlavi e usa tubi ricurvi in mattoni per convogliare aria fresca all’interno."
+			],
+			"de": [
+				"Das moderne Sirjan entstand aus der in den 1790er-Jahren gegründeten Siedlung Saidabad und liegt nicht genau am Standort des antiken Sirjan.",
+				"Der World Crafts Council erkennt Sirjan als Weltstadt des Kunsthandwerks für Kelimweberei an.",
+				"Sirjans Chopoghi-Windfänger ist von einem Haus der Pahlavi-Zeit erhalten und leitet durch gebogene Ziegelröhren kühlende Luft ins Innere."
+			]
+		}
+	},
+	"fasa": {
+		"kind": "city",
+		"population": 124458,
+		"populationRank": 53,
+		"region": "Fars",
+		"coastal": false,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Fasa is the Arabic-adapted form of the earlier name Pasa, which continued to appear in medieval geographical works.",
+				"Fasa was the birthplace of the Sufi scholar and poet Ruzbihan Baqli, who later taught in Shiraz.",
+				"The scholar of Arabic grammar Abu Ali al-Farisi was born in Fasa and later taught the Buyid ruler Adud al-Dawla."
+			],
+			"it": [
+				"Fasa è la forma adattata all’arabo del nome precedente Pasa, che continuò a comparire nelle opere geografiche medievali.",
+				"Fasa fu il luogo di nascita dello studioso e poeta sufi Ruzbihan Baqli, che in seguito insegnò a Shiraz.",
+				"Lo studioso della grammatica araba Abu Ali al-Farisi nacque a Fasa e in seguito insegnò al sovrano buyide Adud al-Dawla."
+			],
+			"de": [
+				"Fasa ist die an das Arabische angepasste Form des älteren Namens Pasa, der weiterhin in mittelalterlichen geografischen Werken erschien.",
+				"Fasa war der Geburtsort des Sufi-Gelehrten und Dichters Ruzbihan Baqli, der später in Shiraz lehrte.",
+				"Der Gelehrte der arabischen Grammatik Abu Ali al-Farisi wurde in Fasa geboren und unterrichtete später den buyidischen Herrscher Adud al-Dawla."
+			]
+		}
+	},
+	"bushehr": {
+		"kind": "city",
+		"population": 169060,
+		"populationRank": 41,
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"Bushehr appears as Bushire in eighteenth-century British correspondence.",
+				"The East India Company established a trading factory and residency at Bushehr under a decree issued by Karim Khan Zand in 1763.",
+				"Traditional houses in Bushehr have projecting balconies called shanashir, helping circulate air and connect upper-floor rooms."
+			],
+			"it": [
+				"Bushehr compare come Bushire nella corrispondenza britannica del Settecento.",
+				"La Compagnia delle Indie Orientali istituì un emporio e una residenza diplomatica a Bushehr in base a un decreto di Karim Khan Zand del 1763.",
+				"Le case tradizionali di Bushehr hanno balconi sporgenti chiamati shanashir, che aiutano a far circolare l’aria e a collegare le stanze dei piani superiori."
+			],
+			"de": [
+				"Bushehr erscheint in britischer Korrespondenz des 18. Jahrhunderts als Bushire.",
+				"Die Ostindien-Kompanie errichtete 1763 aufgrund eines Erlasses von Karim Khan Zand eine Handelsniederlassung und Residentur in Bushehr.",
+				"Traditionelle Häuser in Bushehr besitzen vorspringende Balkone namens Shanashir, die die Luftzirkulation fördern und Räume der Obergeschosse verbinden."
+			]
+		}
+	},
+	"bandar-abbas": {
+		"kind": "city",
+		"population": 461499,
+		"populationRank": 18,
+		"region": "Hormozgan",
+		"coastal": true,
+		"position": "south-east",
+		"hooks": {
+			"en": [
+				"Bandar Abbas means port of Abbas, named for the Safavid ruler Shah Abbas I.",
+				"Indian merchants established Bandar Abbas’s Hindu temple, whose dome and wall paintings reflect South Asian religious traditions.",
+				"The Persian Gulf Ethnography Museum in Bandar Abbas opened in 2007 and includes displays devoted to the traditional bazaar."
+			],
+			"it": [
+				"Bandar Abbas significa porto di Abbas e prende il nome dal sovrano safavide scià Abbas I.",
+				"Mercanti indiani fondarono il tempio induista di Bandar Abbas, la cui cupola e i dipinti murali riflettono le tradizioni religiose dell’Asia meridionale.",
+				"Il Museo Etnografico del Golfo Persico a Bandar Abbas aprì nel 2007 e comprende esposizioni dedicate al bazar tradizionale."
+			],
+			"de": [
+				"Bandar Abbas bedeutet Hafen des Abbas und ist nach dem safawidischen Herrscher Schah Abbas I. benannt.",
+				"Indische Kaufleute gründeten Bandar Abbas’ Hindutempel, dessen Kuppel und Wandmalereien südasiatische religiöse Traditionen widerspiegeln.",
+				"Das Volkskundemuseum des Persischen Golfs in Bandar Abbas wurde 2007 eröffnet und zeigt unter anderem Ausstellungen zum traditionellen Basar."
+			]
+		}
+	}
+}

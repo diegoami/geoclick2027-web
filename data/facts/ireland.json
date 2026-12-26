@@ -1,0 +1,843 @@
+{
+	"_note": [
+		"Name-facts for Ireland (FT-72, docs/PLAN_V0.12.md). See italy.json for the rules.",
+		"Begun with the towns on the continent maps, each as a \"city\" entry so that a region",
+		"of the same id, written later, never shows a town's sentences.",
+		"FT-73 added the twenty-six counties, each as a \"region\" entry beside the town of the same id (Dublin, Cork). Most county names are Irish, a few Norse; the English gives the Irish form and its sense.",
+		"v1.0 whole-catalogue completion (#244): sourced EN/IT/DE sets, with references under _sources by ID and kind."
+	],
+	"carlow": {
+		"region": {
+			"en": [
+				"From Irish Ceatharlach, whose meaning is uncertain; \"four lakes\" is a popular but doubtful reading.",
+				"It is the second smallest county in Ireland.",
+				"The capstone of the Brownshill Dolmen is thought to weigh about 100 tonnes, among the heaviest in Europe."
+			],
+			"it": [
+				"Dall’irlandese Ceatharlach, di significato incerto; \"quattro laghi\" è una lettura diffusa ma dubbia.",
+				"È la seconda contea più piccola d’Irlanda.",
+				"Si stima che la lastra di copertura del dolmen di Brownshill pesi circa 100 tonnellate, una delle più pesanti d’Europa."
+			],
+			"de": [
+				"Vom irischen Ceatharlach, dessen Bedeutung ungewiss ist; „vier Seen“ ist eine verbreitete, aber zweifelhafte Deutung.",
+				"Es ist die zweitkleinste Grafschaft Irlands.",
+				"Der Deckstein des Brownshill-Dolmens soll etwa 100 Tonnen wiegen, unter den schwersten Europas."
+			]
+		}
+	},
+	"cavan": {
+		"region": {
+			"en": [
+				"From Irish An Cabhán, \"the hollow\".",
+				"The Shannon, Ireland’s longest river, rises here, at a spring called the Shannon Pot.",
+				"It is said to have 365 lakes, one for every day of the year."
+			],
+			"it": [
+				"Dall’irlandese An Cabhán, \"la conca\".",
+				"Qui nasce lo Shannon, il fiume più lungo d’Irlanda, da una sorgente chiamata Shannon Pot.",
+				"Si dice che abbia 365 laghi, uno per ogni giorno dell’anno."
+			],
+			"de": [
+				"Vom irischen An Cabhán, „die Mulde“.",
+				"Der Shannon, Irlands längster Fluss, entspringt hier an einer Quelle namens Shannon Pot.",
+				"Sie soll 365 Seen haben, einen für jeden Tag des Jahres."
+			]
+		}
+	},
+	"clare": {
+		"region": {
+			"en": [
+				"From Irish An Clár, \"the plank\" or \"the plain\", usually explained by a plank bridge over the Fergus; some link it instead to the Norman de Clares.",
+				"In the Burren, a plateau of bare limestone, Arctic, Alpine and Mediterranean flowers grow side by side.",
+				"The world’s first duty-free shop opened at Shannon Airport in 1947."
+			],
+			"it": [
+				"Dall’irlandese An Clár, \"l’asse\" o \"la piana\", spiegato di solito con un ponte di assi sul Fergus; altri lo collegano invece ai normanni de Clare.",
+				"Nel Burren, un altopiano di calcare nudo, fiori artici, alpini e mediterranei crescono uno accanto all’altro.",
+				"Il primo negozio duty-free del mondo aprì all’aeroporto di Shannon nel 1947."
+			],
+			"de": [
+				"Vom irischen An Clár, „die Planke“ oder „die Ebene“, meist erklärt durch eine Plankenbrücke über den Fergus; manche bringen den Namen stattdessen mit den normannischen de Clares in Verbindung.",
+				"Im Burren, einer Hochebene aus kahlem Kalkstein, wachsen arktische, alpine und mediterrane Blumen nebeneinander.",
+				"Der erste Duty-free-Shop der Welt wurde 1947 am Flughafen Shannon eröffnet."
+			]
+		}
+	},
+	"cork": {
+		"region": {
+			"en": [
+				"The county takes its name from the city, Corcach, \"marsh\".",
+				"It is the largest county in Ireland.",
+				"By tradition, kissing the Blarney Stone, set in the wall of Blarney Castle, gives the gift of eloquence."
+			],
+			"it": [
+				"La contea prende il nome dalla città, Corcach, \"palude\".",
+				"È la contea più grande d’Irlanda.",
+				"Per tradizione, baciare la pietra di Blarney, murata nel castello di Blarney, rende eloquenti."
+			],
+			"de": [
+				"Die Grafschaft hat ihren Namen von der Stadt, Corcach, „Sumpf“.",
+				"Sie ist die größte Grafschaft Irlands.",
+				"Der Überlieferung nach verleiht das Küssen des Blarney Stone, der in die Mauer von Blarney Castle eingelassen ist, die Gabe der Beredsamkeit."
+			]
+		},
+		"city": {
+			"en": [
+				"Cork derives from the Irish corcach, meaning marsh, reflected in the city’s Irish name Corcaigh.",
+				"Cork’s English Market was created in 1788 by the city’s Protestant corporation.",
+				"Cork’s Saint Fin Barre’s Cathedral was designed by William Burges and consecrated in 1870."
+			],
+			"it": [
+				"Cork deriva dall’irlandese corcach, che significa palude e si riflette nel nome irlandese della città, Corcaigh.",
+				"Il mercato di Cork chiamato English Market fu creato nel 1788 dall’amministrazione cittadina protestante.",
+				"La cattedrale di San Fin Barre a Cork fu progettata da William Burges e consacrata nel 1870."
+			],
+			"de": [
+				"Cork geht auf das irische Wort corcach für Sumpf zurück, das sich im irischen Stadtnamen Corcaigh widerspiegelt.",
+				"Corks English Market wurde 1788 von der protestantischen Stadtverwaltung gegründet.",
+				"Corks Kathedrale Saint Fin Barre wurde von William Burges entworfen und 1870 geweiht."
+			]
+		}
+	},
+	"donegal": {
+		"region": {
+			"en": [
+				"From Irish Dún na nGall, \"fort of the foreigners\", the foreigners probably being Vikings.",
+				"One of the three counties of Ulster left out of Northern Ireland at partition in 1921.",
+				"Tory Island, off its coast, still has a king, chosen by the islanders."
+			],
+			"it": [
+				"Dall’irlandese Dún na nGall, \"forte degli stranieri\", dove gli stranieri erano probabilmente i Vichinghi.",
+				"Una delle tre contee dell’Ulster rimaste fuori dall’Irlanda del Nord con la partizione del 1921.",
+				"L’isola di Tory, al largo della sua costa, ha ancora un re, scelto dagli isolani."
+			],
+			"de": [
+				"Vom irischen Dún na nGall, „Festung der Fremden“, wobei die Fremden wahrscheinlich Wikinger waren.",
+				"Eine der drei Grafschaften Ulsters, die bei der Teilung 1921 aus Nordirland ausgeschlossen blieben.",
+				"Tory Island vor ihrer Küste hat noch immer einen König, den die Inselbewohner wählen."
+			]
+		},
+		"city": {
+			"en": [
+				"Donegal is the English form of Dún na nGall, meaning fort of the strangers.",
+				"Donegal Castle’s tower house was built for the O’Donnell dynasty in the late fifteenth century.",
+				"The Brooke family added a Jacobean manor house to Donegal Castle in the early seventeenth century."
+			],
+			"it": [
+				"Donegal è la forma inglese di Dún na nGall, che significa forte degli stranieri.",
+				"La casa-torre del castello di Donegal fu costruita per la dinastia O’Donnell alla fine del Quattrocento.",
+				"La famiglia Brooke aggiunse al castello di Donegal una residenza signorile di stile giacobiano agli inizi del Seicento."
+			],
+			"de": [
+				"Donegal ist die englische Form von Dún na nGall und bedeutet Festung der Fremden.",
+				"Der Wohnturm von Donegal Castle wurde im späten 15. Jahrhundert für die Dynastie O’Donnell erbaut.",
+				"Die Familie Brooke ergänzte Donegal Castle im frühen 17. Jahrhundert um ein Herrenhaus im jakobäischen Stil."
+			]
+		}
+	},
+	"dublin": {
+		"region": {
+			"en": [
+				"The county takes its name from the city, Dubh Linn, the \"black pool\".",
+				"Its county council was abolished in 1994 and replaced by three, Fingal, South Dublin and Dún Laoghaire–Rathdown, beside Dublin City.",
+				"Joyce’s Ulysses opens in the Martello tower at Sandycove, where Joyce himself had stayed in 1904."
+			],
+			"it": [
+				"La contea prende il nome dalla città, Dubh Linn, lo \"stagno nero\".",
+				"Il suo consiglio di contea fu abolito nel 1994 e sostituito da tre, Fingal, South Dublin e Dún Laoghaire-Rathdown, accanto a Dublin City.",
+				"L’Ulisse di Joyce comincia nella torre Martello di Sandycove, dove Joyce stesso aveva soggiornato nel 1904."
+			],
+			"de": [
+				"Die Grafschaft hat ihren Namen von der Stadt, Dubh Linn, dem „schwarzen Teich“.",
+				"Ihr County Council wurde 1994 aufgelöst und durch drei ersetzt, Fingal, South Dublin und Dún Laoghaire–Rathdown, neben Dublin City.",
+				"Joyces „Ulysses“ beginnt im Martello-Turm in Sandycove, wo Joyce selbst 1904 gewohnt hatte."
+			]
+		},
+		"city": {
+			"en": [
+				"From Irish Dubh Linn, \"black pool\"; in Irish today it is mostly Baile Átha Cliath.",
+				"It began as a Viking settlement in 841.",
+				"The Book of Kells, an illuminated gospel of around 800, is kept at Trinity College."
+			],
+			"it": [
+				"Dall’irlandese Dubh Linn, \"stagno nero\"; oggi in irlandese si chiama per lo più Baile Átha Cliath.",
+				"Nacque come insediamento vichingo nell’841.",
+				"Il Libro di Kells, un vangelo miniato dell’800 circa, è custodito al Trinity College."
+			],
+			"de": [
+				"Vom irischen Dubh Linn, „schwarzer Teich“; auf Irisch heißt sie heute meist Baile Átha Cliath.",
+				"Sie begann 841 als Wikingersiedlung.",
+				"Das Book of Kells, ein illuminiertes Evangeliar von etwa 800, wird am Trinity College aufbewahrt."
+			]
+		}
+	},
+	"galway": {
+		"region": {
+			"en": [
+				"Named for the town, Gaillimh, which took the old name of its river; what that meant is uncertain.",
+				"Its Gaeltacht, in Connemara and on the islands, is the largest Irish-speaking area in the country.",
+				"The Aran Islands gave their name to the cable-knit Aran sweater."
+			],
+			"it": [
+				"Prende il nome dalla città, Gaillimh, che prese l’antico nome del suo fiume; che cosa significasse è incerto.",
+				"Il suo Gaeltacht, nel Connemara e sulle isole, è la più vasta area di lingua irlandese del paese.",
+				"Le isole Aran hanno dato il nome al maglione Aran, lavorato a trecce."
+			],
+			"de": [
+				"Benannt nach der Stadt, Gaillimh, die den alten Namen ihres Flusses übernahm; was er bedeutete, ist ungewiss.",
+				"Ihre Gaeltacht, in Connemara und auf den Inseln, ist das größte irischsprachige Gebiet des Landes.",
+				"Die Aran-Inseln gaben dem Zopfmuster-Pullover, dem Aran-Pullover, ihren Namen."
+			]
+		},
+		"city": {
+			"en": [
+				"Galway takes its name from Gaillimh, an older Irish name of the River Corrib.",
+				"Galway’s Spanish Arch was built in 1584 to protect the city’s quays and fish market.",
+				"Galway’s Saint Nicholas’ Collegiate Church was completed in 1320 and remains a place of worship."
+			],
+			"it": [
+				"Galway prende il nome da Gaillimh, un antico nome irlandese del fiume Corrib.",
+				"L’Arco Spagnolo di Galway fu costruito nel 1584 per proteggere le banchine e il mercato del pesce della città.",
+				"La chiesa collegiata di San Nicola a Galway fu completata nel 1320 e rimane un luogo di culto."
+			],
+			"de": [
+				"Galway ist nach Gaillimh benannt, einem älteren irischen Namen des Flusses Corrib.",
+				"Galways Spanischer Bogen wurde 1584 zum Schutz der städtischen Kais und des Fischmarkts errichtet.",
+				"Galways Kollegiatkirche Sankt Nikolaus wurde 1320 fertiggestellt und dient weiterhin als Gotteshaus."
+			]
+		}
+	},
+	"kerry": {
+		"region": {
+			"en": [
+				"From Irish Ciarraí, \"the people of Ciar\", a son of the legendary king Fergus.",
+				"Monks lived on Skellig Michael, a rock in the Atlantic, from the 6th century; it is a UNESCO site, and was a set for Star Wars.",
+				"The county has won more All-Ireland football titles than any other county."
+			],
+			"it": [
+				"Dall’irlandese Ciarraí, \"il popolo di Ciar\", figlio del leggendario re Fergus.",
+				"Sullo Skellig Michael, uno scoglio nell’Atlantico, vissero monaci dal VI secolo; è un sito UNESCO, ed è stato un set di Guerre stellari.",
+				"La contea ha vinto più titoli All-Ireland di calcio gaelico di qualsiasi altra contea."
+			],
+			"de": [
+				"Vom irischen Ciarraí, „das Volk des Ciar“, eines Sohnes des legendären Königs Fergus.",
+				"Auf Skellig Michael, einem Felsen im Atlantik, lebten seit dem 6. Jahrhundert Mönche; er ist eine UNESCO-Stätte und war ein Drehort von „Star Wars“.",
+				"Die Grafschaft hat mehr All-Ireland-Fußballtitel gewonnen als jede andere Grafschaft."
+			]
+		}
+	},
+	"kildare": {
+		"region": {
+			"en": [
+				"From Irish Cill Dara, \"church of the oak\", for the monastery Saint Brigid founded here.",
+				"The Curragh, an open plain of grassland, is the home of Irish flat racing and of the Irish Derby.",
+				"Arthur Guinness brewed at Leixlip in the 1750s, before moving to St James’s Gate in Dublin."
+			],
+			"it": [
+				"Dall’irlandese Cill Dara, \"chiesa della quercia\", per il monastero che santa Brigida fondò qui.",
+				"Il Curragh, una vasta pianura erbosa, è la patria delle corse in piano irlandesi e dell’Irish Derby.",
+				"Arthur Guinness produceva birra a Leixlip negli anni Cinquanta del Settecento, prima di trasferirsi a St James’s Gate, a Dublino."
+			],
+			"de": [
+				"Vom irischen Cill Dara, „Kirche der Eiche“, nach dem Kloster, das die heilige Brigid hier gründete.",
+				"Der Curragh, eine offene Grasebene, ist die Heimat des irischen Flachrennsports und des Irish Derby.",
+				"Arthur Guinness braute in den 1750er-Jahren in Leixlip, bevor er zum St James’s Gate in Dublin zog."
+			]
+		}
+	},
+	"kilkenny": {
+		"region": {
+			"en": [
+				"From Irish Cill Chainnigh, \"the church of Cainnech\", Saint Canice.",
+				"From 1642 to 1649 the Confederation of Kilkenny governed much of Catholic Ireland from here.",
+				"It has won more All-Ireland hurling titles than any other county."
+			],
+			"it": [
+				"Dall’irlandese Cill Chainnigh, \"la chiesa di Cainnech\", san Canizio.",
+				"Dal 1642 al 1649 la Confederazione di Kilkenny governò da qui gran parte dell’Irlanda cattolica.",
+				"Ha vinto più titoli All-Ireland di hurling di qualsiasi altra contea."
+			],
+			"de": [
+				"Vom irischen Cill Chainnigh, „die Kirche des Cainnech“, des heiligen Canice.",
+				"Von 1642 bis 1649 regierte die Konföderation von Kilkenny von hier aus einen großen Teil des katholischen Irlands.",
+				"Sie hat mehr All-Ireland-Hurling-Titel gewonnen als jede andere Grafschaft."
+			]
+		},
+		"city": {
+			"en": [
+				"Kilkenny comes from Irish Cill Chainnigh, meaning the church of Canice.",
+				"James Butler, Earl of Ormond, acquired Kilkenny Castle in 1391, beginning its long association with the Butler family.",
+				"Kilkenny’s Rothe House was built between 1594 and 1610 as the home and business premises of merchant John Rothe and Rose Archer."
+			],
+			"it": [
+				"Kilkenny deriva dall’irlandese Cill Chainnigh, che significa chiesa di Canice.",
+				"James Butler, conte di Ormond, acquistò il castello di Kilkenny nel 1391, iniziando il lungo legame del castello con la famiglia Butler.",
+				"La Rothe House di Kilkenny fu costruita tra il 1594 e il 1610 come abitazione e sede degli affari del mercante John Rothe e di Rose Archer."
+			],
+			"de": [
+				"Kilkenny geht auf das irische Cill Chainnigh zurück und bedeutet Kirche des Canice.",
+				"James Butler, Earl of Ormond, erwarb Kilkenny Castle 1391 und begründete damit dessen lange Verbindung mit der Familie Butler.",
+				"Kilkennys Rothe House entstand zwischen 1594 und 1610 als Wohn- und Geschäftshaus des Kaufmanns John Rothe und Rose Archers."
+			]
+		}
+	},
+	"laois": {
+		"region": {
+			"en": [
+				"Named for the Loígis, a people who held this land in early Ireland.",
+				"From 1556 until 1922 it was Queen’s County, for Queen Mary, and its county town, Portlaoise, was Maryborough.",
+				"The Rock of Dunamase, a ruined castle on a crag, came to the Norman Strongbow when he married Aoife of Leinster in 1170."
+			],
+			"it": [
+				"Prende il nome dai Loígis, un popolo che abitava queste terre nell’Irlanda antica.",
+				"Dal 1556 al 1922 fu la Queen’s County, la contea della regina, per la regina Maria, e il suo capoluogo, Portlaoise, si chiamava Maryborough.",
+				"La Rocca di Dunamase, un castello in rovina su uno sperone, passò al normanno Strongbow quando sposò Aoife di Leinster nel 1170."
+			],
+			"de": [
+				"Benannt nach den Loígis, einem Volk, das dieses Land im frühen Irland innehatte.",
+				"Von 1556 bis 1922 hieß sie Queen’s County, nach Königin Maria, und ihre Kreisstadt Portlaoise hieß Maryborough.",
+				"Der Rock of Dunamase, eine Burgruine auf einem Felsen, fiel an den Normannen Strongbow, als er 1170 Aoife von Leinster heiratete."
+			]
+		}
+	},
+	"leitrim": {
+		"region": {
+			"en": [
+				"From Irish Liatroim, \"grey ridge\".",
+				"It has fewer people than any other county in the Republic.",
+				"The Shannon–Erne Waterway, reopened across it in 1994, joins Ireland’s two great river systems by boat."
+			],
+			"it": [
+				"Dall’irlandese Liatroim, \"crinale grigio\".",
+				"Ha meno abitanti di qualsiasi altra contea della Repubblica.",
+				"La via d’acqua Shannon-Erne, riaperta attraverso la contea nel 1994, unisce in barca i due grandi sistemi fluviali dell’Irlanda."
+			],
+			"de": [
+				"Vom irischen Liatroim, „grauer Rücken“.",
+				"Sie hat weniger Einwohner als jede andere Grafschaft der Republik.",
+				"Die 1994 hier wiedereröffnete Shannon–Erne-Wasserstraße verbindet Irlands zwei große Flusssysteme per Boot."
+			]
+		}
+	},
+	"limerick": {
+		"region": {
+			"en": [
+				"From Irish Luimneach, probably \"bare place\", once used of the land by the Shannon.",
+				"Why the five-line comic verse is called a limerick is not known for certain.",
+				"Irish coffee was first made at the flying-boat base at Foynes, around 1943, for passengers off a cold flight."
+			],
+			"it": [
+				"Dall’irlandese Luimneach, probabilmente \"luogo spoglio\", detto un tempo della terra lungo lo Shannon.",
+				"Perché la poesiola comica di cinque versi si chiami limerick non si sa con certezza.",
+				"L’Irish coffee fu preparato per la prima volta alla base degli idrovolanti di Foynes, intorno al 1943, per passeggeri scesi da un volo al freddo."
+			],
+			"de": [
+				"Vom irischen Luimneach, wahrscheinlich „kahler Ort“, einst für das Land am Shannon gebraucht.",
+				"Warum der fünfzeilige komische Vers Limerick heißt, ist nicht sicher bekannt.",
+				"Irish Coffee wurde um 1943 erstmals auf dem Flugboot-Stützpunkt Foynes zubereitet, für Passagiere nach einem kalten Flug."
+			]
+		},
+		"city": {
+			"en": [
+				"Limerick comes from Irish Luimneach, meaning bare or barren land, a name once applied more broadly to the Shannon estuary.",
+				"Limerick’s King John’s Castle was completed in 1210.",
+				"Saint Mary’s Cathedral in Limerick was founded in 1168 and is still used for worship."
+			],
+			"it": [
+				"Limerick deriva dall’irlandese Luimneach, che significa terra spoglia o brulla, un nome un tempo applicato più ampiamente all’estuario dello Shannon.",
+				"Il castello di re Giovanni a Limerick fu completato nel 1210.",
+				"La cattedrale di Santa Maria a Limerick fu fondata nel 1168 ed è ancora usata per il culto."
+			],
+			"de": [
+				"Limerick geht auf das irische Luimneach für kahles oder karges Land zurück, einen Namen, der früher auch größere Teile der Shannonmündung bezeichnete.",
+				"Limericks King John’s Castle wurde 1210 fertiggestellt.",
+				"Die Marienkathedrale in Limerick wurde 1168 gegründet und wird weiterhin als Gotteshaus genutzt."
+			]
+		}
+	},
+	"longford": {
+		"region": {
+			"en": [
+				"From Irish An Longfort, \"the fortress\", a word first used for the ship camps of the Vikings.",
+				"The Corlea Trackway, an oak road laid across a bog, has been dated by its timbers to 148 BC.",
+				"The novelist Maria Edgeworth lived and wrote at Edgeworthstown for most of her life."
+			],
+			"it": [
+				"Dall’irlandese An Longfort, \"la fortezza\", una parola usata prima per gli accampamenti navali dei Vichinghi.",
+				"La Corlea Trackway, una strada di tronchi di quercia posata su una torbiera, è datata dal suo legname al 148 a.C.",
+				"La scrittrice Maria Edgeworth visse e scrisse a Edgeworthstown per gran parte della sua vita."
+			],
+			"de": [
+				"Vom irischen An Longfort, „die Festung“, ein Wort, das zuerst für die Schiffslager der Wikinger verwendet wurde.",
+				"Der Corlea Trackway, ein quer durch ein Moor gelegter Eichenbohlenweg, wurde anhand seiner Hölzer auf 148 v. Chr. datiert.",
+				"Die Schriftstellerin Maria Edgeworth lebte und schrieb den größten Teil ihres Lebens in Edgeworthstown."
+			]
+		}
+	},
+	"louth": {
+		"region": {
+			"en": [
+				"Named for the village of Louth, whose Irish name, Lú, is often linked to the god Lugh.",
+				"It is the smallest county in Ireland.",
+				"The Cooley peninsula is the setting of the Táin, the epic in which Cú Chulainn holds off the army of Connacht alone."
+			],
+			"it": [
+				"Prende il nome dal villaggio di Louth, il cui nome irlandese, Lú, è spesso collegato al dio Lugh.",
+				"È la contea più piccola d’Irlanda.",
+				"La penisola di Cooley è lo scenario del Táin, l’epopea in cui Cú Chulainn tiene testa da solo all’esercito del Connacht."
+			],
+			"de": [
+				"Benannt nach dem Dorf Louth, dessen irischer Name, Lú, oft mit dem Gott Lugh in Verbindung gebracht wird.",
+				"Sie ist die kleinste Grafschaft Irlands.",
+				"Die Halbinsel Cooley ist der Schauplatz der Táin, des Epos, in dem Cú Chulainn allein das Heer von Connacht aufhält."
+			]
+		}
+	},
+	"mayo": {
+		"region": {
+			"en": [
+				"From Irish Maigh Eo, \"plain of the yew trees\".",
+				"Captain Boycott, a land agent shunned by his neighbours near Lough Mask in 1880, gave English the verb to boycott.",
+				"The Céide Fields, stone-walled farm plots about 5,500 years old, lie preserved under the bog."
+			],
+			"it": [
+				"Dall’irlandese Maigh Eo, \"pianura dei tassi\".",
+				"Il capitano Boycott, un amministratore di terre isolato dai vicini presso il Lough Mask nel 1880, ha dato all’inglese il verbo \"boicottare\".",
+				"I Céide Fields, campi cintati da muri di pietra di circa 5.500 anni fa, si sono conservati sotto la torbiera."
+			],
+			"de": [
+				"Vom irischen Maigh Eo, „Ebene der Eiben“.",
+				"Captain Boycott, ein Gutsverwalter, den seine Nachbarn 1880 bei Lough Mask mieden, gab dem Englischen das Verb „to boycott“.",
+				"Die Céide Fields, von Steinmauern umgebene Ackerparzellen von etwa 5.500 Jahren Alter, sind unter dem Moor erhalten geblieben."
+			]
+		}
+	},
+	"meath": {
+		"region": {
+			"en": [
+				"From Irish An Mhí, \"the middle\".",
+				"Newgrange, a passage tomb built around 3200 BC, is older than Stonehenge and the pyramids of Giza; the midwinter sunrise lights its chamber.",
+				"The Hill of Tara was the seat of the High Kings of Ireland."
+			],
+			"it": [
+				"Dall’irlandese An Mhí, \"il centro\".",
+				"Newgrange, una tomba a corridoio costruita intorno al 3200 a.C., è più antica di Stonehenge e delle piramidi di Giza; l’alba del solstizio d’inverno ne illumina la camera.",
+				"La collina di Tara era la sede degli alti re d’Irlanda."
+			],
+			"de": [
+				"Vom irischen An Mhí, „die Mitte“.",
+				"Newgrange, ein um 3200 v. Chr. erbautes Ganggrab, ist älter als Stonehenge und die Pyramiden von Gizeh; die Sonne zur Wintersonnenwende erhellt seine Kammer.",
+				"Der Hügel von Tara war der Sitz der Hochkönige von Irland."
+			]
+		}
+	},
+	"monaghan": {
+		"region": {
+			"en": [
+				"From Irish Muineachán, usually read as \"place of thickets\".",
+				"The poet Patrick Kavanagh was born at Inniskeen in 1904, and wrote about its small farms all his life.",
+				"Paul McCartney married Heather Mills at Castle Leslie, in Glaslough, in 2002."
+			],
+			"it": [
+				"Dall’irlandese Muineachán, interpretato di solito come \"luogo delle macchie\".",
+				"Il poeta Patrick Kavanagh nacque a Inniskeen nel 1904, e per tutta la vita scrisse delle sue piccole fattorie.",
+				"Paul McCartney sposò Heather Mills al castello di Leslie, a Glaslough, nel 2002."
+			],
+			"de": [
+				"Vom irischen Muineachán, meist gelesen als „Ort der Dickichte“.",
+				"Der Dichter Patrick Kavanagh wurde 1904 in Inniskeen geboren und schrieb sein Leben lang über dessen kleine Höfe.",
+				"Paul McCartney heiratete 2002 auf Castle Leslie in Glaslough Heather Mills."
+			]
+		}
+	},
+	"offaly": {
+		"region": {
+			"en": [
+				"From Uíbh Fhailí, \"the descendants of Failge\", the people of an old Irish kingdom.",
+				"From 1556 until 1922 it was King’s County, named for Philip II of Spain, husband of Queen Mary.",
+				"At Birr Castle, the Leviathan, built in 1845, was the largest telescope in the world for over 70 years."
+			],
+			"it": [
+				"Da Uíbh Fhailí, \"i discendenti di Failge\", il popolo di un antico regno irlandese.",
+				"Dal 1556 al 1922 fu la King’s County, la contea del re, per Filippo II di Spagna, marito della regina Maria.",
+				"Al castello di Birr il Leviatano, costruito nel 1845, fu per oltre 70 anni il telescopio più grande del mondo."
+			],
+			"de": [
+				"Von Uíbh Fhailí, „die Nachkommen des Failge“, des Volkes eines alten irischen Königreichs.",
+				"Von 1556 bis 1922 hieß sie King’s County, nach Philipp II. von Spanien, dem Gemahl Königin Marias.",
+				"In Birr Castle war der 1845 gebaute Leviathan über 70 Jahre lang das größte Teleskop der Welt."
+			]
+		}
+	},
+	"roscommon": {
+		"region": {
+			"en": [
+				"From Irish Ros Comáin, \"Coman’s wood\", for Saint Coman, who founded a monastery here.",
+				"Rathcroghan was the royal seat of Connacht, where the legends place Queen Medb.",
+				"Douglas Hyde, the first President of Ireland, grew up at Frenchpark and is buried there."
+			],
+			"it": [
+				"Dall’irlandese Ros Comáin, \"il bosco di Coman\", per san Coman, che vi fondò un monastero.",
+				"Rathcroghan era la sede regale del Connacht, dove le leggende collocano la regina Medb.",
+				"Douglas Hyde, il primo presidente dell’Irlanda, crebbe a Frenchpark e vi è sepolto."
+			],
+			"de": [
+				"Vom irischen Ros Comáin, „Cománs Wald“, nach dem heiligen Coman, der hier ein Kloster gründete.",
+				"Rathcroghan war der Königssitz von Connacht, wo die Sagen Königin Medb ansiedeln.",
+				"Douglas Hyde, der erste Präsident Irlands, wuchs in Frenchpark auf und ist dort begraben."
+			]
+		}
+	},
+	"sligo": {
+		"region": {
+			"en": [
+				"From Irish Sligeach, \"place of shells\".",
+				"W. B. Yeats is buried at Drumcliff, under Ben Bulben, as he asked in one of his last poems.",
+				"Carrowmore is one of the largest cemeteries of Stone Age tombs in Ireland."
+			],
+			"it": [
+				"Dall’irlandese Sligeach, \"luogo delle conchiglie\".",
+				"W. B. Yeats è sepolto a Drumcliff, sotto il Ben Bulben, come chiese in una delle sue ultime poesie.",
+				"Carrowmore è una delle più grandi necropoli di tombe dell’età della pietra in Irlanda."
+			],
+			"de": [
+				"Vom irischen Sligeach, „Ort der Muscheln“.",
+				"W. B. Yeats ist in Drumcliff unter dem Ben Bulben begraben, wie er es in einem seiner letzten Gedichte erbat.",
+				"Carrowmore ist eines der größten Gräberfelder steinzeitlicher Gräber in Irland."
+			]
+		},
+		"city": {
+			"en": [
+				"Sligo comes from Irish Sligeach, meaning a shelly place or a place abounding in shells.",
+				"The Dominican priory known as Sligo Abbey was founded in the mid-thirteenth century and preserves a fifteenth-century cloister.",
+				"The Yeats Society was founded in Sligo in 1958 and went on to organise an international summer school devoted to the poet’s work."
+			],
+			"it": [
+				"Sligo deriva dall’irlandese Sligeach, che significa luogo ricco di conchiglie.",
+				"Il priorato domenicano conosciuto come abbazia di Sligo fu fondato a metà del Duecento e conserva un chiostro quattrocentesco.",
+				"La Società Yeats fu fondata a Sligo nel 1958 e in seguito organizzò una scuola estiva internazionale dedicata all’opera del poeta."
+			],
+			"de": [
+				"Sligo stammt vom irischen Sligeach und bedeutet muschelreicher Ort.",
+				"Das als Sligo Abbey bekannte Dominikanerpriorat wurde Mitte des 13. Jahrhunderts gegründet und bewahrt einen Kreuzgang aus dem 15. Jahrhundert.",
+				"Die Yeats Society wurde 1958 in Sligo gegründet und organisierte später eine internationale Sommerschule zum Werk des Dichters."
+			]
+		}
+	},
+	"tipperary": {
+		"region": {
+			"en": [
+				"From Irish Tiobraid Árann, \"the well of Ára\".",
+				"The Rock of Cashel was the seat of the kings of Munster, who gave it to the Church in 1101.",
+				"The song It’s a Long Way to Tipperary, written in 1912, was sung by British soldiers marching in the First World War."
+			],
+			"it": [
+				"Dall’irlandese Tiobraid Árann, \"il pozzo di Ára\".",
+				"La Rocca di Cashel era la sede dei re del Munster, che la donarono alla Chiesa nel 1101.",
+				"La canzone It’s a Long Way to Tipperary, scritta nel 1912, era cantata dai soldati britannici in marcia nella Prima guerra mondiale."
+			],
+			"de": [
+				"Vom irischen Tiobraid Árann, „die Quelle der Ára“.",
+				"Der Rock of Cashel war der Sitz der Könige von Munster, die ihn 1101 der Kirche übergaben.",
+				"Das Lied „It’s a Long Way to Tipperary“, 1912 geschrieben, wurde von britischen Soldaten im Ersten Weltkrieg beim Marschieren gesungen."
+			]
+		}
+	},
+	"waterford": {
+		"region": {
+			"en": [
+				"From Old Norse Veðrafjǫrðr, perhaps \"the fjord of the rams\" or \"the windy fjord\".",
+				"Founded by Vikings in 914, Waterford is often called the oldest city in Ireland.",
+				"Its crystal has been made since 1783, with a long gap in the 19th and 20th centuries."
+			],
+			"it": [
+				"Dal norreno Veðrafjǫrðr, forse \"il fiordo dei montoni\" o \"il fiordo ventoso\".",
+				"Fondata dai Vichinghi nel 914, Waterford è spesso detta la città più antica d’Irlanda.",
+				"Il suo cristallo si produce dal 1783, con una lunga interruzione tra Ottocento e Novecento."
+			],
+			"de": [
+				"Vom altnordischen Veðrafjǫrðr, vielleicht „der Fjord der Widder“ oder „der windige Fjord“.",
+				"914 von Wikingern gegründet, wird Waterford oft als älteste Stadt Irlands bezeichnet.",
+				"Sein Kristall wird seit 1783 hergestellt, mit einer langen Unterbrechung im 19. und 20. Jahrhundert."
+			]
+		},
+		"city": {
+			"en": [
+				"Waterford derives from the Norse place-name Vedrarfjord, used for the Viking settlement.",
+				"Waterford’s Reginald’s Tower was a medieval defensive strongpoint and later served as a mint and prison.",
+				"George and William Penrose established a glassmaking factory in Waterford in 1783."
+			],
+			"it": [
+				"Waterford deriva dal toponimo norreno Vedrarfjord, usato per l’insediamento vichingo.",
+				"La torre di Reginald a Waterford fu un caposaldo difensivo medievale e in seguito servì come zecca e prigione.",
+				"George e William Penrose fondarono una fabbrica di vetro a Waterford nel 1783."
+			],
+			"de": [
+				"Waterford geht auf den nordischen Ortsnamen Vedrarfjord für die Wikingersiedlung zurück.",
+				"Waterfords Reginald’s Tower war ein mittelalterlicher Verteidigungsstützpunkt und diente später als Münzstätte und Gefängnis.",
+				"George und William Penrose gründeten 1783 eine Glasmanufaktur in Waterford."
+			]
+		}
+	},
+	"westmeath": {
+		"region": {
+			"en": [
+				"The western part of the old kingdom of Mide, \"the middle\".",
+				"The Hill of Uisneach was held to be the centre of Ireland, where the land’s five provinces met.",
+				"At Belvedere, an 18th-century earl built the Jealous Wall, a fake ruin, to block his view of his brother’s house."
+			],
+			"it": [
+				"La parte occidentale dell’antico regno di Mide, \"il centro\".",
+				"La collina di Uisneach era considerata il centro dell’Irlanda, dove si incontravano le cinque province dell’isola.",
+				"A Belvedere, un conte del Settecento costruì il Jealous Wall, un finto rudere, per non vedere la casa del fratello."
+			],
+			"de": [
+				"Der westliche Teil des alten Königreichs Mide, „die Mitte“.",
+				"Der Hügel von Uisneach galt als Mittelpunkt Irlands, wo die fünf Provinzen des Landes zusammentrafen.",
+				"In Belvedere ließ ein Earl im 18. Jahrhundert die Jealous Wall bauen, eine falsche Ruine, um seinen Blick auf das Haus seines Bruders zu versperren."
+			]
+		}
+	},
+	"wexford": {
+		"region": {
+			"en": [
+				"From Old Norse Veisafjǫrðr, \"the inlet of the mudflats\"; in Irish it is Loch Garman.",
+				"The rising of 1798 was strongest here, and ended for the county’s rebels on Vinegar Hill.",
+				"John F. Kennedy visited his great-grandfather’s farm at Dunganstown in 1963."
+			],
+			"it": [
+				"Dal norreno Veisafjǫrðr, \"l’insenatura delle piane fangose\"; in irlandese è Loch Garman.",
+				"La rivolta del 1798 fu più forte qui, e per i ribelli della contea finì sulla collina di Vinegar Hill.",
+				"John F. Kennedy visitò nel 1963 la fattoria del bisnonno a Dunganstown."
+			],
+			"de": [
+				"Vom altnordischen Veisafjǫrðr, „die Bucht der Watten“; auf Irisch heißt sie Loch Garman.",
+				"Der Aufstand von 1798 war hier am stärksten und endete für die Rebellen der Grafschaft auf Vinegar Hill.",
+				"John F. Kennedy besuchte 1963 den Hof seines Urgroßvaters in Dunganstown."
+			]
+		}
+	},
+	"wicklow": {
+		"region": {
+			"en": [
+				"Probably from Old Norse, \"the Vikings’ meadow\"; in Irish it is Cill Mhantáin, \"Mantán’s church\".",
+				"Saint Kevin founded a monastery at Glendalough, in a valley of two lakes, in the 6th century.",
+				"The Military Road across its mountains was built after the rising of 1798, to hunt the rebels who hid there."
+			],
+			"it": [
+				"Probabilmente dal norreno, \"il prato dei Vichinghi\"; in irlandese è Cill Mhantáin, \"la chiesa di Mantán\".",
+				"San Kevin fondò un monastero a Glendalough, in una valle con due laghi, nel VI secolo.",
+				"La Military Road che attraversa i suoi monti fu costruita dopo la rivolta del 1798, per dare la caccia ai ribelli che vi si nascondevano."
+			],
+			"de": [
+				"Wahrscheinlich aus dem Altnordischen, „die Wiese der Wikinger“; auf Irisch heißt sie Cill Mhantáin, „Mantáns Kirche“.",
+				"Der heilige Kevin gründete im 6. Jahrhundert in Glendalough, einem Tal mit zwei Seen, ein Kloster.",
+				"Die Military Road über ihre Berge wurde nach dem Aufstand von 1798 gebaut, um die Rebellen zu jagen, die sich dort versteckten."
+			]
+		}
+	},
+	"_sources": {
+		"cork:city": [
+			"https://www.corkcity.ie/media/3gcogu0j/nature-in-the-city-guide.pdf",
+			"https://www.corkcity.ie/en/council-services/services/arts-culture-heritage/archaeology/archaeology-development/",
+			"https://www.corkcity.ie/en/english-market/history/the-history-of-the-english-market/",
+			"https://www.corkcity.ie/en/cork-heritage-open-day/buildings/religious-buildings/st-fin-barres-cathedral/"
+		],
+		"donegal:city": [
+			"https://heritageireland.ie/assets/uploads/2026/02/8119-OPW-WAW-Trade-Catalogue-2026_v5.pdf"
+		],
+		"sligo:city": [
+			"https://consult.sligococo.ie/en/system/files/materials/2311/5.0%20Underwater%20Archaeological%20Impact%20Assessment.pdf",
+			"https://heritageireland.ie/places-to-visit/sligo-abbey/",
+			"https://www.yeatssociety.com/about-yeats-society-sligo/"
+		],
+		"muineachan:city": [
+			"https://www.logainm.ie/download/gasaitear-na-heireann.pdf",
+			"https://monaghan.ie/museum/about-the-museum/",
+			"https://www.buildingsofireland.ie/buildings-search/building/41303132/dawson-monument-roosky-county-monaghan"
+		],
+		"dundalk:city": [
+			"https://www.logainm.ie/download/gasaitear-na-heireann.pdf",
+			"https://www.visitlouth.ie/things-to-do/c%C3%BAchulainn%27s-castle-castletown-motte",
+			"https://www.visitlouth.ie/things-to-do/county-museum-dundalk",
+			"https://www.dia.ie/works/view/350/building/CO.%2BLOUTH%2C%2BDUNDALK%2C%2BRODEN%2BPLACE%2C%2BCHURCH%2BOF%2BST%2BPATRICK%2B%28RC%2BPRO-CATHEDRAL%29"
+		],
+		"drogheda:city": [
+			"https://www.visitlouth.ie/things-to-do/st.-laurence%27s-gate-%26-drogheda-walls",
+			"https://www.visitlouth.ie/visitor-information/west-street-st-peters-church",
+			"https://www.saintpetersdrogheda.ie/wp-content/uploads/2025/05/18th-May-2025.pdf"
+		],
+		"ros-comain:city": [
+			"https://www.roscommoncoco.ie/en/about_us/part-8-local-authority-own-developments/community-enterprise/part-8-roscommon-town-centre-west/07-roscommon-town-centre-west-part-8-archaeological-assessment-copy-1.pdf",
+			"https://www.visitroscommon.ie/roscommon-castle/",
+			"https://www.roscommoncoco.ie/en/services/community/heritage/archaeology/roscommon-abbey/"
+		],
+		"galway:city": [
+			"https://consult.galwaycity.ie/en/system/files/materials/613/Galway%20Urban%20Density%20and%20Building%20Height%20Study_2021__lo.pdf",
+			"https://galwaycitymuseum.ie/blog/old-galway-in-colour-a-word-from-john-breslin/",
+			"https://stnicholas.ie/"
+		],
+		"shannon:city": [
+			"https://www.clarecoco.ie/services/planning/ccdp2017-2023/vol8/clare-county-development-plan-2017-2023-volume-8-mid-west-retail-strategy-2010-2016-24129.pdf",
+			"https://www.clarecoco.ie/sites/default/files/2025-01/shannon-town-and-environs-local-area-plan-2012-2018-volume-1-written-statement-17242.pdf"
+		],
+		"limerick:city": [
+			"https://www.limerick.ie/sites/default/files/media/documents/2025-10/chapter-8.0-cultural-heritage-archaeology.pdf",
+			"https://kingjohnscastle.ie/wp-content/uploads/2022/03/KJC-Junior-Cycle-Flyer.pdf",
+			"https://saintmaryscathedral.ie/visit-us/"
+		],
+		"kilkenny:city": [
+			"https://kilkennycoco.ie/eng/Services/Planning/development-plans/Abbey-Quarter-Brewery-site/Section-3-ACQ-Masterplan-2015.pdf",
+			"https://heritageireland.ie/itineraries/anglo-norman-trail/",
+			"https://rothehouse.com/"
+		],
+		"tralee:city": [
+			"https://consult.kerrycoco.ie/en/system/files/materials/3600/Final%20Draft%20Tralee%20IUS.pdf?language=ga",
+			"https://roseoftralee.ie/wp-content/uploads/2024/07/ROSE-PROGRAMME-EDITED-2024-Small.pdf",
+			"https://siamsatire.com/our-history/"
+		],
+		"waterford:city": [
+			"https://consult.waterfordcouncil.ie/en/system/files/materials/2846/DRAFT%20Waterford%20Heritage%20Strategy%202025-2030.pdf",
+			"https://heritageireland.ie/places-to-visit/reginalds-tower/",
+			"https://waterford.com/en-gb/pages/about-us"
+		],
+		"killarney:city": [
+			"https://towncentrefirst.ie/wp-content/uploads/2026/01/Final-Killarney-Integrated-Urban-Strategy.pdf",
+			"https://www.discoverireland.ie/kerry/st-mary-s-cathedral-killarney",
+			"https://www.franciscans.ie/our-friaries/present-friaries/killarney/"
+		]
+	},
+	"muineachan": {
+		"city": {
+			"en": [
+				"Monaghan is the English form of the Irish place-name Muineachán.",
+				"Monaghan County Museum opened in the town in 1974 and moved to the Peace Campus in 2024.",
+				"Monaghan’s Dawson Monument was designed in 1857 to commemorate Thomas Vesey Dawson, killed at Inkerman in the Crimean War."
+			],
+			"it": [
+				"Monaghan è la forma inglese del toponimo irlandese Muineachán.",
+				"Il Museo della Contea di Monaghan aprì nella città nel 1974 e si trasferì al Peace Campus nel 2024.",
+				"Il monumento Dawson di Monaghan fu progettato nel 1857 per commemorare Thomas Vesey Dawson, caduto a Inkerman durante la guerra di Crimea."
+			],
+			"de": [
+				"Monaghan ist die englische Form des irischen Ortsnamens Muineachán.",
+				"Das Monaghan County Museum wurde 1974 in der Stadt eröffnet und zog 2024 auf den Peace Campus um.",
+				"Monaghans Dawson-Denkmal wurde 1857 zum Gedenken an Thomas Vesey Dawson entworfen, der im Krimkrieg bei Inkerman fiel."
+			]
+		}
+	},
+	"dundalk": {
+		"city": {
+			"en": [
+				"Dundalk comes from Irish Dún Dealgan, meaning the fort of Dealga.",
+				"Dundalk’s County Museum opened in 1994 in a restored late-eighteenth-century warehouse.",
+				"Dundalk’s Saint Patrick’s Church was designed by Thomas Duff and opened in 1842."
+			],
+			"it": [
+				"Dundalk deriva dall’irlandese Dún Dealgan, che significa forte di Dealga.",
+				"Il Museo della Contea a Dundalk aprì nel 1994 in un magazzino restaurato della fine del Settecento.",
+				"La chiesa di San Patrizio a Dundalk fu progettata da Thomas Duff e aperta nel 1842."
+			],
+			"de": [
+				"Dundalk geht auf das irische Dún Dealgan zurück und bedeutet Festung des Dealga.",
+				"Dundalks County Museum wurde 1994 in einem restaurierten Lagerhaus aus dem späten 18. Jahrhundert eröffnet.",
+				"Die Sankt-Patricks-Kirche in Dundalk wurde von Thomas Duff entworfen und 1842 eröffnet."
+			]
+		}
+	},
+	"drogheda": {
+		"city": {
+			"en": [
+				"Drogheda comes from Irish Droichead Átha, meaning bridge of the ford.",
+				"Drogheda’s medieval Saint Laurence’s Gate has two circular towers joined by a wall above an archway.",
+				"Drogheda’s Saint Peter’s Church houses relics of Oliver Plunkett, the archbishop of Armagh executed in 1681."
+			],
+			"it": [
+				"Drogheda deriva dall’irlandese Droichead Átha, che significa ponte del guado.",
+				"La porta medievale di San Lorenzo a Drogheda ha due torri circolari unite da un muro sopra un passaggio ad arco.",
+				"La chiesa di San Pietro a Drogheda custodisce reliquie di Oliver Plunkett, arcivescovo di Armagh giustiziato nel 1681."
+			],
+			"de": [
+				"Drogheda stammt vom irischen Droichead Átha und bedeutet Brücke der Furt.",
+				"Droghedas mittelalterliches Saint Laurence’s Gate besitzt zwei Rundtürme, die durch eine Mauer über einem Torbogen verbunden sind.",
+				"Droghedas Sankt-Peters-Kirche bewahrt Reliquien Oliver Plunketts, des 1681 hingerichteten Erzbischofs von Armagh."
+			]
+		}
+	},
+	"ros-comain": {
+		"city": {
+			"en": [
+				"Roscommon comes from Irish Ros Comáin, meaning Saint Comán’s wood.",
+				"Roscommon Castle was built in 1269 by Robert de Ufford, the justiciar of Ireland.",
+				"The Dominican priory known as Roscommon Abbey was founded in 1253 by Felim O’Conor, king of Connacht."
+			],
+			"it": [
+				"Roscommon deriva dall’irlandese Ros Comáin, che significa bosco di san Comán.",
+				"Il castello di Roscommon fu costruito nel 1269 da Robert de Ufford, giustiziere d’Irlanda.",
+				"Il priorato domenicano conosciuto come abbazia di Roscommon fu fondato nel 1253 da Felim O’Conor, re del Connacht."
+			],
+			"de": [
+				"Roscommon geht auf das irische Ros Comáin zurück und bedeutet Wald des heiligen Comán.",
+				"Roscommon Castle wurde 1269 von Robert de Ufford, dem Justiciar von Irland, erbaut.",
+				"Das als Roscommon Abbey bekannte Dominikanerpriorat wurde 1253 von Felim O’Conor, König von Connacht, gegründet."
+			]
+		}
+	},
+	"shannon": {
+		"city": {
+			"en": [
+				"The new town of Shannon was named after the River Shannon.",
+				"Shannon was planned and built in the 1960s to provide housing for workers in the industrial free zone.",
+				"Shannon Free Zone was established in 1959 to support the airport as a transport hub and attract industrial activity."
+			],
+			"it": [
+				"La nuova città di Shannon prese il nome dal fiume Shannon.",
+				"Shannon fu progettata e costruita negli anni Sessanta per fornire alloggi ai lavoratori della zona franca industriale.",
+				"La zona franca di Shannon fu istituita nel 1959 per sostenere l’aeroporto come nodo dei trasporti e attirare attività industriali."
+			],
+			"de": [
+				"Die neu geplante Stadt Shannon wurde nach dem Fluss Shannon benannt.",
+				"Shannon wurde in den 1960er-Jahren geplant und gebaut, um Beschäftigten der industriellen Freizone Wohnraum zu bieten.",
+				"Die Shannon Free Zone wurde 1959 eingerichtet, um den Flughafen als Verkehrsknoten zu unterstützen und Industrie anzusiedeln."
+			]
+		}
+	},
+	"tralee": {
+		"city": {
+			"en": [
+				"Tralee comes from Irish Trá Lí, meaning the strand of the River Lee.",
+				"The Rose of Tralee festival began in 1959, bringing representatives of Irish communities at home and abroad to the town.",
+				"Tralee’s Siamsa Tíre theatre and arts centre opened in 1991 as the purpose-built home of the National Folk Theatre."
+			],
+			"it": [
+				"Tralee deriva dall’irlandese Trá Lí, che significa spiaggia del fiume Lee.",
+				"Il festival della Rosa di Tralee iniziò nel 1959, portando nella città rappresentanti delle comunità irlandesi in patria e all’estero.",
+				"Il teatro e centro artistico Siamsa Tíre di Tralee aprì nel 1991 come sede appositamente costruita per il Teatro Nazionale del Folclore."
+			],
+			"de": [
+				"Tralee geht auf das irische Trá Lí zurück und bedeutet Strand des Flusses Lee.",
+				"Das Rose-of-Tralee-Festival begann 1959 und brachte Vertreterinnen irischer Gemeinschaften aus dem In- und Ausland in die Stadt.",
+				"Tralees Theater und Kunstzentrum Siamsa Tíre wurde 1991 als eigens gebautes Haus des National Folk Theatre eröffnet."
+			]
+		}
+	},
+	"killarney": {
+		"city": {
+			"en": [
+				"Killarney comes from Irish Cill Airne, meaning church of the sloes, the fruit of blackthorn bushes.",
+				"Killarney’s Saint Mary’s Cathedral was designed by Augustus Pugin and consecrated in 1855.",
+				"Belgian Franciscan friars settled in Killarney in 1860 and opened their church in the town in 1867."
+			],
+			"it": [
+				"Killarney deriva dall’irlandese Cill Airne, che significa chiesa delle prugnole, i frutti del prugnolo.",
+				"La cattedrale di Santa Maria a Killarney fu progettata da Augustus Pugin e consacrata nel 1855.",
+				"Frati francescani belgi si stabilirono a Killarney nel 1860 e aprirono la loro chiesa nella città nel 1867."
+			],
+			"de": [
+				"Killarney geht auf das irische Cill Airne zurück und bedeutet Kirche der Schlehen, der Früchte des Schwarzdorns.",
+				"Killarneys Marienkathedrale wurde von Augustus Pugin entworfen und 1855 geweiht.",
+				"Belgische Franziskaner ließen sich 1860 in Killarney nieder und eröffneten 1867 ihre Kirche in der Stadt."
+			]
+		}
+	}
+}

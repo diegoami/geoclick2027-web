@@ -1,0 +1,602 @@
+{
+	"arica": {
+		"kind": "city",
+		"population": 185999,
+		"populationRank": 12,
+		"region": "Arica y Parinacota",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Arica was known in the colonial period as Villa de San Marcos de Arica.",
+				"The Treaty of Lima of 1929 confirmed Arica as Chilean territory while Tacna returned to Peru.",
+				"Arica’s San Marcos Cathedral, inaugurated in 1876, uses a prefabricated metal structure supplied by workshops associated with Gustave Eiffel."
+			],
+			"it": [
+				"Nel periodo coloniale Arica era conosciuta come Villa de San Marcos de Arica.",
+				"Il trattato di Lima del 1929 confermò Arica come territorio cileno, mentre Tacna tornò al Perù.",
+				"La cattedrale di San Marcos di Arica, inaugurata nel 1876, utilizza una struttura metallica prefabbricata fornita da officine associate a Gustave Eiffel."
+			],
+			"de": [
+				"In der Kolonialzeit war Arica als Villa de San Marcos de Arica bekannt.",
+				"Der Vertrag von Lima von 1929 bestätigte Arica als chilenisches Gebiet, während Tacna an Peru zurückging.",
+				"Die 1876 eingeweihte San-Marcos-Kathedrale in Arica besitzt eine vorgefertigte Metallkonstruktion aus Werkstätten, die mit Gustave Eiffel verbunden waren."
+			]
+		}
+	},
+	"iquique": {
+		"kind": "city",
+		"population": 227499,
+		"populationRank": 10,
+		"region": "Tarapacá",
+		"coastal": true,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Iquique appears in historical records under earlier forms including Ique-Ique.",
+				"Captain Arturo Prat died boarding the Peruvian ironclad Huáscar during the naval battle of Iquique on 21 May 1879.",
+				"Iquique’s free-trade zone began official operations in 1975."
+			],
+			"it": [
+				"Iquique compare nei documenti storici con forme precedenti fra cui Ique-Ique.",
+				"Il capitano Arturo Prat morì abbordando la corazzata peruviana Huáscar durante la battaglia navale di Iquique del 21 maggio 1879.",
+				"La zona franca di Iquique iniziò ufficialmente le proprie attività nel 1975."
+			],
+			"de": [
+				"In historischen Unterlagen erscheint Iquique unter älteren Formen wie Ique-Ique.",
+				"Kapitän Arturo Prat fiel am 21. Mai 1879 beim Entern des peruanischen Panzerschiffs Huáscar während der Seeschlacht von Iquique.",
+				"Iquiques Freihandelszone nahm 1975 offiziell ihren Betrieb auf."
+			]
+		}
+	},
+	"calama": {
+		"kind": "city",
+		"population": 143084,
+		"populationRank": 20,
+		"region": "Antofagasta",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Calama appears under its present name in colonial church records alongside references to a place called Chunchur.",
+				"Families from the nearby mining settlement of Chuquicamata moved to Calama between 2004 and 2007 as the mine expanded.",
+				"Calama’s Natural and Cultural History Museum of the Atacama Desert exhibits minerals, fossils and Andean fauna in Parque El Loa."
+			],
+			"it": [
+				"Calama compare con il nome attuale nei registri ecclesiastici coloniali, accanto a riferimenti a un luogo chiamato Chunchur.",
+				"Le famiglie del vicino insediamento minerario di Chuquicamata si trasferirono a Calama fra il 2004 e il 2007 a causa dell’espansione della miniera.",
+				"Il Museo di storia naturale e culturale del deserto di Atacama di Calama espone minerali, fossili e fauna andina nel Parque El Loa."
+			],
+			"de": [
+				"Calama erscheint unter seinem heutigen Namen in kolonialen Kirchenunterlagen neben Hinweisen auf einen Ort namens Chunchur.",
+				"Familien aus der benachbarten Bergbausiedlung Chuquicamata zogen zwischen 2004 und 2007 wegen der Erweiterung der Mine nach Calama.",
+				"Calamas Museum für Natur- und Kulturgeschichte der Atacamawüste zeigt im Parque El Loa Mineralien, Fossilien und Andenfauna."
+			]
+		}
+	},
+	"antofagasta": {
+		"kind": "city",
+		"population": 309832,
+		"populationRank": 5,
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"The settlement that became Antofagasta was originally known as La Chimba.",
+				"Chilean troops occupied Antofagasta in February 1879, at the beginning of the War of the Pacific.",
+				"Antofagasta’s regional museum occupies a former customs building constructed in Valparaíso in 1867, first used in Mejillones and later moved to Antofagasta."
+			],
+			"it": [
+				"L’insediamento che divenne Antofagasta era inizialmente conosciuto come La Chimba.",
+				"Le truppe cilene occuparono Antofagasta nel febbraio 1879, all’inizio della guerra del Pacifico.",
+				"Il museo regionale di Antofagasta occupa un ex edificio doganale costruito a Valparaíso nel 1867, utilizzato dapprima a Mejillones e poi trasferito ad Antofagasta."
+			],
+			"de": [
+				"Die Siedlung, aus der Antofagasta entstand, war ursprünglich als La Chimba bekannt.",
+				"Chilenische Truppen besetzten Antofagasta im Februar 1879 zu Beginn des Salpeterkrieges.",
+				"Das Regionalmuseum von Antofagasta befindet sich in einem 1867 in Valparaíso errichteten ehemaligen Zollgebäude, das zunächst in Mejillones genutzt und später nach Antofagasta versetzt wurde."
+			]
+		}
+	},
+	"copiapo": {
+		"kind": "city",
+		"population": 129280,
+		"populationRank": 21,
+		"region": "Atacama",
+		"coastal": false,
+		"position": "north-east",
+		"hooks": {
+			"en": [
+				"Copiapó was formally established under the name San Francisco de la Selva de Copiapó.",
+				"The discovery of silver at Chañarcillo in 1832 helped finance Copiapó’s nineteenth-century growth.",
+				"In 2010, thirty-three miners trapped for sixty-nine days in the San José mine near Copiapó were rescued alive."
+			],
+			"it": [
+				"Copiapó fu istituita formalmente con il nome San Francisco de la Selva de Copiapó.",
+				"La scoperta dell’argento a Chañarcillo nel 1832 contribuì a finanziare la crescita ottocentesca di Copiapó.",
+				"Nel 2010 trentatré minatori rimasti intrappolati per sessantanove giorni nella miniera di San José vicino a Copiapó furono salvati vivi."
+			],
+			"de": [
+				"Copiapó wurde unter dem Namen San Francisco de la Selva de Copiapó förmlich gegründet.",
+				"Der Silberfund bei Chañarcillo im Jahr 1832 trug zum Wachstum Copiapós im 19. Jahrhundert bei.",
+				"2010 wurden dreiunddreißig Bergleute lebend gerettet, die neunundsechzig Tage in der Mine San José nahe Copiapó eingeschlossen gewesen waren."
+			]
+		}
+	},
+	"la-serena": {
+		"kind": "city",
+		"population": 154521,
+		"populationRank": 16,
+		"region": "Coquimbo",
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"La Serena was founded in 1544 as Villanueva de la Serena, named after Pedro de Valdivia’s home town in Spain.",
+				"The English buccaneer Bartholomew Sharp sacked and burned La Serena in 1680.",
+				"The Plan Serena urban renewal programme transformed La Serena during the presidency of Gabriel González Videla in 1946–1952."
+			],
+			"it": [
+				"La Serena fu fondata nel 1544 come Villanueva de la Serena, dal nome della città natale spagnola di Pedro de Valdivia.",
+				"Il bucaniere inglese Bartholomew Sharp saccheggiò e incendiò La Serena nel 1680.",
+				"Il programma di rinnovamento urbano Plan Serena trasformò La Serena durante la presidenza di Gabriel González Videla nel 1946–1952."
+			],
+			"de": [
+				"La Serena wurde 1544 als Villanueva de la Serena gegründet, benannt nach Pedro de Valdivias Heimatstadt in Spanien.",
+				"Der englische Freibeuter Bartholomew Sharp plünderte und verbrannte La Serena 1680.",
+				"Das Stadterneuerungsprogramm Plan Serena veränderte La Serena während der Präsidentschaft Gabriel González Videlas von 1946–1952."
+			]
+		}
+	},
+	"coquimbo": {
+		"kind": "city",
+		"population": 161317,
+		"populationRank": 14,
+		"coastal": true,
+		"position": "north",
+		"hooks": {
+			"en": [
+				"Coquimbo’s name is sometimes interpreted as place of calm waters, but its language and exact derivation are disputed.",
+				"Coquimbo’s Mohammed VI cultural centre, incorporating a Moroccan-style mosque, was inaugurated in 2007.",
+				"Coquimbo’s Cruz del Tercer Milenio monument was built to mark the Catholic Jubilee of the year 2000."
+			],
+			"it": [
+				"Il nome Coquimbo è talvolta interpretato come luogo dalle acque tranquille, ma la lingua d’origine e la derivazione esatta sono discusse.",
+				"Il centro culturale Mohammed VI di Coquimbo, che comprende una moschea in stile marocchino, fu inaugurato nel 2007.",
+				"Il monumento Cruz del Tercer Milenio di Coquimbo fu costruito per celebrare il Giubileo cattolico del 2000."
+			],
+			"de": [
+				"Coquimbos Name wird gelegentlich als Ort ruhiger Gewässer gedeutet, doch seine Ursprungssprache und genaue Ableitung sind umstritten.",
+				"Coquimbos Kulturzentrum Mohammed VI. mit einer Moschee im marokkanischen Stil wurde 2007 eingeweiht.",
+				"Das Denkmal Cruz del Tercer Milenio in Coquimbo wurde zum katholischen Jubiläumsjahr 2000 errichtet."
+			]
+		}
+	},
+	"vina-del-mar": {
+		"kind": "city",
+		"population": 503534,
+		"populationRank": 4,
+		"region": "Valparaíso",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Viña del Mar means vineyard of the sea and takes its name from a colonial estate with vineyards.",
+				"The first Viña del Mar Song Festival was held in February 1960.",
+				"Viña del Mar’s Vergara Palace was rebuilt after the earthquake of 1906 to a design by Italian architect Ettore Petri."
+			],
+			"it": [
+				"Viña del Mar significa vigna del mare e prende il nome da una tenuta coloniale con vigneti.",
+				"Il primo Festival della canzone di Viña del Mar si tenne nel febbraio 1960.",
+				"Il palazzo Vergara di Viña del Mar fu ricostruito dopo il terremoto del 1906 su progetto dell’architetto italiano Ettore Petri."
+			],
+			"de": [
+				"Viña del Mar bedeutet Weinberg am Meer und ist nach einem Kolonialgut mit Weinbergen benannt.",
+				"Das erste Liederfestival von Viña del Mar fand im Februar 1960 statt.",
+				"Der Vergara-Palast in Viña del Mar wurde nach dem Erdbeben von 1906 nach einem Entwurf des italienischen Architekten Ettore Petri neu errichtet."
+			]
+		}
+	},
+	"valparaiso": {
+		"kind": "city",
+		"population": 854000,
+		"populationRank": 3,
+		"population1950": 328000,
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"\"Paradise valley\", a name said to come from its founder’s home village in Spain.",
+				"Its hills are climbed by funiculars, the ascensores, the first of them opened in 1883; its old quarter is a UNESCO site.",
+				"Chile’s National Congress has sat here, not in Santiago, since 1990."
+			],
+			"it": [
+				"\"Valle del paradiso\", un nome che si dice venga dal villaggio natale del suo fondatore, in Spagna.",
+				"Le sue colline si salgono con le funicolari, gli ascensores, la prima aperta nel 1883; il suo centro storico è un sito UNESCO.",
+				"Il Congresso nazionale cileno ha sede qui, non a Santiago, dal 1990."
+			],
+			"de": [
+				"„Paradiestal“, ein Name, der vom Heimatdorf ihres Gründers in Spanien stammen soll.",
+				"Ihre Hügel werden von Standseilbahnen erklommen, den ascensores, von denen die erste 1883 eröffnet wurde; ihr Altstadtviertel ist ein UNESCO-Welterbe.",
+				"Chiles Nationalkongress tagt seit 1990 hier und nicht in Santiago."
+			]
+		}
+	},
+	"santiago": {
+		"kind": "city",
+		"population": 5720000,
+		"populationRank": 1,
+		"population1950": 1322000,
+		"region": "Región Metropolitana de Santiago",
+		"capitalOf": "country",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Founded in 1541 by the Spanish conquistador Pedro de Valdivia.",
+				"The Andes rise straight behind it, snow-capped for much of the year.",
+				"Its Gran Torre Santiago was the tallest building in Latin America when it was finished, in 2013."
+			],
+			"it": [
+				"Fondata nel 1541 dal conquistador spagnolo Pedro de Valdivia.",
+				"Le Ande si alzano subito alle sue spalle, innevate per buona parte dell’anno.",
+				"La sua Gran Torre Santiago, quando fu completata nel 2013, era l’edificio più alto dell’America latina."
+			],
+			"de": [
+				"1541 vom spanischen Konquistador Pedro de Valdivia gegründet.",
+				"Die Anden erheben sich unmittelbar hinter ihr, den größten Teil des Jahres schneebedeckt.",
+				"Ihr Gran Torre Santiago war bei seiner Fertigstellung 2013 das höchste Gebäude Lateinamerikas."
+			]
+		}
+	},
+	"san-antonio": {
+		"kind": "city",
+		"population": 104292,
+		"populationRank": 24,
+		"region": "Valparaíso",
+		"coastal": true,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"San Antonio was historically known as San Antonio de las Bodegas, a name linked to colonial warehouses.",
+				"San Antonio’s historic Grúa 82 crane was built in Lyon, France, and brought to Chile in 1911 for port construction.",
+				"President Ramón Barros Luco attended the laying of the first stone of San Antonio’s modern port works in 1912."
+			],
+			"it": [
+				"San Antonio era storicamente conosciuta come San Antonio de las Bodegas, un nome legato ai magazzini coloniali.",
+				"La storica gru Grúa 82 di San Antonio fu costruita a Lione, in Francia, e portata in Cile nel 1911 per i lavori del porto.",
+				"Il presidente Ramón Barros Luco partecipò alla posa della prima pietra dei lavori del porto moderno di San Antonio nel 1912."
+			],
+			"de": [
+				"San Antonio war historisch als San Antonio de las Bodegas bekannt, ein Name mit Bezug auf koloniale Lagerhäuser.",
+				"San Antonios historischer Kran Grúa 82 wurde im französischen Lyon gebaut und 1911 für den Hafenbau nach Chile gebracht.",
+				"Präsident Ramón Barros Luco nahm 1912 an der Grundsteinlegung für den Ausbau des modernen Hafens von San Antonio teil."
+			]
+		}
+	},
+	"san-bernardo": {
+		"kind": "city",
+		"population": 246762,
+		"populationRank": 8,
+		"region": "Región Metropolitana de Santiago",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"San Bernardo was founded in 1821 and named in honour of Bernardo O’Higgins.",
+				"San Bernardo’s Maestranza railway workshop drew hundreds of workers to the city during the early twentieth century.",
+				"San Bernardo’s National Folklore Festival began in 1972."
+			],
+			"it": [
+				"San Bernardo fu fondata nel 1821 e chiamata così in onore di Bernardo O’Higgins.",
+				"L’officina ferroviaria Maestranza di San Bernardo attirò in città centinaia di lavoratori all’inizio del Novecento.",
+				"Il Festival nazionale del folclore di San Bernardo iniziò nel 1972."
+			],
+			"de": [
+				"San Bernardo wurde 1821 gegründet und zu Ehren von Bernardo O’Higgins benannt.",
+				"Die Eisenbahnwerkstatt Maestranza in San Bernardo zog Anfang des 20. Jahrhunderts Hunderte Arbeiter in die Stadt.",
+				"Das Nationale Folklorefestival von San Bernardo begann 1972."
+			]
+		}
+	},
+	"rancagua": {
+		"kind": "city",
+		"population": 233268,
+		"populationRank": 9,
+		"region": "Libertador General Bernardo O'Higgins",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Rancagua was founded in 1743 under the name Villa Santa Cruz de Triana.",
+				"In the battle of Rancagua in October 1814, Spanish royalists defeated the patriot forces led by Bernardo O’Higgins.",
+				"Rancagua’s regional museum occupies the eighteenth-century Casa del Ochavo and Casa del Pilar de Esquina, surviving buildings from the colonial town."
+			],
+			"it": [
+				"Rancagua fu fondata nel 1743 con il nome Villa Santa Cruz de Triana.",
+				"Nella battaglia di Rancagua dell’ottobre 1814, i realisti spagnoli sconfissero le forze patriottiche guidate da Bernardo O’Higgins.",
+				"Il museo regionale di Rancagua occupa le settecentesche Casa del Ochavo e Casa del Pilar de Esquina, edifici superstiti della città coloniale."
+			],
+			"de": [
+				"Rancagua wurde 1743 unter dem Namen Villa Santa Cruz de Triana gegründet.",
+				"In der Schlacht von Rancagua im Oktober 1814 besiegten spanische Royalisten die von Bernardo O’Higgins geführten Patrioten.",
+				"Das Regionalmuseum von Rancagua befindet sich in der Casa del Ochavo und der Casa del Pilar de Esquina aus dem 18. Jahrhundert, erhaltenen Gebäuden der Kolonialstadt."
+			]
+		}
+	},
+	"curico": {
+		"kind": "city",
+		"population": 113711,
+		"populationRank": 23,
+		"region": "Maule",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Curicó’s name is usually interpreted as black water in Mapudungun.",
+				"Curicó was founded in 1743 as San José de Buena Vista and later moved to its present site.",
+				"Curicó’s San Francisco Church lost its tower and part of its central nave in the earthquake of 2010."
+			],
+			"it": [
+				"Il nome Curicó è solitamente interpretato come acqua nera in mapudungun.",
+				"Curicó fu fondata nel 1743 come San José de Buena Vista e in seguito trasferita nel sito attuale.",
+				"La chiesa di San Francisco di Curicó perse la torre e parte della navata centrale nel terremoto del 2010."
+			],
+			"de": [
+				"Curicós Name wird gewöhnlich als schwarzes Wasser auf Mapudungun gedeutet.",
+				"Curicó wurde 1743 als San José de Buena Vista gegründet und später an seinen heutigen Standort verlegt.",
+				"Die San-Francisco-Kirche in Curicó verlor beim Erdbeben von 2010 ihren Turm und einen Teil des Mittelschiffs."
+			]
+		}
+	},
+	"talca": {
+		"kind": "city",
+		"population": 197479,
+		"populationRank": 11,
+		"region": "Maule",
+		"coastal": false,
+		"position": "centre",
+		"hooks": {
+			"en": [
+				"Talca was refounded in 1742 with the title Villa San Agustín de Talca.",
+				"Bernardo O’Higgins approved Chile’s declaration of independence in Talca in February 1818.",
+				"Talca’s O’Higginiano and Fine Arts Museum opened in a colonial house in 1964, after being established by law in 1945."
+			],
+			"it": [
+				"Talca fu rifondata nel 1742 con il titolo Villa San Agustín de Talca.",
+				"Bernardo O’Higgins approvò la dichiarazione d’indipendenza del Cile a Talca nel febbraio 1818.",
+				"Il Museo O’Higginiano e di belle arti di Talca aprì in una casa coloniale nel 1964, dopo essere stato istituito per legge nel 1945."
+			],
+			"de": [
+				"Talca wurde 1742 unter dem Titel Villa San Agustín de Talca neu gegründet.",
+				"Bernardo O’Higgins billigte Chiles Unabhängigkeitserklärung im Februar 1818 in Talca.",
+				"Talcas O’Higginiano- und Kunstmuseum wurde nach seiner gesetzlichen Gründung von 1945 im Jahr 1964 in einem Kolonialhaus eröffnet."
+			]
+		}
+	},
+	"chillan": {
+		"kind": "city",
+		"population": 150396,
+		"populationRank": 18,
+		"region": "Ñuble",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Chillán’s original settlement was founded in 1580 as San Bartolomé de Gamboa; the city moved to its present site in 1835.",
+				"The pianist Claudio Arrau was born in Chillán in 1903.",
+				"After the earthquake of 1939, Mexico donated a school to Chillán, where David Alfaro Siqueiros and Xavier Guerrero painted murals."
+			],
+			"it": [
+				"L’insediamento originario di Chillán fu fondato nel 1580 come San Bartolomé de Gamboa; la città si trasferì nel sito attuale nel 1835.",
+				"Il pianista Claudio Arrau nacque a Chillán nel 1903.",
+				"Dopo il terremoto del 1939, il Messico donò una scuola a Chillán, dove David Alfaro Siqueiros e Xavier Guerrero dipinsero murales."
+			],
+			"de": [
+				"Die ursprüngliche Siedlung Chillán wurde 1580 als San Bartolomé de Gamboa gegründet; die Stadt zog 1835 an ihren heutigen Standort.",
+				"Der Pianist Claudio Arrau wurde 1903 in Chillán geboren.",
+				"Nach dem Erdbeben von 1939 schenkte Mexiko Chillán eine Schule, in der David Alfaro Siqueiros und Xavier Guerrero Wandbilder schufen."
+			]
+		}
+	},
+	"talcahuano": {
+		"kind": "city",
+		"population": 288074,
+		"populationRank": 6,
+		"region": "Bío-Bío",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Talcahuano’s Mapudungun name is commonly rendered as thundering sky.",
+				"The Huáscar, an ironclad captured from Peru in 1879, is preserved as a museum ship at Talcahuano.",
+				"Talcahuano’s naval dry dock No. 1 was inaugurated in 1896 after construction began in 1888."
+			],
+			"it": [
+				"Il nome mapudungun di Talcahuano è comunemente tradotto come cielo tuonante.",
+				"La Huáscar, una corazzata catturata al Perù nel 1879, è conservata come nave museo a Talcahuano.",
+				"Il bacino di carenaggio navale n. 1 di Talcahuano fu inaugurato nel 1896, dopo l’inizio dei lavori nel 1888."
+			],
+			"de": [
+				"Talcahuanos Name aus dem Mapudungun wird gewöhnlich als donnernder Himmel wiedergegeben.",
+				"Die Huáscar, ein 1879 von Peru erbeutetes Panzerschiff, wird in Talcahuano als Museumsschiff bewahrt.",
+				"Das Marinetrockendock Nr. 1 in Talcahuano wurde 1896 eingeweiht, nachdem der Bau 1888 begonnen hatte."
+			]
+		}
+	},
+	"concepcion": {
+		"kind": "city",
+		"population": 889725,
+		"populationRank": 2,
+		"region": "Bío-Bío",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Concepción was founded at Penco in 1550 as Concepción del Nuevo Extremo, before the settlement was later moved inland.",
+				"Chile’s declaration of independence bears the place and date Concepción, 1 January 1818.",
+				"The University of Concepción’s mural Presencia de América Latina, directed by Mexican artist Jorge González Camarena, was inaugurated in 1965."
+			],
+			"it": [
+				"Concepción fu fondata a Penco nel 1550 come Concepción del Nuevo Extremo, prima che l’insediamento fosse trasferito nell’entroterra.",
+				"La dichiarazione d’indipendenza del Cile reca il luogo e la data Concepción, 1º gennaio 1818.",
+				"Il murale Presencia de América Latina dell’Università di Concepción, diretto dall’artista messicano Jorge González Camarena, fu inaugurato nel 1965."
+			],
+			"de": [
+				"Concepción wurde 1550 in Penco als Concepción del Nuevo Extremo gegründet, bevor die Siedlung später ins Landesinnere verlegt wurde.",
+				"Chiles Unabhängigkeitserklärung trägt die Orts- und Datumsangabe Concepción, 1. Januar 1818.",
+				"Das unter Leitung des mexikanischen Künstlers Jorge González Camarena entstandene Wandbild Presencia de América Latina an der Universität Concepción wurde 1965 eingeweiht."
+			]
+		}
+	},
+	"los-angeles": {
+		"kind": "city",
+		"population": 145239,
+		"populationRank": 19,
+		"region": "Bío-Bío",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Los Ángeles was established in 1739 as the Villa de Los Ángeles.",
+				"Los Ángeles’s Artequin museum opened in 2016 with reproductions of paintings and sculptures for art education.",
+				"The Lepün Kuifi Kimün exhibition in central Los Ángeles opened in 2024 to display Mapuche silverwork from the Raúl Morris collection."
+			],
+			"it": [
+				"Los Ángeles fu istituita nel 1739 come Villa de Los Ángeles.",
+				"Il museo Artequin di Los Ángeles aprì nel 2016 con riproduzioni di dipinti e sculture destinate all’educazione artistica.",
+				"L’esposizione Lepün Kuifi Kimün nel centro di Los Ángeles aprì nel 2024 per presentare l’argenteria mapuche della collezione Raúl Morris."
+			],
+			"de": [
+				"Los Ángeles wurde 1739 als Villa de Los Ángeles gegründet.",
+				"Das Artequin-Museum in Los Ángeles wurde 2016 mit Reproduktionen von Gemälden und Skulpturen zur Kunstvermittlung eröffnet.",
+				"Die Ausstellung Lepün Kuifi Kimün im Zentrum von Los Ángeles wurde 2024 eröffnet und zeigt Mapuche-Silberarbeiten aus der Sammlung Raúl Morris."
+			]
+		}
+	},
+	"temuco": {
+		"kind": "city",
+		"population": 265901,
+		"populationRank": 7,
+		"region": "La Araucanía",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"The name is Mapuche, usually read as \"water of the temu tree\".",
+				"It was founded in 1881 as a fort, during Chile’s conquest of the Mapuche lands.",
+				"Pablo Neruda grew up here, and published his first poems here as a boy."
+			],
+			"it": [
+				"Il nome è mapuche, interpretato di solito come \"acqua dell’albero temu\".",
+				"Fu fondata nel 1881 come forte, durante la conquista cilena delle terre mapuche.",
+				"Qui crebbe Pablo Neruda, che da ragazzo vi pubblicò le sue prime poesie."
+			],
+			"de": [
+				"Der Name ist Mapuche und wird meist als „Wasser des Temu-Baumes“ gedeutet.",
+				"Sie wurde 1881 als Fort gegründet, während der chilenischen Eroberung der Mapuche-Gebiete.",
+				"Pablo Neruda wuchs hier auf und veröffentlichte in der Stadt schon als Junge seine ersten Gedichte."
+			]
+		}
+	},
+	"valdivia": {
+		"kind": "city",
+		"population": 159599,
+		"populationRank": 15,
+		"region": "Los Ríos",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Named for the conquistador Pedro de Valdivia, who founded it in 1552.",
+				"The earthquake of 22 May 1960, of magnitude 9.5, the strongest ever recorded, struck here.",
+				"German settlers who came from the 1840s brought breweries and trades that still mark the town."
+			],
+			"it": [
+				"Prende il nome dal conquistador Pedro de Valdivia, che la fondò nel 1552.",
+				"Il terremoto del 22 maggio 1960, di magnitudo 9,5, il più forte mai registrato, colpì qui.",
+				"I coloni tedeschi arrivati dagli anni Quaranta dell’Ottocento portarono birrifici e mestieri che segnano ancora la città."
+			],
+			"de": [
+				"Nach dem Konquistador Pedro de Valdivia benannt, der sie 1552 gründete.",
+				"Das Erdbeben vom 22. Mai 1960 der Stärke 9,5, das stärkste je aufgezeichnete, traf diese Stadt.",
+				"Deutsche Siedler, die ab den 1840er-Jahren kamen, brachten Brauereien und Gewerbe mit, die die Stadt noch heute prägen."
+			]
+		}
+	},
+	"osorno": {
+		"kind": "city",
+		"population": 154131,
+		"populationRank": 17,
+		"region": "Los Lagos",
+		"coastal": false,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Osorno was founded in 1558 as San Mateo de Osorno, honouring the Spanish Count of Osorno.",
+				"German immigrant families were established in Osorno by 1851, becoming part of the town’s commercial and industrial development.",
+				"Spanish authorities completed Fuerte Reina Luisa in Osorno in 1794 to secure the town’s resettlement."
+			],
+			"it": [
+				"Osorno fu fondata nel 1558 come San Mateo de Osorno, in onore del conte spagnolo di Osorno.",
+				"Famiglie di immigrati tedeschi erano insediate a Osorno già nel 1851 e contribuirono allo sviluppo commerciale e industriale della città.",
+				"Le autorità spagnole completarono il Fuerte Reina Luisa a Osorno nel 1794 per proteggere il ripopolamento della città."
+			],
+			"de": [
+				"Osorno wurde 1558 als San Mateo de Osorno gegründet, zu Ehren des spanischen Grafen von Osorno.",
+				"Deutsche Einwandererfamilien lebten bereits 1851 in Osorno und wurden Teil der wirtschaftlichen und industriellen Entwicklung der Stadt.",
+				"Die spanischen Behörden vollendeten 1794 das Fuerte Reina Luisa in Osorno, um die Wiederbesiedlung der Stadt zu sichern."
+			]
+		}
+	},
+	"puerto-montt": {
+		"kind": "city",
+		"population": 174629,
+		"populationRank": 13,
+		"region": "Los Lagos",
+		"coastal": true,
+		"position": "west",
+		"hooks": {
+			"en": [
+				"Puerto Montt was named after President Manuel Montt when Vicente Pérez Rosales founded the town in 1853.",
+				"The Carretera Austral begins at Puerto Montt and continues south to Villa O’Higgins.",
+				"Painter Arturo Pacheco Altamirano depicted the busy commercial life of Puerto Montt’s Angelmó harbour district."
+			],
+			"it": [
+				"Puerto Montt prese il nome dal presidente Manuel Montt quando Vicente Pérez Rosales fondò la città nel 1853.",
+				"La Carretera Austral inizia a Puerto Montt e prosegue verso sud fino a Villa O’Higgins.",
+				"Il pittore Arturo Pacheco Altamirano raffigurò l’intensa vita commerciale del quartiere portuale Angelmó di Puerto Montt."
+			],
+			"de": [
+				"Puerto Montt wurde nach Präsident Manuel Montt benannt, als Vicente Pérez Rosales die Stadt 1853 gründete.",
+				"Die Carretera Austral beginnt in Puerto Montt und führt südwärts nach Villa O’Higgins.",
+				"Der Maler Arturo Pacheco Altamirano stellte das geschäftige Handelsleben im Hafenviertel Angelmó von Puerto Montt dar."
+			]
+		}
+	},
+	"punta-arenas": {
+		"kind": "city",
+		"population": 117430,
+		"populationRank": 22,
+		"region": "Magallanes y Antártica Chilena",
+		"coastal": true,
+		"position": "south",
+		"hooks": {
+			"en": [
+				"\"Sandy point\", a Spanish rendering of the name English sailors gave the place.",
+				"Before the Panama Canal opened in 1914, it was a great port for ships sailing the Strait of Magellan.",
+				"It is one of the southernmost cities in the world."
+			],
+			"it": [
+				"\"Punta sabbiosa\", la resa spagnola del nome che i navigatori inglesi diedero al luogo.",
+				"Prima dell’apertura del canale di Panama nel 1914, era un grande porto per le navi che attraversavano lo stretto di Magellano.",
+				"È una delle città più meridionali del mondo."
+			],
+			"de": [
+				"„Sandspitze“, eine spanische Wiedergabe des Namens, den englische Seeleute dem Ort gaben.",
+				"Vor der Eröffnung des Panamakanals 1914 war sie ein großer Hafen für Schiffe, die durch die Magellanstraße fuhren.",
+				"Sie ist eine der südlichsten Städte der Welt."
+			]
+		}
+	}
+}
