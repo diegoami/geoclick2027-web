@@ -25,6 +25,18 @@
 			}))
 			.filter((group) => group.maps.length);
 	});
+	const sections = $derived([
+		{
+			id: 'continents',
+			title: tForLanguage('picker.continents', data.language),
+			groups: groups.filter((group) => group.continent)
+		},
+		{
+			id: 'countries',
+			title: tForLanguage('mapType.countries', data.language),
+			groups: groups.filter((group) => !group.continent)
+		}
+	]);
 </script>
 
 <PublicHead {data} />
@@ -45,18 +57,11 @@
 			{/each}
 		</nav>
 	</header>
-	<nav class="continents" aria-label={tForLanguage('picker.continents', data.language)}>
-		{#if data.continent}
-			<a href={publicHref(cataloguePath(data.language))} data-catalogue-home>{copy.catalogue}</a>
-		{/if}
-		{#each data.continents as { id, label, path } (id)}
-			<a
-				href={publicHref(path)}
-				data-continent-link={id}
-				aria-current={id === data.continent ? 'page' : undefined}>{label}</a
-			>
-		{/each}
-	</nav>
+	{#if data.continent}
+		<a class="catalogue-home" href={publicHref(cataloguePath(data.language))} data-catalogue-home>
+			{copy.catalogue}
+		</a>
+	{/if}
 	<label class="search">
 		<span>{copy.findMap}</span>
 		<input type="search" bind:value={search} />
@@ -66,22 +71,38 @@
 		{tForLanguage('nav.detailedMaps', data.language)}
 	</label>
 	{#if groups.length === 0}<p class="empty" role="status">{copy.noResults}</p>{/if}
-	<div class="groups">
-		{#each groups as group (group.name)}
-			<section class="group">
-				<h2>{group.name}</h2>
-				<ul>
-					{#each group.maps as map (map.id)}
-						<li>
-							<a class="map-link" data-map-link={map.id} href={publicHref(map.path)}>
-								<span>{map.label}</span>
-							</a>
-						</li>
+	{#each sections as section (section.id)}
+		{#if section.groups.length}
+			<section data-catalogue-section={section.id} aria-labelledby={section.id + '-heading'}>
+				<h2 id={section.id + '-heading'}>{section.title}</h2>
+				<div class="groups">
+					{#each section.groups as group (group.name)}
+						<article class="group">
+							{#if group.continent && !data.continent}
+								<h3>
+									<a
+										href={publicHref(group.continent.path)}
+										data-continent-link={group.continent.id}>{group.name}</a
+									>
+								</h3>
+							{:else if !group.continent}
+								<h3>{group.name}</h3>
+							{/if}
+							<ul>
+								{#each group.maps as map (map.id)}
+									<li>
+										<a class="map-link" data-map-link={map.id} href={publicHref(map.path)}>
+											<span>{map.label}</span>
+										</a>
+									</li>
+								{/each}
+							</ul>
+						</article>
 					{/each}
-				</ul>
+				</div>
 			</section>
-		{/each}
-	</div>
+		{/if}
+	{/each}
 </main>
 
 <style>
@@ -109,7 +130,8 @@
 	}
 
 	h1,
-	h2 {
+	h2,
+	h3 {
 		font-family: var(--public-display, Georgia, 'Times New Roman', serif);
 		font-weight: 500;
 		overflow-wrap: anywhere;
@@ -153,28 +175,17 @@
 		outline-offset: 2px;
 	}
 
-	.continents {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.4rem;
-		margin-block-end: 1.15rem;
-	}
-
-	.continents a {
+	.catalogue-home {
 		display: inline-flex;
 		align-items: center;
 		min-block-size: 2.75rem;
-		padding: 0 0.75rem;
-		border: 1px solid var(--public-rule);
-		border-radius: 0.45rem;
-		background: var(--public-surface);
-		color: var(--public-ink);
-		text-underline-offset: 0.18em;
+		margin-block-end: 0.5rem;
 	}
 
-	.continents a[aria-current='page'] {
-		background: var(--public-band);
-		color: var(--public-band-ink);
+	.catalogue-home,
+	.group h3 a {
+		color: inherit;
+		text-underline-offset: 0.18em;
 	}
 
 	.search {
@@ -219,11 +230,19 @@
 		color: var(--public-muted, #4a5650);
 	}
 
+	section {
+		margin-block-start: 1.5rem;
+	}
+
+	section h2 {
+		margin: 0 0 0.75rem;
+		font-size: 2rem;
+	}
+
 	.groups {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
 		gap: 1rem;
-		margin-block-start: 1.25rem;
 	}
 
 	.group {
@@ -234,7 +253,7 @@
 		background: var(--public-surface, #fff);
 	}
 
-	.group h2 {
+	.group h3 {
 		margin: 0;
 		padding-block-end: 0.4rem;
 		border-block-end: 1px solid var(--public-rule, #c9d3cc);
@@ -242,9 +261,13 @@
 	}
 
 	.group ul {
-		margin: 0.5rem 0 0;
+		margin: 0;
 		padding: 0;
 		list-style: none;
+	}
+
+	.group h3 + ul {
+		margin-block-start: 0.5rem;
 	}
 
 	.group li + li {

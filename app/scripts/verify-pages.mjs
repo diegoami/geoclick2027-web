@@ -42,12 +42,30 @@ try {
 	});
 	assert.equal((await page.goto(site.href)).status(), 200);
 	assert.equal(await page.locator('[data-map-link]').count(), 289);
-	const continents = page.locator('a[data-continent-link]');
+	const sections = page.locator('[data-catalogue-section]');
+	const checkSections = async () => {
+		await sections.first().locator('[data-map-link="asia-capitals"]').waitFor();
+		await sections.last().locator('[data-map-link="japan-regions"]').waitFor();
+		assert.deepEqual(
+			await sections.evaluateAll((items) => items.map((item) => item.dataset.catalogueSection)),
+			['continents', 'countries']
+		);
+	};
+	await checkSections();
+	const continents = sections.first().locator('a[data-continent-link]');
 	assert.equal(await continents.count(), 6);
-	await continents.filter({ hasText: 'Asia' }).click();
+	await sections.first().getByRole('link', { name: 'Asia', exact: true }).click();
 	await page.waitForURL(url('asia/'));
-	assert.equal(await page.locator('h1').innerText(), 'Asia');
+	await page.getByRole('heading', { name: 'Asia', exact: true, level: 1 }).waitFor();
+	await checkSections();
 	assert.equal(await page.locator('[data-map-link="italy-regions"]').count(), 0);
+	assert.equal(await page.locator('a[data-continent-link]').count(), 0);
+	const search = page.getByRole('searchbox');
+	await search.fill('Japan');
+	await page.getByRole('region', { name: 'Continents' }).waitFor({ state: 'hidden' });
+	await sections.last().locator('[data-map-link="japan-regions"]').waitFor();
+	await search.clear();
+	await checkSections();
 	await page.locator('.languages [data-language="pl"]').click();
 	await page.waitForURL(url('pl/azja/'));
 	await page.goBack();
@@ -118,7 +136,7 @@ try {
 		cardKey
 	);
 	console.log(
-		'Seven no-JS localized pages, 289 map links, six continent catalogues, Overview-first navigation, mobile and desktop answers, localized navigation, refresh/persistence, Tour history, river map and PMTiles ranges passed under ' +
+		'Seven no-JS localized pages, 289 map links, separate continent and country sections, six continent links, Overview-first navigation, mobile and desktop answers, localized navigation, refresh/persistence, Tour history, river map and PMTiles ranges passed under ' +
 			site.pathname
 	);
 } finally {
