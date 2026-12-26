@@ -27,6 +27,7 @@
 	// That also removed FT-42's reason to exist: the small-screen rotation
 	// was built to alternate two full lines, and these two are short enough
 	// to show at once. `cardLines.ts` went with it.
+	import { getActivityHost } from './activityHost';
 	import { factClauses, type Fact } from './facts';
 	import { t } from './i18n.svelte';
 
@@ -70,6 +71,11 @@
 	// One or two short clauses since FT-45 - a region's biggest city, or a
 	// town's region and rank - never the old paragraph.
 	const context = $derived(factClauses(fact).join(' '));
+	const showFact = getActivityHost()?.showFact;
+	$effect(() => {
+		const lines = [...new Set([origin, extra, context].filter((line): line is string => !!line))];
+		if (lines.length) return showFact?.({ name, lines, dismiss: onclose });
+	});
 	let factBody = $state<HTMLElement>();
 	let scrollable = $state(false);
 	$effect(() => {
@@ -94,7 +100,7 @@
 	});
 </script>
 
-{#if origin || extra || context}
+{#if !showFact && (origin || extra || context)}
 	<div class="fact-card" data-map-overlay="bottom" data-testid="fact-card" style="bottom: {bottom}">
 		<!-- svelte-ignore a11y_no_noninteractive_tabindex (Overflowing prose needs keyboard scrolling.) -->
 		<div

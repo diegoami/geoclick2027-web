@@ -2,7 +2,7 @@ import type { Language } from '$lib/i18n/languages';
 
 export type MapFamily = 'capitals' | 'countries' | 'points' | 'areas' | 'rivers';
 
-interface PublicCopy {
+export interface PublicCopy {
 	referenceTitle: string;
 	catalogue: string;
 	catalogueTitle: string;
@@ -11,6 +11,13 @@ interface PublicCopy {
 	related: string;
 	places: string;
 	facts: string;
+	mapView: string;
+	enlargeMap: string;
+	restoreMap: string;
+	moveFacts: string;
+	dockFacts: string;
+	smallerFacts: string;
+	largerFacts: string;
 	findMap: string;
 	noResults: string;
 	loading: string;
@@ -31,6 +38,13 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		related: 'Related maps',
 		places: 'Places on the map',
 		facts: 'Did you know?',
+		mapView: 'Map view',
+		enlargeMap: 'Enlarge map',
+		restoreMap: 'Restore map',
+		moveFacts: 'Move the facts panel. Drag or use the arrow keys.',
+		dockFacts: 'Dock facts below the map',
+		smallerFacts: 'Smaller fact text',
+		largerFacts: 'Larger fact text',
 		findMap: 'Find a map',
 		noResults: 'No maps match your search.',
 		loading: 'Loading the map…',
@@ -56,6 +70,13 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		related: 'Ähnliche Karten',
 		places: 'Orte auf der Karte',
 		facts: 'Schon gewusst?',
+		mapView: 'Kartenansicht',
+		enlargeMap: 'Karte vergrößern',
+		restoreMap: 'Karte verkleinern',
+		moveFacts: 'Infokasten verschieben. Ziehen oder Pfeiltasten verwenden.',
+		dockFacts: 'Infokasten unter der Karte andocken',
+		smallerFacts: 'Kleinere Schrift für Fakten',
+		largerFacts: 'Größere Schrift für Fakten',
 		findMap: 'Karte suchen',
 		noResults: 'Deine Suche hat keine Karten gefunden.',
 		loading: 'Karte wird geladen …',
@@ -81,6 +102,13 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		related: 'Mappe correlate',
 		places: 'Luoghi sulla mappa',
 		facts: 'Lo sapevi?',
+		mapView: 'Vista della mappa',
+		enlargeMap: 'Ingrandisci la mappa',
+		restoreMap: 'Ripristina la mappa',
+		moveFacts: 'Sposta il riquadro delle curiosità. Trascinalo o usa le frecce.',
+		dockFacts: 'Aggancia le curiosità sotto la mappa',
+		smallerFacts: 'Testo delle curiosità più piccolo',
+		largerFacts: 'Testo delle curiosità più grande',
 		findMap: 'Cerca una mappa',
 		noResults: 'Nessuna mappa corrisponde alla ricerca.',
 		loading: 'Caricamento della mappa…',
@@ -106,6 +134,13 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		related: 'Mapas relacionados',
 		places: 'Lugares del mapa',
 		facts: '¿Sabías que…?',
+		mapView: 'Vista del mapa',
+		enlargeMap: 'Ampliar el mapa',
+		restoreMap: 'Restaurar el mapa',
+		moveFacts: 'Mueve el panel de datos. Arrástralo o usa las flechas.',
+		dockFacts: 'Acoplar los datos debajo del mapa',
+		smallerFacts: 'Reducir el texto de los datos',
+		largerFacts: 'Aumentar el texto de los datos',
 		findMap: 'Buscar un mapa',
 		noResults: 'No hay mapas que coincidan con tu búsqueda.',
 		loading: 'Cargando el mapa…',
@@ -131,6 +166,13 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		related: 'Cartes associées',
 		places: 'Lieux sur la carte',
 		facts: 'Le saviez-vous ?',
+		mapView: 'Vue de la carte',
+		enlargeMap: 'Agrandir la carte',
+		restoreMap: 'Rétablir la taille de la carte',
+		moveFacts: 'Déplacez le panneau des anecdotes. Faites-le glisser ou utilisez les flèches.',
+		dockFacts: 'Ancrer les anecdotes sous la carte',
+		smallerFacts: 'Réduire le texte des anecdotes',
+		largerFacts: 'Agrandir le texte des anecdotes',
 		findMap: 'Chercher une carte',
 		noResults: 'Aucune carte ne correspond à votre recherche.',
 		loading: 'Chargement de la carte…',
@@ -156,6 +198,13 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		related: 'Mapas relacionados',
 		places: 'Lugares no mapa',
 		facts: 'Você sabia?',
+		mapView: 'Visualização do mapa',
+		enlargeMap: 'Ampliar o mapa',
+		restoreMap: 'Restaurar o mapa',
+		moveFacts: 'Mova o painel de curiosidades. Arraste ou use as setas.',
+		dockFacts: 'Encaixar as curiosidades abaixo do mapa',
+		smallerFacts: 'Diminuir o texto das curiosidades',
+		largerFacts: 'Aumentar o texto das curiosidades',
 		findMap: 'Buscar um mapa',
 		noResults: 'Nenhum mapa corresponde à sua busca.',
 		loading: 'Carregando o mapa…',
@@ -181,6 +230,13 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		related: 'Powiązane mapy',
 		places: 'Miejsca na mapie',
 		facts: 'Czy wiesz, że…?',
+		mapView: 'Widok mapy',
+		enlargeMap: 'Powiększ mapę',
+		restoreMap: 'Przywróć rozmiar mapy',
+		moveFacts: 'Przesuń panel ciekawostek. Przeciągnij go lub użyj strzałek.',
+		dockFacts: 'Zadokuj ciekawostki pod mapą',
+		smallerFacts: 'Zmniejsz tekst ciekawostek',
+		largerFacts: 'Powiększ tekst ciekawostek',
 		findMap: 'Szukaj mapy',
 		noResults: 'Nie znaleziono map pasujących do wyszukiwania.',
 		loading: 'Wczytywanie mapy…',

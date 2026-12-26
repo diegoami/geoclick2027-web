@@ -11,6 +11,50 @@ const routes = [
 	['pt-BR', 'pt/asia/capitais/'],
 	['pl', 'pl/azja/stolice/']
 ];
+async function checkFactsWorkspace(page) {
+	const canvas = page.locator('[data-activity="overview"] canvas').first();
+	await canvas.waitFor();
+	const surface = await canvas.elementHandle();
+	await page.getByRole('button', { name: 'Enlarge map', exact: true }).click();
+	await page.locator('dialog:modal').waitFor();
+	assert.equal(await surface.evaluate((element) => element.isConnected), true);
+	const place = page
+		.locator('[data-activity="overview"] .maplibregl-popup-content')
+		.filter({ hasText: /^Astana$/u });
+	await place.waitFor();
+	const label = await place.boundingBox();
+	assert.ok(label);
+	await page.mouse.click(label.x + label.width / 2, label.y + label.height / 2);
+	const panel = page.getByTestId('public-fact-panel');
+	await panel.waitFor();
+	assert.equal(await page.locator('[data-activity] [data-testid="fact-card"]').count(), 0);
+	const mapBounds = await canvas.boundingBox();
+	const docked = await panel.boundingBox();
+	assert.ok(docked.y >= mapBounds.y + mapBounds.height - 1);
+	const fontSize = () =>
+		panel.locator('.prose').evaluate((node) => parseFloat(getComputedStyle(node).fontSize));
+	const originalSize = await fontSize();
+	await panel.getByRole('button', { name: 'Larger fact text' }).click();
+	assert.ok((await fontSize()) > originalSize);
+	await panel.getByRole('button', { name: 'Smaller fact text' }).click();
+	assert.equal(await fontSize(), originalSize);
+
+	const handle = panel.getByRole('button', { name: /Move the facts panel/u });
+	const grip = await handle.boundingBox();
+	await page.mouse.move(grip.x + grip.width / 2, grip.y + grip.height / 2);
+	await page.mouse.down();
+	await page.mouse.move(grip.x + 85, grip.y - 100, { steps: 6 });
+	await page.mouse.up();
+	await page.locator('[data-testid="public-fact-panel"].floating').waitFor();
+	assert.ok((await panel.boundingBox()).y < docked.y);
+	await panel.getByRole('button', { name: 'Dock facts below the map' }).click();
+	await page.locator('[data-testid="public-fact-panel"].floating').waitFor({ state: 'hidden' });
+	await page.keyboard.press('Escape');
+	await page.getByRole('button', { name: 'Enlarge map', exact: true }).waitFor();
+	assert.equal(await page.locator('dialog:modal').count(), 0);
+	assert.equal(await surface.evaluate((element) => element.isConnected), true);
+}
+
 const browser = await chromium.launch({
 	args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader']
 });
@@ -25,6 +69,26 @@ try {
 		const canonical = await crawl.locator('link[rel=canonical]').getAttribute('href');
 		assert.ok(canonical.endsWith(site.pathname + path), canonical);
 	}
+	await crawl.goto(url(routes[0][1]));
+	const astana = crawl.locator('[data-target-id="astana"] details');
+	await astana.locator('summary').click();
+	await astana.locator('p').first().waitFor();
+	await crawl.locator('header').getByRole('link', { name: 'About', exact: true }).click();
+	await crawl.waitForURL(url('about/'));
+	assert.match(await crawl.locator('h1').innerText(), /About.*Geoclick/);
+	assert.match(await crawl.locator('main').innerText(), /Diego Amicabile/);
+	const projectLinks = crawl.locator('[data-project-links]');
+	for (const href of [
+		'https://github.com/diegoami/Geoclick2027',
+		'https://github.com/diegoami/Geoclick2027/releases/latest',
+		'https://github.com/diegoami/geoclick2027-web'
+	])
+		assert.equal(await projectLinks.locator(`[href="${href}"]`).count(), 1);
+
+	assert.equal((await crawl.goto(url('germany/states/'))).status(), 200);
+	const bavaria = crawl.locator('[data-target-id="bayern"] details');
+	await bavaria.locator('summary').click();
+	assert.match(await bavaria.locator('p').first().innerText(), /Baiuvarii/u);
 	await noJs.close();
 	const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
 	const misplaced = [];
@@ -83,6 +147,7 @@ try {
 			.evaluateAll((links) => links.map((link) => link.dataset.mode)),
 		['overview', 'learn', 'quiz', 'tour']
 	);
+	await checkFactsWorkspace(page);
 	await page.locator('[data-mode="quiz"]').click();
 	await page.waitForURL(url(routes[0][1] + '?mode=quiz'));
 	await page.locator('.ask-marker').waitFor();
@@ -118,6 +183,10 @@ try {
 	await mobile.goto(url(routes[0][1]));
 	await mobile.locator('[data-activity="overview"] canvas').first().waitFor();
 	assert.equal(await mobile.getByTestId('choice').count(), 0);
+	await mobile.getByRole('button', { name: 'Enlarge map', exact: true }).tap();
+	await mobile.locator('dialog:modal').waitFor();
+	await mobile.getByRole('button', { name: 'Restore map', exact: true }).tap();
+	assert.equal(await mobile.locator('dialog:modal').count(), 0);
 	await mobile.locator('[data-mode="quiz"]').tap();
 	const options = mobile.getByTestId('choice');
 	await options.first().waitFor();
@@ -136,7 +205,7 @@ try {
 		cardKey
 	);
 	console.log(
-		'Seven no-JS localized pages, 289 map links, separate continent and country sections, six continent links, Overview-first navigation, mobile and desktop answers, localized navigation, refresh/persistence, Tour history, river map and PMTiles ranges passed under ' +
+		'Seven no-JS localized pages, 289 map links, continent catalogues, About and download links, place disclosures, enlarged map, draggable facts and text size, Overview-first navigation, mobile and desktop answers, localized navigation, refresh/persistence, Tour history, river map and PMTiles ranges passed under ' +
 			site.pathname
 	);
 } finally {

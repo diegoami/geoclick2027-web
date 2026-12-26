@@ -29,6 +29,10 @@ export interface CataloguePageData extends CommonPageData {
 	groups: { name: string; continent?: { id: string; path: string }; maps: PublicMapLink[] }[];
 }
 
+export interface AboutPageData extends CommonPageData {
+	kind: 'about';
+}
+
 export interface MapPageData extends CommonPageData {
 	kind: 'map';
 	id: string;
@@ -36,8 +40,8 @@ export interface MapPageData extends CommonPageData {
 	heading: string;
 	geography: string;
 	targets: { id: string; name: string; country?: string }[];
-	facts: { id: string; name: string; text: string }[];
+	facts: { id: string; lines: string[] }[];
 	related: PublicMapLink[];
 }
 
-export type PublicPageData = CataloguePageData | MapPageData;
+export type PublicPageData = AboutPageData | CataloguePageData | MapPageData;

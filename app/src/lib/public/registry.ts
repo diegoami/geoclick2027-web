@@ -20,6 +20,10 @@ export function cataloguePath(language: Language): string {
 	return language === 'en' ? '/' : '/' + language;
 }
 
+export function aboutPath(language: Language): string {
+	return language === 'en' ? '/about' : '/' + language + '/about';
+}
+
 type CatalogueMap = (typeof mapGroups)[number]['maps'][number];
 
 export interface PublicRoute {
@@ -66,7 +70,7 @@ for (const language of SUPPORTED_LANGUAGES) {
 		const group = validSlug(localizedGeography[country]?.[language], country + ' ' + language);
 		if (
 			seenGroups.has(group) ||
-			['map', 'maps', 'styles', 'rivers', 'geoclick2027'].includes(group) ||
+			['about', 'map', 'maps', 'styles', 'rivers', 'geoclick2027'].includes(group) ||
 			SUPPORTED_LANGUAGES.some((locale) => locale === group)
 		) {
 			throw new Error('Duplicate or reserved geographic slug: ' + group + ' ' + language);

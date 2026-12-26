@@ -33,7 +33,22 @@ assert.equal(
 	coverage.canonicalMapCount,
 	coverage.locales.reduce((sum, { maps }) => sum + maps.length, 0)
 );
-const expected = new Set(['/']);
+const aboutPaths = new Map(
+	Object.keys(localeCodes).map((language) => [
+		language,
+		language === 'en' ? '/about' : '/' + language + '/about'
+	])
+);
+const projectLinks = [
+	'https://github.com/diegoami/Geoclick2027',
+	'https://github.com/diegoami/Geoclick2027/releases',
+	'https://github.com/diegoami/Geoclick2027/releases/latest',
+	'https://github.com/diegoami/geoclick2027-web'
+];
+const manualLinks = ['en', 'de', 'it'].map(
+	(language) => 'https://diegoami.github.io/Geoclick2027/manual/' + language + '.html'
+);
+const expected = new Set(['/', ...aboutPaths.values()]);
 const titles = new Set();
 const descriptions = new Set();
 const documents = new Map();
@@ -106,8 +121,14 @@ function verifyHead(html, path, language, variants) {
 
 	// Prerendered HTML contains the same ordinary anchors the browser hydrates.
 	for (const [, href] of html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
-		assert(href.startsWith('/'), 'Unexpected external anchor: ' + href);
-		assert(anchors.has(href.split(/[?#]/)[0]), 'Broken anchor from ' + path + ' to ' + href);
+		if (href.startsWith('/')) {
+			assert(anchors.has(href.split(/[?#]/)[0]), 'Broken anchor from ' + path + ' to ' + href);
+		} else {
+			assert(
+				[...projectLinks, ...manualLinks].includes(href),
+				'Unexpected external anchor: ' + href
+			);
+		}
 	}
 	for (const [, href, module] of html.matchAll(
 		/(?:href|src)="(\/[^"]*?_app\/[^"]+)"|import\("(\/[^"]*?_app\/[^"]+)"\)/g
@@ -121,6 +142,17 @@ function verifyHead(html, path, language, variants) {
 const cataloguePaths = new Map(
 	Object.keys(localeCodes).map((language) => [language, language === 'en' ? '/' : '/' + language])
 );
+for (const [language, path] of aboutPaths) {
+	const html = read(htmlFile(path));
+	verifyHead(html, path, language, aboutPaths);
+	for (const href of projectLinks)
+		assert(html.includes('href="' + href + '"'), 'Missing project link: ' + path);
+	assert(
+		html.includes('href="' + pageUrl(cataloguePaths.get(language)) + '"'),
+		'Missing catalogue return: ' + path
+	);
+}
+
 function verifyCatalogue(path, language, variants, maps, catalogues) {
 	const html = read(htmlFile(path));
 	verifyHead(html, path, language, variants);
@@ -185,11 +217,10 @@ for (const { language, maps, catalogues } of coverage.locales) {
 			[...(playable.get(id) ?? [])].sort(),
 			'Target identity: ' + path
 		);
-		assert.equal(
-			[...doc.matchAll(/data-fact-target="/g)].length,
-			publicFacts,
-			'Fact count: ' + path
-		);
+		const factRows = [...doc.matchAll(/<li data-target-id="([^"]+)" data-fact-target="([^"]+)"/g)];
+		assert.equal(factRows.length, publicFacts, 'Fact count: ' + path);
+		for (const [, target, fact] of factRows)
+			assert.equal(fact, target, 'Fact in the wrong place: ' + path);
 	}
 }
 

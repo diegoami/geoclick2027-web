@@ -2,15 +2,23 @@
 	import { page } from '$app/state';
 	import { browser } from '$app/environment';
 	import { afterNavigate } from '$app/navigation';
-	import { provideActivityHost, type ActivityMode } from '$lib/activityHost';
+	import { provideActivityHost, type ActivityFact, type ActivityMode } from '$lib/activityHost';
 	import { setRouteLanguage } from '$lib/i18n.svelte';
 	import { LANGUAGE_METADATA, type Language } from '$lib/i18n/languages';
 	import { tForLanguage } from '$lib/i18n/messages';
 	import type QuizView from '$lib/QuizView.svelte';
 	import PublicHead from './PublicHead.svelte';
+	import PublicMapWorkspace from './PublicMapWorkspace.svelte';
 	import { publicCopy } from './copy';
 	import type { MapPageData } from './pageData';
-	import { activityMode, activityModes, activityUrl, cataloguePath, routeForMap } from './registry';
+	import {
+		aboutPath,
+		activityMode,
+		activityModes,
+		activityUrl,
+		cataloguePath,
+		routeForMap
+	} from './registry';
 	import { publicHref } from './urls';
 
 	let { data }: { data: MapPageData } = $props();
@@ -34,6 +42,8 @@
 	let client = $state(false);
 	let languagesOpen = $state(false);
 	let similarOpen = $state(false);
+	let activityFact = $state.raw<ActivityFact>();
+	const factsByTarget = $derived(new Map(data.facts.map(({ id, lines }) => [id, lines])));
 	const View = $derived(
 		loaded?.mode === mode && loaded.language === data.language ? loaded.View : undefined
 	);
@@ -42,6 +52,12 @@
 		href: (id, mode) => {
 			const path = routeForMap(id, data.language)?.path;
 			return publicHref(path ? activityUrl(path, mode) : cataloguePath(data.language));
+		},
+		showFact: (fact) => {
+			activityFact = fact;
+			return () => {
+				if (activityFact === fact) activityFact = undefined;
+			};
 		}
 	});
 
@@ -76,7 +92,13 @@
 	<div class="first-screen" class:interactive={client}>
 		<header>
 			<div class="heading">
-				<a href={publicHref(cataloguePath(data.language))} data-catalogue-link>{copy.catalogue}</a>
+				<div class="page-links">
+					<a href={publicHref(cataloguePath(data.language))} data-catalogue-link>{copy.catalogue}</a
+					>
+					<a href={publicHref(aboutPath(data.language))}
+						>{tForLanguage('home.about', data.language)}</a
+					>
+				</div>
 				<h1>{data.heading}</h1>
 			</div>
 			<nav aria-label={copy.activities}>
@@ -122,9 +144,16 @@
 			</nav>
 		</header>
 		{#if View}
-			<div class="activity" data-activity={mode}>
-				{#key `${data.id}:${data.language}:${mode}`}<View mapId={data.id} />{/key}
-			</div>
+			{#key `${data.id}:${data.language}:${mode}`}
+				<PublicMapWorkspace
+					{mode}
+					fact={activityFact}
+					{copy}
+					closeLabel={tForLanguage('fact.close', data.language)}
+				>
+					<View mapId={data.id} />
+				</PublicMapWorkspace>
+			{/key}
 		{:else if loadError}
 			<p class="notice" role="alert">{copy.loadError}</p>
 		{:else if client}
@@ -134,23 +163,31 @@
 	<section class="study" aria-labelledby="study-title">
 		<h2 id="study-title">{copy.places}</h2>
 		<p>{data.description}</p>
+		{#snippet placeName(target: MapPageData['targets'][number])}
+			<strong>{target.name}</strong>{#if target.country}
+				<span class="country"><span aria-hidden="true">· </span>{target.country}</span>
+			{/if}
+		{/snippet}
 		<ul class="targets">
 			{#each data.targets as target (target.id)}
-				<li data-target-id={target.id}>
-					<strong>{target.name}</strong>{#if target.country}
-						<span class="country"><span aria-hidden="true">· </span>{target.country}</span>
+				{@const lines = factsByTarget.get(target.id)}
+				<li data-target-id={target.id} data-fact-target={lines ? target.id : undefined}>
+					{#if lines}
+						<details class="place-facts">
+							<summary>
+								{@render placeName(target)}
+								<span class="visually-hidden"> — {copy.facts}</span>
+							</summary>
+							{#each lines as line (line)}
+								<p>{line}</p>
+							{/each}
+						</details>
+					{:else}
+						{@render placeName(target)}
 					{/if}
 				</li>
 			{/each}
 		</ul>
-		{#if data.facts.length}
-			<h2>{copy.facts}</h2>
-			<ul>
-				{#each data.facts as fact (fact.id)}
-					<li data-fact-target={fact.id}><strong>{fact.name}.</strong> {fact.text}</li>
-				{/each}
-			</ul>
-		{/if}
 		{#if data.related.length}
 			<h2>{copy.related}</h2>
 			<ul>
@@ -198,6 +235,11 @@
 		min-width: 0;
 		gap: 0.15rem;
 	}
+	.page-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.3rem 0.9rem;
+	}
 	.heading a {
 		width: fit-content;
 		color: inherit;
@@ -209,32 +251,6 @@
 		font: 500 clamp(1.55rem, 4vw, 2.7rem) / 1.08 var(--public-display);
 		overflow-wrap: anywhere;
 	}
-	.activity {
-		flex: 1 1 0;
-		min-width: 0;
-		min-height: 17rem;
-		--gc-activity-height: 100%;
-		border: 1px solid var(--public-rule);
-		border-radius: 0.9rem;
-		overflow: clip;
-		box-shadow: 0 10px 24px #172f2015;
-	}
-	.activity :global(.quiz-view .tray) {
-		background: var(--public-paper);
-	}
-	.activity :global(.quiz-view .tray-slips:has(> .choice)) {
-		box-sizing: border-box;
-		justify-content: center;
-		width: min(100%, 55rem);
-		gap: 0.4rem;
-		margin-inline: auto;
-	}
-	.activity :global(.quiz-view .tray .choice) {
-		flex: 1 1 0;
-		min-width: 0;
-		min-height: 44px;
-		text-align: start;
-	}
 	.notice {
 		padding: 1rem;
 	}
@@ -245,7 +261,7 @@
 		gap: 0.2rem;
 	}
 	nav > a,
-	summary {
+	nav summary {
 		box-sizing: border-box;
 		display: block;
 		padding: 0.55rem 0.65rem;
@@ -262,22 +278,22 @@
 		font-weight: 700;
 	}
 	nav > a:not([aria-current]):hover,
-	summary:hover {
+	nav summary:hover {
 		border-color: var(--public-band-rule);
 	}
 	.heading a:focus-visible,
 	nav > a:focus-visible,
-	summary:focus-visible {
+	nav summary:focus-visible {
 		outline-color: var(--public-focus);
 	}
-	details {
+	nav details {
 		position: relative;
 	}
-	summary {
+	nav summary {
 		display: list-item;
 		cursor: pointer;
 	}
-	details ul {
+	nav details ul {
 		position: absolute;
 		z-index: 1;
 		inset-inline-end: 0;
@@ -293,7 +309,7 @@
 		border: 1px solid var(--public-rule);
 		border-radius: 0.5rem;
 	}
-	details a {
+	nav details a {
 		display: block;
 		padding: 0.45rem 0.55rem;
 	}
@@ -334,6 +350,13 @@
 		line-height: 1.4;
 		overflow-wrap: anywhere;
 	}
+	.place-facts summary {
+		cursor: pointer;
+	}
+	.place-facts p {
+		margin: 0.45rem 0 0;
+		line-height: 1.45;
+	}
 	.country {
 		margin-inline-start: 0.3rem;
 		color: var(--public-muted);
@@ -361,21 +384,17 @@
 			gap: 0.05rem;
 		}
 		nav > a,
-		summary {
+		nav summary {
 			min-height: 2.5rem;
 			padding: 0.6rem 0.32rem;
 			font-size: 0.8125rem;
 		}
-		details {
+		nav details {
 			position: static;
 		}
-		details ul {
+		nav details ul {
 			inset-inline: 0 auto;
 			top: 100%;
-		}
-		.activity :global(.quiz-view .tray .choice) {
-			flex-basis: calc(50% - 0.4rem);
-			padding-inline: 0.45rem;
 		}
 		.study {
 			width: calc(100% - 1rem);
