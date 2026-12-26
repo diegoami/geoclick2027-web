@@ -9,5 +9,7 @@
 {#if data.document.kind === 'map'}
 	<MapDocument data={data.document} />
 {:else}
-	<CatalogueDocument data={data.document} />
+	{#key data.document.canonical}
+		<CatalogueDocument data={data.document} />
+	{/key}
 {/if}

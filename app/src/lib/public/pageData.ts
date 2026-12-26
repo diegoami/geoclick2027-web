@@ -24,6 +24,9 @@ interface CommonPageData {
 
 export interface CataloguePageData extends CommonPageData {
 	kind: 'catalogue';
+	heading: string;
+	continent?: string;
+	continents: { id: string; label: string; path: string }[];
 	groups: { name: string; maps: PublicMapLink[] }[];
 }
 

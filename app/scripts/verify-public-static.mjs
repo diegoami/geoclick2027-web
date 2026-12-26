@@ -37,12 +37,22 @@ const expected = new Set(['/']);
 const titles = new Set();
 const descriptions = new Set();
 const documents = new Map();
-for (const { language, maps } of coverage.locales) {
+const catalogueVariants = new Map();
+for (const { language, maps, catalogues } of coverage.locales) {
 	assert.equal(
 		coverage.indexable ? maps.length : maps.length * 7,
 		coverage.indexable ? playable.size : coverage.canonicalMapCount
 	);
 	if (language !== 'en') expected.add('/' + language);
+	assert.equal(catalogues.length, 6, 'Continent catalogues: ' + language);
+	for (const { id, path } of catalogues) {
+		assert(!expected.has(path), 'Duplicate catalogue path: ' + path);
+		expected.add(path);
+		const byContinent = catalogueVariants.get(id) ?? new Map();
+		assert(!byContinent.has(language), 'Duplicate continent language: ' + id + ' ' + language);
+		byContinent.set(language, path);
+		catalogueVariants.set(id, byContinent);
+	}
 	for (const { id, path } of maps) {
 		assert(!expected.has(path), 'Duplicate map path: ' + path);
 		expected.add(path);
@@ -111,16 +121,29 @@ function verifyHead(html, path, language, variants) {
 const cataloguePaths = new Map(
 	Object.keys(localeCodes).map((language) => [language, language === 'en' ? '/' : '/' + language])
 );
-for (const { language, maps } of coverage.locales) {
-	const catalogue = cataloguePaths.get(language);
-	const html = read(htmlFile(catalogue));
-	verifyHead(html, catalogue, language, cataloguePaths);
+function verifyCatalogue(path, language, variants, mapIds) {
+	const html = read(htmlFile(path));
+	verifyHead(html, path, language, variants);
 	const catalogueIds = [...html.matchAll(/data-map-link="([^"]+)"/g)].map(([, id]) => id);
+	assert.deepEqual(catalogueIds.sort(), [...mapIds].sort(), 'Catalogue reachability: ' + path);
+	const continentLinks = [...html.matchAll(/data-continent-link="([^"]+)"/g)].map(([, id]) => id);
 	assert.deepEqual(
-		catalogueIds.sort(),
-		maps.map(({ id }) => id).sort(),
-		'Catalogue reachability: ' + language
+		continentLinks.sort(),
+		[...catalogueVariants.keys()].sort(),
+		'Continent links: ' + path
 	);
+}
+
+for (const { language, maps, catalogues } of coverage.locales) {
+	verifyCatalogue(
+		cataloguePaths.get(language),
+		language,
+		cataloguePaths,
+		maps.map(({ id }) => id)
+	);
+	for (const { id, path, maps: mapIds } of catalogues) {
+		verifyCatalogue(path, language, catalogueVariants.get(id), mapIds);
+	}
 	for (const { id, path, targets, publicFacts } of maps) {
 		const doc = read(htmlFile(path));
 		verifyHead(doc, path, language, documents.get(id));
@@ -129,6 +152,12 @@ for (const { language, maps } of coverage.locales) {
 			'Map identity: ' + path
 		);
 		assert(/<h1\b[^>]*>[^<]+<\/h1>/.test(doc), 'Missing H1: ' + path);
+		assert.deepEqual(
+			[...doc.matchAll(/data-mode="([^"]+)"/g)].map(([, mode]) => mode),
+			['overview', 'learn', 'quiz', 'tour'],
+			'Activity order: ' + path
+		);
+		assert(/data-mode="overview"[^>]*aria-current="page"/.test(doc), 'Default activity: ' + path);
 		assert.deepEqual(
 			[...doc.matchAll(/data-target-id="([^"]+)"/g)].map(([, target]) => target).sort(),
 			[...(playable.get(id) ?? [])].sort(),
@@ -168,8 +197,8 @@ for (const [id, variants] of documents) {
 	for (const prefix of ['map', 'Geoclick2027/map']) {
 		for (const [suffix, query] of [
 			['', '?mode=learn'],
-			['/quiz', ''],
-			['/overview', '?mode=overview'],
+			['/quiz', '?mode=quiz'],
+			['/overview', ''],
 			['/tour', '?mode=tour']
 		]) {
 			const redirect = read(htmlFile('/' + prefix + '/' + id + suffix));
@@ -201,7 +230,7 @@ console.log(
 			playableMaps: playable.size,
 			publishedMaps: documents.size,
 			canonicalMapDocuments: mapFiles.length,
-			catalogueDocuments: cataloguePaths.size,
+			catalogueDocuments: cataloguePaths.size * (1 + catalogueVariants.size),
 			fileCount: files.length,
 			bytes: files.reduce((total, { size }) => total + size, 0),
 			referenceHtmlBytes: statSync(join(build, htmlFile('/asia/capitals'))).size,

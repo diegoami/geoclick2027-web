@@ -14,6 +14,7 @@ import {
 	type Language
 } from '$lib/i18n/languages';
 import { tForLanguage, translationProblems, uiMessageCount } from '$lib/i18n/messages';
+import type { TranslationKey } from '$lib/i18n/types';
 import type { MapDefinition, Target } from '$lib/mapDefinition';
 import { mapTargetIndex } from '$lib/mapTargetIndex';
 import { isRiverMap, makeRiverMapDefinition, type RiverMapData } from '$lib/riverMaps';
@@ -23,6 +24,7 @@ import type { CataloguePageData, MapPageData, PublicMapLink } from './pageData';
 import {
 	asiaCapitalsId,
 	cataloguePath,
+	continentCatalogues,
 	routeForMap,
 	routesInLanguage,
 	type PublicRoute
@@ -206,8 +208,12 @@ function sortByName<T extends { name: string }>(items: T[], language: Language):
 	return items.sort((a, b) => compare(a.name, b.name));
 }
 
-export function cataloguePage(language: Language): CataloguePageData {
-	const routes = publicRoutes.filter((route) => route.language === language);
+export function cataloguePage(language: Language, continent?: string): CataloguePageData {
+	const continents = continentCatalogues.filter((catalogue) => catalogue.language === language);
+	const selected = continents.find((catalogue) => catalogue.id === continent);
+	const routes = publicRoutes.filter(
+		(route) => route.language === language && (!selected || route.continent === selected.id)
+	);
 	const grouped = Map.groupBy(routes, ({ geography }) => geography);
 	const groups = sortByName(
 		[...grouped].map(([geography, routes]) => ({
@@ -218,15 +224,25 @@ export function cataloguePage(language: Language): CataloguePageData {
 	);
 	const origin = publicOrigin();
 	const copy = publicCopy[language];
+	const continentLabel = (id: string) =>
+		tForLanguage(`continent.${id}` as TranslationKey, language);
+	const heading = selected ? continentLabel(selected.id) : copy.catalogueTitle;
+	const title = selected ? heading + ' · ' + copy.catalogueTitle : heading;
 	return {
 		kind: 'catalogue',
 		language,
-		title: copy.catalogueTitle + ' · Geoclick',
-		description: copy.catalogueTitle + ' · ' + copy.count(formatNumber(routes.length, language)),
-		canonical: origin + publicHref(cataloguePath(language)),
+		heading,
+		continent: selected?.id,
+		continents: continents.map(({ id, path }) => ({ id, path, label: continentLabel(id) })),
+		title: title + ' · Geoclick',
+		description: title + ' · ' + copy.count(formatNumber(routes.length, language)),
+		canonical: origin + publicHref(selected?.path ?? cataloguePath(language)),
 		alternates: SUPPORTED_LANGUAGES.map((language) => ({
 			language,
-			path: cataloguePath(language)
+			path:
+				continentCatalogues.find(
+					(entry) => entry.language === language && entry.id === selected?.id
+				)?.path ?? cataloguePath(language)
 		})),
 		groups,
 		origin,
@@ -336,6 +352,15 @@ export function catalogueCoverage() {
 					localizedSentences
 				};
 			});
-		return { language, uiMessages: uiMessageCount(language), maps };
+		const catalogues = continentCatalogues
+			.filter((catalogue) => catalogue.language === language)
+			.map(({ id, path }) => ({
+				id,
+				path,
+				maps: publicRoutes
+					.filter((route) => route.language === language && route.continent === id)
+					.map((route) => route.id)
+			}));
+		return { language, uiMessages: uiMessageCount(language), maps, catalogues };
 	});
 }

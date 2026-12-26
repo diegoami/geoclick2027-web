@@ -36,7 +36,7 @@ for (const { id, path } of english.maps) {
 	for (const prefix of ['map', 'Geoclick2027/map']) {
 		for (const mode of ['learn', 'quiz', 'overview', 'tour']) {
 			const target = base ? base + path + '/' : path;
-			const destination = mode === 'quiz' ? target : target + '?mode=' + mode;
+			const destination = mode === 'overview' ? target : target + '?mode=' + mode;
 			const legacy = mode === 'learn' ? id : id + '/' + mode;
 			const file = join('build-public', prefix, base ? legacy + '/index.html' : legacy + '.html');
 			mkdirSync(dirname(file), { recursive: true });
