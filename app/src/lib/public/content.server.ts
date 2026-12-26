@@ -215,17 +215,26 @@ export function cataloguePage(language: Language, continent?: string): Catalogue
 		(route) => route.language === language && (!selected || route.continent === selected.id)
 	);
 	const grouped = Map.groupBy(routes, ({ geography }) => geography);
+	const continentByGeography = new Map(
+		continents.map(({ geography, id, path }) => [geography, { id, path }])
+	);
+	const continentLabel = (id: string) =>
+		tForLanguage(`continent.${id}` as TranslationKey, language);
 	const groups = sortByName(
-		[...grouped].map(([geography, routes]) => ({
-			name: countryNameForLanguage(geography, language),
-			maps: routes.map(linkFor)
-		})),
+		[...grouped].map(([geography, routes]) => {
+			const continent = continentByGeography.get(geography);
+			return {
+				name: continent
+					? continentLabel(continent.id)
+					: countryNameForLanguage(geography, language),
+				continent,
+				maps: routes.map(linkFor)
+			};
+		}),
 		language
 	);
 	const origin = publicOrigin();
 	const copy = publicCopy[language];
-	const continentLabel = (id: string) =>
-		tForLanguage(`continent.${id}` as TranslationKey, language);
 	const heading = selected ? continentLabel(selected.id) : copy.catalogueTitle;
 	const title = selected ? heading + ' · ' + copy.catalogueTitle : heading;
 	return {
@@ -233,7 +242,6 @@ export function cataloguePage(language: Language, continent?: string): Catalogue
 		language,
 		heading,
 		continent: selected?.id,
-		continents: continents.map(({ id, path }) => ({ id, path, label: continentLabel(id) })),
 		title: title + ' · Geoclick',
 		description: title + ' · ' + copy.count(formatNumber(routes.length, language)),
 		canonical: origin + publicHref(selected?.path ?? cataloguePath(language)),

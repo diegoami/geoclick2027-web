@@ -121,28 +121,50 @@ function verifyHead(html, path, language, variants) {
 const cataloguePaths = new Map(
 	Object.keys(localeCodes).map((language) => [language, language === 'en' ? '/' : '/' + language])
 );
-function verifyCatalogue(path, language, variants, mapIds) {
+function verifyCatalogue(path, language, variants, maps, catalogues) {
 	const html = read(htmlFile(path));
 	verifyHead(html, path, language, variants);
-	const catalogueIds = [...html.matchAll(/data-map-link="([^"]+)"/g)].map(([, id]) => id);
-	assert.deepEqual(catalogueIds.sort(), [...mapIds].sort(), 'Catalogue reachability: ' + path);
-	const continentLinks = [...html.matchAll(/data-continent-link="([^"]+)"/g)].map(([, id]) => id);
+	const mapIds = (html) =>
+		[...html.matchAll(/data-map-link="([^"]+)"/g)].map(([, id]) => id).sort();
 	assert.deepEqual(
-		continentLinks.sort(),
-		[...catalogueVariants.keys()].sort(),
-		'Continent links: ' + path
+		mapIds(html),
+		maps.map(({ id }) => id).sort(),
+		'Catalogue reachability: ' + path
 	);
+	const catalogueByPath = new Map(catalogues.map(({ id, path }) => [path, id]));
+	const continentId = (path) => catalogueByPath.get(path.slice(0, path.lastIndexOf('/')));
+	const expectedGroups = [
+		['continents', maps.filter(({ path }) => continentId(path))],
+		['countries', maps.filter(({ path }) => !continentId(path))]
+	].filter(([, maps]) => maps.length);
+	const sections = [
+		...html.matchAll(
+			/<section data-catalogue-section="(continents|countries)"[^>]*>(.*?)<\/section>/gs
+		)
+	];
+	assert.deepEqual(
+		sections.map(([, kind, content]) => [kind, mapIds(content)]),
+		expectedGroups.map(([kind, maps]) => [kind, maps.map(({ id }) => id).sort()]),
+		'Catalogue section order and membership: ' + path
+	);
+	const links = [...html.matchAll(/data-continent-link="([^"]+)"/g)].map(([, id]) => id);
+	const expectedLinks =
+		path === cataloguePaths.get(language)
+			? [...new Set(maps.map(({ path }) => continentId(path)).filter(Boolean))]
+			: [];
+	assert.deepEqual(links.sort(), expectedLinks.sort(), 'Continent links: ' + path);
 }
 
 for (const { language, maps, catalogues } of coverage.locales) {
-	verifyCatalogue(
-		cataloguePaths.get(language),
-		language,
-		cataloguePaths,
-		maps.map(({ id }) => id)
-	);
+	verifyCatalogue(cataloguePaths.get(language), language, cataloguePaths, maps, catalogues);
 	for (const { id, path, maps: mapIds } of catalogues) {
-		verifyCatalogue(path, language, catalogueVariants.get(id), mapIds);
+		verifyCatalogue(
+			path,
+			language,
+			catalogueVariants.get(id),
+			maps.filter(({ id }) => mapIds.includes(id)),
+			catalogues
+		);
 	}
 	for (const { id, path, targets, publicFacts } of maps) {
 		const doc = read(htmlFile(path));

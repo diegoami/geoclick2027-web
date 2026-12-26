@@ -43,6 +43,7 @@ const types: Record<string, Record<Language, string>> = activitySlugs;
 export const continentCatalogues = SUPPORTED_LANGUAGES.flatMap((language) =>
 	continentGroups(mapGroups).map((group) => ({
 		id: pickerIdOf(group),
+		geography: group.country,
 		language,
 		path:
 			cataloguePath(language).replace(/\/$/, '') + '/' + localizedGeography[group.country][language]
