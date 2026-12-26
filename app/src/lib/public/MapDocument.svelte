@@ -26,7 +26,8 @@
 		overview: 'nav.overview',
 		tour: 'nav.tour'
 	} as const;
-	const mode = $derived(browser ? activityMode(page.url.searchParams.get('mode')) : 'quiz');
+	const mode = $derived(activityMode(browser ? page.url.searchParams.get('mode') : null));
+	const relatedMode = $derived(mode === 'quiz' ? 'overview' : mode);
 	const copy = $derived(publicCopy[data.language]);
 	let loaded = $state<{ mode: ActivityMode; language: Language; View: typeof QuizView }>();
 	let loadError = $state(false);
@@ -93,7 +94,7 @@
 						<ul>
 							{#each data.related as map (map.id)}
 								<li>
-									<a data-map-switch={map.id} href={publicHref(activityUrl(map.path, mode))}
+									<a data-map-switch={map.id} href={publicHref(activityUrl(map.path, relatedMode))}
 										>{map.label}</a
 									>
 								</li>
@@ -155,7 +156,9 @@
 			<ul>
 				{#each data.related as map (map.id)}
 					<li>
-						<a data-map-link={map.id} href={publicHref(activityUrl(map.path, mode))}>{map.label}</a>
+						<a data-map-link={map.id} href={publicHref(activityUrl(map.path, relatedMode))}
+							>{map.label}</a
+						>
 					</li>
 				{/each}
 			</ul>

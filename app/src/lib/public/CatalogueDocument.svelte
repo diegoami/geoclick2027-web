@@ -5,6 +5,7 @@
 	import PublicHead from './PublicHead.svelte';
 	import { publicCopy } from './copy';
 	import type { CataloguePageData } from './pageData';
+	import { cataloguePath } from './registry';
 
 	let { data }: { data: CataloguePageData } = $props();
 	const copy = $derived(publicCopy[data.language]);
@@ -31,7 +32,7 @@
 <main class="catalogue">
 	<header class="catalogue-header">
 		<strong class="wordmark">Geoclick</strong>
-		<h1>{copy.catalogueTitle}</h1>
+		<h1>{data.heading}</h1>
 		<nav class="languages" aria-label={copy.languages}>
 			{#each data.alternates as { language, path } (language)}
 				<a
@@ -44,6 +45,18 @@
 			{/each}
 		</nav>
 	</header>
+	<nav class="continents" aria-label={tForLanguage('picker.continents', data.language)}>
+		{#if data.continent}
+			<a href={publicHref(cataloguePath(data.language))} data-catalogue-home>{copy.catalogue}</a>
+		{/if}
+		{#each data.continents as { id, label, path } (id)}
+			<a
+				href={publicHref(path)}
+				data-continent-link={id}
+				aria-current={id === data.continent ? 'page' : undefined}>{label}</a
+			>
+		{/each}
+	</nav>
 	<label class="search">
 		<span>{copy.findMap}</span>
 		<input type="search" bind:value={search} />
@@ -138,6 +151,30 @@
 	.languages a:focus-visible {
 		outline: 2px solid var(--public-band-ink, #fffaf0);
 		outline-offset: 2px;
+	}
+
+	.continents {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+		margin-block-end: 1.15rem;
+	}
+
+	.continents a {
+		display: inline-flex;
+		align-items: center;
+		min-block-size: 2.75rem;
+		padding: 0 0.75rem;
+		border: 1px solid var(--public-rule);
+		border-radius: 0.45rem;
+		background: var(--public-surface);
+		color: var(--public-ink);
+		text-underline-offset: 0.18em;
+	}
+
+	.continents a[aria-current='page'] {
+		background: var(--public-band);
+		color: var(--public-band-ink);
 	}
 
 	.search {

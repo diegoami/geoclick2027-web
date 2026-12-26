@@ -16,6 +16,8 @@ npm run preview
 
 Open <http://localhost:3000/asia/capitals>. `npm run dev` also starts the SvelteKit development server at <http://localhost:5187/asia/capitals>. Run `npm run check`, `npx playwright install chromium`, `npm test`, and `npm run lint` before handing off changes. The public build validates the generated catalogue, metadata, links, maps and shared assets.
 
+The main catalogue links to six continent catalogues, including `/asia` and `/pl/azja`. Map links open **Overview**. Choose **Learn**, **Quiz**, or **Tour** from the map, or add `?mode=quiz` to a link that should open Quiz directly.
+
 ## Pages preview
 
 Set GitHub Pages to **GitHub Actions** and run **Publish Geoclick web preview** from the Actions tab. The workflow builds a separate preview at <https://diegoami.github.io/geoclick2027-web/>. Its pages carry `noindex`. The preview uses a project subpath with directory indexes and base-aware navigation. After deployment, run the focused Pages browser check against the live URL.

@@ -1,18 +1,19 @@
 import type { ActivityMode } from '$lib/activityHost';
+import { continentGroups, continentOf } from '$lib/catalogSections';
 import { SUPPORTED_LANGUAGES, type Language } from '$lib/i18n/languages';
-import { mapGroups } from '$lib/mapCatalog';
+import { mapGroups, pickerIdOf } from '$lib/mapCatalog';
 import activitySlugs from './activitySlugs.json';
 import geographySlugs from './geographySlugs.json';
 
 export const asiaCapitalsId = 'asia-capitals';
-export const activityModes = ['quiz', 'learn', 'overview', 'tour'] as const;
+export const activityModes = ['overview', 'learn', 'quiz', 'tour'] as const;
 
 export function activityUrl(path: string, mode: ActivityMode): string {
-	return mode === 'quiz' ? path : path + '?mode=' + mode;
+	return mode === 'overview' ? path : path + '?mode=' + mode;
 }
 
 export function activityMode(value: string | null): ActivityMode {
-	return value === 'learn' || value === 'overview' || value === 'tour' ? value : 'quiz';
+	return value === 'learn' || value === 'quiz' || value === 'tour' ? value : 'overview';
 }
 
 export function cataloguePath(language: Language): string {
@@ -26,6 +27,7 @@ export interface PublicRoute {
 	language: Language;
 	path: string;
 	geography: string;
+	continent?: string;
 	labelKey: CatalogueMap['labelKey'];
 	partKey: CatalogueMap['partKey'];
 	advanced: boolean;
@@ -38,6 +40,15 @@ const byLocale = new Map<Language, Map<string, PublicRoute>>();
 const localizedGeography = geographySlugs as Record<string, Record<Language, string>>;
 const types: Record<string, Record<Language, string>> = activitySlugs;
 
+export const continentCatalogues = SUPPORTED_LANGUAGES.flatMap((language) =>
+	continentGroups(mapGroups).map((group) => ({
+		id: pickerIdOf(group),
+		language,
+		path:
+			cataloguePath(language).replace(/\/$/, '') + '/' + localizedGeography[group.country][language]
+	}))
+);
+
 function validSlug(slug: string | undefined, field: string): string {
 	if (!slug || !segment.test(slug)) throw new Error('Missing or invalid slug: ' + field);
 	return slug;
@@ -48,7 +59,9 @@ for (const language of SUPPORTED_LANGUAGES) {
 	const prefix = language === 'en' ? '' : '/' + language;
 	const routes = new Map<string, PublicRoute>();
 	const seenGroups = new Set<string>();
-	for (const { country, maps } of mapGroups) {
+	for (const entry of mapGroups) {
+		const { country, maps } = entry;
+		const continent = continentOf(entry);
 		const group = validSlug(localizedGeography[country]?.[language], country + ' ' + language);
 		if (
 			seenGroups.has(group) ||
@@ -72,6 +85,7 @@ for (const language of SUPPORTED_LANGUAGES) {
 				language,
 				path,
 				geography: country,
+				continent,
 				labelKey,
 				partKey,
 				advanced: !!advanced,

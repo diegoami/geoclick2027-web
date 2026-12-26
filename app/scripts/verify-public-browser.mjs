@@ -17,7 +17,7 @@ const maxWait = 30_000;
 const mapId = 'asia-capitals';
 const choiceSelector = '[data-testid="choice"]';
 const scoreSelector = '[data-testid="score-panel"]';
-const modes = ['quiz', 'learn', 'overview', 'tour'];
+const modes = ['overview', 'learn', 'quiz', 'tour'];
 const references = [
 	['en', 'en', '/asia/capitals', 'Learn Asia Capitals'],
 	['de', 'de', '/de/asien/hauptstaedte', 'Hauptstädte Asiens lernen'],
@@ -59,7 +59,7 @@ async function selectLanguage(page, language) {
 	await page.waitForURL(expected);
 }
 
-const baseMapPath = (path, mode) => (mode === 'quiz' ? path : `${path}?mode=${mode}`);
+const baseMapPath = (path, mode) => (mode === 'overview' ? path : `${path}?mode=${mode}`);
 
 const browser = await chromium.launch({
 	executablePath: process.env.GEOCLICK_CHROMIUM_PATH,
@@ -221,6 +221,19 @@ async function directWithoutJavaScript() {
 	return ids.length;
 }
 
+async function startQuiz(page, id, language) {
+	await mapReady(page, id, 'overview', language);
+	assert.equal(await page.locator(choiceSelector).count(), 0);
+	assert.deepEqual(
+		await page
+			.locator('a[data-mode]')
+			.evaluateAll((links) => links.map((link) => link.dataset.mode)),
+		modes
+	);
+	await modeLink(page, 'quiz').click();
+	await mapReady(page, id, 'quiz', language);
+}
+
 async function initialPlay() {
 	const context = await newContext();
 	const page = await context.newPage();
@@ -229,7 +242,7 @@ async function initialPlay() {
 	page.on('response', (response) => responses.push(response));
 	try {
 		await visit(page, englishPath);
-		await mapReady(page, mapId, 'quiz', 'en');
+		await startQuiz(page, mapId, 'en');
 		await firstScreen(page, 'keyboard', 'asia-capitals-desktop');
 		assert.ok(
 			responses.some(
@@ -242,7 +255,7 @@ async function initialPlay() {
 			local.map(async (response) => (await response.request().sizes()).responseBodySize)
 		);
 		console.log(
-			`Desktop cold quiz: ${local.length} same-origin responses, ${bytes.reduce((total, size) => total + size, 0)} body bytes through first answer, ${Math.round(performance.now() - start)} ms including browser interaction`
+			`Desktop cold map through first quiz answer: ${local.length} same-origin responses, ${bytes.reduce((total, size) => total + size, 0)} body bytes through first answer, ${Math.round(performance.now() - start)} ms including browser interaction`
 		);
 		const settings = page.locator('[data-activity="quiz"] .settings-panel');
 		await settings.locator('summary').press('Enter');
@@ -265,7 +278,7 @@ async function initialPlay() {
 	try {
 		const page = await phone.newPage();
 		await visit(page, englishPath);
-		await mapReady(page, mapId, 'quiz', 'en');
+		await startQuiz(page, mapId, 'en');
 		await firstScreen(page, 'touch', 'asia-capitals-phone');
 		await page.locator(targetSelector).last().scrollIntoViewIfNeeded();
 		assert.ok(await page.evaluate(() => window.scrollY > 0), 'The study list should scroll');
@@ -300,7 +313,7 @@ async function verifyCompactAppearance() {
 			);
 		});
 		const page = await phone.newPage();
-		await visit(page, paths.get('pl'));
+		await visit(page, baseMapPath(paths.get('pl'), 'quiz'));
 		await mapReady(page, mapId, 'quiz', 'pl');
 		assert.equal(await page.locator('html').getAttribute('data-scheme'), 'contrast');
 		assert.equal(await page.locator('html').getAttribute('data-text-size'), 'large');
@@ -351,10 +364,10 @@ async function localeAndHistory(page, id, language, path) {
 			document.querySelector(`a[data-mode="${mode}"]`).click();
 		}
 	});
-	await page.waitForURL(new URL(path, origin).href);
+	await page.waitForURL(new URL(baseMapPath(path, 'quiz'), origin).href);
 	await mapReady(page, id, 'quiz', language);
 	await visit(page, `${path}?mode=unknown`);
-	await mapReady(page, id, 'quiz', language);
+	await mapReady(page, id, 'overview', language);
 }
 
 async function cataloguePaths(page, language) {
@@ -366,7 +379,7 @@ async function cataloguePaths(page, language) {
 		assert.ok(href, `Missing ${language} catalogue link for ${id}`);
 		const url = new URL(href, page.url());
 		assert.equal(url.origin, origin);
-		assert.equal(url.search, '', `Catalogue must link directly to the default quiz for ${id}`);
+		assert.equal(url.search, '', `Catalogue must link directly to the default Overview for ${id}`);
 		result.set(id, url.pathname);
 	}
 	return result;
@@ -405,18 +418,18 @@ async function verifyProgressAndLegacy(targetCount) {
 	});
 	try {
 		const page = await context.newPage();
-		await visit(page, englishPath);
+		await visit(page, baseMapPath(englishPath, 'quiz'));
 		await mapReady(page, mapId, 'quiz', 'en');
 		await page.locator('.ask-marker').waitFor();
 		await answer(page, 'click');
 		const first = await progress(page, mapId);
 		assert.equal(first.cards.length, 1);
 		await selectLanguage(page, 'pl');
-		await page.waitForURL(new URL(paths.get('pl'), origin).href);
+		await page.waitForURL(new URL(baseMapPath(paths.get('pl'), 'quiz'), origin).href);
 		await mapReady(page, mapId, 'quiz', 'pl');
 		assert.deepEqual(await progress(page, mapId), first);
 		await selectLanguage(page, 'pt');
-		await page.waitForURL(new URL(paths.get('pt'), origin).href);
+		await page.waitForURL(new URL(baseMapPath(paths.get('pt'), 'quiz'), origin).href);
 		await mapReady(page, mapId, 'quiz', 'pt');
 		assert.deepEqual(await progress(page, mapId), first);
 		await page.goBack();
@@ -465,7 +478,7 @@ async function verifyProgressAndLegacy(targetCount) {
 				[`/#/map/${mapId}/overview`, 'overview'],
 				[`/Geoclick2027/#/map/${mapId}/tour`, 'tour'],
 				[`/Geoclick2027/map/${mapId}/quiz`, 'quiz'],
-				[`${englishPath}/`, 'quiz']
+				[`${englishPath}/`, 'overview']
 			]) {
 				await visit(page, legacy);
 				await page.waitForURL(new URL(baseMapPath(englishPath, mode), origin).href);
@@ -481,7 +494,7 @@ async function verifyProgressAndLegacy(targetCount) {
 		await page.locator('a[data-map-link="italy-regions"]').first().waitFor({ state: 'hidden' });
 		await page.locator(`a[data-map-link="${mapId}"]`).first().click();
 		await page.waitForURL(new URL(englishPath, origin).href);
-		await mapReady(page, mapId, 'quiz', 'en');
+		await startQuiz(page, mapId, 'en');
 		assert.deepEqual(await progress(page, mapId), completed);
 		await page.reload();
 		await mapReady(page, mapId, 'quiz', 'en');
@@ -492,12 +505,14 @@ async function verifyProgressAndLegacy(targetCount) {
 		);
 		await page.locator('[data-map-switcher] summary').click();
 		await page.locator('a[data-map-switch="asia-countries"]').click();
-		await mapReady(page, 'asia-countries', 'quiz', 'en');
+		await startQuiz(page, 'asia-countries', 'en');
 		const countryStart = await progress(page, 'asia-countries');
 		assert.deepEqual(countryStart, { cards: null, lastSession: null, records: null });
 		await answer(page, 'click');
 		const countryProgress = await progress(page, 'asia-countries');
 		assert.equal(countryProgress.cards.length, 1);
+		await page.goBack();
+		await mapReady(page, 'asia-countries', 'overview', 'en');
 		await page.goBack();
 		await mapReady(page, mapId, 'quiz', 'en');
 		assert.deepEqual(await progress(page, mapId), completed);
@@ -508,7 +523,7 @@ async function verifyProgressAndLegacy(targetCount) {
 		assert.deepEqual(recent.slice(0, 2), [mapId, 'asia-countries']);
 
 		const remote = secondOrigin();
-		await visit(page, englishPath, remote);
+		await visit(page, baseMapPath(englishPath, 'quiz'), remote);
 		await mapReady(page, mapId, 'quiz', 'en');
 		assert.deepEqual(await progress(page, mapId), {
 			cards: null,
@@ -547,7 +562,7 @@ async function verifyDeniedStorage() {
 			Storage.prototype.setItem = denied;
 		});
 		const page = await context.newPage();
-		await visit(page, paths.get('pl'));
+		await visit(page, baseMapPath(paths.get('pl'), 'quiz'));
 		await mapReady(page, mapId, 'quiz', 'pl');
 		await page.locator('.ask-marker').waitFor();
 		await answer(page, 'click');
@@ -578,10 +593,10 @@ async function representatives(viewport) {
 			for (const id of ids) {
 				const path = catalogue.get(id);
 				await visit(page, path);
-				await mapReady(page, id, 'quiz', language);
+				await startQuiz(page, id, language);
 				await page.locator('.ask-marker').waitFor();
 				await answer(page, viewport.hasTouch ? 'touch' : 'click');
-				for (const mode of modes.slice(1)) {
+				for (const mode of modes.filter((mode) => mode !== 'quiz')) {
 					await modeLink(page, mode).click();
 					await page.waitForURL(new URL(baseMapPath(path, mode), origin).href);
 					await mapReady(page, id, mode, language);

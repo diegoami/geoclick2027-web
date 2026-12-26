@@ -42,10 +42,31 @@ try {
 	});
 	assert.equal((await page.goto(site.href)).status(), 200);
 	assert.equal(await page.locator('[data-map-link]').count(), 289);
-	const asia = page.locator('[data-map-link="asia-capitals"]');
-	assert.equal(await asia.getAttribute('href'), site.pathname + routes[0][1]);
+	const continents = page.locator('a[data-continent-link]');
+	assert.equal(await continents.count(), 6);
+	await continents.filter({ hasText: 'Asia' }).click();
+	await page.waitForURL(url('asia/'));
+	assert.equal(await page.locator('h1').innerText(), 'Asia');
+	assert.equal(await page.locator('[data-map-link="italy-regions"]').count(), 0);
+	await page.locator('.languages [data-language="pl"]').click();
+	await page.waitForURL(url('pl/azja/'));
+	await page.goBack();
+	await page.waitForURL(url('asia/'));
+	const asiaPath = site.pathname + routes[0][1];
+	const asia = page.locator(`[data-map-link="asia-capitals"][href="${asiaPath}"]`);
+	await asia.waitFor();
 	await asia.click();
 	await page.waitForURL(url(routes[0][1]));
+	await page.locator('[data-activity="overview"] canvas').first().waitFor();
+	assert.equal(await page.getByTestId('choice').count(), 0);
+	assert.deepEqual(
+		await page
+			.locator('a[data-mode]')
+			.evaluateAll((links) => links.map((link) => link.dataset.mode)),
+		['overview', 'learn', 'quiz', 'tour']
+	);
+	await page.locator('[data-mode="quiz"]').click();
+	await page.waitForURL(url(routes[0][1] + '?mode=quiz'));
 	await page.locator('.ask-marker').waitFor();
 	await page.getByTestId('choice').first().click();
 	const cardKey = 'geoclick:progress:v1:asia-capitals:cards';
@@ -58,7 +79,7 @@ try {
 	const firstAnswer = await progress();
 	await page.locator('[data-language-switcher] summary').click();
 	await page.locator('[data-language-switcher] [data-language="pl"]').click();
-	await page.waitForURL(url(routes[6][1]));
+	await page.waitForURL(url(routes[6][1] + '?mode=quiz'));
 	assert.equal(await page.locator('html').getAttribute('lang'), 'pl');
 	await page.reload();
 	assert.deepEqual(await progress(), firstAnswer);
@@ -66,10 +87,10 @@ try {
 	await page.waitForURL(url(routes[6][1] + '?mode=tour'));
 	await page.locator('[data-activity="tour"] canvas').first().waitFor();
 	await page.goBack();
-	await page.waitForURL(url(routes[6][1]));
+	await page.waitForURL(url(routes[6][1] + '?mode=quiz'));
 	await page.getByTestId('choice').first().waitFor();
 	await page.goto(url('asia/rivers/'));
-	await page.locator('[data-activity="quiz"] canvas').first().waitFor();
+	await page.locator('[data-activity="overview"] canvas').first().waitFor();
 	assert.ok(ranges.length > 0);
 	assert.deepEqual(misplaced, []);
 	assert.deepEqual(errors, []);
@@ -77,6 +98,9 @@ try {
 	const phone = await browser.newContext(devices['iPhone 13']);
 	const mobile = await phone.newPage();
 	await mobile.goto(url(routes[0][1]));
+	await mobile.locator('[data-activity="overview"] canvas').first().waitFor();
+	assert.equal(await mobile.getByTestId('choice').count(), 0);
+	await mobile.locator('[data-mode="quiz"]').tap();
 	const options = mobile.getByTestId('choice');
 	await options.first().waitFor();
 	assert.deepEqual(
@@ -94,7 +118,7 @@ try {
 		cardKey
 	);
 	console.log(
-		'Seven no-JS localized pages, 289 catalogue links, mobile and desktop answers, localized navigation, refresh/persistence, Tour history, river map and PMTiles ranges passed under ' +
+		'Seven no-JS localized pages, 289 map links, six continent catalogues, Overview-first navigation, mobile and desktop answers, localized navigation, refresh/persistence, Tour history, river map and PMTiles ranges passed under ' +
 			site.pathname
 	);
 } finally {

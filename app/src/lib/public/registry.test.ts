@@ -1,7 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import { SUPPORTED_LANGUAGES } from '$lib/i18n/languages';
 import { mapTargetIndex } from '$lib/mapTargetIndex';
-import { activityUrl, legacyTarget, routeForMap, routeForPath, routesInLanguage } from './registry';
+import {
+	activityMode,
+	activityUrl,
+	continentCatalogues,
+	legacyTarget,
+	routeForMap,
+	routeForPath,
+	routesInLanguage
+} from './registry';
 
 const referencePaths = [
 	'/asia/capitals',
@@ -35,16 +43,31 @@ describe('public map routes', () => {
 		expect(
 			SUPPORTED_LANGUAGES.map((language) => routeForMap('asia-capitals', language)?.path)
 		).toEqual(referencePaths);
-		expect(activityUrl('/asia/capitals', 'quiz')).toBe('/asia/capitals');
+		expect(activityUrl('/asia/capitals', 'overview')).toBe('/asia/capitals');
+		expect(activityUrl('/asia/capitals', 'quiz')).toBe('/asia/capitals?mode=quiz');
+		expect(activityMode(null)).toBe('overview');
+		expect(activityMode('unknown')).toBe('overview');
+		expect(activityMode('quiz')).toBe('quiz');
 		expect(activityUrl('/asia/capitals', 'tour')).toBe('/asia/capitals?mode=tour');
+	});
+
+	it('provides six distinct continent catalogues per language', () => {
+		for (const language of SUPPORTED_LANGUAGES) {
+			const catalogues = continentCatalogues.filter((catalogue) => catalogue.language === language);
+			expect(new Set(catalogues.map(({ path }) => path)).size).toBe(6);
+			const asia = routeForMap('asia-capitals', language)!;
+			expect(catalogues.find(({ id }) => id === asia.continent)?.path).toBe(
+				asia.path.slice(0, asia.path.lastIndexOf('/'))
+			);
+		}
 	});
 
 	it('maps legacy links to the current map and rejects unknown map IDs', () => {
 		expect(legacyTarget('/map/asia-capitals')).toBe('/asia/capitals?mode=learn');
-		expect(legacyTarget('/Geoclick2027/map/asia-capitals/overview')).toBe(
-			'/asia/capitals?mode=overview'
+		expect(legacyTarget('/Geoclick2027/map/asia-capitals/overview')).toBe('/asia/capitals');
+		expect(legacyTarget('/Geoclick2027/', '#/map/asia-capitals/quiz')).toBe(
+			'/asia/capitals?mode=quiz'
 		);
-		expect(legacyTarget('/Geoclick2027/', '#/map/asia-capitals/quiz')).toBe('/asia/capitals');
 		expect(legacyTarget('/map/unknown')).toBeUndefined();
 	});
 });
