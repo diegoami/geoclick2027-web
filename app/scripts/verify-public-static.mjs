@@ -77,6 +77,19 @@ for (const { language, maps, catalogues } of coverage.locales) {
 		documents.set(id, byMap);
 	}
 }
+const { maps: mapLinks } = JSON.parse(read('map-links.json'));
+assert.deepEqual(
+	mapLinks,
+	Object.fromEntries(
+		[...documents].map(([id, variants]) => [
+			id,
+			Object.fromEntries(
+				[...variants].map(([language, path]) => [language, pageUrl(path).slice(base.length + 1)])
+			)
+		])
+	),
+	'Published cross-link routes'
+);
 const anchors = new Set([...expected].map(pageUrl));
 
 function links(html, rel) {

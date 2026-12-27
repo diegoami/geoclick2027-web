@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { browser } from '$app/environment';
+	import { onMount } from 'svelte';
 	import { afterNavigate } from '$app/navigation';
 	import { provideActivityHost, type ActivityFact, type ActivityMode } from '$lib/activityHost';
 	import { setRouteLanguage } from '$lib/i18n.svelte';
@@ -20,6 +21,7 @@
 		routeForMap
 	} from './registry';
 	import { publicHref } from './urls';
+	import { standaloneMapHref, standaloneMapIds } from './standaloneLinks';
 
 	let { data }: { data: MapPageData } = $props();
 	const loaders = {
@@ -43,6 +45,10 @@
 	let languagesOpen = $state(false);
 	let similarOpen = $state(false);
 	let activityFact = $state.raw<ActivityFact>();
+	let standaloneIds = $state.raw<Set<string>>();
+	const standaloneHref = $derived(
+		standaloneIds?.has(data.id) ? standaloneMapHref(data.id, mode) : undefined
+	);
 	const factsByTarget = $derived(new Map(data.facts.map(({ id, lines }) => [id, lines])));
 	const View = $derived(
 		loaded?.mode === mode && loaded.language === data.language ? loaded.View : undefined
@@ -59,6 +65,16 @@
 				if (activityFact === fact) activityFact = undefined;
 			};
 		}
+	});
+
+	onMount(() => {
+		let mounted = true;
+		void standaloneMapIds().then((ids) => {
+			if (mounted) standaloneIds = ids;
+		});
+		return () => {
+			mounted = false;
+		};
 	});
 
 	afterNavigate(() => {
@@ -98,6 +114,9 @@
 					<a href={publicHref(aboutPath(data.language))}
 						>{tForLanguage('home.about', data.language)}</a
 					>
+					{#if standaloneHref}
+						<a href={standaloneHref} data-sveltekit-reload data-open-standalone>{copy.openApp}</a>
+					{/if}
 				</div>
 				<h1>{data.heading}</h1>
 			</div>

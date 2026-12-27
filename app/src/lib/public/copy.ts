@@ -7,6 +7,7 @@ export interface PublicCopy {
 	catalogue: string;
 	catalogueTitle: string;
 	activities: string;
+	openApp: string;
 	languages: string;
 	related: string;
 	places: string;
@@ -34,6 +35,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogue: 'Map catalogue',
 		catalogueTitle: 'Geography map quizzes',
 		activities: 'Map activities',
+		openApp: 'Open in the app',
 		languages: 'Languages',
 		related: 'Related maps',
 		places: 'Places on the map',
@@ -66,6 +68,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogue: 'Kartenübersicht',
 		catalogueTitle: 'Geografie-Quiz auf der Karte',
 		activities: 'Aktivitäten zur Karte',
+		openApp: 'In der App öffnen',
 		languages: 'Sprachen',
 		related: 'Ähnliche Karten',
 		places: 'Orte auf der Karte',
@@ -98,6 +101,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogue: 'Catalogo delle mappe',
 		catalogueTitle: 'Quiz di geografia con mappe',
 		activities: 'Attività della mappa',
+		openApp: 'Apri nell’app',
 		languages: 'Lingue',
 		related: 'Mappe correlate',
 		places: 'Luoghi sulla mappa',
@@ -130,6 +134,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogue: 'Catálogo de mapas',
 		catalogueTitle: 'Juegos de geografía con mapas',
 		activities: 'Actividades del mapa',
+		openApp: 'Abrir en la aplicación',
 		languages: 'Idiomas',
 		related: 'Mapas relacionados',
 		places: 'Lugares del mapa',
@@ -162,6 +167,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogue: 'Catalogue des cartes',
 		catalogueTitle: 'Quiz de géographie sur des cartes',
 		activities: 'Activités de la carte',
+		openApp: 'Ouvrir dans l’application',
 		languages: 'Langues',
 		related: 'Cartes associées',
 		places: 'Lieux sur la carte',
@@ -194,6 +200,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogue: 'Catálogo de mapas',
 		catalogueTitle: 'Quizzes de geografia com mapas',
 		activities: 'Atividades do mapa',
+		openApp: 'Abrir no aplicativo',
 		languages: 'Idiomas',
 		related: 'Mapas relacionados',
 		places: 'Lugares no mapa',
@@ -226,6 +233,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogue: 'Katalog map',
 		catalogueTitle: 'Quizy geograficzne z mapami',
 		activities: 'Tryby na mapie',
+		openApp: 'Otwórz w aplikacji',
 		languages: 'Języki',
 		related: 'Powiązane mapy',
 		places: 'Miejsca na mapie',
