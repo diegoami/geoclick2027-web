@@ -20,6 +20,8 @@ Continents appear in their own section above countries. Select a continent name 
 
 Use **Enlarge map** to fill the browser window and **Restore map** or Escape to return. Map facts open below the map in Overview and Learn. The facts panel includes a drag handle, a dock button when floating, and its own text-size controls. Expand a place in **Places on the map** for its facts. **About** links to the game manual, source repositories, and downloads.
 
+Map pages offer **Open in the app** when the same map is in the hosted standalone build. The link keeps the current activity. Set `VITE_GEOCLICK_APP_URL` when building for a different app base, such as `https://geoclick.net/app/`. The standalone build reads the website’s generated `map-links.json` for current map URLs.
+
 ## Pages preview
 
 Set GitHub Pages to **GitHub Actions** and run **Publish Geoclick web preview** from the Actions tab. The workflow builds a separate preview at <https://diegoami.github.io/geoclick2027-web/>. Its pages carry `noindex`. The preview uses a project subpath with directory indexes and base-aware navigation. After deployment, run the focused Pages browser check against the live URL.

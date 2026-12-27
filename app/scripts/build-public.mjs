@@ -29,6 +29,16 @@ writeFileSync(
 		? `User-agent: *\nDisallow:\nSitemap: ${coverage.origin}/sitemap.xml\n`
 		: 'User-agent: *\nDisallow: /\n'
 );
+// Publish the relative canonical routes so the app never needs a copy of our slugs.
+const mapLinks = Object.create(null);
+for (const { language, maps } of coverage.locales) {
+	for (const { id, path } of maps) {
+		mapLinks[id] ??= {};
+		mapLinks[id][language] = path.slice(1) + (base ? '/' : '');
+	}
+}
+writeFileSync('build-public/map-links.json', JSON.stringify({ maps: mapLinks }) + '\n');
+
 // Legacy documents are redirects, not SvelteKit pages. Keeping URL variants
 // out of prerendering also avoids query characters in Windows filenames.
 const english = coverage.locales.find(({ language }) => language === 'en');
