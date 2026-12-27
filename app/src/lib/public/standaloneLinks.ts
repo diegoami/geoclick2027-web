@@ -5,7 +5,7 @@ const app = new URL(import.meta.env.VITE_GEOCLICK_APP_URL || PLAY_URL);
 app.pathname = app.pathname.replace(/\/?$/, '/');
 let catalogue: Promise<Set<string> | undefined> | undefined;
 
-/** Check the published edition, which has a smaller, independently updated map catalogue. */
+/** Check the published edition, whose map catalogue is updated independently. */
 export function standaloneMapIds() {
 	catalogue ??= fetch(new URL('map-links.json', app))
 		.then(async (response) => {
