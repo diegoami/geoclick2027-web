@@ -110,7 +110,11 @@ async function mapReady(page, id, mode, language) {
 		});
 	}
 	assert.equal(await page.locator('[data-activity]').count(), 1, 'Expected one active map view');
-	assert.equal(await page.locator('nav').count(), 1, 'Expected one site navigation bar');
+	assert.equal(
+		await page.locator('nav:has(a[data-mode])').count(),
+		1,
+		'Expected one activity navigation bar'
+	);
 	assert.equal(
 		await page.locator('.nav-row').count(),
 		0,
@@ -342,6 +346,16 @@ async function localeAndHistory(page, id, language, path) {
 	);
 	await modeLink(page, 'tour').click();
 	await mapReady(page, id, 'tour', language);
+	const facts = page.getByTestId('public-fact-panel');
+	const factsToggle = page.locator('.facts-toggle');
+	await facts.waitFor();
+	assert.match(await factsToggle.textContent(), /\S — \S/u);
+	assert.equal(await factsToggle.getAttribute('aria-expanded'), 'true');
+	await factsToggle.press('Enter');
+	await facts.waitFor({ state: 'hidden' });
+	assert.equal(await factsToggle.getAttribute('aria-expanded'), 'false');
+	await factsToggle.press('Enter');
+	await facts.waitFor();
 	const tourPlay = page.locator('[data-activity="tour"] .control-button').nth(1);
 	const initialLabel = await tourPlay.getAttribute('aria-label');
 	await tourPlay.click();

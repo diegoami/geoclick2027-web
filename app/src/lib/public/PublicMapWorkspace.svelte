@@ -28,9 +28,9 @@
 	let offeredFacts = false;
 
 	$effect(() => {
-		if (!fact || offeredFacts) return;
+		if (!fact || offeredFacts || mode === 'quiz') return;
 		offeredFacts = true;
-		if (mode === 'overview' || mode === 'learn') factsOpen = true;
+		factsOpen = true;
 	});
 
 	function toggleSize() {
@@ -78,7 +78,8 @@
 				aria-expanded={factsOpen}
 				onclick={() => (factsOpen = !factsOpen)}
 			>
-				{copy.facts}<span> {fact.name}</span>
+				<span>{copy.facts}<span class="fact-place">{' — '}{fact.name}</span></span>
+				<span class="facts-chevron" aria-hidden="true"></span>
 			</button>
 		{/if}
 		<button type="button" class="expand" bind:this={expandButton} onclick={toggleSize}>
@@ -166,9 +167,34 @@
 		text-align: start;
 		cursor: pointer;
 	}
-	.facts-toggle span {
+	.map-tools .facts-toggle {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.65rem;
+		min-height: 2.75rem;
+	}
+	.facts-toggle:hover {
+		background: var(--public-paper);
+	}
+	.facts-toggle:focus-visible {
+		outline: 2px solid var(--public-focus);
+		outline-offset: 2px;
+	}
+	.fact-place {
 		color: var(--public-muted);
 		font-weight: 400;
+		overflow-wrap: anywhere;
+	}
+	.facts-chevron {
+		flex: none;
+		width: 0.4rem;
+		height: 0.4rem;
+		border-inline-end: 2px solid;
+		border-block-end: 2px solid;
+		transform: translateY(-0.1rem) rotate(45deg);
+	}
+	.facts-toggle[aria-expanded='true'] .facts-chevron {
+		transform: translateY(0.1rem) rotate(225deg);
 	}
 	.expand {
 		margin-inline-start: auto;

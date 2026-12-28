@@ -18,7 +18,7 @@ Open <http://localhost:3000/asia/capitals>. `npm run dev` also starts the Svelte
 
 Choose **Play Geoclick** on the homepage to open the browser game. Continents appear in their own section above countries. Select a continent name in the main catalogue to open its catalogue, such as `/asia` or `/pl/azja`. Map links open **Overview**. Choose **Learn**, **Quiz**, or **Tour** from the map, or add `?mode=quiz` to a link that should open Quiz directly.
 
-Use **Enlarge map** to fill the browser window and **Restore map** or Escape to return. Map facts open below the map in Overview and Learn. The facts panel includes a drag handle, a dock button when floating, and its own text-size controls. Expand a place in **Places on the map** for its facts. **About** links to the game manual, source repositories, and downloads.
+Use **Enlarge map** to fill the browser window and **Restore map** or Escape to return. Map facts open below the map in Overview, Learn, and Tour. Select **Interesting facts** to open or close the panel. The panel includes a drag handle, a dock button when floating, and its own text-size controls. Expand a place in **Places on the map** for its facts. **About** links to the game manual, source repositories, and downloads.
 
 Map pages offer **Open in the app** when the same map is in the hosted standalone build. The link keeps the current activity. Set `VITE_GEOCLICK_APP_URL` when building for a different app base, such as `https://geoclick.net/app/`. The standalone build reads the website’s generated `map-links.json` for current map URLs.
 
