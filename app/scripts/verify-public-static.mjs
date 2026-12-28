@@ -12,9 +12,10 @@ const read = (file) => readFileSync(join(build, file), 'utf8');
 const readJson = (file) => JSON.parse(read(file));
 const coverage = JSON.parse(readFileSync(reportPath, 'utf8'));
 const base = coverage.base ?? '';
-const pageUrl = (path) => (base && path !== '/' ? base + path + '/' : base + path);
+const directoryIndex = coverage.directoryIndex;
+const pageUrl = (path) => base + path + (directoryIndex && path !== '/' ? '/' : '');
 const htmlFile = (path) =>
-	path === '/' ? 'index.html' : path.slice(1) + (base ? '/index.html' : '.html');
+	path === '/' ? 'index.html' : path.slice(1) + (directoryIndex ? '/index.html' : '.html');
 const standard = readJson('maps/index.json');
 const rivers = JSON.parse(
 	readFileSync(new URL('../src/lib/riverMaps.json', import.meta.url), 'utf8')
@@ -46,7 +47,14 @@ const projectLinks = [
 	'https://github.com/diegoami/geoclick2027-web'
 ];
 const manualLinks = ['en', 'de', 'it'].map(
-	(language) => 'https://diegoami.github.io/Geoclick2027/manual/' + language + '.html'
+	(language) =>
+		new URL(
+			'manual/' + language + '.html',
+			(process.env.VITE_GEOCLICK_APP_URL || 'https://diegoami.github.io/Geoclick2027/').replace(
+				/\/?$/,
+				'/'
+			)
+		).href
 );
 const expected = new Set(['/', ...aboutPaths.values()]);
 const titles = new Set();
@@ -250,7 +258,7 @@ assert(existsSync(join(build, 'styles/base.json')));
 const sitemap = [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url);
 assert.deepEqual(
 	sitemap.sort(),
-	coverage.indexable ? [...expected].map((path) => coverage.origin + path).sort() : []
+	coverage.indexable ? [...expected].map((path) => coverage.origin + pageUrl(path)).sort() : []
 );
 assert(
 	read('robots.txt').includes(

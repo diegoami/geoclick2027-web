@@ -1,0 +1,67 @@
+name: Publish geoclick.net
+
+on:
+  workflow_dispatch:
+    inputs:
+      app_ref:
+        description: Standalone app branch, tag, or commit
+        default: main
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: geoclick-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: diegoami/Geoclick2027
+          ref: ${{ inputs.app_ref }}
+          path: standalone
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            standalone/package-lock.json
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+        env:
+          GEOCLICK_PUBLIC_DIRECTORY_INDEX: '1'
+          GEOCLICK_PUBLIC_ORIGIN: https://geoclick.net
+          VITE_GEOCLICK_APP_URL: https://geoclick.net/app/
+      - run: npm ci
+        working-directory: standalone
+      - run: node scripts/package-html5.mjs --allow-untagged
+        working-directory: standalone
+        env:
+          VITE_GEOCLICK_WEBSITE_URL: https://geoclick.net/
+      - run: python3 app/scripts/stage-pages-app.py app/build-public standalone
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app/build-public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - uses: actions/deploy-pages@v4
+        id: deployment

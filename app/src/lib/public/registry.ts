@@ -70,7 +70,7 @@ for (const language of SUPPORTED_LANGUAGES) {
 		const group = validSlug(localizedGeography[country]?.[language], country + ' ' + language);
 		if (
 			seenGroups.has(group) ||
-			['about', 'map', 'maps', 'styles', 'rivers', 'geoclick2027'].includes(group) ||
+			['about', 'app', 'map', 'maps', 'styles', 'rivers', 'geoclick2027'].includes(group) ||
 			SUPPORTED_LANGUAGES.some((locale) => locale === group)
 		) {
 			throw new Error('Duplicate or reserved geographic slug: ' + group + ' ' + language);
