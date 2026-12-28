@@ -109,6 +109,16 @@
 		"pl": "boliwia",
 		"uk": "boliviia"
 	},
+	"Bosnia and Herzegovina": {
+		"en": "bosnia-and-herzegovina",
+		"de": "bosnien-und-herzegowina",
+		"it": "bosnia-ed-erzegovina",
+		"es": "bosnia-y-herzegovina",
+		"fr": "bosnie-herzegovine",
+		"pt": "bosnia-e-herzegovina",
+		"pl": "bosnia-i-hercegowina",
+		"uk": "bosniia-i-hertsehovyna"
+	},
 	"Brazil": {
 		"en": "brazil",
 		"de": "brasilien",
@@ -469,6 +479,16 @@
 		"pl": "lotwa",
 		"uk": "latviia"
 	},
+	"Libya": {
+		"en": "libya",
+		"de": "libyen",
+		"it": "libia",
+		"es": "libia",
+		"fr": "libye",
+		"pt": "libia",
+		"pl": "libia",
+		"uk": "liviia"
+	},
 	"Lithuania": {
 		"en": "lithuania",
 		"de": "litauen",
@@ -779,6 +799,16 @@
 		"pl": "szwajcaria",
 		"uk": "shveitsariia"
 	},
+	"Syria": {
+		"en": "syria",
+		"de": "syrien",
+		"it": "siria",
+		"es": "siria",
+		"fr": "syrie",
+		"pt": "siria",
+		"pl": "syria",
+		"uk": "syriia"
+	},
 	"Taiwan": {
 		"en": "taiwan",
 		"de": "taiwan",
@@ -808,6 +838,16 @@
 		"pt": "tailandia",
 		"pl": "tajlandia",
 		"uk": "tailand"
+	},
+	"Tunisia": {
+		"en": "tunisia",
+		"de": "tunesien",
+		"it": "tunisia",
+		"es": "tunez",
+		"fr": "tunisie",
+		"pt": "tunisia",
+		"pl": "tunezja",
+		"uk": "tunis"
 	},
 	"Turkey": {
 		"en": "turkiye",

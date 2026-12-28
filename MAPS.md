@@ -2102,3 +2102,27 @@ The catalogue uses the same Natural Earth packages as the standalone app.
 Albania Counties has 12 counties. Mongolia Provinces has 21 provinces and
 Ulaanbaatar, for 22 targets. Both packages retain the source names and include
 Ukrainian display names. See the [standalone map build notes](https://github.com/diegoami/Geoclick2027/blob/main/MAPS.md) for regeneration commands.
+
+## Libya, Tunisia, Bosnia and Herzegovina, and Syria
+
+The packages use the same boundary snapshots in both editions. Libya uses
+OCHA’s three first-level regions. Bosnia and Herzegovina uses its two
+entities and Brčko District. Syria uses 14 governorates from UN Cartographic
+Section and OCHA data. Tunisia uses 24 governorates from geoBoundaries,
+including Ariana. The source URLs, dates, licenses, and checksums are recorded
+in the committed snapshots.
+
+Recreate the snapshots with `python3 data/scripts/refresh-regional-boundaries.py`.
+Use `data/scripts/build-map.ts` with the country name, the corresponding
+`data/boundaries/*-regional.geojson` source, `--name-uk-field=name_uk`, and
+`--boundary-facts=true`. Keep the source credit in `--attribution`. The app
+repository’s MAPS.md lists the exact commands.
+
+The website uses the same translated fact drafts as the standalone app. Keep
+corrections in `data/facts/` and regenerate the map facts in both repositories.
+The coverage audit checks completeness. Place-name usage and phrasing still
+need language review.
+
+```sh
+node --import tsx data/scripts/audit-authored-facts.ts --languages=es,fr,pt,pl,uk --strict
+```
