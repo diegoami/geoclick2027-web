@@ -54,6 +54,10 @@ export const mapGroups: CountryGroup[] = [
 		]
 	},
 	{
+		country: 'Albania',
+		maps: [{ id: 'albania-counties', labelKey: 'mapType.counties' }]
+	},
+	{
 		country: 'Algeria',
 		maps: [
 			{ id: 'algeria-wilayas', labelKey: 'mapType.wilayas' },
@@ -122,6 +126,10 @@ export const mapGroups: CountryGroup[] = [
 			{ id: 'bolivia-departments', labelKey: 'mapType.boliviaDepartments' },
 			{ id: 'bolivia-towns-100k', labelKey: 'mapType.towns' }
 		]
+	},
+	{
+		country: 'Bosnia and Herzegovina',
+		maps: [{ id: 'bosnia-and-herzegovina-regions', labelKey: 'mapType.regions' }]
 	},
 	{
 		country: 'Brazil',
@@ -531,6 +539,10 @@ export const mapGroups: CountryGroup[] = [
 		]
 	},
 	{
+		country: 'Libya',
+		maps: [{ id: 'libya-regions', labelKey: 'mapType.regions' }]
+	},
+	{
 		country: 'Lithuania',
 		maps: [
 			{ id: 'lithuania-counties', labelKey: 'mapType.lithuanianCounties' },
@@ -550,6 +562,10 @@ export const mapGroups: CountryGroup[] = [
 			{ id: 'mexico-regions', labelKey: 'mapType.states' },
 			{ id: 'mexico-towns-100k', labelKey: 'mapType.towns' }
 		]
+	},
+	{
+		country: 'Mongolia',
+		maps: [{ id: 'mongolia-provinces', labelKey: 'mapType.provinces' }]
 	},
 	{
 		country: 'Morocco',
@@ -836,6 +852,10 @@ export const mapGroups: CountryGroup[] = [
 		]
 	},
 	{
+		country: 'Syria',
+		maps: [{ id: 'syria-governorates', labelKey: 'mapType.governorates' }]
+	},
+	{
 		country: 'Taiwan',
 		maps: [
 			{ id: 'taiwan-counties-and-cities', labelKey: 'mapType.countiesAndCities' },
@@ -855,6 +875,10 @@ export const mapGroups: CountryGroup[] = [
 			{ id: 'thailand-provinces', labelKey: 'mapType.provinces' },
 			{ id: 'thailand-towns-100k', labelKey: 'mapType.towns' }
 		]
+	},
+	{
+		country: 'Tunisia',
+		maps: [{ id: 'tunisia-governorates', labelKey: 'mapType.governorates' }]
 	},
 	{
 		country: 'Turkey',

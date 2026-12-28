@@ -96,6 +96,7 @@ const aliases = {
 	"People's Republic of China": 'CN',
 	'Republic of Korea': 'KR',
 	"Democratic People's Republic of Korea": 'KP',
+	'Bosnia and Herzegovina': 'BA',
 	'Bosnia and Herz.': 'BA',
 	'Central African Rep.': 'CF',
 	'Dem. Rep. Congo': 'CD',
@@ -118,7 +119,8 @@ const geographyNames = {
 		es: 'Gran Bretaña',
 		fr: 'Grande-Bretagne',
 		pt: 'Grã-Bretanha',
-		pl: 'Wielka Brytania'
+		pl: 'Wielka Brytania',
+		uk: 'Велика Британія'
 	},
 	'northern cyprus': {
 		de: 'Nordzypern',
@@ -126,7 +128,8 @@ const geographyNames = {
 		es: 'Chipre del Norte',
 		fr: 'Chypre du Nord',
 		pt: 'Chipre do Norte',
-		pl: 'Cypr Północny'
+		pl: 'Cypr Północny',
+		uk: 'Північний Кіпр'
 	}
 } satisfies Record<string, Partial<Record<Language, string>>>;
 

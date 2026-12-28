@@ -49,13 +49,13 @@ describe('LanguageSwitcher', () => {
 		await expect.element(trigger).toHaveAttribute('aria-expanded', 'false');
 	});
 
-	it('chooses Polish with the keyboard and Brazilian Portuguese by pointer', async () => {
+	it('chooses Ukrainian with the keyboard and Brazilian Portuguese by pointer', async () => {
 		const screen = await render(LanguageSwitcher);
 		const trigger = screen.getByRole('button');
 		await trigger.click();
 		await userEvent.keyboard('{End}{Enter}');
-		expect(getLanguage()).toBe('pl');
-		await expect.element(trigger).toHaveAccessibleName('Język: Polski');
+		expect(getLanguage()).toBe('uk');
+		await expect.element(trigger).toHaveAccessibleName('Мова: Українська');
 
 		await trigger.click();
 		const portuguese = screen.getByRole('option', { name: /Português/ });

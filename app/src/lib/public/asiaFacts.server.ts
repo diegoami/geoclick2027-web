@@ -33,19 +33,22 @@ const facts = [
 		es: 'Su torre Bayterek representa un árbol que sostiene un huevo de oro.',
 		fr: 'Sa tour Bayterek représente un arbre qui porte un œuf d’or.',
 		pt: 'A torre Bayterek representa uma árvore que sustenta um ovo de ouro.',
-		pl: 'Wieża Bajterek przedstawia drzewo, które podtrzymuje złote jajo.'
+		pl: 'Wieża Bajterek przedstawia drzewo, które podtrzymuje złote jajo.',
+		uk: 'Вежа Байтерек зображує дерево, що тримає золоте яйце.'
 	}),
 	fact('tokyo', japan.tokyo, 0, {
 		es: 'Tokio significa «capital del este». Edo recibió ese nombre en 1868, cuando el emperador se trasladó allí desde Kioto, la antigua capital en el oeste.',
 		fr: 'Tokyo signifie « capitale de l’Est ». Edo a reçu ce nom en 1868, quand l’empereur a quitté Kyoto, l’ancienne capitale située à l’ouest, pour s’y installer.',
 		pt: 'Tóquio significa “capital do leste”. Edo recebeu esse nome em 1868, quando o imperador se mudou para lá, vindo de Quioto, a antiga capital a oeste.',
-		pl: 'Tokio znaczy „wschodnia stolica”. Edo otrzymało tę nazwę w 1868 r., gdy cesarz przeniósł się tam z Kioto, dawnej stolicy położonej dalej na zachód.'
+		pl: 'Tokio znaczy „wschodnia stolica”. Edo otrzymało tę nazwę w 1868 r., gdy cesarz przeniósł się tam z Kioto, dawnej stolicy położonej dalej na zachód.',
+		uk: 'Токіо означає «східна столиця». Місто Едо отримало цю назву 1868 року, коли імператор переїхав туди з Кіото, колишньої столиці на заході.'
 	}),
 	fact('seoul', southKorea.seoul, 0, {
 		es: 'A diferencia de muchos topónimos del país, Seúl viene del coreano nativo y no del vocabulario de origen chino. La palabra seoul significa «capital».',
 		fr: 'Contrairement à de nombreux noms de lieux en Corée, Séoul est un nom d’origine coréenne et non sino-coréenne. Le mot seoul signifie tout simplement « capitale ».',
 		pt: 'Ao contrário de muitos nomes de lugares na Coreia, Seul vem do vocabulário de origem coreana, sem influência chinesa. A palavra seoul significa “capital”.',
-		pl: 'W odróżnieniu od wielu nazw miejsc w Korei nazwa Seul ma rodzime koreańskie pochodzenie. Koreańskie słowo seoul oznacza po prostu „stolicę”.'
+		pl: 'W odróżnieniu od wielu nazw miejsc w Korei nazwa Seul ma rodzime koreańskie pochodzenie. Koreańskie słowo seoul oznacza po prostu „stolicę”.',
+		uk: 'На відміну від багатьох топонімів країни, назва Сеул походить із питомої корейської лексики. Корейське слово «сеул» означає «столиця».'
 	})
 ];
 

@@ -25,7 +25,8 @@ const references = [
 	['es', 'es', '/es/asia/capitales', 'Aprende las capitales de Asia'],
 	['fr', 'fr', '/fr/asie/capitales', 'Apprendre les capitales de l’Asie'],
 	['pt', 'pt-BR', '/pt/asia/capitais', 'Aprenda as capitais da Ásia'],
-	['pl', 'pl', '/pl/azja/stolice', 'Poznaj stolice Azji']
+	['pl', 'pl', '/pl/azja/stolice', 'Poznaj stolice Azji'],
+	['uk', 'uk', '/uk/aziia/stolytsi', 'Вивчайте столиці Азії']
 ];
 const samples = [
 	mapId,
@@ -45,7 +46,8 @@ const astanaCountry = {
 	es: 'Kazajistán',
 	fr: 'Kazakhstan',
 	pt: 'Cazaquistão',
-	pl: 'Kazachstan'
+	pl: 'Kazachstan',
+	uk: 'Казахстан'
 };
 const targetSelector = 'li[data-target-id]';
 const mapSelector = (id) => `main[data-map-id="${id}"]`;
@@ -216,7 +218,7 @@ async function directWithoutJavaScript() {
 		await context.close();
 	}
 	console.log(
-		`Seven direct pages and reloads with JS disabled; ${ids.length} source-matched targets per page`
+		`${references.length} direct pages and reloads with JS disabled; ${ids.length} source-matched targets per page`
 	);
 	return ids.length;
 }

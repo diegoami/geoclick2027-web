@@ -18,7 +18,8 @@ const referencePaths = [
 	'/es/asia/capitales',
 	'/fr/asie/capitales',
 	'/pt/asia/capitais',
-	'/pl/azja/stolice'
+	'/pl/azja/stolice',
+	'/uk/aziia/stolytsi'
 ];
 
 describe('public map routes', () => {
@@ -36,7 +37,7 @@ describe('public map routes', () => {
 				paths.add(route.path);
 			}
 		}
-		expect(paths.size).toBe(7 * inventory.length);
+		expect(paths.size).toBe(SUPPORTED_LANGUAGES.length * inventory.length);
 	});
 
 	it('preserves the approved Asia Capitals URLs and canonical activity shape', () => {

@@ -1,4 +1,4 @@
-export const SUPPORTED_LANGUAGES = ['en', 'de', 'it', 'es', 'fr', 'pt', 'pl'] as const;
+export const SUPPORTED_LANGUAGES = ['en', 'de', 'it', 'es', 'fr', 'pt', 'pl', 'uk'] as const;
 
 export type Language = (typeof SUPPORTED_LANGUAGES)[number];
 
@@ -9,7 +9,8 @@ export const LANGUAGE_METADATA = {
 	es: { locale: 'es', shortName: 'ES', nativeName: 'Español' },
 	fr: { locale: 'fr', shortName: 'FR', nativeName: 'Français' },
 	pt: { locale: 'pt-BR', shortName: 'PT', nativeName: 'Português (Brasil)' },
-	pl: { locale: 'pl', shortName: 'PL', nativeName: 'Polski' }
+	pl: { locale: 'pl', shortName: 'PL', nativeName: 'Polski' },
+	uk: { locale: 'uk', shortName: 'UK', nativeName: 'Українська' }
 } as const satisfies Record<Language, { locale: string; shortName: string; nativeName: string }>;
 
 export function isLanguage(value: unknown): value is Language {
