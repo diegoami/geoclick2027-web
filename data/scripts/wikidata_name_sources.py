@@ -8,7 +8,7 @@ from urllib.request import Request, urlopen
 
 LANGUAGES = ("de", "it", "es", "fr", "pt", "pl")
 API = "https://www.wikidata.org/w/api.php"
-USER_AGENT = "Geoclick/1.15 (https://github.com/diegoami/Geoclick2027)"
+USER_AGENT = "Geoclick/1.15 (https://github.com/opengameslab/Geoclick2027)"
 ITEM_ID = re.compile(r"Q[1-9][0-9]*")
 
 

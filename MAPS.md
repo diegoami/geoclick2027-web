@@ -2101,7 +2101,7 @@ products. The importer pins the older inputs and checks the expected counts.
 The catalogue uses the same Natural Earth packages as the standalone app.
 Albania Counties has 12 counties. Mongolia Provinces has 21 provinces and
 Ulaanbaatar, for 22 targets. Both packages retain the source names and include
-Ukrainian display names. See the [standalone map build notes](https://github.com/diegoami/Geoclick2027/blob/main/MAPS.md) for regeneration commands.
+Ukrainian display names. See the [standalone map build notes](https://github.com/opengameslab/Geoclick2027/blob/main/MAPS.md) for regeneration commands.
 
 ## Libya, Tunisia, Bosnia and Herzegovina, and Syria
 

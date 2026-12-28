@@ -2,7 +2,7 @@
 
 This repository is the source for Geoclick's browser website. It owns the searchable catalogue, clean localised URLs, public-page design, and web deployment. The standalone app and its installers are maintained in [Geoclick2027](https://github.com/opengameslab/Geoclick2027).
 
-The initial web source, map data, and shared `quiz-engine` and `srs` packages come from the Atlas 1.5 candidate [`f64ce71`](https://github.com/diegoami/Geoclick2027/commit/f64ce71009e69195695828b25169ac086ddac737). This snapshot gives the web app a reproducible build. Update shared logic and geographic data from a known upstream revision, record that revision in the update, and verify in the web repo before deploying. Map credits and reuse terms are in [MAPS.md](MAPS.md) and [LICENSE](LICENSE).
+The initial web source, map data, and shared `quiz-engine` and `srs` packages come from the Atlas 1.5 candidate [`f64ce71`](https://github.com/opengameslab/Geoclick2027/commit/f64ce71009e69195695828b25169ac086ddac737). This snapshot gives the web app a reproducible build. Update shared logic and geographic data from a known upstream revision, record that revision in the update, and verify in the web repo before deploying. Map credits and reuse terms are in [MAPS.md](MAPS.md) and [LICENSE](LICENSE).
 
 ## Run locally
 
