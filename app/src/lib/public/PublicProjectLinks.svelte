@@ -1,9 +1,10 @@
 <script lang="ts">
 	import { tForLanguage } from '$lib/i18n/messages';
 	import type { Language } from '$lib/i18n/languages';
-	import { RELEASES_REPO_URL, RELEASES_URL, SOURCE_URL, PLAY_URL } from '$lib/platform';
+	import { RELEASES_REPO_URL, RELEASES_URL, SOURCE_URL } from '$lib/platform';
 	import { aboutPath } from './registry';
 	import { publicHref } from './urls';
+	import { standaloneAssetHref } from './standaloneLinks';
 
 	let { language, onAbout = false }: { language: Language; onAbout?: boolean } = $props();
 	const manualLanguage = $derived(language === 'de' || language === 'it' ? language : 'en');
@@ -13,7 +14,7 @@
 	{#if !onAbout}
 		<a href={publicHref(aboutPath(language))}>{tForLanguage('home.about', language)}</a>
 	{:else}
-		<a href={PLAY_URL + 'manual/' + manualLanguage + '.html'}>
+		<a href={standaloneAssetHref('manual/' + manualLanguage + '.html')}>
 			{tForLanguage('about.manual', language)}
 		</a>
 	{/if}

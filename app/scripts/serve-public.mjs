@@ -10,6 +10,7 @@ const root = resolve(
 const port = Number(process.env.GEOCLICK_PREVIEW_PORT ?? 3000);
 const host = process.env.GEOCLICK_PREVIEW_HOST ?? '127.0.0.1';
 const base = process.env.GEOCLICK_PUBLIC_BASE ?? '';
+const directoryIndex = !!base || process.env.GEOCLICK_PUBLIC_DIRECTORY_INDEX === '1';
 const contentTypes = {
 	'.css': 'text/css',
 	'.html': 'text/html; charset=utf-8',
@@ -53,7 +54,7 @@ const server = createServer(async (req, res) => {
 			? resolve(root, 'index.html')
 			: extname(candidate)
 				? candidate
-				: base
+				: directoryIndex
 					? resolve(candidate, 'index.html')
 					: candidate.replace(/[\\/]$/, '') + '.html';
 	const info = await stat(file).catch(() => undefined);
@@ -88,8 +89,9 @@ const server = createServer(async (req, res) => {
 			return;
 		}
 	}
-	if (!base && pathname !== '/' && pathname.endsWith('/')) {
-		res.writeHead(308, { Location: url.pathname.replace(/\/+$/, '') + url.search }).end();
+	if (!extname(pathname) && pathname !== '/' && pathname.endsWith('/') !== directoryIndex) {
+		const location = directoryIndex ? url.pathname + '/' : url.pathname.replace(/\/+$/, '');
+		res.writeHead(308, { Location: location + url.search }).end();
 		return;
 	}
 	const headers = {

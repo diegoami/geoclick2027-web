@@ -1,2 +1,4 @@
+import { publicDirectoryIndex } from '$lib/public/urls';
+
 export const prerender = true;
-export const trailingSlash = import.meta.env.VITE_GEOCLICK_PUBLIC_BASE ? 'always' : 'never';
+export const trailingSlash = publicDirectoryIndex ? 'always' : 'never';

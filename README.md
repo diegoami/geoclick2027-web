@@ -22,12 +22,16 @@ Use **Enlarge map** to fill the browser window and **Restore map** or Escape to 
 
 Map pages offer **Open in the app** when the same map is in the hosted standalone build. The link keeps the current activity. Set `VITE_GEOCLICK_APP_URL` when building for a different app base, such as `https://geoclick.net/app/`. The standalone build reads the website’s generated `map-links.json` for current map URLs.
 
-## Pages preview
+## Publish to geoclick.net
 
-Set GitHub Pages to **GitHub Actions** and run **Publish Geoclick web preview** from the Actions tab. The workflow builds a separate preview at <https://diegoami.github.io/geoclick2027-web/>. Its pages carry `noindex`. The preview uses a project subpath with directory indexes and base-aware navigation. After deployment, run the focused Pages browser check against the live URL.
+The **Publish geoclick.net** GitHub Actions workflow builds the catalogue at `/` and the standalone browser app at `/app/`. It checks out the selected Geoclick2027 revision and stages its HTML5 archive in the Pages artifact. Run it from `main` and supply an app commit or tag to pin a specific revision.
+
+The workflow uses directory indexes for Pages and configures the cross-links with `https://geoclick.net/` and `https://geoclick.net/app/`. The standalone repository retains its own source, releases, and GitHub Pages workflow.
+
+After deployment, check the cross-links with:
 
 ```sh
-node app/scripts/verify-pages.mjs https://diegoami.github.io/geoclick2027-web/
+node app/scripts/verify-domain-pages.mjs
 ```
 
-For a production build at the root of `geoclick.net`, run `npm run build` without `GEOCLICK_PUBLIC_BASE`. The site files are in `app/build-public` and the default canonical origin is `https://geoclick.net`. Use an HTTPS static host that serves clean URLs and supports PMTiles byte ranges. Browser progress belongs to the origin that saved it.
+To serve the combined artifact locally, build the website with `GEOCLICK_PUBLIC_DIRECTORY_INDEX=1` and `VITE_GEOCLICK_APP_URL=https://geoclick.net/app/`, build the sibling standalone app with `VITE_GEOCLICK_WEBSITE_URL=https://geoclick.net/`, and stage it with `python3 app/scripts/stage-pages-app.py app/build-public ../Geoclick2027`. Run the preview server with `GEOCLICK_PUBLIC_DIRECTORY_INDEX=1`. Set `GEOCLICK_TEST_MIRROR=http://127.0.0.1:3000` for the cross-link check to use the local files with the production URLs.

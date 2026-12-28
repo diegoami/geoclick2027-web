@@ -9,15 +9,18 @@ const base = process.env.GEOCLICK_PUBLIC_BASE ?? '';
 if (base && !/^\/[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(base)) {
 	throw new Error('GEOCLICK_PUBLIC_BASE must be an absolute site path without a trailing slash');
 }
-process.env.VITE_GEOCLICK_PUBLIC_BASE = base;
+const directoryIndex = !!base || process.env.GEOCLICK_PUBLIC_DIRECTORY_INDEX === '1';
+process.env.VITE_GEOCLICK_PUBLIC_DIRECTORY_INDEX = directoryIndex ? '1' : '0';
 run('scripts/prepare-assets.mjs');
 const { build } = await import('vite');
 await build();
 rmSync('build-public/_redirects', { force: true });
 rmSync('build-public/maps/world-picker', { recursive: true, force: true });
 const coverage = JSON.parse(readFileSync('build-public/coverage.json', 'utf8'));
-if (coverage.base !== base) throw new Error('Public build base does not match the requested path');
-if (base) {
+if (coverage.base !== base || coverage.directoryIndex !== directoryIndex) {
+	throw new Error('Public build serving configuration differs from the request');
+}
+if (directoryIndex) {
 	copyFileSync('build-public/404/index.html', 'build-public/404.html');
 	writeFileSync('build-public/.nojekyll', '');
 }
@@ -34,7 +37,7 @@ const mapLinks = Object.create(null);
 for (const { language, maps } of coverage.locales) {
 	for (const { id, path } of maps) {
 		mapLinks[id] ??= {};
-		mapLinks[id][language] = path.slice(1) + (base ? '/' : '');
+		mapLinks[id][language] = path.slice(1) + (directoryIndex ? '/' : '');
 	}
 }
 writeFileSync('build-public/map-links.json', JSON.stringify({ maps: mapLinks }) + '\n');
@@ -45,10 +48,14 @@ const english = coverage.locales.find(({ language }) => language === 'en');
 for (const { id, path } of english.maps) {
 	for (const prefix of ['map', 'Geoclick2027/map']) {
 		for (const mode of ['learn', 'quiz', 'overview', 'tour']) {
-			const target = base ? base + path + '/' : path;
+			const target = base + path + (directoryIndex ? '/' : '');
 			const destination = mode === 'overview' ? target : target + '?mode=' + mode;
 			const legacy = mode === 'learn' ? id : id + '/' + mode;
-			const file = join('build-public', prefix, base ? legacy + '/index.html' : legacy + '.html');
+			const file = join(
+				'build-public',
+				prefix,
+				directoryIndex ? legacy + '/index.html' : legacy + '.html'
+			);
 			mkdirSync(dirname(file), { recursive: true });
 			writeFileSync(
 				file,
