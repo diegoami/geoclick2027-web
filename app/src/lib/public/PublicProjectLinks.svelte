@@ -18,6 +18,7 @@
 			{tForLanguage('about.manual', language)}
 		</a>
 	{/if}
+	<a href="https://discord.gg/h3hgQYATa">Discord</a>
 	<a href={RELEASES_URL} data-download-app>{tForLanguage('home.download.link', language)}</a>
 	<a href={RELEASES_REPO_URL}>{tForLanguage('about.releasesLink', language)}</a>
 	<a href={SOURCE_URL}>Geoclick2027 · {tForLanguage('about.sourceLink', language)}</a>
