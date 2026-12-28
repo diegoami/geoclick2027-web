@@ -110,7 +110,11 @@ async function mapReady(page, id, mode, language) {
 		});
 	}
 	assert.equal(await page.locator('[data-activity]').count(), 1, 'Expected one active map view');
-	assert.equal(await page.locator('nav').count(), 1, 'Expected one site navigation bar');
+	assert.equal(
+		await page.locator('nav:has(a[data-mode])').count(),
+		1,
+		'Expected one activity navigation bar'
+	);
 	assert.equal(
 		await page.locator('.nav-row').count(),
 		0,
