@@ -6,6 +6,7 @@
 	import { publicCopy } from './copy';
 	import type { CataloguePageData } from './pageData';
 	import { aboutPath, cataloguePath } from './registry';
+	import { standaloneAssetHref } from './standaloneLinks';
 
 	let { data }: { data: CataloguePageData } = $props();
 	const copy = $derived(publicCopy[data.language]);
@@ -48,6 +49,11 @@
 			<a href={publicHref(aboutPath(data.language))}>{tForLanguage('home.about', data.language)}</a>
 		</div>
 		<h1>{data.heading}</h1>
+		{#if !data.continent}
+			<a class="play-game" href={standaloneAssetHref('')} data-play-game data-sveltekit-reload>
+				{copy.playGame}
+			</a>
+		{/if}
 		<nav class="languages" aria-label={copy.languages}>
 			{#each data.alternates as { language, path } (language)}
 				<a
@@ -159,6 +165,28 @@
 		line-height: 1.06;
 	}
 
+	.play-game {
+		box-sizing: border-box;
+		display: inline-flex;
+		align-items: center;
+		min-block-size: 2.75rem;
+		max-inline-size: 100%;
+		margin-block-end: 1.15rem;
+		padding: 0.6rem 1.15rem;
+		border: 1px solid var(--public-band-rule, #769788);
+		border-radius: 0.5rem;
+		background: var(--public-paper, #f3efe4);
+		color: var(--public-ink, #1c2b22);
+		font-weight: 750;
+		overflow-wrap: anywhere;
+		text-decoration: none;
+		text-underline-offset: 0.2em;
+	}
+
+	.play-game:hover {
+		text-decoration: underline;
+	}
+
 	.languages {
 		display: flex;
 		flex-wrap: wrap;
@@ -186,6 +214,7 @@
 		font-weight: 650;
 	}
 
+	.play-game:focus-visible,
 	.languages a:focus-visible {
 		outline: 2px solid var(--public-band-ink, #fffaf0);
 		outline-offset: 2px;
