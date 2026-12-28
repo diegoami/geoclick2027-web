@@ -260,5 +260,38 @@ export const publicCopy: Record<Language, PublicCopy> = {
 				areas: `Naucz się rozpoznawać obszary na podstawie ich położenia i kształtu w quizie „${map}”. Liczba obszarów: ${count}.`,
 				rivers: `Prześledź rzeki na mapie i naucz się rozpoznawać ich bieg w quizie „${map}”. Liczba rzek: ${count}.`
 			})[family]
+	},
+	uk: {
+		referenceTitle: 'Вивчайте столиці Азії',
+		catalogue: 'Каталог карт',
+		catalogueTitle: 'Географічні вікторини на карті',
+		activities: 'Режими карти',
+		openApp: 'Відкрити в застосунку',
+		languages: 'Мови',
+		related: 'Пов’язані карти',
+		places: 'Місця на карті',
+		facts: 'Цікаві факти',
+		mapView: 'Вигляд карти',
+		enlargeMap: 'Збільшити карту',
+		restoreMap: 'Відновити розмір карти',
+		moveFacts: 'Перемістіть панель фактів мишею або клавішами зі стрілками.',
+		dockFacts: 'Закріпити факти під картою',
+		smallerFacts: 'Зменшити текст фактів',
+		largerFacts: 'Збільшити текст фактів',
+		findMap: 'Знайти карту',
+		noResults: 'Немає карт за цим запитом.',
+		loading: 'Завантаження карти…',
+		loadError: 'Не вдалося завантажити режим. Оновіть сторінку, щоб спробувати ще раз.',
+		notFound: 'Карту не знайдено',
+		count: (count) => `Місць для вивчення: ${count}`,
+		title: (map) => `${map} · Вікторина на карті | Geoclick`,
+		description: (map, count, family) =>
+			({
+				capitals: `Знайдіть столиці на карті у вікторині «${map}». У списку нижче наведено столиці та відповідні країни. Кількість столиць: ${count}.`,
+				countries: `Вивчайте розташування й обриси країн у вікторині «${map}». Кількість країн: ${count}.`,
+				points: `Тренуйтеся знаходити міста й населені пункти у вікторині «${map}». Кількість місць: ${count}.`,
+				areas: `Вчіться розпізнавати географічні території за їхнім розташуванням і формою у вікторині «${map}». Кількість територій: ${count}.`,
+				rivers: `Простежте течію річок і навчіться розпізнавати їх на карті у вікторині «${map}». Кількість річок: ${count}.`
+			})[family]
 	}
 };

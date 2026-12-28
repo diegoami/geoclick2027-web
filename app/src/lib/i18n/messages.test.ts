@@ -44,6 +44,13 @@ describe('UI dictionaries', () => {
 		expect(tPluralForLanguage('home.mistakeCount', 1.5, 'pl')).toBe('(1,5 błędu)');
 	});
 
+	it('uses Ukrainian plural forms for whole and fractional counts', () => {
+		expect(tPluralForLanguage('home.mistakeCount', 1, 'uk')).toBe('(1 помилка)');
+		expect(tPluralForLanguage('home.mistakeCount', 2, 'uk')).toBe('(2 помилки)');
+		expect(tPluralForLanguage('home.mistakeCount', 12, 'uk')).toBe('(12 помилок)');
+		expect(tPluralForLanguage('home.mistakeCount', 1.5, 'uk')).toBe('(помилок: 1,5)');
+	});
+
 	it('uses locale-sensitive numbers and the existing translations for singular and plural', () => {
 		expect(tPluralForLanguage('home.mistakeCount', 1, 'en')).toBe('(1 mistake)');
 		expect(tPluralForLanguage('home.mistakeCount', 15000, 'en')).toBe('(15,000 mistakes)');

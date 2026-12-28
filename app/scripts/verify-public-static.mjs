@@ -24,7 +24,16 @@ const playable = new Map([
 	...standard.map(({ id, targetIds }) => [id, targetIds]),
 	...Object.entries(rivers)
 ]);
-const localeCodes = { en: 'en', de: 'de', it: 'it', es: 'es', fr: 'fr', pt: 'pt-BR', pl: 'pl' };
+const localeCodes = {
+	en: 'en',
+	de: 'de',
+	it: 'it',
+	es: 'es',
+	fr: 'fr',
+	pt: 'pt-BR',
+	pl: 'pl',
+	uk: 'uk'
+};
 assert.equal(playable.size, standard.length + Object.keys(rivers).length);
 assert.deepEqual(
 	coverage.locales.map(({ language }) => language),
@@ -63,7 +72,7 @@ const documents = new Map();
 const catalogueVariants = new Map();
 for (const { language, maps, catalogues } of coverage.locales) {
 	assert.equal(
-		coverage.indexable ? maps.length : maps.length * 7,
+		coverage.indexable ? maps.length : maps.length * Object.keys(localeCodes).length,
 		coverage.indexable ? playable.size : coverage.canonicalMapCount
 	);
 	if (language !== 'en') expected.add('/' + language);
@@ -117,7 +126,7 @@ function verifyHead(html, path, language, variants) {
 		'Canonical: ' + path
 	);
 	const alternates = links(html, 'alternate');
-	assert.equal(alternates.length, 8, 'Alternate count: ' + path);
+	assert.equal(alternates.length, variants.size + 1, 'Alternate count: ' + path);
 	assert.deepEqual(
 		new Map(alternates.map(({ href, locale }) => [locale, href])),
 		new Map([

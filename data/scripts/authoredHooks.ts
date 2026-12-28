@@ -15,7 +15,8 @@ export const AUTHORED_LANGUAGES = [
 	'es',
 	'fr',
 	'pt',
-	'pl'
+	'pl',
+	'uk'
 ] as const satisfies readonly Language[];
 
 /**

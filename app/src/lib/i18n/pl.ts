@@ -1,4 +1,4 @@
-import type { PolishDictionary } from './types';
+import type { SlavicDictionary } from './types';
 
 export default {
 	'account.status.idle': 'Zapisano na tym urządzeniu',
@@ -332,4 +332,4 @@ export default {
 	'quiz.totalMistakes.many': 'Łącznie {count} błędów.',
 	'quiz.namesAtATime.few': '{count} nazwy naraz',
 	'quiz.namesAtATime.many': '{count} nazw naraz'
-} satisfies PolishDictionary;
+} satisfies SlavicDictionary;

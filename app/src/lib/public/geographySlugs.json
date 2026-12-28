@@ -6,7 +6,18 @@
 		"es": "africa",
 		"fr": "afrique",
 		"pt": "africa",
-		"pl": "afryka"
+		"pl": "afryka",
+		"uk": "afryka"
+	},
+	"Albania": {
+		"en": "albania",
+		"de": "albanien",
+		"it": "albania",
+		"es": "albania",
+		"fr": "albanie",
+		"pt": "albania",
+		"pl": "albania",
+		"uk": "albaniia"
 	},
 	"Algeria": {
 		"en": "algeria",
@@ -15,7 +26,8 @@
 		"es": "argelia",
 		"fr": "algerie",
 		"pt": "argelia",
-		"pl": "algieria"
+		"pl": "algieria",
+		"uk": "alzhyr"
 	},
 	"Angola": {
 		"en": "angola",
@@ -24,7 +36,8 @@
 		"es": "angola",
 		"fr": "angola",
 		"pt": "angola",
-		"pl": "angola"
+		"pl": "angola",
+		"uk": "anhola"
 	},
 	"Argentina": {
 		"en": "argentina",
@@ -33,7 +46,8 @@
 		"es": "argentina",
 		"fr": "argentine",
 		"pt": "argentina",
-		"pl": "argentyna"
+		"pl": "argentyna",
+		"uk": "arhentyna"
 	},
 	"Asia": {
 		"en": "asia",
@@ -42,7 +56,8 @@
 		"es": "asia",
 		"fr": "asie",
 		"pt": "asia",
-		"pl": "azja"
+		"pl": "azja",
+		"uk": "aziia"
 	},
 	"Australia": {
 		"en": "australia",
@@ -51,7 +66,8 @@
 		"es": "australia",
 		"fr": "australie",
 		"pt": "australia",
-		"pl": "australia"
+		"pl": "australia",
+		"uk": "avstraliia"
 	},
 	"Austria": {
 		"en": "austria",
@@ -60,7 +76,8 @@
 		"es": "austria",
 		"fr": "autriche",
 		"pt": "austria",
-		"pl": "austria"
+		"pl": "austria",
+		"uk": "avstriia"
 	},
 	"Bangladesh": {
 		"en": "bangladesh",
@@ -69,7 +86,8 @@
 		"es": "banglades",
 		"fr": "bangladesh",
 		"pt": "bangladesh",
-		"pl": "bangladesz"
+		"pl": "bangladesz",
+		"uk": "banhladesh"
 	},
 	"Belgium": {
 		"en": "belgium",
@@ -78,7 +96,8 @@
 		"es": "belgica",
 		"fr": "belgique",
 		"pt": "belgica",
-		"pl": "belgia"
+		"pl": "belgia",
+		"uk": "belhiia"
 	},
 	"Bolivia": {
 		"en": "bolivia",
@@ -87,7 +106,8 @@
 		"es": "bolivia",
 		"fr": "bolivie",
 		"pt": "bolivia",
-		"pl": "boliwia"
+		"pl": "boliwia",
+		"uk": "boliviia"
 	},
 	"Brazil": {
 		"en": "brazil",
@@ -96,7 +116,8 @@
 		"es": "brasil",
 		"fr": "bresil",
 		"pt": "brasil",
-		"pl": "brazylia"
+		"pl": "brazylia",
+		"uk": "brazyliia"
 	},
 	"Bulgaria": {
 		"en": "bulgaria",
@@ -105,7 +126,8 @@
 		"es": "bulgaria",
 		"fr": "bulgarie",
 		"pt": "bulgaria",
-		"pl": "bulgaria"
+		"pl": "bulgaria",
+		"uk": "bolhariia"
 	},
 	"Canada": {
 		"en": "canada",
@@ -114,7 +136,8 @@
 		"es": "canada",
 		"fr": "canada",
 		"pt": "canada",
-		"pl": "kanada"
+		"pl": "kanada",
+		"uk": "kanada"
 	},
 	"Chile": {
 		"en": "chile",
@@ -123,7 +146,8 @@
 		"es": "chile",
 		"fr": "chili",
 		"pt": "chile",
-		"pl": "chile"
+		"pl": "chile",
+		"uk": "chyli"
 	},
 	"China": {
 		"en": "china",
@@ -132,7 +156,8 @@
 		"es": "china",
 		"fr": "chine",
 		"pt": "china",
-		"pl": "chiny"
+		"pl": "chiny",
+		"uk": "kytai"
 	},
 	"Colombia": {
 		"en": "colombia",
@@ -141,7 +166,8 @@
 		"es": "colombia",
 		"fr": "colombie",
 		"pt": "colombia",
-		"pl": "kolumbia"
+		"pl": "kolumbia",
+		"uk": "kolumbiia"
 	},
 	"Congo-Kinshasa": {
 		"en": "congo-kinshasa",
@@ -150,7 +176,8 @@
 		"es": "republica-democratica-del-congo",
 		"fr": "congo-kinshasa",
 		"pt": "congo-kinshasa",
-		"pl": "demokratyczna-republika-konga"
+		"pl": "demokratyczna-republika-konga",
+		"uk": "konho-kinshasa"
 	},
 	"Costa Rica": {
 		"en": "costa-rica",
@@ -159,7 +186,8 @@
 		"es": "costa-rica",
 		"fr": "costa-rica",
 		"pt": "costa-rica",
-		"pl": "kostaryka"
+		"pl": "kostaryka",
+		"uk": "kosta-ryka"
 	},
 	"Croatia": {
 		"en": "croatia",
@@ -168,7 +196,8 @@
 		"es": "croacia",
 		"fr": "croatie",
 		"pt": "croacia",
-		"pl": "chorwacja"
+		"pl": "chorwacja",
+		"uk": "khorvatiia"
 	},
 	"Cuba": {
 		"en": "cuba",
@@ -177,7 +206,8 @@
 		"es": "cuba",
 		"fr": "cuba",
 		"pt": "cuba",
-		"pl": "kuba"
+		"pl": "kuba",
+		"uk": "kuba"
 	},
 	"Czechia": {
 		"en": "czechia",
@@ -186,7 +216,8 @@
 		"es": "chequia",
 		"fr": "tchequie",
 		"pt": "tchequia",
-		"pl": "czechy"
+		"pl": "czechy",
+		"uk": "chekhiia"
 	},
 	"Denmark": {
 		"en": "denmark",
@@ -195,7 +226,8 @@
 		"es": "dinamarca",
 		"fr": "danemark",
 		"pt": "dinamarca",
-		"pl": "dania"
+		"pl": "dania",
+		"uk": "daniia"
 	},
 	"Ecuador": {
 		"en": "ecuador",
@@ -204,7 +236,8 @@
 		"es": "ecuador",
 		"fr": "equateur",
 		"pt": "equador",
-		"pl": "ekwador"
+		"pl": "ekwador",
+		"uk": "ekvador"
 	},
 	"Egypt": {
 		"en": "egypt",
@@ -213,7 +246,8 @@
 		"es": "egipto",
 		"fr": "egypte",
 		"pt": "egito",
-		"pl": "egipt"
+		"pl": "egipt",
+		"uk": "yehypet"
 	},
 	"Estonia": {
 		"en": "estonia",
@@ -222,7 +256,8 @@
 		"es": "estonia",
 		"fr": "estonie",
 		"pt": "estonia",
-		"pl": "estonia"
+		"pl": "estonia",
+		"uk": "estoniia"
 	},
 	"Europe": {
 		"en": "europe",
@@ -231,7 +266,8 @@
 		"es": "europa",
 		"fr": "europe",
 		"pt": "europa",
-		"pl": "europa"
+		"pl": "europa",
+		"uk": "yevropa"
 	},
 	"Ethiopia": {
 		"en": "ethiopia",
@@ -240,7 +276,8 @@
 		"es": "etiopia",
 		"fr": "ethiopie",
 		"pt": "etiopia",
-		"pl": "etiopia"
+		"pl": "etiopia",
+		"uk": "efiopiia"
 	},
 	"Finland": {
 		"en": "finland",
@@ -249,7 +286,8 @@
 		"es": "finlandia",
 		"fr": "finlande",
 		"pt": "finlandia",
-		"pl": "finlandia"
+		"pl": "finlandia",
+		"uk": "finliandiia"
 	},
 	"France": {
 		"en": "france",
@@ -258,7 +296,8 @@
 		"es": "francia",
 		"fr": "france",
 		"pt": "franca",
-		"pl": "francja"
+		"pl": "francja",
+		"uk": "frantsiia"
 	},
 	"Germany": {
 		"en": "germany",
@@ -267,7 +306,8 @@
 		"es": "alemania",
 		"fr": "allemagne",
 		"pt": "alemanha",
-		"pl": "niemcy"
+		"pl": "niemcy",
+		"uk": "nimechchyna"
 	},
 	"Ghana": {
 		"en": "ghana",
@@ -276,7 +316,8 @@
 		"es": "ghana",
 		"fr": "ghana",
 		"pt": "gana",
-		"pl": "ghana"
+		"pl": "ghana",
+		"uk": "hana"
 	},
 	"Great Britain": {
 		"en": "great-britain",
@@ -285,7 +326,8 @@
 		"es": "gran-bretana",
 		"fr": "grande-bretagne",
 		"pt": "gra-bretanha",
-		"pl": "wielka-brytania"
+		"pl": "wielka-brytania",
+		"uk": "velyka-brytaniia"
 	},
 	"Greece": {
 		"en": "greece",
@@ -294,7 +336,8 @@
 		"es": "grecia",
 		"fr": "grece",
 		"pt": "grecia",
-		"pl": "grecja"
+		"pl": "grecja",
+		"uk": "hretsiia"
 	},
 	"Hungary": {
 		"en": "hungary",
@@ -303,7 +346,8 @@
 		"es": "hungria",
 		"fr": "hongrie",
 		"pt": "hungria",
-		"pl": "wegry"
+		"pl": "wegry",
+		"uk": "uhorshchyna"
 	},
 	"Iceland": {
 		"en": "iceland",
@@ -312,7 +356,8 @@
 		"es": "islandia",
 		"fr": "islande",
 		"pt": "islandia",
-		"pl": "islandia"
+		"pl": "islandia",
+		"uk": "islandiia"
 	},
 	"India": {
 		"en": "india",
@@ -321,7 +366,8 @@
 		"es": "india",
 		"fr": "inde",
 		"pt": "india",
-		"pl": "indie"
+		"pl": "indie",
+		"uk": "indiia"
 	},
 	"Indonesia": {
 		"en": "indonesia",
@@ -330,7 +376,8 @@
 		"es": "indonesia",
 		"fr": "indonesie",
 		"pt": "indonesia",
-		"pl": "indonezja"
+		"pl": "indonezja",
+		"uk": "indoneziia"
 	},
 	"Iran": {
 		"en": "iran",
@@ -339,7 +386,8 @@
 		"es": "iran",
 		"fr": "iran",
 		"pt": "ira",
-		"pl": "iran"
+		"pl": "iran",
+		"uk": "iran"
 	},
 	"Iraq": {
 		"en": "iraq",
@@ -348,7 +396,8 @@
 		"es": "irak",
 		"fr": "irak",
 		"pt": "iraque",
-		"pl": "irak"
+		"pl": "irak",
+		"uk": "irak"
 	},
 	"Ireland": {
 		"en": "ireland",
@@ -357,7 +406,8 @@
 		"es": "irlanda",
 		"fr": "irlande",
 		"pt": "irlanda",
-		"pl": "irlandia"
+		"pl": "irlandia",
+		"uk": "irlandiia"
 	},
 	"Israel": {
 		"en": "israel",
@@ -366,7 +416,8 @@
 		"es": "israel",
 		"fr": "israel",
 		"pt": "israel",
-		"pl": "izrael"
+		"pl": "izrael",
+		"uk": "izrail"
 	},
 	"Italy": {
 		"en": "italy",
@@ -375,7 +426,8 @@
 		"es": "italia",
 		"fr": "italie",
 		"pt": "italia",
-		"pl": "wlochy"
+		"pl": "wlochy",
+		"uk": "italiia"
 	},
 	"Japan": {
 		"en": "japan",
@@ -384,7 +436,8 @@
 		"es": "japon",
 		"fr": "japon",
 		"pt": "japao",
-		"pl": "japonia"
+		"pl": "japonia",
+		"uk": "yaponiia"
 	},
 	"Kazakhstan": {
 		"en": "kazakhstan",
@@ -393,7 +446,8 @@
 		"es": "kazajistan",
 		"fr": "kazakhstan",
 		"pt": "cazaquistao",
-		"pl": "kazachstan"
+		"pl": "kazachstan",
+		"uk": "kazakhstan"
 	},
 	"Kenya": {
 		"en": "kenya",
@@ -402,7 +456,8 @@
 		"es": "kenia",
 		"fr": "kenya",
 		"pt": "quenia",
-		"pl": "kenia"
+		"pl": "kenia",
+		"uk": "keniia"
 	},
 	"Latvia": {
 		"en": "latvia",
@@ -411,7 +466,8 @@
 		"es": "letonia",
 		"fr": "lettonie",
 		"pt": "letonia",
-		"pl": "lotwa"
+		"pl": "lotwa",
+		"uk": "latviia"
 	},
 	"Lithuania": {
 		"en": "lithuania",
@@ -420,7 +476,8 @@
 		"es": "lituania",
 		"fr": "lituanie",
 		"pt": "lituania",
-		"pl": "litwa"
+		"pl": "litwa",
+		"uk": "lytva"
 	},
 	"Malaysia": {
 		"en": "malaysia",
@@ -429,7 +486,8 @@
 		"es": "malasia",
 		"fr": "malaisie",
 		"pt": "malasia",
-		"pl": "malezja"
+		"pl": "malezja",
+		"uk": "malaiziia"
 	},
 	"Mexico": {
 		"en": "mexico",
@@ -438,7 +496,18 @@
 		"es": "mexico",
 		"fr": "mexique",
 		"pt": "mexico",
-		"pl": "meksyk"
+		"pl": "meksyk",
+		"uk": "meksyka"
+	},
+	"Mongolia": {
+		"en": "mongolia",
+		"de": "mongolei",
+		"it": "mongolia",
+		"es": "mongolia",
+		"fr": "mongolie",
+		"pt": "mongolia",
+		"pl": "mongolia",
+		"uk": "monholiia"
 	},
 	"Morocco": {
 		"en": "morocco",
@@ -447,7 +516,8 @@
 		"es": "marruecos",
 		"fr": "maroc",
 		"pt": "marrocos",
-		"pl": "maroko"
+		"pl": "maroko",
+		"uk": "marokko"
 	},
 	"Nepal": {
 		"en": "nepal",
@@ -456,7 +526,8 @@
 		"es": "nepal",
 		"fr": "nepal",
 		"pt": "nepal",
-		"pl": "nepal"
+		"pl": "nepal",
+		"uk": "nepal"
 	},
 	"Netherlands": {
 		"en": "netherlands",
@@ -465,7 +536,8 @@
 		"es": "paises-bajos",
 		"fr": "pays-bas",
 		"pt": "paises-baixos",
-		"pl": "holandia"
+		"pl": "holandia",
+		"uk": "niderlandy"
 	},
 	"New Zealand": {
 		"en": "new-zealand",
@@ -474,7 +546,8 @@
 		"es": "nueva-zelanda",
 		"fr": "nouvelle-zelande",
 		"pt": "nova-zelandia",
-		"pl": "nowa-zelandia"
+		"pl": "nowa-zelandia",
+		"uk": "nova-zelandiia"
 	},
 	"Nigeria": {
 		"en": "nigeria",
@@ -483,7 +556,8 @@
 		"es": "nigeria",
 		"fr": "nigeria",
 		"pt": "nigeria",
-		"pl": "nigeria"
+		"pl": "nigeria",
+		"uk": "niheriia"
 	},
 	"North America": {
 		"en": "north-america",
@@ -492,7 +566,8 @@
 		"es": "america-del-norte",
 		"fr": "amerique-du-nord",
 		"pt": "america-do-norte",
-		"pl": "ameryka-polnocna"
+		"pl": "ameryka-polnocna",
+		"uk": "pivnichna-ameryka"
 	},
 	"Norway": {
 		"en": "norway",
@@ -501,7 +576,8 @@
 		"es": "noruega",
 		"fr": "norvege",
 		"pt": "noruega",
-		"pl": "norwegia"
+		"pl": "norwegia",
+		"uk": "norvehiia"
 	},
 	"Oceania": {
 		"en": "oceania",
@@ -510,7 +586,8 @@
 		"es": "oceania",
 		"fr": "oceanie",
 		"pt": "oceania",
-		"pl": "oceania"
+		"pl": "oceania",
+		"uk": "okeaniia"
 	},
 	"Pakistan": {
 		"en": "pakistan",
@@ -519,7 +596,8 @@
 		"es": "pakistan",
 		"fr": "pakistan",
 		"pt": "paquistao",
-		"pl": "pakistan"
+		"pl": "pakistan",
+		"uk": "pakystan"
 	},
 	"Peru": {
 		"en": "peru",
@@ -528,7 +606,8 @@
 		"es": "peru",
 		"fr": "perou",
 		"pt": "peru",
-		"pl": "peru"
+		"pl": "peru",
+		"uk": "peru"
 	},
 	"Philippines": {
 		"en": "philippines",
@@ -537,7 +616,8 @@
 		"es": "filipinas",
 		"fr": "philippines",
 		"pt": "filipinas",
-		"pl": "filipiny"
+		"pl": "filipiny",
+		"uk": "filippiny"
 	},
 	"Poland": {
 		"en": "poland",
@@ -546,7 +626,8 @@
 		"es": "polonia",
 		"fr": "pologne",
 		"pt": "polonia",
-		"pl": "polska"
+		"pl": "polska",
+		"uk": "polshcha"
 	},
 	"Portugal": {
 		"en": "portugal",
@@ -555,7 +636,8 @@
 		"es": "portugal",
 		"fr": "portugal",
 		"pt": "portugal",
-		"pl": "portugalia"
+		"pl": "portugalia",
+		"uk": "portuhaliia"
 	},
 	"Romania": {
 		"en": "romania",
@@ -564,7 +646,8 @@
 		"es": "rumania",
 		"fr": "roumanie",
 		"pt": "romenia",
-		"pl": "rumunia"
+		"pl": "rumunia",
+		"uk": "rumuniia"
 	},
 	"Russia": {
 		"en": "russia",
@@ -573,7 +656,8 @@
 		"es": "rusia",
 		"fr": "russie",
 		"pt": "russia",
-		"pl": "rosja"
+		"pl": "rosja",
+		"uk": "rosiia"
 	},
 	"Saudi Arabia": {
 		"en": "saudi-arabia",
@@ -582,7 +666,8 @@
 		"es": "arabia-saudi",
 		"fr": "arabie-saoudite",
 		"pt": "arabia-saudita",
-		"pl": "arabia-saudyjska"
+		"pl": "arabia-saudyjska",
+		"uk": "saudivska-araviia"
 	},
 	"Serbia": {
 		"en": "serbia",
@@ -591,7 +676,8 @@
 		"es": "serbia",
 		"fr": "serbie",
 		"pt": "servia",
-		"pl": "serbia"
+		"pl": "serbia",
+		"uk": "serbiia"
 	},
 	"Singapore": {
 		"en": "singapore",
@@ -600,7 +686,8 @@
 		"es": "singapur",
 		"fr": "singapour",
 		"pt": "singapura",
-		"pl": "singapur"
+		"pl": "singapur",
+		"uk": "sinhapur"
 	},
 	"Slovakia": {
 		"en": "slovakia",
@@ -609,7 +696,8 @@
 		"es": "eslovaquia",
 		"fr": "slovaquie",
 		"pt": "eslovaquia",
-		"pl": "slowacja"
+		"pl": "slowacja",
+		"uk": "slovachchyna"
 	},
 	"Slovenia": {
 		"en": "slovenia",
@@ -618,7 +706,8 @@
 		"es": "eslovenia",
 		"fr": "slovenie",
 		"pt": "eslovenia",
-		"pl": "slowenia"
+		"pl": "slowenia",
+		"uk": "sloveniia"
 	},
 	"South Africa": {
 		"en": "south-africa",
@@ -627,7 +716,8 @@
 		"es": "sudafrica",
 		"fr": "afrique-du-sud",
 		"pt": "africa-do-sul",
-		"pl": "republika-poludniowej-afryki"
+		"pl": "republika-poludniowej-afryki",
+		"uk": "pivdenno-afrykanska-respublika"
 	},
 	"South America": {
 		"en": "south-america",
@@ -636,7 +726,8 @@
 		"es": "sudamerica",
 		"fr": "amerique-du-sud",
 		"pt": "america-do-sul",
-		"pl": "ameryka-poludniowa"
+		"pl": "ameryka-poludniowa",
+		"uk": "pivdenna-ameryka"
 	},
 	"South Korea": {
 		"en": "south-korea",
@@ -645,7 +736,8 @@
 		"es": "corea-del-sur",
 		"fr": "coree-du-sud",
 		"pt": "coreia-do-sul",
-		"pl": "korea-poludniowa"
+		"pl": "korea-poludniowa",
+		"uk": "pivdenna-koreia"
 	},
 	"Spain": {
 		"en": "spain",
@@ -654,7 +746,8 @@
 		"es": "espana",
 		"fr": "espagne",
 		"pt": "espanha",
-		"pl": "hiszpania"
+		"pl": "hiszpania",
+		"uk": "ispaniia"
 	},
 	"Sri Lanka": {
 		"en": "sri-lanka",
@@ -663,7 +756,8 @@
 		"es": "sri-lanka",
 		"fr": "sri-lanka",
 		"pt": "sri-lanka",
-		"pl": "sri-lanka"
+		"pl": "sri-lanka",
+		"uk": "shri-lanka"
 	},
 	"Sweden": {
 		"en": "sweden",
@@ -672,7 +766,8 @@
 		"es": "suecia",
 		"fr": "suede",
 		"pt": "suecia",
-		"pl": "szwecja"
+		"pl": "szwecja",
+		"uk": "shvetsiia"
 	},
 	"Switzerland": {
 		"en": "switzerland",
@@ -681,7 +776,8 @@
 		"es": "suiza",
 		"fr": "suisse",
 		"pt": "suica",
-		"pl": "szwajcaria"
+		"pl": "szwajcaria",
+		"uk": "shveitsariia"
 	},
 	"Taiwan": {
 		"en": "taiwan",
@@ -690,7 +786,8 @@
 		"es": "taiwan",
 		"fr": "taiwan",
 		"pt": "taiwan",
-		"pl": "tajwan"
+		"pl": "tajwan",
+		"uk": "taivan"
 	},
 	"Tanzania": {
 		"en": "tanzania",
@@ -699,7 +796,8 @@
 		"es": "tanzania",
 		"fr": "tanzanie",
 		"pt": "tanzania",
-		"pl": "tanzania"
+		"pl": "tanzania",
+		"uk": "tanzaniia"
 	},
 	"Thailand": {
 		"en": "thailand",
@@ -708,7 +806,8 @@
 		"es": "tailandia",
 		"fr": "thailande",
 		"pt": "tailandia",
-		"pl": "tajlandia"
+		"pl": "tajlandia",
+		"uk": "tailand"
 	},
 	"Turkey": {
 		"en": "turkiye",
@@ -717,7 +816,8 @@
 		"es": "turquia",
 		"fr": "turquie",
 		"pt": "turquia",
-		"pl": "turcja"
+		"pl": "turcja",
+		"uk": "turechchyna"
 	},
 	"Uganda": {
 		"en": "uganda",
@@ -726,7 +826,8 @@
 		"es": "uganda",
 		"fr": "ouganda",
 		"pt": "uganda",
-		"pl": "uganda"
+		"pl": "uganda",
+		"uk": "uhanda"
 	},
 	"Ukraine": {
 		"en": "ukraine",
@@ -735,7 +836,8 @@
 		"es": "ucrania",
 		"fr": "ukraine",
 		"pt": "ucrania",
-		"pl": "ukraina"
+		"pl": "ukraina",
+		"uk": "ukraina"
 	},
 	"United Arab Emirates": {
 		"en": "united-arab-emirates",
@@ -744,7 +846,8 @@
 		"es": "emiratos-arabes-unidos",
 		"fr": "emirats-arabes-unis",
 		"pt": "emirados-arabes-unidos",
-		"pl": "zjednoczone-emiraty-arabskie"
+		"pl": "zjednoczone-emiraty-arabskie",
+		"uk": "obiednani-arabski-emiraty"
 	},
 	"USA": {
 		"en": "united-states",
@@ -753,7 +856,8 @@
 		"es": "estados-unidos",
 		"fr": "etats-unis",
 		"pt": "estados-unidos",
-		"pl": "stany-zjednoczone"
+		"pl": "stany-zjednoczone",
+		"uk": "spolucheni-shtaty"
 	},
 	"Uzbekistan": {
 		"en": "uzbekistan",
@@ -762,7 +866,8 @@
 		"es": "uzbekistan",
 		"fr": "ouzbekistan",
 		"pt": "uzbequistao",
-		"pl": "uzbekistan"
+		"pl": "uzbekistan",
+		"uk": "uzbekystan"
 	},
 	"Venezuela": {
 		"en": "venezuela",
@@ -771,7 +876,8 @@
 		"es": "venezuela",
 		"fr": "venezuela",
 		"pt": "venezuela",
-		"pl": "wenezuela"
+		"pl": "wenezuela",
+		"uk": "venesuela"
 	},
 	"Vietnam": {
 		"en": "vietnam",
@@ -780,6 +886,7 @@
 		"es": "vietnam",
 		"fr": "viet-nam",
 		"pt": "vietna",
-		"pl": "wietnam"
+		"pl": "wietnam",
+		"uk": "vietnam"
 	}
 }

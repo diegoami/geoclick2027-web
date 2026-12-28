@@ -5,18 +5,21 @@ import fr from './fr';
 import it from './it';
 import pl from './pl';
 import pt from './pt';
+import uk from './uk';
 import { formatNumber, LANGUAGE_METADATA, SUPPORTED_LANGUAGES, type Language } from './languages';
 import type {
 	Dictionary,
 	PluralBase,
-	PolishDictionary,
+	SlavicDictionary,
 	TranslationKey,
 	TranslationParams
 } from './types';
 
-type LocaleDictionaries = { [Lang in Language]: Lang extends 'pl' ? PolishDictionary : Dictionary };
+type LocaleDictionaries = {
+	[Lang in Language]: Lang extends 'pl' | 'uk' ? SlavicDictionary : Dictionary;
+};
 
-const dictionaries: LocaleDictionaries = { en, de, it, es, fr, pt, pl };
+const dictionaries: LocaleDictionaries = { en, de, it, es, fr, pt, pl, uk };
 export const LANGUAGES = SUPPORTED_LANGUAGES;
 
 export function uiMessageCount(language: Language): number {
@@ -65,13 +68,13 @@ function placeholdersOf(message: string): string[] {
 	return [...new Set(Array.from(message.matchAll(placeholder), (match) => match[1]))].sort();
 }
 
-/** Audit keys and placeholders against English, including Polish's additional plural forms. */
+/** Audit keys and placeholders against English, including the additional Polish and Ukrainian plural forms. */
 export function translationProblems(
 	language: Language,
 	dictionary: Readonly<Record<string, string>> = dictionaries[language]
 ): string[] {
 	const reference: Record<string, string> = { ...en };
-	if (language === 'pl') {
+	if (language === 'pl' || language === 'uk') {
 		for (const [key, message] of Object.entries(en)) {
 			if (!key.endsWith('.other')) continue;
 			const prefix = key.slice(0, -'other'.length);

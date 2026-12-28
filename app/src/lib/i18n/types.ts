@@ -297,5 +297,5 @@ export type TranslationParams = Readonly<Record<string, string | number>>;
 type BaseOfPluralKey<Key> = Key extends `${infer Base}.one` ? Base : never;
 export type PluralBase = BaseOfPluralKey<TranslationKey>;
 
-export type PolishDictionary = Dictionary &
+export type SlavicDictionary = Dictionary &
 	Record<`${PluralBase}.few` | `${PluralBase}.many`, string>;

@@ -80,7 +80,10 @@ describe('geographic display names', () => {
 			centroid: [10.885, 44.78333]
 		} satisfies Partial<Target>;
 		for (const language of SUPPORTED_LANGUAGES) {
-			expect(localizedTargetName(carpi, language)).toEqual({ name: 'Carpi', status: 'same' });
+			expect(localizedTargetName(carpi, language)).toEqual({
+				name: 'Carpi',
+				status: language === 'uk' ? 'unverified' : 'same'
+			});
 		}
 	});
 
@@ -92,7 +95,10 @@ describe('geographic display names', () => {
 			centroid: [7.3333, 51.4333]
 		} satisfies Partial<Target>;
 		for (const language of SUPPORTED_LANGUAGES) {
-			expect(localizedTargetName(witten, language)).toEqual({ name: 'Witten', status: 'same' });
+			expect(localizedTargetName(witten, language)).toEqual({
+				name: 'Witten',
+				status: language === 'uk' ? 'unverified' : 'same'
+			});
 		}
 		expect(localizedTargetName({ ...witten, centroid: [7, 51] }, 'fr').status).toBe('unverified');
 	});
