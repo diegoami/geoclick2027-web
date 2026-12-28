@@ -53,7 +53,8 @@ const projectLinks = [
 	'https://github.com/diegoami/Geoclick2027',
 	'https://github.com/diegoami/Geoclick2027/releases',
 	'https://github.com/diegoami/Geoclick2027/releases/latest',
-	'https://github.com/diegoami/geoclick2027-web'
+	'https://github.com/diegoami/geoclick2027-web',
+	'https://discord.gg/h3hgQYATa'
 ];
 const manualLinks = ['en', 'de', 'it'].map(
 	(language) =>
