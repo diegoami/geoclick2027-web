@@ -22,7 +22,7 @@
 	<a href={RELEASES_URL} data-download-app>{tForLanguage('home.download.link', language)}</a>
 	<a href={RELEASES_REPO_URL}>{tForLanguage('about.releasesLink', language)}</a>
 	<a href={SOURCE_URL}>Geoclick2027 · {tForLanguage('about.sourceLink', language)}</a>
-	<a href="https://github.com/diegoami/geoclick2027-web">
+	<a href="https://github.com/opengameslab/geoclick2027-web">
 		geoclick2027-web · {tForLanguage('about.sourceLink', language)}
 	</a>
 </nav>

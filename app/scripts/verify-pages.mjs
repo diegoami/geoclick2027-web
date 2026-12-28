@@ -79,9 +79,9 @@ try {
 	assert.match(await crawl.locator('main').innerText(), /Diego Amicabile/);
 	const projectLinks = crawl.locator('[data-project-links]');
 	for (const href of [
-		'https://github.com/diegoami/Geoclick2027',
-		'https://github.com/diegoami/Geoclick2027/releases/latest',
-		'https://github.com/diegoami/geoclick2027-web'
+		'https://github.com/opengameslab/Geoclick2027',
+		'https://github.com/opengameslab/Geoclick2027/releases/latest',
+		'https://github.com/opengameslab/geoclick2027-web'
 	])
 		assert.equal(await projectLinks.locator(`[href="${href}"]`).count(), 1);
 

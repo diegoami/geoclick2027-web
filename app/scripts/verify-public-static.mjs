@@ -50,22 +50,20 @@ const aboutPaths = new Map(
 	])
 );
 const projectLinks = [
-	'https://github.com/diegoami/Geoclick2027',
-	'https://github.com/diegoami/Geoclick2027/releases',
-	'https://github.com/diegoami/Geoclick2027/releases/latest',
-	'https://github.com/diegoami/geoclick2027-web',
+	'https://github.com/opengameslab/Geoclick2027',
+	'https://github.com/opengameslab/Geoclick2027/releases',
+	'https://github.com/opengameslab/Geoclick2027/releases/latest',
+	'https://github.com/opengameslab/geoclick2027-web',
 	'https://discord.gg/h3hgQYATa'
 ];
-const manualLinks = ['en', 'de', 'it'].map(
-	(language) =>
-		new URL(
-			'manual/' + language + '.html',
-			(process.env.VITE_GEOCLICK_APP_URL || 'https://diegoami.github.io/Geoclick2027/').replace(
-				/\/?$/,
-				'/'
-			)
-		).href
+const appUrl = new URL(
+	process.env.VITE_GEOCLICK_APP_URL || 'https://opengameslab.github.io/Geoclick2027/'
 );
+appUrl.pathname = appUrl.pathname.replace(/\/?$/, '/');
+const manualLinks = ['en', 'de', 'it'].map(
+	(language) => new URL('manual/' + language + '.html', appUrl).href
+);
+const allowedExternal = new Set([appUrl.href, ...projectLinks, ...manualLinks]);
 const expected = new Set(['/', ...aboutPaths.values()]);
 const titles = new Set();
 const descriptions = new Set();
@@ -155,10 +153,7 @@ function verifyHead(html, path, language, variants) {
 		if (href.startsWith('/')) {
 			assert(anchors.has(href.split(/[?#]/)[0]), 'Broken anchor from ' + path + ' to ' + href);
 		} else {
-			assert(
-				[...projectLinks, ...manualLinks].includes(href),
-				'Unexpected external anchor: ' + href
-			);
+			assert(allowedExternal.has(href), 'Unexpected external anchor: ' + href);
 		}
 	}
 	for (const [, href, module] of html.matchAll(
@@ -187,6 +182,14 @@ for (const [language, path] of aboutPaths) {
 function verifyCatalogue(path, language, variants, maps, catalogues) {
 	const html = read(htmlFile(path));
 	verifyHead(html, path, language, variants);
+	const playLinks = [...html.matchAll(/<a\b[^>]*\bdata-play-game\b[^>]*>/g)].map(
+		([tag]) => /\bhref="([^"]+)"/.exec(tag)?.[1]
+	);
+	assert.deepEqual(
+		playLinks,
+		path === cataloguePaths.get(language) ? [appUrl.href] : [],
+		'Catalogue game link: ' + path
+	);
 	const mapIds = (html) =>
 		[...html.matchAll(/data-map-link="([^"]+)"/g)].map(([, id]) => id).sort();
 	assert.deepEqual(

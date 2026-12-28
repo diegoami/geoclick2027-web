@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          repository: diegoami/Geoclick2027
+          repository: opengameslab/Geoclick2027
           ref: ${{ inputs.app_ref }}
           path: standalone
           fetch-depth: 0

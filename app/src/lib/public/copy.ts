@@ -8,6 +8,7 @@ export interface PublicCopy {
 	catalogueTitle: string;
 	activities: string;
 	openApp: string;
+	playGame: string;
 	languages: string;
 	related: string;
 	places: string;
@@ -36,6 +37,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogueTitle: 'Geography map quizzes',
 		activities: 'Map activities',
 		openApp: 'Open in the app',
+		playGame: 'Play Geoclick',
 		languages: 'Languages',
 		related: 'Related maps',
 		places: 'Places on the map',
@@ -69,6 +71,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogueTitle: 'Geografie-Quiz auf der Karte',
 		activities: 'Aktivitäten zur Karte',
 		openApp: 'In der App öffnen',
+		playGame: 'Geoclick spielen',
 		languages: 'Sprachen',
 		related: 'Ähnliche Karten',
 		places: 'Orte auf der Karte',
@@ -102,6 +105,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogueTitle: 'Quiz di geografia con mappe',
 		activities: 'Attività della mappa',
 		openApp: 'Apri nell’app',
+		playGame: 'Gioca a Geoclick',
 		languages: 'Lingue',
 		related: 'Mappe correlate',
 		places: 'Luoghi sulla mappa',
@@ -135,6 +139,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogueTitle: 'Juegos de geografía con mapas',
 		activities: 'Actividades del mapa',
 		openApp: 'Abrir en la aplicación',
+		playGame: 'Jugar a Geoclick',
 		languages: 'Idiomas',
 		related: 'Mapas relacionados',
 		places: 'Lugares del mapa',
@@ -168,6 +173,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogueTitle: 'Quiz de géographie sur des cartes',
 		activities: 'Activités de la carte',
 		openApp: 'Ouvrir dans l’application',
+		playGame: 'Jouer à Geoclick',
 		languages: 'Langues',
 		related: 'Cartes associées',
 		places: 'Lieux sur la carte',
@@ -201,6 +207,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogueTitle: 'Quizzes de geografia com mapas',
 		activities: 'Atividades do mapa',
 		openApp: 'Abrir no aplicativo',
+		playGame: 'Jogar Geoclick',
 		languages: 'Idiomas',
 		related: 'Mapas relacionados',
 		places: 'Lugares no mapa',
@@ -234,6 +241,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogueTitle: 'Quizy geograficzne z mapami',
 		activities: 'Tryby na mapie',
 		openApp: 'Otwórz w aplikacji',
+		playGame: 'Zagraj w Geoclick',
 		languages: 'Języki',
 		related: 'Powiązane mapy',
 		places: 'Miejsca na mapie',
@@ -267,6 +275,7 @@ export const publicCopy: Record<Language, PublicCopy> = {
 		catalogueTitle: 'Географічні вікторини на карті',
 		activities: 'Режими карти',
 		openApp: 'Відкрити в застосунку',
+		playGame: 'Грати в Geoclick',
 		languages: 'Мови',
 		related: 'Пов’язані карти',
 		places: 'Місця на карті',
