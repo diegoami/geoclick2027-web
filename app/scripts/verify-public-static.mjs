@@ -54,7 +54,8 @@ const projectLinks = [
 	'https://github.com/opengameslab/Geoclick2027/releases',
 	'https://github.com/opengameslab/Geoclick2027/releases/latest',
 	'https://github.com/opengameslab/geoclick2027-web',
-	'https://discord.gg/h3hgQYATa'
+	'https://discord.gg/h3hgQYATa',
+	'https://www.youtube.com/playlist?list=PLNl_MybP55PE'
 ];
 const appUrl = new URL(
 	process.env.VITE_GEOCLICK_APP_URL || 'https://opengameslab.github.io/Geoclick2027/'

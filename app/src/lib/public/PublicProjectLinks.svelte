@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { tForLanguage } from '$lib/i18n/messages';
 	import type { Language } from '$lib/i18n/languages';
-	import { RELEASES_REPO_URL, RELEASES_URL, SOURCE_URL } from '$lib/platform';
+	import { RELEASES_REPO_URL, RELEASES_URL, SOURCE_URL, YOUTUBE_PLAYLIST_URL } from '$lib/platform';
 	import { aboutPath } from './registry';
 	import { publicHref } from './urls';
 	import { standaloneAssetHref } from './standaloneLinks';
@@ -19,6 +19,7 @@
 		</a>
 	{/if}
 	<a href="https://discord.gg/h3hgQYATa">Discord</a>
+	<a href={YOUTUBE_PLAYLIST_URL}>YouTube</a>
 	<a href={RELEASES_URL} data-download-app>{tForLanguage('home.download.link', language)}</a>
 	<a href={RELEASES_REPO_URL}>{tForLanguage('about.releasesLink', language)}</a>
 	<a href={SOURCE_URL}>Geoclick2027 · {tForLanguage('about.sourceLink', language)}</a>
