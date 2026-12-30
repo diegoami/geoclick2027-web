@@ -78,7 +78,7 @@
 				aria-expanded={factsOpen}
 				onclick={() => (factsOpen = !factsOpen)}
 			>
-				<span>{copy.facts}<span class="fact-place">{' — '}{fact.name}</span></span>
+				<span>{copy.facts}<span class="fact-place">{' — ' + fact.name}</span></span>
 				<span class="facts-chevron" aria-hidden="true"></span>
 			</button>
 		{/if}
